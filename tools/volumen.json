@@ -1,0 +1,1143 @@
+[
+ {
+  "n": 0,
+  "nombre": "Hojas de entrada",
+  "arts": "",
+  "paginas": [
+   {
+    "id": "v0-1",
+    "titulo": "Portada",
+    "w": 1638,
+    "h": 1157,
+    "a": "",
+    "practica": false,
+    "entrada": true
+   },
+   {
+    "id": "v0-2",
+    "titulo": "Índice",
+    "w": 1638,
+    "h": 1157,
+    "a": "",
+    "practica": false,
+    "entrada": true
+   },
+   {
+    "id": "v0-3",
+    "titulo": "Método del supuesto práctico",
+    "w": 1638,
+    "h": 1157,
+    "a": "",
+    "practica": false,
+    "entrada": true
+   },
+   {
+    "id": "v0-4",
+    "titulo": "Los señuelos que más se repiten",
+    "w": 1638,
+    "h": 1157,
+    "a": "",
+    "practica": false,
+    "entrada": true
+   },
+   {
+    "id": "v0-5",
+    "titulo": "Dónde caen las preguntas y ruta de repaso",
+    "w": 1638,
+    "h": 1157,
+    "a": "",
+    "practica": false,
+    "entrada": true
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "nombre": "¿Entra en la ley y quién contrata?",
+  "arts": "Arts. 1 a 11",
+  "paginas": [
+   {
+    "id": "v1-1",
+    "titulo": "¿Quién es quién?",
+    "w": 1638,
+    "h": 1157,
+    "a": "3",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v1-2",
+    "titulo": "¿En qué nivel está?",
+    "w": 1638,
+    "h": 1157,
+    "a": "3",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v1-3",
+    "titulo": "¿Entra el contrato en la ley?",
+    "w": 1638,
+    "h": 1157,
+    "a": "2-11,23,346",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v1-4",
+    "titulo": "Práctica: ¿qué nivel? ¿dentro o fuera?",
+    "w": 1638,
+    "h": 1157,
+    "a": "1,11",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "nombre": "¿Qué contrato es y cuánto dura?",
+  "arts": "Arts. 12 a 33",
+  "paginas": [
+   {
+    "id": "v2-1",
+    "titulo": "¿Qué contrato es?",
+    "w": 1638,
+    "h": 1157,
+    "a": "5-11,13-18,25",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v2-2",
+    "titulo": "Los cinco contratos, cara a cara",
+    "w": 1638,
+    "h": 1157,
+    "a": "13-17",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v2-3",
+    "titulo": "¿Administrativo o privado? ¿Qué juez?",
+    "w": 1638,
+    "h": 1157,
+    "a": "24-27,204-205",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v2-4",
+    "titulo": "Duración y prórrogas",
+    "w": 1638,
+    "h": 1157,
+    "a": "29,198",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "eje-duracion",
+    "existente": true
+   },
+   {
+    "id": "v2-6",
+    "titulo": "Práctica: tipo, naturaleza y duración",
+    "w": 1638,
+    "h": 1157,
+    "a": "15,17",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "nombre": "Preparar y calcular",
+  "arts": "Arts. 99 a 130",
+  "paginas": [
+   {
+    "id": "v3-1",
+    "titulo": "¿Qué cifra uso?",
+    "w": 1638,
+    "h": 1157,
+    "a": "100-102",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v3-2",
+    "titulo": "¿Qué umbral cruza?",
+    "w": 1638,
+    "h": 1157,
+    "a": "19-22,44,77,118,159",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v3-3",
+    "titulo": "Práctica: ¿qué cifra me piden?",
+    "w": 1638,
+    "h": 1157,
+    "a": "99-130",
+    "practica": true,
+    "entrada": false
+   },
+   {
+    "id": "v3-4",
+    "titulo": "¿Menor, urgente o emergencia?",
+    "w": 1638,
+    "h": 1157,
+    "a": "63,118-120",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v3-5",
+    "titulo": "Antes de licitar: expediente y pliegos",
+    "w": 1638,
+    "h": 1157,
+    "a": "115-117,121-124,130",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v3-6",
+    "titulo": "Objeto, fraccionamiento y lotes",
+    "w": 1638,
+    "h": 1157,
+    "a": "99",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v3-7",
+    "titulo": "Garantías: cuánto y sobre qué",
+    "w": 1638,
+    "h": 1157,
+    "a": "106-113",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v3-8",
+    "titulo": "Revisión de precios",
+    "w": 1638,
+    "h": 1157,
+    "a": "19,103-105",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v3-9",
+    "titulo": "Práctica: preparar el contrato",
+    "w": 1638,
+    "h": 1157,
+    "a": "99-130",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "nombre": "Perfección, invalidez y recurso especial",
+  "arts": "Arts. 19 a 23 y 36 a 60",
+  "paginas": [
+   {
+    "id": "v4-1",
+    "titulo": "¿Cuándo nace el contrato?",
+    "w": 1638,
+    "h": 1157,
+    "a": "3,23,36-37,118,120,153",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v4-2",
+    "titulo": "Nulidad o anulabilidad",
+    "w": 1638,
+    "h": 1157,
+    "a": "32,38-40,47-48,71,122,135,204-205,260",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v4-3",
+    "titulo": "Si el contrato es inválido",
+    "w": 1638,
+    "h": 1157,
+    "a": "32,41-43,204-205",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v4-4",
+    "titulo": "¿Es SARA? ¿Cabe recurso especial?",
+    "w": 1638,
+    "h": 1157,
+    "a": "3,19-23,44",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v4-5",
+    "titulo": "¿Contra qué se recurre? Y práctica",
+    "w": 1638,
+    "h": 1157,
+    "a": "44,49-50",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v4-6",
+    "titulo": "Recurso especial: los plazos",
+    "w": 1638,
+    "h": 1157,
+    "a": "49-57",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v4-7",
+    "titulo": "Recurso especial: quién, cómo acaba y qué sigue",
+    "w": 1638,
+    "h": 1157,
+    "a": "44-48,55-60",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "eje-recurso",
+    "existente": true
+   },
+   {
+    "id": "v4-9",
+    "titulo": "Práctica: perfección, invalidez y recurso",
+    "w": 1638,
+    "h": 1157,
+    "a": "36,39-40,204-205",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "nombre": "Adjudicar: los procedimientos",
+  "arts": "Arts. 156 a 182",
+  "paginas": [
+   {
+    "id": "agil",
+    "existente": true
+   },
+   {
+    "id": "abierto-uso",
+    "existente": true
+   },
+   {
+    "id": "abierto-plazos",
+    "existente": true
+   },
+   {
+    "id": "abierto-3",
+    "existente": true
+   },
+   {
+    "id": "abierto-linea",
+    "existente": true
+   },
+   {
+    "id": "abierto-espec",
+    "existente": true
+   },
+   {
+    "id": "eje-simplificado",
+    "existente": true
+   },
+   {
+    "id": "restringido-uso",
+    "existente": true
+   },
+   {
+    "id": "cinco-proc",
+    "existente": true
+   },
+   {
+    "id": "v5-10",
+    "titulo": "Resolver un supuesto de procedimiento",
+    "w": 1638,
+    "h": 1157,
+    "a": "156-182",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v5-11",
+    "titulo": "Restringido: dos fases",
+    "w": 1638,
+    "h": 1157,
+    "a": "140,160-165",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v5-12",
+    "titulo": "Negociación, diálogo y asociación",
+    "w": 1638,
+    "h": 1157,
+    "a": "166-182,327",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v5-13",
+    "titulo": "Negociado sin publicidad",
+    "w": 1638,
+    "h": 1157,
+    "a": "119,167-171",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v5-14",
+    "titulo": "Los trámites, comparados",
+    "w": 1638,
+    "h": 1157,
+    "a": "149-151,159",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v5-15",
+    "titulo": "Práctica: elegir el procedimiento",
+    "w": 1638,
+    "h": 1157,
+    "a": "156-182",
+    "practica": true,
+    "entrada": false
+   },
+   {
+    "id": "v5-16",
+    "titulo": "Práctica: plazos de ofertas",
+    "w": 1638,
+    "h": 1157,
+    "a": "156-182",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "nombre": "Criterios, ofertas bajas y formalización",
+  "arts": "Arts. 131 a 155",
+  "paginas": [
+   {
+    "id": "v6-1",
+    "titulo": "Resolver un supuesto de adjudicación",
+    "w": 1638,
+    "h": 1157,
+    "a": "131-155",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-2",
+    "titulo": "Publicar, dar acceso y reservar",
+    "w": 1638,
+    "h": 1157,
+    "a": "118,131,133,135,138",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-3",
+    "titulo": "Qué presenta el licitador",
+    "w": 1638,
+    "h": 1157,
+    "a": "75,139-142,162",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-4",
+    "titulo": "Los criterios de adjudicación",
+    "w": 1638,
+    "h": 1157,
+    "a": "145",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-5",
+    "titulo": "Cómo se valoran las ofertas",
+    "w": 1638,
+    "h": 1157,
+    "a": "146-147",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-6",
+    "titulo": "Ofertas anormalmente bajas",
+    "w": 1638,
+    "h": 1157,
+    "a": "149",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-7",
+    "titulo": "Ofertas anormalmente bajas: el flujo",
+    "w": 1638,
+    "h": 1157,
+    "a": "149",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-8",
+    "titulo": "De la propuesta a la adjudicación",
+    "w": 1638,
+    "h": 1157,
+    "a": "150-151,155",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-9",
+    "titulo": "No adjudicar o desistir",
+    "w": 1638,
+    "h": 1157,
+    "a": "152",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-10",
+    "titulo": "Formalizar y publicar",
+    "w": 1638,
+    "h": 1157,
+    "a": "150,153-154",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-11",
+    "titulo": "Eje cronológico: de la propuesta a la formalización",
+    "w": 1638,
+    "h": 1157,
+    "a": "150-154",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v6-12",
+    "titulo": "Práctica: criterios y ofertas bajas",
+    "w": 1638,
+    "h": 1157,
+    "a": "42,145,149",
+    "practica": true,
+    "entrada": false
+   },
+   {
+    "id": "v6-13",
+    "titulo": "Práctica: adjudicar y formalizar",
+    "w": 1638,
+    "h": 1157,
+    "a": "150-151",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "nombre": "Ejecutar el contrato",
+  "arts": "Arts. 190 a 215",
+  "paginas": [
+   {
+    "id": "v7-1",
+    "titulo": "Resolver un supuesto de ejecución",
+    "w": 1638,
+    "h": 1157,
+    "a": "188-215",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-2",
+    "titulo": "Quién manda en la ejecución",
+    "w": 1638,
+    "h": 1157,
+    "a": "109,190-191,195-197,239",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-3",
+    "titulo": "Tarjeta naranja o tarjeta roja",
+    "w": 1638,
+    "h": 1157,
+    "a": "192-195",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-4",
+    "titulo": "Ante un incumplimiento: el flujo",
+    "w": 1638,
+    "h": 1157,
+    "a": "192-195",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-5",
+    "titulo": "Imponer y cobrar una penalidad",
+    "w": 1638,
+    "h": 1157,
+    "a": "62,109,193-195",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-6",
+    "titulo": "Pago del precio",
+    "w": 1638,
+    "h": 1157,
+    "a": "198-200",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-7",
+    "titulo": "Eje cronológico: pago y demora",
+    "w": 1638,
+    "h": 1157,
+    "a": "198-199",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-8",
+    "titulo": "Condiciones especiales de ejecución",
+    "w": 1638,
+    "h": 1157,
+    "a": "192,201-202",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-9",
+    "titulo": "¿Se puede modificar el contrato?",
+    "w": 1638,
+    "h": 1157,
+    "a": "203-207",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-10",
+    "titulo": "Las cifras de la modificación",
+    "w": 1638,
+    "h": 1157,
+    "a": "20-23,204-206",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-11",
+    "titulo": "Suspender, recibir y liquidar",
+    "w": 1638,
+    "h": 1157,
+    "a": "208-210",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-12",
+    "titulo": "Resolver: las causas",
+    "w": 1638,
+    "h": 1157,
+    "a": "130,204-205,211-212",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-13",
+    "titulo": "Resolver: los efectos",
+    "w": 1638,
+    "h": 1157,
+    "a": "213",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-14",
+    "titulo": "Resolver: el flujo",
+    "w": 1638,
+    "h": 1157,
+    "a": "191,211-213",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-15",
+    "titulo": "Ceder y subcontratar",
+    "w": 1638,
+    "h": 1157,
+    "a": "214-215",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v7-16",
+    "titulo": "Práctica: penalidades, pago y condiciones",
+    "w": 1638,
+    "h": 1157,
+    "a": "190-215",
+    "practica": true,
+    "entrada": false
+   },
+   {
+    "id": "v7-17",
+    "titulo": "Práctica: modificar, resolver, ceder y subcontratar",
+    "w": 1638,
+    "h": 1157,
+    "a": "190-215",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "nombre": "Racionalización y tipos de contrato",
+  "arts": "Arts. 218 a 315",
+  "paginas": [
+   {
+    "id": "v8-1",
+    "titulo": "Resolver un supuesto de tipo de contrato",
+    "w": 1638,
+    "h": 1157,
+    "a": "218",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-2",
+    "titulo": "Tres formas de racionalizar",
+    "w": 1638,
+    "h": 1157,
+    "a": "218-230",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-3",
+    "titulo": "Acuerdo marco: ¿hay nueva licitación?",
+    "w": 1638,
+    "h": 1157,
+    "a": "219-222",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-4",
+    "titulo": "Acuerdo marco: el flujo",
+    "w": 1638,
+    "h": 1157,
+    "a": "219-222",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-5",
+    "titulo": "Sistema dinámico y centrales",
+    "w": 1638,
+    "h": 1157,
+    "a": "223-230",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-6",
+    "titulo": "PESAR: el proyecto de obras",
+    "w": 1638,
+    "h": 1157,
+    "a": "231-237",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-7",
+    "titulo": "Clases de obra",
+    "w": 1638,
+    "h": 1157,
+    "a": "232",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-8",
+    "titulo": "Ejecutar la obra y pagarla",
+    "w": 1638,
+    "h": 1157,
+    "a": "237-241",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-9",
+    "titulo": "Modificar el contrato de obras",
+    "w": 1638,
+    "h": 1157,
+    "a": "242",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-10",
+    "titulo": "Recibir la obra y su garantía",
+    "w": 1638,
+    "h": 1157,
+    "a": "243-244",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "obra-recepcion",
+    "existente": true
+   },
+   {
+    "id": "v8-12",
+    "titulo": "Eje cronológico de la obra",
+    "w": 1638,
+    "h": 1157,
+    "a": "237-244",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-13",
+    "titulo": "Concesión de obras y de servicios",
+    "w": 1638,
+    "h": 1157,
+    "a": "29,215,247-297",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-14",
+    "titulo": "Secuestro, rescate y reversión",
+    "w": 1638,
+    "h": 1157,
+    "a": "211,263,279,283,291,293-294",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-15",
+    "titulo": "Contrato de suministro",
+    "w": 1638,
+    "h": 1157,
+    "a": "9,298-307",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-16",
+    "titulo": "Contrato de servicios",
+    "w": 1638,
+    "h": 1157,
+    "a": "70,308-315",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-17",
+    "titulo": "Resolver obras, suministro y servicios",
+    "w": 1638,
+    "h": 1157,
+    "a": "245-246,306-307,313",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "resol-espec",
+    "existente": true
+   },
+   {
+    "id": "resol-indem",
+    "existente": true
+   },
+   {
+    "id": "v8-20",
+    "titulo": "Desistir o suspender: el flujo",
+    "w": 1638,
+    "h": 1157,
+    "a": "245-246,306-307",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v8-21",
+    "titulo": "Práctica: racionalización y proyecto de obras",
+    "w": 1638,
+    "h": 1157,
+    "a": "29",
+    "practica": true,
+    "entrada": false
+   },
+   {
+    "id": "v8-22",
+    "titulo": "Práctica: ejecutar obras, concesiones, suministro y servicios",
+    "w": 1638,
+    "h": 1157,
+    "a": "218",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "nombre": "Quién contrata y quién asiste",
+  "arts": "Arts. 316 a 347",
+  "paginas": [
+   {
+    "id": "v9-1",
+    "titulo": "Resolver un supuesto de organización",
+    "w": 1638,
+    "h": 1157,
+    "a": "316-347",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v9-2",
+    "titulo": "Los tres niveles del sector público",
+    "w": 1638,
+    "h": 1157,
+    "a": "316-322",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v9-3",
+    "titulo": "Cómo adjudican PANAP y resto del sector público",
+    "w": 1638,
+    "h": 1157,
+    "a": "317-318,321",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v9-4",
+    "titulo": "Quién contrata en el Estado",
+    "w": 1638,
+    "h": 1157,
+    "a": "323,325",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v9-5",
+    "titulo": "Autorizar el contrato del Estado",
+    "w": 1638,
+    "h": 1157,
+    "a": "101,324",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v9-6",
+    "titulo": "La mesa de contratación",
+    "w": 1638,
+    "h": 1157,
+    "a": "326",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v9-7",
+    "titulo": "La mesa en la adjudicación: el flujo",
+    "w": 1638,
+    "h": 1157,
+    "a": "326-327",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v9-8",
+    "titulo": "Órganos consultivos, registros y plataforma",
+    "w": 1638,
+    "h": 1157,
+    "a": "328-347",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v9-9",
+    "titulo": "Remitir al Tribunal de Cuentas: 600, 450 y 150",
+    "w": 1638,
+    "h": 1157,
+    "a": "335",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v9-10",
+    "titulo": "Práctica: niveles, órganos y autorización",
+    "w": 1638,
+    "h": 1157,
+    "a": "316-347",
+    "practica": true,
+    "entrada": false
+   },
+   {
+    "id": "v9-11",
+    "titulo": "Práctica: mesa, consultivos y Tribunal de Cuentas",
+    "w": 1638,
+    "h": 1157,
+    "a": "316-347",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "nombre": "Capacidad, solvencia y quién es quién",
+  "arts": "Arts. 61 a 98",
+  "paginas": [
+   {
+    "id": "v10-1",
+    "titulo": "Resolver un supuesto de capacidad y solvencia",
+    "w": 1638,
+    "h": 1157,
+    "a": "61-98",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-2",
+    "titulo": "Órgano de contratación y responsable del contrato",
+    "w": 1638,
+    "h": 1157,
+    "a": "61-62,64",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-3",
+    "titulo": "Perfil de contratante",
+    "w": 1638,
+    "h": 1157,
+    "a": "63",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-4",
+    "titulo": "Quién puede contratar: los cuatro requisitos",
+    "w": 1638,
+    "h": 1157,
+    "a": "65-66,71",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-5",
+    "titulo": "Empresas extranjeras, uniones y compatibilidad",
+    "w": 1638,
+    "h": 1157,
+    "a": "67-70",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-6",
+    "titulo": "Prohibiciones de contratar",
+    "w": 1638,
+    "h": 1157,
+    "a": "71,140",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-7",
+    "titulo": "Prohibición de contratar: el flujo",
+    "w": 1638,
+    "h": 1157,
+    "a": "71-72",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-8",
+    "titulo": "Solvencia: qué se exige y cómo se acredita",
+    "w": 1638,
+    "h": 1157,
+    "a": "74-76,86-91",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-9",
+    "titulo": "Solvencia técnica: obras, suministro y servicios",
+    "w": 1638,
+    "h": 1157,
+    "a": "88-91",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-10",
+    "titulo": "¿Hace falta clasificación?",
+    "w": 1638,
+    "h": 1157,
+    "a": "77-78",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-11",
+    "titulo": "Clasificación: otorgar, inscribir y mantener",
+    "w": 1638,
+    "h": 1157,
+    "a": "79-82",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-12",
+    "titulo": "Acreditar la aptitud y suceder al contratista",
+    "w": 1638,
+    "h": 1157,
+    "a": "84-91,96,98",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-13",
+    "titulo": "Práctica: órganos, perfil, aptitud y uniones",
+    "w": 1638,
+    "h": 1157,
+    "a": "62",
+    "practica": true,
+    "entrada": false
+   },
+   {
+    "id": "v10-14",
+    "titulo": "Práctica: prohibiciones, solvencia y clasificación",
+    "w": 1638,
+    "h": 1157,
+    "a": "61-98",
+    "practica": true,
+    "entrada": false
+   }
+  ]
+ }
+]

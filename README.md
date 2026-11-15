@@ -40,6 +40,17 @@ Hace falta PyMuPDF y Pillow, y Google Chrome instalado para pintar los dibujos. 
 
 Para añadir un esquema nuevo: ponlo en la carpeta, añade una línea a la lista `ARTICULOS` (o a `HTML`) y vuelve a ejecutar el script. Sube el número `?v=` en `index.html` para que el móvil no use la versión antigua guardada.
 
+## Volumen por bloques (tools/volumen.py)
+
+Además de los esquemas de `ordenado`, la web lleva el volumen «Contratos por bloques» (126 hojas: entrada y bloques 1 a 10). Se importa con:
+
+```bash
+python3 -I tools/volumen.py /ruta/a/contratos_volumen   # copia las hojas a img/esquemas/v-*.webp y escribe tools/volumen.json
+python3 -I tools/esquemas.py /ruta/a/ordenado           # regenera data/esquemas.js con todo
+```
+
+Las 14 hojas que ya existían (ejes del curso, las 8 «intocables» del bloque 5, recepción y causas de resolución) no se duplican: apuntan al esquema de siempre (`YA_EXISTEN` en `volumen.py`). Cada hoja cubre los artículos que cita su texto, o los de su bloque si no cita ninguno. Las hojas de práctica y de entrada salen en Apuntes pero no cuelgan de ninguna pregunta. Cada pregunta muestra hasta 5 apuntes (`MAX_POR_PREGUNTA`); si son más de uno, el visor pone abajo a la izquierda un botón por apunte.
+
 ## Esquemas rediseñados (tools/nuevos)
 
 Los 44 esquemas que venían del HTML de apuntes están rehechos en el estilo de los PDF de `ordenado`

@@ -18,7 +18,7 @@ from PIL import Image
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANCHO = 2400          # píxeles de ancho: suficiente para acercar el zoom sin ver borroso
-MAX_POR_PREGUNTA = 4  # esquemas como máximo en el botón de una pregunta
+MAX_POR_PREGUNTA = 5  # apuntes como máximo en el botón de una pregunta
 RANGO_MAX = 40        # un precepto con un rango más ancho ("arts. 188 a 347") no apunta a nada concreto
 
 # ruta del PDF -> (id corto, título, artículos que cubre)
@@ -294,6 +294,15 @@ def main():
         eid = "h%d" % num
         catalogo[eid] = {"titulo": tit, "paginas": convertir_html(num, dib[num], eid, tmp)}
         cubre[eid] = arts_de(arts)
+    # Volumen "por bloques" (tools/volumen.py): hojas nuevas al catálogo. Las de práctica y las de entrada
+    # no cubren ningún artículo: se ven en Apuntes pero no cuelgan de las preguntas.
+    volumen = json.load(open(os.path.join(RAIZ, "tools", "volumen.json"), encoding="utf-8")) if os.path.exists(os.path.join(RAIZ, "tools", "volumen.json")) else []
+    for b in volumen:
+        for p in b["paginas"]:
+            if p.get("existente"): continue
+            catalogo[p["id"]] = {"titulo": p["titulo"], "paginas": [{"src": "img/esquemas/%s-1.webp" % p["id"], "w": p["w"], "h": p["h"]}]}
+            cubre[p["id"]] = set() if (p["practica"] or p["entrada"]) else arts_de(p["a"])
+            if not (p["practica"] or p["entrada"]): catalogo[p["id"]]["a"] = p["a"]
     orden = {eid: n for n, eid in enumerate(catalogo)}
     por_pregunta = {}
     for pid, r in respuestas().items():
@@ -331,7 +340,7 @@ def main():
         ficha["h%d" % num] = (HTML_BLOQUE[num], "Obras" if HTML_BLOQUE[num] == "08" else None, 0)
     apuntes = []
     for bid, nombre, desc in BLOQUES:
-        ids = [e for e in catalogo if ficha[e][0] == bid]
+        ids = [e for e in catalogo if e in ficha and ficha[e][0] == bid]
         if bid == "00":
             ids.sort(key=ORDEN_00.index)
         else:
@@ -346,6 +355,13 @@ def main():
         apuntes.append({"id": bid, "nombre": nombre, "desc": desc, "grupos": grupos})
     for ruta, eid, tit, arts in ARTICULOS: catalogo[eid]["a"] = arts
     for num, (tit, arts) in HTML.items(): catalogo["h%d" % num]["a"] = arts
+    # Pestaña Apuntes: el volumen por bloques va detrás del temario, con sus hojas en el orden del volumen.
+    for b in volumen:
+        ids = [p["id"] for p in b["paginas"]]
+        apuntes.append({"id": "v%02d" % b["n"], "etq": "E" if b["n"] == 0 else "B%d" % b["n"],
+                        "nombre": b["nombre"] if b["n"] == 0 else "Bloque %d. %s" % (b["n"], b["nombre"]),
+                        "desc": "Portada, método y ruta de repaso." if b["n"] == 0 else b["arts"] + ". Volumen por bloques.",
+                        "grupos": [{"nombre": None, "ids": ids}]})
     with open(os.path.join(RAIZ, "data", "esquemas.js"), "w", encoding="utf-8") as f:
         f.write("window.APUNTES = " + json.dumps(apuntes, ensure_ascii=False) + ";\n")
         f.write("window.ESQUEMAS = " + json.dumps(catalogo, ensure_ascii=False) + ";\n")
