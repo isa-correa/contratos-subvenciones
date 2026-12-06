@@ -265,13 +265,13 @@
  },
  "pr-30-009": {
   "bloque": "lcsp-adjudicacion",
-  "precepto": "art. 156.3.a y 156.3.c",
-  "correcta": 3,
+  "precepto": "art. 156.3.a",
+  "correcta": 2,
   "justificaciones": [
-   "No: 35 días es el plazo sin ninguna reducción.",
-   "No: treinta días solo aplica la reducción electrónica, y hay además anuncio previo.",
-   "No: quince días solo aplica el anuncio previo, y se admiten además ofertas electrónicas.",
-   "Correcta: el anuncio previo lo deja en quince días, y la presentación electrónica resta cinco más: diez días (art. 156.3.a y c)."
+   "No: 35 días es el plazo general sin ninguna reducción.",
+   "No: treinta días es el resultado de aplicar solo la reducción electrónica al plazo general, y aquí hay anuncio previo.",
+   "Correcta: con anuncio de información previa el plazo queda en quince días (art. 156.3.a). La reducción de cinco días por vía electrónica se resta del plazo general (art. 156.3.c) y no se acumula a esta.",
+   "No: diez días saldría de restar cinco a los quince, pero las reducciones del art. 156.3 no se acumulan."
   ]
  },
  "pr-30-010": {
