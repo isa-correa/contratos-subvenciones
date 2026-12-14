@@ -1,0 +1,373 @@
+{
+ "au-15-002": {
+  "justificaciones": [
+   "No. En obras el mínimo es mayor que veinte días (**art. 156.6**).",
+   "Es esta. En los contratos de obras de las Administraciones Públicas no armonizados, el plazo mínimo es de veintiséis días (**art. 156.6**).",
+   "No. Quince días es el mínimo general, no el de obras (**art. 156.6**).",
+   "No. Es un plazo mínimo, no máximo (**art. 156.6**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones.",
+   "Cómo darle sentido a las cifras (apuntes): en SARA una concesión, más compleja, tiene menos plazo (30) que un suministro (35) porque el suministro puede bajar hasta 15 y la concesión solo hasta 25. En no SARA la ley agrupa obras y concesiones (26) frente a suministros y servicios (15)."
+  ],
+  "truco": [
+   "Tabla de bolsillo: SARA, 35 (30 en concesiones). No SARA, 15 (26 si es obra o concesión). Las dos cifras de las concesiones, 30 y 26, son las que se usan para engañar.",
+   "Son plazos mínimos y naturales: si una opción habla de máximo o de días hábiles, está mal."
+  ]
+ },
+ "au-15-011": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Todo empresario puede presentar proposición (**art. 156.1**).",
+   "Es verdadera, así que no se marca. Se excluye toda negociación (**art. 156.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La propuesta de la mesa no vincula: el órgano puede apartarse de ella si motiva su decisión (**art. 157.6**).",
+   "Es verdadera, así que no se marca. Con pluralidad de criterios, la proposición va en dos sobres o archivos (**art. 157.2**)."
+  ],
+  "en_clase": [
+   "Delimitación (apuntes): en el abierto todo empresario interesado puede presentar proposición y queda excluida toda negociación de los términos del contrato."
+  ],
+  "truco": [
+   "La mesa propone y el órgano de contratación decide. «Deberá adjudicar de acuerdo con la propuesta» es la frase trampa típica."
+  ]
+ },
+ "au-15-014": {
+  "justificaciones": [
+   "No. En el abierto no hay ninguna negociación posterior (**art. 156.1**).",
+   "No. La solicitud de participación es del procedimiento restringido, no del abierto (**art. 160**).",
+   "Es esta. Todo empresario puede presentar una proposición y queda excluida la negociación (**art. 156.1**).",
+   "No. La solicitud de participación es del restringido, no del abierto (**art. 160**)."
+  ],
+  "en_clase": [
+   "Delimitación (apuntes): en el abierto todo empresario interesado puede presentar proposición y queda excluida toda negociación de los términos del contrato."
+  ],
+  "truco": [
+   "Proposición directa y sin negociar, abierto. Solicitud de participación, restringido. Dos variables, cuatro combinaciones, solo una es abierto."
+  ]
+ },
+ "au-15-015": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Son 35 días en obras SARA (**art. 156.2**).",
+   "Es verdadera, así que no se marca. Son 35 días en servicios SARA (**art. 156.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. En suministros también son 35 días, no 30 (**art. 156.2**).",
+   "Es verdadera, así que no se marca. Son 30 días en concesiones de obras y servicios (**art. 156.2**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones.",
+   "Cómo darle sentido a las cifras (apuntes): en SARA una concesión, más compleja, tiene menos plazo (30) que un suministro (35) porque el suministro puede bajar hasta 15 y la concesión solo hasta 25. En no SARA la ley agrupa obras y concesiones (26) frente a suministros y servicios (15)."
+  ],
+  "truco": [
+   "Tabla de bolsillo: SARA, 35 (30 en concesiones). No SARA, 15 (26 si es obra o concesión). Las dos cifras de las concesiones, 30 y 26, son las que se usan para engañar."
+  ]
+ },
+ "au-16-013": {
+  "justificaciones": [
+   "Es esta. En el abierto todo interesado puede presentar proposición, sin negociación (**art. 156.1**).",
+   "No. En el diálogo competitivo hay un diálogo con los candidatos (**art. 172**).",
+   "No. En el restringido solo presentan proposición los empresarios seleccionados (**art. 160**).",
+   "No. En la asociación para la innovación hay negociación (**art. 177**)."
+  ],
+  "en_clase": [
+   "Delimitación (apuntes): en el abierto todo empresario interesado puede presentar proposición y queda excluida toda negociación de los términos del contrato."
+  ],
+  "truco": [
+   "Sin negociación y sin selección previa, abierto."
+  ]
+ },
+ "vo-05-010": {
+  "justificaciones": [
+   "Es esta. Treinta y cinco días desde el envío del anuncio a la Oficina de Publicaciones de la UE (**art. 156.2**).",
+   "No. Treinta días es el plazo para las concesiones de obras y de servicios (**art. 156.2**).",
+   "No. Veintiséis días es el mínimo en obras no armonizadas (**art. 156.6**).",
+   "No. Quince días es el mínimo en contratos no armonizados de suministros y servicios (**art. 156.6**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones."
+  ],
+  "truco": [
+   "Tabla de bolsillo: SARA, 35 (30 en concesiones). No SARA, 15 (26 si es obra o concesión). Las dos cifras de las concesiones, 30 y 26, son las que se usan para engañar.",
+   "Primer paso siempre: ¿llega al umbral SARA? Si no llega, no hay 35 ni 30 ni reducciones del art. 156.3. Solo 15 o 26, y la urgencia del art. 119 los divide por dos."
+  ]
+ },
+ "vo-05-011": {
+  "justificaciones": [
+   "No. En concesiones el anuncio previo no reduce el plazo (**art. 156.4**).",
+   "No. En concesiones la urgencia no reduce el plazo general (**art. 156.4**).",
+   "Es esta. En concesiones solo se reduce cuando se aceptan ofertas por medios electrónicos (**arts. 156.4 y 156.3.c**).",
+   "No. Hay un caso de reducción: la presentación electrónica (**art. 156.4**)."
+  ],
+  "en_clase": [
+   "Reducciones en SARA (apuntes): en obras, suministros y servicios, a 15 días con anuncio previo de información o con urgencia impracticable, y 5 días menos si se aceptan ofertas electrónicas. En concesiones, solo los 5 días de las ofertas electrónicas (30 pasan a 25).",
+   "Cómo darle sentido a las cifras (apuntes): en SARA una concesión, más compleja, tiene menos plazo (30) que un suministro (35) porque el suministro puede bajar hasta 15 y la concesión solo hasta 25. En no SARA la ley agrupa obras y concesiones (26) frente a suministros y servicios (15)."
+  ],
+  "truco": [
+   "Concesión con urgencia: la urgencia no cuenta, solo cuentan las ofertas electrónicas (30 menos 5, 25)."
+  ]
+ },
+ "vo-05-012": {
+  "justificaciones": [
+   "No. En el negociado se negocian los términos del contrato (**art. 166**).",
+   "Es esta. En el abierto todo empresario interesado puede presentar proposición y no hay negociación (**art. 156.1**).",
+   "No. En el restringido solo presentan proposición los seleccionados (**art. 160.2**).",
+   "No. El concurso no es un procedimiento de la LCSP actual (**art. 131.2**)."
+  ],
+  "en_clase": [
+   "Delimitación (apuntes): en el abierto todo empresario interesado puede presentar proposición y queda excluida toda negociación de los términos del contrato."
+  ],
+  "truco": [
+   "Sin negociación y sin selección previa, abierto."
+  ]
+ },
+ "vo-12-008": {
+  "justificaciones": [
+   "No. En obras SARA el plazo es de 35 días, no 30 (**art. 156.2**).",
+   "No. En obras no armonizadas el mínimo es 26 días, no 15 (**art. 156.6**).",
+   "No. Con ofertas electrónicas se reducen cinco días sobre el general (**art. 156.3.c**), y el general es 35: quedarían 30, no 15.",
+   "Es esta. Veintiséis días como mínimo en obras no sujetas a regulación armonizada (**art. 156.6**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones.",
+   "Cómo darle sentido a las cifras (apuntes): en SARA una concesión, más compleja, tiene menos plazo (30) que un suministro (35) porque el suministro puede bajar hasta 15 y la concesión solo hasta 25. En no SARA la ley agrupa obras y concesiones (26) frente a suministros y servicios (15)."
+  ],
+  "truco": [
+   "Tabla de bolsillo: SARA, 35 (30 en concesiones). No SARA, 15 (26 si es obra o concesión). Las dos cifras de las concesiones, 30 y 26, son las que se usan para engañar.",
+   "Primer paso siempre: ¿llega al umbral SARA? Si no llega, no hay 35 ni 30 ni reducciones del art. 156.3. Solo 15 o 26, y la urgencia del art. 119 los divide por dos."
+  ]
+ },
+ "pr-30-003": {
+  "justificaciones": [
+   "No. Treinta y cinco días es el plazo general sin reducción (**art. 156.2**).",
+   "No. Treinta días es el de las concesiones (**art. 156.2**).",
+   "No. Veinte días no es un plazo que prevea el **art. 156** para el abierto.",
+   "Es esta. Con anuncio previo de información, el plazo general de 35 días puede reducirse a quince (**art. 156.3.a**)."
+  ],
+  "en_clase": [
+   "Reducciones en SARA (apuntes): en obras, suministros y servicios, a 15 días con anuncio previo de información o con urgencia impracticable, y 5 días menos si se aceptan ofertas electrónicas. En concesiones, solo los 5 días de las ofertas electrónicas (30 pasan a 25)."
+  ],
+  "truco": [
+   "Tabla de bolsillo: SARA, 35 (30 en concesiones). No SARA, 15 (26 si es obra o concesión). Las dos cifras de las concesiones, 30 y 26, son las que se usan para engañar."
+  ],
+  "razona": [
+   "Suministro de 300.000 €: supera 140.000 €, es SARA.",
+   "Plazo general SARA: 35 días.",
+   "Con anuncio previo de información: 15 días."
+  ]
+ },
+ "pr-30-004": {
+  "justificaciones": [
+   "No. Treinta días es el plazo general de las concesiones armonizadas, y la presentación electrónica permite reducirlo (**art. 156.3.c**).",
+   "Es esta. En las concesiones solo se reduce por medios electrónicos, cinco días, así que son veinticinco (**art. 156.4**).",
+   "No. La urgencia solo reduce plazos en obras, suministros y servicios, no en concesiones (**art. 156.4**).",
+   "No. Diez días no corresponde a ninguna reducción prevista (**art. 156**)."
+  ],
+  "en_clase": [
+   "Reducciones en SARA (apuntes): en obras, suministros y servicios, a 15 días con anuncio previo de información o con urgencia impracticable, y 5 días menos si se aceptan ofertas electrónicas. En concesiones, solo los 5 días de las ofertas electrónicas (30 pasan a 25).",
+   "Cómo darle sentido a las cifras (apuntes): en SARA una concesión, más compleja, tiene menos plazo (30) que un suministro (35) porque el suministro puede bajar hasta 15 y la concesión solo hasta 25. En no SARA la ley agrupa obras y concesiones (26) frente a suministros y servicios (15)."
+  ],
+  "truco": [
+   "Concesión con urgencia: la urgencia no cuenta, solo cuentan las ofertas electrónicas (30 menos 5, 25)."
+  ],
+  "razona": [
+   "Concesión de obras de 8.000.000 €: supera 5.404.000 €, es SARA.",
+   "Plazo general de concesiones SARA: 30 días.",
+   "La urgencia no cuenta en concesiones; las ofertas electrónicas restan 5: 25 días."
+  ]
+ },
+ "pr-30-006": {
+  "justificaciones": [
+   "No. Treinta y cinco días es el plazo general, que la urgencia permite acortar (**art. 156.2**).",
+   "No. Veintiséis días es el plazo de obras no armonizadas, y esta obra supera 5.404.000 € (**art. 156.6**).",
+   "Es esta. Con urgencia el plazo no puede ser inferior a quince días desde el envío del anuncio (**art. 156.3.b**).",
+   "No. Trece días baja del mínimo de quince que fija la ley para los SARA (**art. 156.3.b**)."
+  ],
+  "en_clase": [
+   "Reducciones en SARA (apuntes): en obras, suministros y servicios, a 15 días con anuncio previo de información o con urgencia impracticable, y 5 días menos si se aceptan ofertas electrónicas. En concesiones, solo los 5 días de las ofertas electrónicas (30 pasan a 25)."
+  ],
+  "truco": [
+   "Primer paso siempre: ¿llega al umbral SARA? Si no llega, no hay 35 ni 30 ni reducciones del art. 156.3. Solo 15 o 26, y la urgencia del art. 119 los divide por dos."
+  ],
+  "razona": [
+   "Obra de 6.000.000 €: supera 5.404.000 €, es SARA.",
+   "Con urgencia, el plazo no baja de 15 días (en SARA no se divide por dos)."
+  ]
+ },
+ "pr-30-010": {
+  "justificaciones": [
+   "No. Treinta días es para concesiones armonizadas, y 3.000.000 € no llega a 5.404.000 € (**art. 156.2**).",
+   "Es esta. Concesión de servicios no armonizada de una Administración Pública, con mínimo de veintiséis días (**art. 156.6**).",
+   "No. Quince días es el mínimo general, pero para concesiones es de veintiséis (**art. 156.6**).",
+   "No. Trece días no corresponde a un procedimiento ordinario: sería la mitad con urgencia (**art. 119.2.b**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones.",
+   "Cómo darle sentido a las cifras (apuntes): en SARA una concesión, más compleja, tiene menos plazo (30) que un suministro (35) porque el suministro puede bajar hasta 15 y la concesión solo hasta 25. En no SARA la ley agrupa obras y concesiones (26) frente a suministros y servicios (15)."
+  ],
+  "truco": [
+   "Primer paso siempre: ¿llega al umbral SARA? Si no llega, no hay 35 ni 30 ni reducciones del art. 156.3. Solo 15 o 26, y la urgencia del art. 119 los divide por dos."
+  ]
+ },
+ "pr-31-004": {
+  "justificaciones": [
+   "No. Treinta y cinco días es para obras, suministros y servicios, no para concesiones (**art. 156.2**).",
+   "Es esta. Concesión de servicios armonizada (7.000.000 € supera 5.404.000 €): treinta días (**art. 156.2**).",
+   "No. Veintiséis días es el de las concesiones no armonizadas (**art. 156.6**).",
+   "No. Quince días es el de contratos no armonizados de suministros y servicios (**art. 156.6**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones.",
+   "Cómo darle sentido a las cifras (apuntes): en SARA una concesión, más compleja, tiene menos plazo (30) que un suministro (35) porque el suministro puede bajar hasta 15 y la concesión solo hasta 25. En no SARA la ley agrupa obras y concesiones (26) frente a suministros y servicios (15)."
+  ],
+  "truco": [
+   "Primer paso siempre: ¿llega al umbral SARA? Si no llega, no hay 35 ni 30 ni reducciones del art. 156.3. Solo 15 o 26, y la urgencia del art. 119 los divide por dos."
+  ]
+ },
+ "pr-31-009": {
+  "justificaciones": [
+   "No. Treinta y cinco días es el plazo sin reducciones (**art. 156.2**).",
+   "No. Quince días no suma la reducción electrónica de cinco días que la pregunta plantea (**art. 156.3**).",
+   "Es esta. El anuncio previo o la urgencia dejan el plazo en quince días, y la presentación electrónica resta otros cinco: diez (**art. 156.3**).",
+   "No. El plazo no puede acabar antes de publicarse el anuncio (**art. 156.5**)."
+  ],
+  "ojo": "Se aplica el criterio habitual: las reducciones del art. 156.3 se acumulan y la electrónica resta cinco días al plazo ya reducido. El apartado 3.b fija un mínimo de quince días solo para la urgencia por sí sola.",
+  "en_clase": [
+   "Reducciones en SARA (apuntes): en obras, suministros y servicios, a 15 días con anuncio previo de información o con urgencia impracticable, y 5 días menos si se aceptan ofertas electrónicas. En concesiones, solo los 5 días de las ofertas electrónicas (30 pasan a 25).",
+   "Ojo (apuntes): las reducciones no se acumulan, los 5 días de las ofertas electrónicas se restan del plazo general y no de uno ya reducido. Con anuncio previo y ofertas electrónicas, el mínimo seguiría siendo 15."
+  ],
+  "truco": [
+   "Son plazos mínimos y naturales: si una opción habla de máximo o de días hábiles, está mal."
+  ],
+  "revisar": "Tus apuntes dicen que las reducciones no se acumulan y que con anuncio previo y ofertas electrónicas el mínimo sigue siendo 15, lo que daría la opción b. La clave actual da 10. Comprueba cuál es la clave de tu profesor."
+ },
+ "pr-31-010": {
+  "justificaciones": [
+   "No. Treinta días es el plazo general de las concesiones, que se reduce por medios electrónicos (**art. 156.3.c**).",
+   "Es esta. La concesión solo reduce por medios electrónicos, y la urgencia no cuenta: 30 menos 5, veinticinco (**art. 156.4**).",
+   "No. Quince días es el mínimo de la urgencia, que no se aplica a concesiones (**art. 156.4**).",
+   "No. Trece días no corresponde a ningún supuesto del **art. 156**."
+  ],
+  "en_clase": [
+   "Reducciones en SARA (apuntes): en obras, suministros y servicios, a 15 días con anuncio previo de información o con urgencia impracticable, y 5 días menos si se aceptan ofertas electrónicas. En concesiones, solo los 5 días de las ofertas electrónicas (30 pasan a 25).",
+   "Cómo darle sentido a las cifras (apuntes): en SARA una concesión, más compleja, tiene menos plazo (30) que un suministro (35) porque el suministro puede bajar hasta 15 y la concesión solo hasta 25. En no SARA la ley agrupa obras y concesiones (26) frente a suministros y servicios (15)."
+  ],
+  "truco": [
+   "Concesión con urgencia: la urgencia no cuenta, solo cuentan las ofertas electrónicas (30 menos 5, 25)."
+  ],
+  "razona": [
+   "Concesión de 8.000.000 €: SARA, plazo general 30 días.",
+   "La urgencia no reduce en concesiones.",
+   "Ofertas electrónicas: 30 menos 5, 25 días."
+  ]
+ },
+ "pr-33-005": {
+  "justificaciones": [
+   "No. Treinta días es el plazo general de la concesión armonizada, que la presentación electrónica reduce (**art. 156.3.c**).",
+   "Es esta. Concesión armonizada (6.000.000 €), sin reducción por urgencia: 30 menos 5 por ofertas electrónicas, veinticinco (**art. 156.4**).",
+   "No. Quince días es el mínimo de la urgencia, que no se aplica a concesiones (**art. 156.4**).",
+   "No. Trece días no corresponde a ningún supuesto del **art. 156**."
+  ],
+  "en_clase": [
+   "Reducciones en SARA (apuntes): en obras, suministros y servicios, a 15 días con anuncio previo de información o con urgencia impracticable, y 5 días menos si se aceptan ofertas electrónicas. En concesiones, solo los 5 días de las ofertas electrónicas (30 pasan a 25)."
+  ],
+  "truco": [
+   "Concesión con urgencia: la urgencia no cuenta, solo cuentan las ofertas electrónicas (30 menos 5, 25)."
+  ],
+  "razona": [
+   "Concesión de 6.000.000 €: SARA, 30 días.",
+   "Urgencia: no cuenta en concesiones.",
+   "Ofertas electrónicas: 25 días."
+  ]
+ },
+ "pr-36-001": {
+  "justificaciones": [
+   "Es esta. En el abierto todo empresario interesado presenta proposición y se excluye la negociación (**art. 156.1**).",
+   "No. En el restringido solo presentan proposición los seleccionados (**art. 160**).",
+   "No. El restringido no cumple esa descripción, así que «tanto el abierto como el restringido» es falso (**art. 160**).",
+   "No. El diálogo competitivo y la asociación para la innovación sí dialogan o negocian (**arts. 172 y 177**)."
+  ],
+  "en_clase": [
+   "Delimitación (apuntes): en el abierto todo empresario interesado puede presentar proposición y queda excluida toda negociación de los términos del contrato."
+  ],
+  "truco": [
+   "Sin negociación y sin selección previa, abierto."
+  ]
+ },
+ "pr-38-002": {
+  "justificaciones": [
+   "No. Veinte días es el plazo del abierto simplificado (**art. 159**).",
+   "No. Veintiséis días es el de obras no armonizadas (**art. 156.6**).",
+   "No. Treinta días es el de las concesiones armonizadas (**art. 156.2**).",
+   "Es esta. Obras armonizadas: el plazo mínimo es de 35 días desde el envío del anuncio al DOUE (**art. 156.2**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones."
+  ],
+  "truco": [
+   "Tabla de bolsillo: SARA, 35 (30 en concesiones). No SARA, 15 (26 si es obra o concesión). Las dos cifras de las concesiones, 30 y 26, son las que se usan para engañar."
+  ]
+ },
+ "pr-38-003": {
+  "justificaciones": [
+   "No. El anuncio de información previa reduce el plazo a quince días, no a veinte (**art. 156.3.a**).",
+   "No. La urgencia permite un plazo no inferior a quince días, y son naturales, no hábiles (**art. 156.3.b**).",
+   "Es esta. Si se aceptan ofertas por medios electrónicos, el plazo general se reduce en cinco días (**art. 156.3.c**).",
+   "No. En los armonizados sí caben reducciones, que son las del **art. 156.3**."
+  ],
+  "en_clase": [
+   "Reducciones en SARA (apuntes): en obras, suministros y servicios, a 15 días con anuncio previo de información o con urgencia impracticable, y 5 días menos si se aceptan ofertas electrónicas. En concesiones, solo los 5 días de las ofertas electrónicas (30 pasan a 25)."
+  ],
+  "truco": [
+   "Son plazos mínimos y naturales: si una opción habla de máximo o de días hábiles, está mal."
+  ]
+ },
+ "pr-53-021": {
+  "justificaciones": [
+   "No. Treinta y cinco días es el plazo de los contratos armonizados (**art. 156.2**).",
+   "No. Veintiséis días es el mínimo de obras sin reducir, y con urgencia se reduce a la mitad (**art. 119.2.b**).",
+   "No. Quince días es el mínimo general no armonizado, pero para obras el mínimo es de veintiséis (**art. 156.6**).",
+   "Es esta. Obras no armonizadas, 26 días, reducidos a la mitad por la tramitación urgente: 13 días (**arts. 156.6 y 119.2.b**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones."
+  ],
+  "truco": [
+   "Primer paso siempre: ¿llega al umbral SARA? Si no llega, no hay 35 ni 30 ni reducciones del art. 156.3. Solo 15 o 26, y la urgencia del art. 119 los divide por dos."
+  ],
+  "razona": [
+   "Obra no SARA de una Administración: 26 días.",
+   "Tramitación urgente: la mitad, 13 días."
+  ]
+ },
+ "pr-61-004": {
+  "justificaciones": [
+   "No. El 22 de febrero serían 20 días, y el plazo mínimo de obras no armonizadas es de 26 (**art. 156.6**).",
+   "No. El 23 de febrero serían 21 días, no 26 (**art. 156.6**).",
+   "No. El 28 de febrero de 2026 es el día 26, pero es sábado, y el plazo pasa al primer día hábil siguiente (**DA 12.ª**).",
+   "Es esta. Contados desde el día siguiente (3 de febrero), el día 26 es el 28 de febrero, sábado, y se prorroga al primer día hábil, el lunes 2 de marzo (**art. 156.6 y DA 12.ª**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones."
+  ],
+  "truco": [
+   "Cuenta de fechas: el día 1 es el siguiente a la publicación. Cuando el último día cae en sábado, domingo o festivo, pasa al primer día hábil siguiente."
+  ],
+  "razona": [
+   "Obra no SARA de una Administración: 26 días naturales.",
+   "Publicación lunes 2 de febrero: día 1, martes 3.",
+   "Día 26: sábado 28 de febrero.",
+   "Sábado y domingo no son hábiles: lunes 2 de marzo."
+  ]
+ },
+ "pr-66-052": {
+  "justificaciones": [
+   "Es esta. En contratos de las Administraciones Públicas no armonizados el plazo no es inferior a quince días, y servicios no es obra ni concesión (**art. 156.6**).",
+   "No. En suministros no armonizados también son quince días, no veinte (**art. 156.6**).",
+   "No. En obras el mínimo es de veintiséis días, no de treinta (**art. 156.6**).",
+   "No. En concesiones de obras el mínimo no armonizado es de veintiséis días, no de treinta y cinco (**art. 156.6**)."
+  ],
+  "en_clase": [
+   "Plazos mínimos (apuntes), en días naturales: SARA 35 días en obras, suministros y servicios y 30 en concesiones, desde el envío del anuncio a la Oficina de Publicaciones de la UE. No SARA, desde el día siguiente a la publicación en el perfil: 15 días en suministros y servicios y 26 en obras y concesiones.",
+   "Cómo darle sentido a las cifras (apuntes): en SARA una concesión, más compleja, tiene menos plazo (30) que un suministro (35) porque el suministro puede bajar hasta 15 y la concesión solo hasta 25. En no SARA la ley agrupa obras y concesiones (26) frente a suministros y servicios (15)."
+  ],
+  "truco": [
+   "Tabla de bolsillo: SARA, 35 (30 en concesiones). No SARA, 15 (26 si es obra o concesión). Las dos cifras de las concesiones, 30 y 26, son las que se usan para engañar."
+  ]
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "au-03-011": {
+  "justificaciones": [
+   "Es esta. El **art. 27.2.b** da al orden civil los efectos y la extinción de los contratos de entidades del sector público que no son poder adjudicador.",
+   "No. La adjudicación de los contratos privados de las Administraciones Públicas va al contencioso-administrativo (**art. 27.1.b**).",
+   "No. La preparación y adjudicación de los contratos de entidades que no son poder adjudicador van al contencioso-administrativo (**art. 27.1.d**).",
+   "No. La preparación de los contratos administrativos es contencioso-administrativa (**art. 27.1.a**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil.",
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "au-03-015": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí es competencia del contencioso-administrativo (**art. 27.1.a**).",
+   "Es verdadera, así que no se marca. Sí es competencia del contencioso-administrativo (**art. 27.1.a**: preparación, adjudicación, efectos, modificación y extinción de los administrativos).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Los efectos y la extinción de los contratos privados de las Administraciones Públicas son del orden civil (**art. 27.2.a**).",
+   "Es verdadera, así que no se marca. Sí es competencia del contencioso-administrativo (**art. 27.1.d**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil."
+  ]
+ },
+ "au-28-030": {
+  "justificaciones": [
+   "No. Solo cabe la reformulación si las bases la han previsto (**art. 27.1 LGS**).",
+   "No. La reformulación es propia del procedimiento de concurrencia competitiva, donde hay propuesta de resolución provisional, no de la concesión directa (**art. 27.1 LGS**).",
+   "Es esta. Si lo prevén las bases, se puede instar al beneficiario a reformular para ajustar compromisos y condiciones a la subvención otorgable (**art. 27.1 LGS**).",
+   "No. La reformulación se produce ante la propuesta provisional, no después de la resolución definitiva (**art. 27.1 LGS**)."
+  ],
+  "truco": [
+   "Reformulación (art. 27 LGS): solo si las bases reguladoras lo prevén, solo ante una propuesta de resolución provisional inferior a lo solicitado, y siempre respetando el objeto, las condiciones, la finalidad y los criterios de valoración (art. 27.3)."
+  ],
+  "precepto": "Art. 27.1 de la Ley 38/2003"
+ },
+ "of-01-029": {
+  "justificaciones": [
+   "No. El orden social no conoce de estos contratos (**art. 27**).",
+   "Es esta. La preparación y adjudicación de los contratos privados de las Administraciones son del contencioso-administrativo (**art. 27.1.b**).",
+   "No. El orden civil conoce los efectos y la extinción de los privados, pero no su preparación y adjudicación (**art. 27.2.a**).",
+   "No. El orden penal no resuelve estas cuestiones (**art. 27**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil."
+  ]
+ },
+ "vo-01-030": {
+  "justificaciones": [
+   "Es esta. Los efectos y la extinción de los contratos de entes que no son poder adjudicador son del orden civil (**art. 27.2.b**).",
+   "No. El orden social no es el competente (**art. 27**).",
+   "No. El orden penal no es el competente (**art. 27**).",
+   "No. El contencioso-administrativo conoce su preparación y adjudicación, pero no sus efectos y extinción (**art. 27.1.d**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil."
+  ]
+ },
+ "vo-01-031": {
+  "justificaciones": [
+   "Es esta. La preparación y adjudicación de los contratos privados de las Administraciones son del orden contencioso-administrativo (**art. 27.1.b**).",
+   "No. El orden civil conoce los efectos y la extinción de los privados, no su preparación y adjudicación (**art. 27.2.a**).",
+   "No. La jurisdicción mercantil no es la competente (**art. 27**).",
+   "No. La sección de enjuiciamiento contable del Tribunal de Cuentas no resuelve estas cuestiones (**art. 27**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil."
+  ]
+ },
+ "vo-08-017": {
+  "justificaciones": [
+   "No. En los contratos administrativos es competente el contencioso-administrativo (**art. 27.1.a**).",
+   "No. Preparación y adjudicación son del contencioso-administrativo (**art. 27.1.d**).",
+   "Es esta. Los efectos y la extinción de los contratos de entidades que no son poder adjudicador son del orden civil (**art. 27.2.b**).",
+   "No. Preparación y adjudicación de contratos privados de las Administraciones son del contencioso-administrativo (**art. 27.1.b**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil."
+  ]
+ },
+ "pr-05-001": {
+  "justificaciones": [
+   "Es esta. La preparación de contratos de poderes adjudicadores que no son Administración Pública, como una fundación pública, es del orden contencioso-administrativo (**art. 27.1.c**).",
+   "No. La preparación nunca es civil: es contencioso-administrativa (**art. 27.1.c**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil.",
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-05-002": {
+  "justificaciones": [
+   "Es esta. La adjudicación de contratos de una Administración Pública (la Entidad Gestora de la Seguridad Social lo es) es del orden contencioso-administrativo (**art. 27.1.a**).",
+   "No. La adjudicación nunca es civil: es contencioso-administrativa (**art. 27.1.a**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil.",
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-05-003": {
+  "justificaciones": [
+   "No. Interpretar el contrato es una cuestión de efectos, y en una sociedad mercantil estatal los efectos van al orden civil, no al contencioso (**art. 27.2**).",
+   "Es esta. La interpretación afecta a los efectos del contrato, que en una entidad que no es Administración Pública son del orden civil (**art. 27.2**)."
+  ],
+  "truco": [
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-05-004": {
+  "justificaciones": [
+   "Es esta. La resolución anticipada de un contrato administrativo de obras de una Administración es contencioso-administrativa (**art. 27.1.a**).",
+   "No. Es un contrato administrativo de una Universidad pública, y su extinción es contencioso-administrativa, no civil (**art. 27.1.a**)."
+  ],
+  "truco": [
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-05-005": {
+  "justificaciones": [
+   "No. Es un contrato privado (la suscripción a publicaciones periódicas lo es), y sus efectos son civiles, no del contencioso (**art. 27.2.a**).",
+   "Es esta. Los efectos de un contrato privado, como la suscripción a una publicación, son del orden civil (**art. 27.2.a**)."
+  ],
+  "truco": [
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-05-006": {
+  "justificaciones": [
+   "Es esta. La adjudicación de contratos de entidades que no son Administración Pública va al contencioso-administrativo (**art. 27.1.c**, o **27.1.d** si no es poder adjudicador).",
+   "No. Anular el acto de adjudicación nunca es civil: la adjudicación es siempre contencioso-administrativa (**art. 27.1**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil.",
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-05-007": {
+  "justificaciones": [
+   "Es esta. La ejecución defectuosa es una cuestión de efectos de un contrato administrativo, y va al contencioso-administrativo (**art. 27.1.a**).",
+   "No. La Autoridad Administrativa Independiente es Administración Pública y su contrato es administrativo, así que sus efectos no son civiles (**art. 27.1.a**)."
+  ],
+  "truco": [
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-05-008": {
+  "justificaciones": [
+   "No. La sociedad mercantil estatal no es Administración Pública y la liquidación forma parte de los efectos y la extinción, que son civiles (**art. 27.2**).",
+   "Es esta. La liquidación forma parte de los efectos y la extinción de un contrato privado: orden civil (**art. 27.2**)."
+  ],
+  "truco": [
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-05-009": {
+  "justificaciones": [
+   "Es esta. El incumplimiento de un contrato administrativo del Ministerio va al contencioso-administrativo (**art. 27.1.a**).",
+   "No. Un Ministerio es Administración Pública y su contrato es administrativo, así que su incumplimiento no va al orden civil (**art. 27.1.a**)."
+  ],
+  "truco": [
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-05-010": {
+  "justificaciones": [
+   "Es esta. La modificación de un contrato administrativo de una Diputación va al contencioso-administrativo (**art. 27.1.a**).",
+   "No. Una Diputación es Administración Pública y su contrato de servicios es administrativo, así que su modificación no es civil (**art. 27.1.a**)."
+  ],
+  "truco": [
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-12-019": {
+  "justificaciones": [
+   "Es esta. La adjudicación de un poder adjudicador que no es Administración va al contencioso (**art. 27.1.c**), y la extinción del contrato privado, al civil (**art. 27.2.a**).",
+   "No. Está al revés: la adjudicación es del contencioso y la extinción es del civil (**art. 27**).",
+   "No. La extinción de un contrato privado de un poder adjudicador es civil (**art. 27.2.a**).",
+   "No. La adjudicación es contencioso-administrativa (**art. 27.1.c**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil.",
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ],
+  "razona": [
+   "Fundación Biodiversidad: poder adjudicador que no es Administración Pública, contrato privado.",
+   "Adjudicación: contencioso (art. 27.1.c).",
+   "Extinción: civil (art. 27.2.a)."
+  ]
+ },
+ "pr-14-007": {
+  "justificaciones": [
+   "Es esta. Es contrato administrativo de una Administración Pública, y las cuestiones de adjudicación y de efectos son del contencioso-administrativo (**art. 27.1.a**).",
+   "No. No es un contrato privado: lo celebra una Administración Pública y es administrativo (**art. 27.1.a**).",
+   "No. No se reparten: el contencioso conoce tanto de la adjudicación como de los efectos (**art. 27.1.a**).",
+   "No. El civil no conoce ni de la adjudicación ni de los efectos de un contrato administrativo (**art. 27.1.a**)."
+  ],
+  "truco": [
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-22-021": {
+  "justificaciones": [
+   "Es esta. La preparación y adjudicación van al contencioso (**art. 27.1.d**) y los efectos y la extinción, al civil (**art. 27.2.b**).",
+   "No. Está al revés: la adjudicación es del contencioso (**art. 27.1.d**).",
+   "No. Solo una parte es del orden contencioso: la preparación y la adjudicación, no la extinción (**art. 27.2.b**).",
+   "No. Solo una parte es del orden civil: los efectos y la extinción, no la adjudicación (**art. 27.1.d**)."
+  ],
+  "ojo": "Se trata la sociedad mercantil estatal de mercado como no poder adjudicador (art. 3.3.d). Si tu fuente la trata de otro modo, hay que revisar.",
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil.",
+   "Método para los supuestos: primero, ¿de qué fase hablan, preparación y adjudicación o efectos y extinción? Segundo, ¿el contrato es administrativo o privado? Verbos como interpretar, ejecutar, incumplir, modificar, liquidar o resolver son efectos o extinción."
+  ]
+ },
+ "pr-24-018": {
+  "justificaciones": [
+   "Es esta. Los efectos y la extinción de los contratos de entidades que no son poder adjudicador van al orden civil (**art. 27.2.b**).",
+   "No. El orden social no es competente (**art. 27**).",
+   "No. El orden penal no es competente (**art. 27**).",
+   "No. El contencioso conoce de la preparación y adjudicación, no de los efectos y la extinción (**art. 27.1.d**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil."
+  ]
+ },
+ "pr-25-020": {
+  "justificaciones": [
+   "No. El orden mercantil no es competente (**art. 27**).",
+   "Es esta. La preparación y adjudicación de contratos privados de las Administraciones Públicas corresponde al contencioso-administrativo (**art. 27.1.b**).",
+   "No. El orden civil conoce de efectos y extinción, no de preparación y adjudicación (**art. 27.2.a**).",
+   "No. El orden social no es competente (**art. 27**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil."
+  ]
+ },
+ "pr-27-002": {
+  "justificaciones": [
+   "No. La preparación de los contratos administrativos es del orden contencioso (**art. 27.1.a**).",
+   "No. La adjudicación de los contratos privados de las Administraciones Públicas es del orden contencioso (**art. 27.1.b**).",
+   "No. La preparación y adjudicación de contratos de entidades que no son Administración Pública es del contencioso, sean o no poder adjudicador (**art. 27.1.c y d**).",
+   "Es esta. La extinción de los contratos de entes que no son poderes adjudicadores es del orden civil (**art. 27.2.b**)."
+  ],
+  "truco": [
+   "Regla corta: preparación y adjudicación, siempre al contencioso-administrativo, sea cual sea el contrato y quien lo celebre. La duda solo está en efectos y extinción: contrato administrativo, contencioso; contrato privado de un poder adjudicador o contrato de un ente que no es poder adjudicador, civil."
+  ]
+ },
+ "pr-57-013": {
+  "justificaciones": [
+   "Es esta. Si la propuesta provisional es inferior a lo solicitado y las bases lo prevén, se puede pedir la reformulación (**art. 27.1 LGS**).",
+   "No. Lo contrario es lo que dice el **art. 27.1 LGS**: la reformulación sí cabe si las bases la han previsto."
+  ],
+  "truco": [
+   "Reformulación (art. 27 LGS): solo si las bases reguladoras lo prevén, solo ante una propuesta de resolución provisional inferior a lo solicitado, y siempre respetando el objeto, las condiciones, la finalidad y los criterios de valoración (art. 27.3)."
+  ],
+  "precepto": "Art. 27.1 de la Ley 38/2003"
+ }
+}
