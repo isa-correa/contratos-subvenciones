@@ -1,0 +1,1276 @@
+{
+ "au-09-001": {
+  "justificaciones": [
+   "Es esta. En los contratos de obras no se puede eximir de la garantía definitiva, aunque el pliego lo intente justificar, y tampoco en los de concesión de obras (**art. 107.1**, último inciso).",
+   "No. En la concesión de servicios sí se puede eximir, justificándolo en el pliego. La prohibición de eximir solo alcanza a las obras y a la concesión de obras (**art. 107.1**).",
+   "No. En suministros sí se puede eximir, y la ley cita expresamente los bienes consumibles cuya entrega y recepción se hace antes del pago (**art. 107.1**).",
+   "No. Sí hay límite: obras y concesión de obras. Fuera de ahí el órgano de contratación puede eximir, pero no «siempre»: tiene que justificarlo en el pliego (**art. 107.1**)."
+  ],
+  "ojo": "Lee bien si te preguntan dónde cabe la exención o dónde no cabe. Es la misma regla puesta del revés.",
+  "en_clase": [
+   "Al contrario que la provisional, aquí la regla general es prestarla. El órgano puede eximir de constituirla, justificándolo en el pliego, sobre todo en tres casos: suministros de bienes consumibles cuya entrega y recepción se hace antes del pago, servicios sociales o de inclusión social o laboral de personas en riesgo de exclusión, y contratos privados de la Administración.",
+   "Para el test: la exención nunca cabe en los contratos de obras ni en los de concesión de obras, que son donde más riesgo hay de incumplimiento o de vicios.",
+   "Ejemplo de clase: exigir garantía definitiva a un artista que va a dar una actuación, o a una base de datos jurídica a la que te suscribes (contratos privados), no tendría sentido: nadie querría contratar con la Administración así."
+  ],
+  "truco": [
+   "La exención se corta en obras y en concesión de obras. Concesión de servicios, suministros y servicios sí pueden eximirse si el pliego lo justifica: el examen suele mezclar estos dos grupos."
+  ]
+ },
+ "au-09-002": {
+  "justificaciones": [
+   "No. El 5 % es el porcentaje de la garantía definitiva, y esa se calcula sobre el precio final ofertado, no sobre el presupuesto base de licitación (**art. 107.1**).",
+   "No. El tope de la provisional es el 3 %, no el 1 % (**art. 106.2**). Un 1 % cabría dentro del límite, pero la pregunta pide hasta dónde puede llegar, y llega al 3 %.",
+   "Es esta. La provisional no puede superar el 3 % del presupuesto base de licitación, IVA excluido (**art. 106.2**). Es un techo: el pliego puede fijar menos.",
+   "No. El 10 % es el techo de la garantía total (definitiva más complementaria), no el de la provisional (**art. 107.2**)."
+  ],
+  "ojo": "«No podrá ser superior» marca un tope, no una cifra fija. Cuidado con las opciones que dicen «será del 3 %».",
+  "en_clase": [
+   "Ejemplo de clase: presupuesto base de licitación de 121.000 € con IVA. Sin IVA son 100.000 €, y el máximo de la provisional es el 3 % de esa cifra: 3.000 €."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ]
+ },
+ "au-09-003": {
+  "justificaciones": [
+   "No. Falla el importe: no existe un 2 % fijo. El tope es el 3 % del presupuesto base de licitación, no del valor estimado (**art. 106.2**).",
+   "Es esta. La regla es que no procede. Solo si el órgano de contratación la considera necesaria por motivos de interés público y lo justifica motivadamente en el expediente (**art. 106.1**). «Potestativa» quiere decir que depende de esa decisión justificada.",
+   "No. No es obligatoria: la regla general es que no se exige. Lo del 3 % del presupuesto base de licitación sin IVA sí es cierto, pero la primera parte lo estropea (**art. 106.1**).",
+   "No. Falla en dos sitios. No es obligatoria, y el 3 % es un máximo, no un importe fijo ni se calcula sobre el valor estimado (**art. 106**). El valor estimado solo sirve de base en acuerdos marco y sistemas dinámicos (**art. 106.2**)."
+  ],
+  "ojo": "«Obligatoria» y «en todo caso» son los señuelos: la garantía provisional es la excepción, no la regla.",
+  "en_clase": [
+   "Regla general: no procede exigir garantía provisional. Solo de forma excepcional, por motivos de interés público y justificándolo en el expediente.",
+   "Ejemplo de clase: a un órgano de contratación le han retirado ofertas varias veces hasta quedarse sin licitadores. Puede justificar en el expediente que, en esa licitación concreta, exige provisional para desincentivar que vuelva a pasar."
+  ],
+  "truco": [
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "au-09-004": {
+  "justificaciones": [
+   "No. 100.000 € sería el 10 %, que es el techo de la garantía total con la complementaria, no el de la provisional.",
+   "Es esta. El 3 % de 1.000.000 € son 30.000 € (**art. 106.2**). El presupuesto ya viene sin IVA, así que no hay nada que quitar.",
+   "No. 20.000 € sería el 2 %. Es una cifra que se puede exigir porque queda por debajo del tope, pero la pregunta pide el máximo.",
+   "No. 50.000 € es el 5 %, el porcentaje de la garantía definitiva (**art. 107.1**), que además se calcula sobre otra base: el precio final ofertado."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ],
+  "razona": [
+   "La provisional se calcula sobre el presupuesto base de licitación, IVA excluido: aquí, 1.000.000 €.",
+   "El máximo es el 3 %: 1.000.000 × 0,03 = 30.000 €."
+  ]
+ },
+ "au-09-005": {
+  "justificaciones": [
+   "No. El 10 % es el tope de la garantía total (definitiva y complementaria juntas), no el de la complementaria sola (**art. 107.2**).",
+   "No. El 15 % no aparece en ninguno de estos artículos: los porcentajes de este bloque son 3, 5 y 10.",
+   "Es esta. La complementaria puede alcanzar hasta un 5 % del precio final ofertado por quien presentó la mejor oferta, IVA excluido (**art. 107.2**).",
+   "No. El 3 % es el tope de la provisional (**art. 106.2**), que además se calcula sobre otra base, el presupuesto base de licitación."
+  ],
+  "ojo": "«Podrá alcanzar» es «hasta»: un techo, no una cifra obligatoria.",
+  "en_clase": [
+   "La complementaria es potestativa: la prevé el pliego, en casos especiales, sobre todo si la oferta del adjudicatario estuvo en presunción de anormalidad. Ejemplo de clase: los demás ofrecen entre 70.000 y 90.000 € y uno ofrece 40.000 €; si justifica su oferta y se le adjudica, se le puede exigir la complementaria por el riesgo añadido.",
+   "Para el test: la complementaria es de hasta otro 5 % del precio final ofertado, IVA excluido. Sumada a la definitiva, la garantía total puede llegar al 10 %."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ]
+ },
+ "au-09-006": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La definitiva responde de la obligación de formalizar el contrato en plazo (**art. 110.a**).",
+   "Es verdadera, así que no se marca. Responde de las penalidades que se impongan al contratista (**art. 110.b**, que remite al art. 192).",
+   "Es verdadera, así que no se marca. Responde de la correcta ejecución de las prestaciones, incluidas las mejoras ofertadas y aceptadas (**art. 110.c**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La incautación que cubre la garantía es la de los casos de **resolución** del contrato (**art. 110.d**), no la de suspensión. Suspender no rompe el contrato; resolverlo sí."
+  ],
+  "ojo": "Te han cambiado «resolución» por «suspensión». Con una sola palabra cambia el sentido.",
+  "en_clase": [
+   "La definitiva responde de la formalización en plazo, de las penalidades, de la correcta ejecución, de la incautación si el contrato se resuelve por culpa del contratista y de los vicios o defectos durante el plazo de garantía."
+  ],
+  "truco": [
+   "Lista del art. 110, en orden: Formalizar, Penalidades, correcta Ejecución, Incautación (por resolución) y Vicios. Es una lista cerrada: la ley dice que responderá «únicamente» de estos conceptos."
+  ]
+ },
+ "au-09-007": {
+  "justificaciones": [
+   "No. La provisional responde del mantenimiento de las ofertas hasta la perfección del contrato (**art. 106.1**). Formalizar en plazo es cosa de la definitiva.",
+   "No. La LCSP no regula ninguna garantía «inicial»: las que existen son la provisional, la definitiva y la complementaria.",
+   "No. Tampoco existe una garantía «intermedia».",
+   "Es esta. La definitiva responde de la obligación de formalizar el contrato en plazo (**art. 110.a**). Por eso, si el adjudicatario no formaliza por su culpa, la penalidad del 3 % se cobra primero contra ella (**art. 153.4**)."
+  ],
+  "ojo": "Inventar nombres («inicial», «intermedia», «de licitación») es un señuelo clásico: solo existen provisional, definitiva y complementaria.",
+  "en_clase": [
+   "La provisional asegura que se mantiene la oferta. La definitiva asegura que se formaliza el contrato, que se ejecuta bien y que no aparecen vicios durante el plazo de garantía."
+  ],
+  "truco": [
+   "Cuando una pregunta mezcla garantías, ordena: provisional (ofertas, hasta la perfección, 3 % del presupuesto), definitiva (formalizar, penalidades, ejecución, vicios, 5 % del precio final) y complementaria (extra de hasta el 5 % del precio final)."
+  ]
+ },
+ "au-09-008": {
+  "justificaciones": [
+   "No. La LCSP no tiene ninguna garantía «inicial».",
+   "Es esta. La provisional es la que responde del mantenimiento de las ofertas hasta la perfección del contrato (**art. 106.1**).",
+   "No. La definitiva la presta solo quien presentó la mejor oferta y responde de formalizar, de las penalidades, de la ejecución, de la incautación y de los vicios (**art. 110**), no de mantener la oferta.",
+   "No. «De licitación» no es el nombre que la ley da a ninguna de sus garantías."
+  ],
+  "en_clase": [
+   "La ley dice «hasta la perfección del contrato», no «hasta la adjudicación». Si retiras la oferta antes de eso, pierdes la garantía provisional."
+  ],
+  "truco": [
+   "Cuando una pregunta mezcla garantías, ordena: provisional (ofertas, hasta la perfección, 3 % del presupuesto), definitiva (formalizar, penalidades, ejecución, vicios, 5 % del precio final) y complementaria (extra de hasta el 5 % del precio final)."
+  ]
+ },
+ "au-09-009": {
+  "justificaciones": [
+   "No. A los demás licitadores se les devuelve inmediatamente tras la perfección, pero al que resulta adjudicatario se le devuelve cuando constituye la definitiva (**art. 106.4**).",
+   "No. La ley no liga la devolución al adjudicatario con la formalización, sino con la constitución de la garantía definitiva (**art. 106.4**).",
+   "No. Esperar al fin del plazo de garantía es cosa de la definitiva (**art. 111**), no de la provisional.",
+   "Es esta. Al adjudicatario se le devuelve cuando ha constituido la garantía definitiva. Puede aplicar la provisional a la definitiva o constituir esta de nuevo por su importe completo (**art. 106.4**)."
+  ],
+  "en_clase": [
+   "Para el test: al adjudicatario no se le devuelve la provisional cuando se adjudica, sino cuando ha constituido la definitiva. Puede aplicar la provisional a la definitiva, o constituir la definitiva entera (y entonces se le devuelve la provisional aparte).",
+   "Para el test: la provisional se extingue sola tras la perfección del contrato y se devuelve enseguida a los licitadores que no han sido adjudicatarios."
+  ],
+  "truco": [
+   "Quién devuelve cuándo: la provisional, nada más perfeccionarse el contrato (y al adjudicatario, cuando constituye la definitiva); la definitiva, tras el plazo de garantía y en 2 meses desde que acaba."
+  ]
+ },
+ "au-09-010": {
+  "justificaciones": [
+   "Es esta. Con carácter general, quien presenta la mejor oferta constituye una garantía del 5 % del precio final ofertado, IVA excluido (**art. 107.1**).",
+   "No. Se calcula sin IVA. El IVA no entra en la base de ninguna de estas garantías.",
+   "No. La base es el precio final ofertado, no el valor estimado. El valor estimado solo es base de la provisional en acuerdos marco y sistemas dinámicos (**art. 106.2**).",
+   "No. Falla en las dos cosas: la base (valor estimado en lugar del precio final ofertado) y el IVA (que se excluye)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase: presupuesto base de licitación de 100.000 € (IVA excluido) y mejor oferta de 90.000 €. La definitiva es el 5 % de 90.000 €, es decir 4.500 €, no el 5 % de 100.000 €."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %.",
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ]
+ },
+ "au-09-011": {
+  "justificaciones": [
+   "No. «Importe de adjudicación» es la base de la regla general (el 5 % del precio final), pero con precios unitarios no hay un importe cerrado sobre el que calcular, y por eso la ley cambia la base (**art. 107.3**).",
+   "No. El valor estimado no es base de la garantía definitiva en ningún caso (**art. 107.3**).",
+   "Es esta. Cuando el precio se formula en función de precios unitarios, la garantía se fija atendiendo al presupuesto base de licitación, IVA excluido (**art. 107.3**). Es la excepción a la regla de calcular sobre el precio final.",
+   "No. Es la misma idea que el importe de adjudicación: si el precio va por unidades, no hay un precio total cerrado sobre el que calcular."
+  ],
+  "en_clase": [
+   "Para el test, precios unitarios: la garantía no se calcula sobre el precio unitario ofertado, sino sobre el presupuesto base de licitación, IVA excluido. Ejemplo de clase: sillas con presupuesto de 100.000 € y mejor oferta de 100 € por silla: la garantía es el 5 % de 100.000 € (5.000 €), no el 5 % de 100 € (5 €)."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ]
+ },
+ "au-09-012": {
+  "justificaciones": [
+   "No. «Alcanzará» lo presenta como seguro, y la ley dice que **podrá** alcanzar el 10 % (**art. 107.2**): la complementaria es potestativa.",
+   "No. El 5 % es la definitiva sola. Con la complementaria el total puede llegar más lejos, y además el verbo es «podrá».",
+   "Es esta. Con la complementaria, la garantía total podrá alcanzar el 10 % del precio final ofertado, IVA excluido: el 5 % de la definitiva más hasta otro 5 % de la complementaria (**art. 107.2**).",
+   "No. El 5 % es solo la definitiva ordinaria. Con la complementaria el techo del total es el 10 %."
+  ],
+  "en_clase": [
+   "Para el test: la complementaria es de hasta otro 5 % del precio final ofertado, IVA excluido. Sumada a la definitiva, la garantía total puede llegar al 10 %."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %.",
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "au-09-013": {
+  "justificaciones": [
+   "No. El seguro de responsabilidad civil cubre daños a terceros y no es una forma de garantía. La ley admite el seguro de **caución**, que es otra cosa (**art. 108.1.c**).",
+   "No. Los valores admitidos son siempre de Deuda Pública. Decir «en ningún caso» invierte lo que dice la ley (**art. 108.1.a**).",
+   "No. El cheque no está en la lista del **art. 108.1**, que es cerrada.",
+   "Es esta. El contrato de seguro de caución es una de las formas admitidas, celebrado con una aseguradora autorizada para operar en ese ramo (**art. 108.1.c**)."
+  ],
+  "ojo": "El enunciado dice «entre otras», pero eso no abre la lista: solo tienes que reconocer cuál de las cuatro opciones está en el art. 108.",
+  "en_clase": [
+   "Las garantías pueden prestarse en efectivo o valores de Deuda Pública, mediante aval o mediante seguro de caución. Para hacerlas efectivas, la Administración tiene preferencia sobre cualquier otro acreedor del contratista, sea cual sea su crédito (art. 113.1)."
+  ],
+  "truco": [
+   "La lista del art. 108.1 es cerrada y tiene tres formas: efectivo o valores de Deuda Pública, aval y seguro de caución. Todo lo demás (cheque, tarjeta, acciones, bonos privados, inmuebles, seguro de responsabilidad civil) es el señuelo. La retención en el precio del art. 108.2 solo vale para la definitiva y si el pliego la prevé."
+  ]
+ },
+ "au-09-014": {
+  "justificaciones": [
+   "No. Ni son 5 días ni son naturales: son 10 días hábiles (**art. 150.2**, al que remite el **109.1**).",
+   "No. El número es el bueno, pero son días hábiles, no naturales. Sin la palabra «hábiles» no es la respuesta.",
+   "No. 15 días es el plazo para reponer o reajustar la garantía (**art. 109.2 y 109.3**), no para constituirla.",
+   "Es esta. Son 10 días hábiles desde el día siguiente a recibir el requerimiento (**arts. 109.1 y 150.2**)."
+  ],
+  "ojo": "Este es de los pocos plazos del bloque que van en días hábiles, y la palabra «hábiles» es lo que decide la pregunta.",
+  "en_clase": [
+   "Para el test: quien presenta la mejor oferta debe acreditar la garantía definitiva en 10 días hábiles desde el día siguiente a recibir el requerimiento. Si no lo hace por causas que le sean imputables, no se le adjudica el contrato, se entiende que retira su oferta y se le exige una penalidad del 3 % del presupuesto base de licitación, IVA excluido, que se cobra primero contra la garantía provisional si la hubo."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ]
+ },
+ "au-09-015": {
+  "justificaciones": [
+   "No. El plazo es de 15 días, no de 5 (**art. 109.2**).",
+   "No. Son 15 días. Los 10 días son los de constituir la definitiva tras el requerimiento (**art. 150.2**).",
+   "Es esta. Hay que reponer o ampliar la garantía en 15 días desde la ejecución, es decir, desde que se cobra de ella. Si no, hay causa de resolución del contrato (**art. 109.2**). Como no dice «hábiles», son días naturales (**DA 12.ª**).",
+   "No. Los 10 días hábiles son los de constituir la garantía definitiva, no los de reponerla."
+  ],
+  "en_clase": [
+   "Para el test: si se cobran penalidades o indemnizaciones de la definitiva, el contratista debe reponerla o ampliarla en 15 días desde la ejecución. Si no lo hace, es causa de resolución. Ejemplo de clase: garantía de 5.000 € y se cobran 2.000 € de penalidad; en 15 días tiene que reponer esos 2.000 €."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ]
+ },
+ "au-09-016": {
+  "justificaciones": [
+   "No. Quince días es el plazo de reponer o reajustar la garantía. El de devolución es mayor: dos meses (**art. 111.2**).",
+   "No. Es de dos meses (**art. 111.2**), no de uno. Si la Administración tarda más de dos, empieza a deber el interés legal del dinero.",
+   "Es esta. El acuerdo de devolución se adopta y notifica en 2 meses desde que acaba el plazo de garantía. Pasado ese plazo, la Administración tiene que pagar además el interés legal del dinero por el retraso (**art. 111.2**).",
+   "No. Son dos meses (**art. 111.2**), no tres: pasados esos dos meses, ya se debe el interés legal del dinero."
+  ],
+  "en_clase": [
+   "Para el test: la definitiva no se devuelve hasta que vence el plazo de garantía y se cumple bien el contrato, o hasta que se resuelve el contrato sin culpa del contratista. El acuerdo de devolución se adopta y notifica en 2 meses desde el fin del plazo de garantía."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ]
+ },
+ "au-09-017": {
+  "justificaciones": [
+   "Es esta. En la recepción parcial, el contratista solo puede pedir la parte proporcional de la garantía cuando el pliego de cláusulas administrativas particulares lo autoriza expresamente (**art. 111.3**).",
+   "No. Quien lo autoriza es el pliego de cláusulas administrativas particulares (PCAP), el de las condiciones jurídicas y económicas, no el de prescripciones técnicas.",
+   "No. «En todo caso» es el señuelo: no es un derecho automático, hace falta autorización expresa en el PCAP.",
+   "No. Tampoco es automático fuera de las obras: en todos los contratos hace falta que el PCAP lo autorice."
+  ],
+  "ojo": "La palabra que decide es «expresamente»: sin autorización en el pliego, no hay devolución parcial.",
+  "en_clase": [
+   "Ejemplo de clase: una obra con pista de tenis y pista de baloncesto independientes. Si se recibe primero la de tenis, el contratista puede pedir la parte proporcional de la garantía solo si el pliego lo autorizó, aunque falte la de baloncesto."
+  ]
+ },
+ "au-09-018": {
+  "justificaciones": [
+   "No. «Se exigirá siempre» es falso. La complementaria es una posibilidad que el pliego puede prever en casos especiales, y la presunción de anormalidad es solo el ejemplo que da la ley (**art. 107.2**).",
+   "Es esta. Solo cabe exigirla si el órgano de contratación la ha previsto en el PCAP para casos especiales, mediante resolución motivada (**art. 107.2**).",
+   "No. La presunción de anormalidad es un caso que la ley menciona «en particular», pero no el único. Vale cualquier contrato con un riesgo especial por su naturaleza, su régimen de pagos o sus condiciones de cumplimiento (**art. 107.2**).",
+   "No. No es un 5 % fijo: es de **hasta** un 5 % del precio final ofertado, IVA excluido (**art. 107.2**)."
+  ],
+  "en_clase": [
+   "La complementaria es potestativa: la prevé el pliego, en casos especiales, sobre todo si la oferta del adjudicatario estuvo en presunción de anormalidad. Ejemplo de clase: los demás ofrecen entre 70.000 y 90.000 € y uno ofrece 40.000 €; si justifica su oferta y se le adjudica, se le puede exigir la complementaria por el riesgo añadido."
+  ],
+  "truco": [
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "au-09-019": {
+  "justificaciones": [
+   "Es esta. La complementaria se calcula sobre el precio final ofertado y llega **hasta** el 5 %, así que un 2 % cabe (**art. 107.2**).",
+   "No. La definitiva es exactamente el 5 % del precio final ofertado (**art. 107.1**): no admite un 2 %.",
+   "No. La provisional se calcula sobre el presupuesto base de licitación, no sobre el precio final ofertado (**art. 106.2**). Un 2 % cabría en su tope, pero con otra base.",
+   "No. Sí hay una que encaja: la complementaria."
+  ],
+  "ojo": "Lo que decide aquí es la base (precio final ofertado) y que solo la complementaria es «hasta».",
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ]
+ },
+ "au-09-020": {
+  "justificaciones": [
+   "Es esta. La provisional se calcula sobre el presupuesto base de licitación, IVA excluido, con un máximo del 3 %, así que un 2 % cabe (**art. 106.2**).",
+   "No. La definitiva se calcula sobre el precio final ofertado y es un 5 % exacto (**art. 107.1**).",
+   "No. La complementaria se calcula sobre el precio final ofertado (**art. 107.2**), no sobre el presupuesto base de licitación.",
+   "No. La provisional sí podría constituirse por ese importe."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ]
+ },
+ "au-14-005": {
+  "justificaciones": [
+   "No. Son 10 días hábiles, no 5, y se cuentan desde el requerimiento, no desde la adjudicación.",
+   "Es esta. Son 10 días hábiles desde el día siguiente a recibir el requerimiento del órgano de contratación (**art. 150.2**, al que remite el **109.1**).",
+   "No. El plazo es el bueno, pero no se cuenta desde la adjudicación. La garantía se acredita antes de adjudicar: es uno de los documentos que se piden para poder hacerlo.",
+   "No. La forma de contar (desde el día siguiente al requerimiento) es la correcta, pero el plazo son 10 días hábiles, no 5."
+  ],
+  "en_clase": [
+   "Para el test: quien presenta la mejor oferta debe acreditar la garantía definitiva en 10 días hábiles desde el día siguiente a recibir el requerimiento. Si no lo hace por causas que le sean imputables, no se le adjudica el contrato, se entiende que retira su oferta y se le exige una penalidad del 3 % del presupuesto base de licitación, IVA excluido, que se cobra primero contra la garantía provisional si la hubo."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ]
+ },
+ "of-03-002": {
+  "justificaciones": [
+   "Es esta. Solo puede exigirse de forma excepcional y su tope es el 3 % del presupuesto base de licitación, IVA excluido (**arts. 106.1 y 106.2**).",
+   "No. No se exige en todo caso: la regla es que no procede (**art. 106.1**). El 3 % sí es correcto.",
+   "No. Falla en dos cosas: no se exige en todo caso, y el tope no es el 5 % sino el 3 %. El 5 % es el de la definitiva.",
+   "No. Ni se exige en todo caso ni se calcula con IVA incluido: la base excluye el IVA (**art. 106.2**)."
+  ],
+  "en_clase": [
+   "Regla general: no procede exigir garantía provisional. Solo de forma excepcional, por motivos de interés público y justificándolo en el expediente.",
+   "Ejemplo de clase: presupuesto base de licitación de 121.000 € con IVA. Sin IVA son 100.000 €, y el máximo de la provisional es el 3 % de esa cifra: 3.000 €."
+  ],
+  "truco": [
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo.",
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ]
+ },
+ "of-03-007": {
+  "justificaciones": [
+   "No. Son 10 días hábiles desde el día siguiente a recibir el requerimiento, no 5 (**art. 150.2**).",
+   "No. Solo la constituye quien ha presentado la mejor oferta, no todos los que ofertaron (**art. 107.1**).",
+   "No. No hay ningún umbral de 100.000 € que quite la garantía: solo se puede eximir si el órgano lo justifica en el pliego (**art. 107.1**), por ejemplo en suministros de bienes consumibles. Los 100.000 € sí aparecen en el art. 111.5, pero para acortar el plazo de devolución.",
+   "Es esta. Con carácter general, el 5 % del precio final ofertado, IVA excluido (**art. 107.1**)."
+  ],
+  "en_clase": [
+   "Al contrario que la provisional, aquí la regla general es prestarla. El órgano puede eximir de constituirla, justificándolo en el pliego, sobre todo en tres casos: suministros de bienes consumibles cuya entrega y recepción se hace antes del pago, servicios sociales o de inclusión social o laboral de personas en riesgo de exclusión, y contratos privados de la Administración.",
+   "Ejemplo de clase: presupuesto base de licitación de 100.000 € (IVA excluido) y mejor oferta de 90.000 €. La definitiva es el 5 % de 90.000 €, es decir 4.500 €, no el 5 % de 100.000 €."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ]
+ },
+ "of-03-012": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. El título de propiedad de inmuebles, aunque lleve una tasación independiente, no está en la lista del **art. 108.1**. Esa lista es cerrada: efectivo o valores de Deuda Pública, aval y seguro de caución.",
+   "Es verdadera, así que no se marca. El contrato de seguro de caución es la forma de la letra c) del **art. 108.1**.",
+   "Es verdadera, así que no se marca. Efectivo o valores, que en todo caso serán de Deuda Pública, es la forma de la letra a) del **art. 108.1**.",
+   "Es verdadera, así que no se marca. El aval prestado por un banco u otra entidad financiera autorizada es la forma de la letra b) del **art. 108.1**."
+  ],
+  "ojo": "Piden la que NO es admisible, así que la respuesta es la forma «rara» (inmuebles). Las tres admisibles son las tres letras del art. 108.1.",
+  "en_clase": [
+   "Las garantías pueden prestarse en efectivo o valores de Deuda Pública, mediante aval o mediante seguro de caución. Para hacerlas efectivas, la Administración tiene preferencia sobre cualquier otro acreedor del contratista, sea cual sea su crédito (art. 113.1)."
+  ],
+  "truco": [
+   "La lista del art. 108.1 es cerrada y tiene tres formas: efectivo o valores de Deuda Pública, aval y seguro de caución. Todo lo demás (cheque, tarjeta, acciones, bonos privados, inmuebles, seguro de responsabilidad civil) es el señuelo. La retención en el precio del art. 108.2 solo vale para la definitiva y si el pliego la prevé."
+  ]
+ },
+ "of-03-013": {
+  "justificaciones": [
+   "No. Es justo al revés: como regla general no se exige (**art. 106.1**).",
+   "Es esta. Solo puede exigirse de forma excepcional, por motivos de interés público y justificándolo en el expediente (**art. 106.1**).",
+   "No. El art. 106 no excluye los contratos privados de la Administración: no hay esa prohibición por tipo de contrato.",
+   "No. El tope es el 3 % del presupuesto base de licitación sin IVA. El valor estimado solo sirve de base en acuerdos marco y sistemas dinámicos de adquisición (**art. 106.2**)."
+  ],
+  "en_clase": [
+   "Regla general: no procede exigir garantía provisional. Solo de forma excepcional, por motivos de interés público y justificándolo en el expediente.",
+   "Ejemplo de clase: a un órgano de contratación le han retirado ofertas varias veces hasta quedarse sin licitadores. Puede justificar en el expediente que, en esa licitación concreta, exige provisional para desincentivar que vuelva a pasar."
+  ],
+  "truco": [
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "vo-03-019": {
+  "justificaciones": [
+   "Es esta. Como regla general no se exige: no procede, salvo que el órgano de contratación la considere necesaria por interés público y lo justifique (**art. 106.1**).",
+   "No. No hay ningún umbral de valor estimado que obligue a exigirla: es siempre excepcional (**art. 106.1**).",
+   "No. Ni siquiera en los contratos sujetos a regulación armonizada es obligatoria. La regla es la misma para todos (**art. 106.1**).",
+   "No. Si se exige, el tope es el 3 % del presupuesto base de licitación sin IVA, no un 1,5 % del valor estimado (**art. 106.2**)."
+  ],
+  "en_clase": [
+   "Regla general: no procede exigir garantía provisional. Solo de forma excepcional, por motivos de interés público y justificándolo en el expediente.",
+   "Ejemplo de clase: a un órgano de contratación le han retirado ofertas varias veces hasta quedarse sin licitadores. Puede justificar en el expediente que, en esa licitación concreta, exige provisional para desincentivar que vuelva a pasar."
+  ],
+  "truco": [
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "vo-03-020": {
+  "justificaciones": [
+   "Es esta. Se extingue automáticamente y se devuelve inmediatamente después de la perfección del contrato (**art. 106.4**).",
+   "No. La extinción del contrato llega mucho después, al final de su ejecución.",
+   "No. El cumplimiento del contrato también llega mucho después: la provisional ya se ha devuelto.",
+   "No es la elegida, aunque casi coincide con la a): los contratos se perfeccionan con la formalización (**art. 36.1**). Pero el **art. 106.4** dice «perfección», y la a) es la opción literal. Además no siempre coinciden: un contrato basado en un acuerdo marco se perfecciona con la adjudicación (**art. 36.3**)."
+  ],
+  "ojo": "Si ves «perfección» y «formalización» juntas, elige la que usa la palabra de la ley, que aquí es perfección.",
+  "en_clase": [
+   "Para el test: la provisional se extingue sola tras la perfección del contrato y se devuelve enseguida a los licitadores que no han sido adjudicatarios."
+  ],
+  "truco": [
+   "Quién devuelve cuándo: la provisional, nada más perfeccionarse el contrato (y al adjudicatario, cuando constituye la definitiva); la definitiva, tras el plazo de garantía y en 2 meses desde que acaba."
+  ]
+ },
+ "vo-03-021": {
+  "justificaciones": [
+   "Es esta. No procede exigirla, salvo que de forma excepcional el órgano de contratación la considere necesaria (**art. 106.1**). Es casi la frase literal de la ley.",
+   "No. «En todo caso» es falso: la regla general es que no se exige. El 3 % sin IVA sí es correcto.",
+   "No. Falla en «en todo caso» y en el IVA: el 3 % se calcula sobre el presupuesto sin IVA (**art. 106.2**).",
+   "No. Falla en «en todo caso» y en el porcentaje: el tope es el 3 %, no el 5 %."
+  ],
+  "en_clase": [
+   "Regla general: no procede exigir garantía provisional. Solo de forma excepcional, por motivos de interés público y justificándolo en el expediente."
+  ],
+  "truco": [
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "vo-03-022": {
+  "justificaciones": [
+   "No. En los contratos de obras no cabe eximir (**art. 107.1**).",
+   "No. Tampoco en la concesión de obras: es la otra excepción a la exención.",
+   "Es esta. En la concesión de servicios sí se puede eximir de la garantía definitiva si el pliego lo justifica. Solo se excluyen las obras y la concesión de obras (**art. 107.1**).",
+   "No. Sí se puede eximir en algunos contratos: la prohibición solo afecta a obras y concesión de obras."
+  ],
+  "en_clase": [
+   "Al contrario que la provisional, aquí la regla general es prestarla. El órgano puede eximir de constituirla, justificándolo en el pliego, sobre todo en tres casos: suministros de bienes consumibles cuya entrega y recepción se hace antes del pago, servicios sociales o de inclusión social o laboral de personas en riesgo de exclusión, y contratos privados de la Administración.",
+   "Para el test: la exención nunca cabe en los contratos de obras ni en los de concesión de obras, que son donde más riesgo hay de incumplimiento o de vicios."
+  ],
+  "truco": [
+   "La exención se corta en obras y en concesión de obras. Concesión de servicios, suministros y servicios sí pueden eximirse si el pliego lo justifica: el examen suele mezclar estos dos grupos."
+  ]
+ },
+ "vo-03-023": {
+  "justificaciones": [
+   "No. Falla el «todos»: solo la constituye el licitador que presentó la mejor oferta, cuando el órgano de contratación se lo requiere (**arts. 107.1 y 150.2**).",
+   "No. Sí es posible eximir, justificándolo en el pliego, y en suministros la ley cita expresamente los bienes consumibles cuya entrega y recepción se hace antes del pago (**art. 107.1**).",
+   "Es esta. Con carácter general, el 5 % del precio final ofertado, IVA excluido (**art. 107.1**).",
+   "No. Eso es la garantía provisional (mantener las ofertas hasta la perfección, **art. 106.1**). La definitiva responde de formalizar, de las penalidades, de la ejecución, de la incautación y de los vicios (**art. 110**)."
+  ],
+  "en_clase": [
+   "Al contrario que la provisional, aquí la regla general es prestarla. El órgano puede eximir de constituirla, justificándolo en el pliego, sobre todo en tres casos: suministros de bienes consumibles cuya entrega y recepción se hace antes del pago, servicios sociales o de inclusión social o laboral de personas en riesgo de exclusión, y contratos privados de la Administración.",
+   "Ejemplo de clase: presupuesto base de licitación de 100.000 € (IVA excluido) y mejor oferta de 90.000 €. La definitiva es el 5 % de 90.000 €, es decir 4.500 €, no el 5 % de 100.000 €."
+  ],
+  "truco": [
+   "Cuando una pregunta mezcla garantías, ordena: provisional (ofertas, hasta la perfección, 3 % del presupuesto), definitiva (formalizar, penalidades, ejecución, vicios, 5 % del precio final) y complementaria (extra de hasta el 5 % del precio final)."
+  ]
+ },
+ "vo-03-024": {
+  "justificaciones": [
+   "No. Con precios unitarios no se usa el valor estimado, y el IVA tampoco entra (**art. 107.3**).",
+   "No. El IVA sí se excluye, pero la base no es el valor estimado: es el presupuesto base de licitación.",
+   "No. La base es el presupuesto base de licitación, pero sin IVA: el IVA no entra en ninguna de estas garantías.",
+   "Es esta. Con precios unitarios, la garantía se fija atendiendo al presupuesto base de licitación, IVA excluido (**art. 107.3**)."
+  ],
+  "en_clase": [
+   "Para el test, precios unitarios: la garantía no se calcula sobre el precio unitario ofertado, sino sobre el presupuesto base de licitación, IVA excluido. Ejemplo de clase: sillas con presupuesto de 100.000 € y mejor oferta de 100 € por silla: la garantía es el 5 % de 100.000 € (5.000 €), no el 5 % de 100 € (5 €)."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ]
+ },
+ "vo-03-025": {
+  "justificaciones": [
+   "Es esta. Quince días desde la fecha en que se notifica al empresario el acuerdo de modificación (**art. 109.3**).",
+   "No. Son quince días, no diez. Los diez días (hábiles) son los de constituir la garantía definitiva tras el requerimiento (**art. 150.2**).",
+   "No. Son quince días, no siete. Los siete días hábiles son los del procedimiento abierto simplificado para constituir la definitiva (**art. 159.4**), no los del reajuste.",
+   "No. Son quince días, y se cuentan desde que se **notifica** al empresario el acuerdo de modificación, no desde la fecha del acuerdo."
+  ],
+  "ojo": "El art. 109.3 solo obliga a reajustar por una modificación del contrato: las variaciones de precio por revisión de precios no cuentan. Tus apuntes de clase dicen «revisión o modificación», pero el BOE excluye la revisión.",
+  "en_clase": [
+   "Para el test: si una modificación cambia el precio, la garantía se reajusta en 15 días desde que se notifica el acuerdo de modificación. Ejemplo de clase: contrato de 100.000 € con garantía de 5.000 € que sube a 120.000 € (un 20 % más): la garantía sube un 20 %, a 6.000 €, para seguir siendo el 5 %."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ]
+ },
+ "vo-03-026": {
+  "justificaciones": [
+   "No. Los dos meses se cuentan desde que acaba el **plazo de garantía**, no desde que termina el contrato (**art. 111.2**). Entre una cosa y otra puede haber, por ejemplo, un año.",
+   "No. El plazo es de dos meses, no de uno.",
+   "No. Son dos meses (**art. 111.2**), no tres, y se cuentan desde que acaba el plazo de garantía.",
+   "Es esta. El acuerdo de devolución se adopta y notifica en dos meses desde la finalización del plazo de garantía (**art. 111.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la definitiva no se devuelve hasta que vence el plazo de garantía y se cumple bien el contrato, o hasta que se resuelve el contrato sin culpa del contratista. El acuerdo de devolución se adopta y notifica en 2 meses desde el fin del plazo de garantía."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ]
+ },
+ "vo-03-027": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Efectivo o valores de Deuda Pública es la forma de la letra a) del **art. 108.1**. Los valores tienen que ser siempre de Deuda Pública, y el efectivo se deposita en la Caja General de Depósitos o equivalentes.",
+   "Es verdadera, así que no se marca. El aval prestado por un banco u otra entidad financiera autorizada es la forma de la letra b) del **art. 108.1**.",
+   "Esta es la falsa, y por eso es la que hay que marcar. El título de propiedad de bienes inmuebles no está entre las formas del **art. 108.1**, que es una lista cerrada. El detalle de la opción («conformado», «dentro de los tres meses anteriores») suena a requisito de ley, pero no sale en el art. 108.",
+   "Es verdadera, así que no se marca. El contrato de seguro de caución es la forma de la letra c) del **art. 108.1**."
+  ],
+  "ojo": "El art. 108 se titula «Garantías definitivas admisibles», y el art. 106.2 dice que la provisional puede usar las mismas formas. Por eso la pregunta habla de «garantías» a secas. Si dudas, quédate con las tres letras del 108.1: efectivo o valores, aval y seguro de caución.",
+  "en_clase": [
+   "Las garantías pueden prestarse en efectivo o valores de Deuda Pública, mediante aval o mediante seguro de caución. Para hacerlas efectivas, la Administración tiene preferencia sobre cualquier otro acreedor del contratista, sea cual sea su crédito (art. 113.1).",
+   "Para el test: si la garantía no basta para cubrir las responsabilidades, la Administración cobra la diferencia por el procedimiento administrativo de apremio (art. 113.2)."
+  ],
+  "truco": [
+   "La lista del art. 108.1 es cerrada y tiene tres formas: efectivo o valores de Deuda Pública, aval y seguro de caución. Todo lo demás (cheque, tarjeta, acciones, bonos privados, inmuebles, seguro de responsabilidad civil) es el señuelo. La retención en el precio del art. 108.2 solo vale para la definitiva y si el pliego la prevé."
+  ]
+ },
+ "vo-10-013": {
+  "justificaciones": [
+   "Es esta. No puede ser superior al 3 % del presupuesto base de licitación, IVA excluido (**art. 106.2**). Los pliegos fijan la cifra exacta, siempre por debajo de ese techo.",
+   "No. Es un tope máximo, no una cuantía fija: el pliego puede fijar menos (**art. 106.2**).",
+   "No. El tope es el 3 %, no el 5 %. El 5 % es el de la garantía definitiva.",
+   "No. Falla en las dos cosas: el tope es el 3 % y no es una cifra fija."
+  ],
+  "en_clase": [
+   "Ejemplo de clase: presupuesto base de licitación de 121.000 € con IVA. Sin IVA son 100.000 €, y el máximo de la provisional es el 3 % de esa cifra: 3.000 €."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ]
+ },
+ "vo-10-014": {
+  "justificaciones": [
+   "Es esta. El 5 % del precio final ofertado, IVA excluido (**art. 107.1**). Es una cifra exacta, no un máximo.",
+   "No. El 10 % es el techo de la garantía total con la complementaria, no la definitiva ordinaria.",
+   "No. No hay ningún 20 % en estas garantías.",
+   "No. «Hasta» convierte el 5 % en un tope, y la definitiva ordinaria no lo es: es el 5 % exacto (**art. 107.1**). El «hasta» es de la complementaria y de la provisional."
+  ],
+  "en_clase": [
+   "Ejemplo de clase: presupuesto base de licitación de 100.000 € (IVA excluido) y mejor oferta de 90.000 €. La definitiva es el 5 % de 90.000 €, es decir 4.500 €, no el 5 % de 100.000 €."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %.",
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "vo-10-015": {
+  "justificaciones": [
+   "No. Falla el porcentaje (es hasta un 5 %, no un 4 %) y el IVA (se excluye).",
+   "No. El porcentaje sí es el bueno, hasta un 5 %, pero se calcula sin IVA, no con IVA incluido (**art. 107.2**).",
+   "No. El IVA sí está bien excluido, pero el porcentaje es hasta un 5 %, no un 4 % (**art. 107.2**).",
+   "Es esta. Hasta un 5 % del precio final ofertado por el licitador que presentó la mejor oferta, IVA excluido, y la garantía total puede llegar al 10 % (**art. 107.2**)."
+  ],
+  "en_clase": [
+   "La complementaria es potestativa: la prevé el pliego, en casos especiales, sobre todo si la oferta del adjudicatario estuvo en presunción de anormalidad. Ejemplo de clase: los demás ofrecen entre 70.000 y 90.000 € y uno ofrece 40.000 €; si justifica su oferta y se le adjudica, se le puede exigir la complementaria por el riesgo añadido.",
+   "Para el test: la complementaria es de hasta otro 5 % del precio final ofertado, IVA excluido. Sumada a la definitiva, la garantía total puede llegar al 10 %."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ]
+ },
+ "vo-10-016": {
+  "justificaciones": [
+   "No. Los dos meses se cuentan desde que acaba el plazo de garantía, no desde la finalización del contrato.",
+   "Es esta. Dos meses desde la finalización del plazo de garantía (**art. 111.2**).",
+   "No. Falla el plazo (son dos meses, no tres) y el punto de partida (el fin del plazo de garantía, no del contrato).",
+   "No. El punto de partida es el bueno, pero el plazo es de dos meses, no de tres."
+  ],
+  "en_clase": [
+   "Para el test: la definitiva no se devuelve hasta que vence el plazo de garantía y se cumple bien el contrato, o hasta que se resuelve el contrato sin culpa del contratista. El acuerdo de devolución se adopta y notifica en 2 meses desde el fin del plazo de garantía."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ]
+ },
+ "vo-10-017": {
+  "justificaciones": [
+   "Es esta. En obras de valor estimado inferior a 1.000.000 €, el plazo se reduce a seis meses (**art. 111.5**).",
+   "No. Un año es el plazo general de ese art. 111.5 (el que corre desde que termina el contrato sin recepción ni liquidación). Para una obra de menos de 1.000.000 € baja a seis meses.",
+   "No. No existe un plazo de nueve meses: la rebaja es de un año a seis meses.",
+   "No. La rebaja es a seis meses, no a tres."
+  ],
+  "ojo": "Este plazo no es el de dos meses del art. 111.2: es el que se aplica cuando la recepción y la liquidación no se hacen por causas no imputables al contratista.",
+  "en_clase": [
+   "Para el test: si pasa 1 año desde que termina el contrato (y ya venció el plazo de garantía) sin recepción formal ni liquidación por causas no imputables al contratista, la garantía se devuelve sin más demora. El año baja a 6 meses si el valor estimado es inferior a 1.000.000 € en obras o a 100.000 € en los demás contratos, o si los licitadores son pymes no controladas por una empresa que no lo sea."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ]
+ },
+ "vo-10-019": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. La tarjeta de crédito no es una forma admisible: no está entre las del **art. 108.1**.",
+   "Es verdadera, así que no se marca. Valores que en todo caso serán de Deuda Pública (**art. 108.1.a**).",
+   "Es verdadera, así que no se marca. El aval es la forma de la letra b) del **art. 108.1**.",
+   "Es verdadera, así que no se marca. El contrato de seguro de caución es la forma de la letra c) del **art. 108.1**."
+  ],
+  "ojo": "Piden la INCORRECTA: la que hay que marcar es la forma inventada. Las admisibles son las tres letras del art. 108.1.",
+  "en_clase": [
+   "Las garantías pueden prestarse en efectivo o valores de Deuda Pública, mediante aval o mediante seguro de caución. Para hacerlas efectivas, la Administración tiene preferencia sobre cualquier otro acreedor del contratista, sea cual sea su crédito (art. 113.1)."
+  ],
+  "truco": [
+   "La lista del art. 108.1 es cerrada y tiene tres formas: efectivo o valores de Deuda Pública, aval y seguro de caución. Todo lo demás (cheque, tarjeta, acciones, bonos privados, inmuebles, seguro de responsabilidad civil) es el señuelo. La retención en el precio del art. 108.2 solo vale para la definitiva y si el pliego la prevé."
+  ]
+ },
+ "pr-17-003": {
+  "justificaciones": [
+   "No. 2.400 € es el 3 % de 80.000 €, la oferta de Segurplus. La provisional se calcula antes de saber quién gana, sobre el presupuesto base de licitación, no sobre una oferta.",
+   "Es esta. 3.000 €: el 3 % del presupuesto base de licitación sin IVA (100.000 €), que es lo máximo que se puede exigir (**art. 106.2**).",
+   "No. 3.630 € es el 3 % de 121.000 €, el presupuesto con IVA. La base excluye el IVA.",
+   "No. 7.500 € es el 3 % de 250.000 €, el valor estimado del contrato (con la prórroga, la modificación y la opción de compra). La base de la provisional es el presupuesto base de licitación, no el valor estimado."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "La provisional tiene como tope el 3 % del presupuesto base de licitación, IVA excluido (art. 106.2).",
+   "El presupuesto base de licitación es el límite máximo de gasto: 121.000 € con IVA, 100.000 € sin IVA. Usa la cifra sin IVA.",
+   "No cuentan la oferta de Segurplus (80.000 €) ni la prórroga, la modificación o la opción de compra: eso es la oferta o el valor estimado, no el presupuesto base.",
+   "3 % de 100.000 € = 3.000 €."
+  ]
+ },
+ "pr-17-005": {
+  "justificaciones": [
+   "Es esta. 4.000 €: el 5 % del precio final ofertado por Segurplus sin IVA, 80.000 € (**art. 107.1**).",
+   "No. 4.840 € es el 5 % de 96.800 €, el precio con IVA. La base excluye el IVA.",
+   "No. 5.000 € es el 5 % del presupuesto base de licitación (100.000 €). La definitiva se calcula sobre lo que ofrece el adjudicatario, no sobre el presupuesto.",
+   "No. 6.050 € es el 5 % de 121.000 €, el presupuesto base con IVA, que no es la base."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado por quien presenta la mejor oferta, IVA excluido (art. 107.1).",
+   "Segurplus ofrece 96.800 € con IVA, que son 80.000 € sin IVA. Usa 80.000 €.",
+   "5 % de 80.000 € = 4.000 €."
+  ]
+ },
+ "pr-18-001": {
+  "justificaciones": [
+   "No. 30.150 € no es el 3 % de 500.000 €, que es la base correcta.",
+   "No. 25.000 € es el 5 % de 500.000 €. El 5 % es el de la definitiva; el máximo de la provisional es el 3 %.",
+   "No. 18.150 € es el 3 % de 605.000 €, el presupuesto con IVA. La base excluye el IVA.",
+   "Es esta. 15.000 €: el 3 % del presupuesto base de licitación sin IVA, 500.000 € (**art. 106.2**)."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "El máximo de la provisional es el 3 % del presupuesto base de licitación, IVA excluido (art. 106.2).",
+   "El presupuesto base de las obras inicialmente previstas es de 605.000 € con IVA, es decir, 500.000 € sin IVA.",
+   "La modificación prevista (50.000 €) y las primas del diálogo (10.000 € a cada uno de dos participantes) no se suman al presupuesto base: cuentan para el valor estimado.",
+   "3 % de 500.000 € = 15.000 €."
+  ]
+ },
+ "pr-18-004": {
+  "justificaciones": [
+   "No. 12.000 € es el 3 % de 400.000 €. El 3 % es el porcentaje de la provisional, no el de la definitiva.",
+   "No. 14.520 € es el 3 % de 484.000 €: falla el porcentaje y la base (con IVA).",
+   "Es esta. 20.000 €: el 5 % del precio final ofertado sin IVA, 400.000 € (**art. 107.1**).",
+   "No. 24.200 € es el 5 % de 484.000 €, el precio con IVA. El porcentaje es el bueno, pero la base excluye el IVA."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "El precio de Alvar S.L. es de 484.000 € con IVA, es decir, 400.000 € sin IVA.",
+   "5 % de 400.000 € = 20.000 €."
+  ]
+ },
+ "pr-19-001": {
+  "justificaciones": [
+   "Es esta. 14.900 €: el 5 % del precio final ofertado sin IVA, 298.000 € (**art. 107.1**).",
+   "No. 15.000 € es el 5 % del presupuesto base de licitación (300.000 €). La definitiva se calcula sobre el precio al que se adjudica.",
+   "No. 9.000 € es el 3 % del presupuesto base: es el máximo de la provisional, no la definitiva.",
+   "No. 8.940 € es el 3 % del precio final (298.000 €): ni el porcentaje ni la base son los de la definitiva."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "Reformas, S.A. se adjudica el contrato por 298.000 € sin IVA, no por el presupuesto base de 300.000 €.",
+   "5 % de 298.000 € = 14.900 €."
+  ]
+ },
+ "pr-19-002": {
+  "justificaciones": [
+   "No. 9.100 € es el 5 % de la oferta de Archiva, S.L. (182.000 €): es lo que sería la definitiva, no la provisional.",
+   "No. 9.500 € es el 5 % del presupuesto base de licitación. El máximo de la provisional es el 3 %.",
+   "Es esta. 5.700 €: el 3 % del presupuesto base de licitación sin IVA, 190.000 € (**art. 106.2**). No se calcula sobre el valor estimado (210.000 €) ni sobre la oferta.",
+   "No. 6.300 € es el 3 % del valor estimado (210.000 €). La base de la provisional es el presupuesto base de licitación."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "El máximo de la provisional es el 3 % del presupuesto base de licitación, IVA excluido (art. 106.2).",
+   "El presupuesto base es de 190.000 € sin IVA. El valor estimado (210.000 €) y la oferta (182.000 €) son distractores.",
+   "3 % de 190.000 € = 5.700 €."
+  ]
+ },
+ "pr-19-003": {
+  "justificaciones": [
+   "No. 3.000 € es el 5 % del presupuesto base de licitación (60.000 €). La definitiva se calcula sobre el precio final.",
+   "No. 1.800 € es el 3 % del presupuesto base: el porcentaje de la provisional.",
+   "No. 1.500 € es el 3 % del precio final (50.000 €): ni el porcentaje ni la base son los de la definitiva.",
+   "Es esta. 2.500 €: el 5 % del precio final ofertado sin IVA, 50.000 € (**art. 107.1**)."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "Telefónica, S.L. se adjudica el contrato por 50.000 € sin IVA. El presupuesto base y el valor estimado (60.000 €) no son la base.",
+   "5 % de 50.000 € = 2.500 €."
+  ]
+ },
+ "pr-19-004": {
+  "justificaciones": [
+   "No. 15.000 € es el 5 % del presupuesto base de licitación (300.000 €). La base de la complementaria es el precio final.",
+   "Es esta. 10.000 €: la complementaria puede llegar al 5 % del precio final ofertado sin IVA, 200.000 € (**art. 107.2**).",
+   "No. 20.000 € es el 10 %, que es la garantía total (definitiva más complementaria), no la complementaria sola.",
+   "No. 9.000 € es el 3 % del presupuesto base de licitación: el porcentaje de la provisional."
+  ],
+  "en_clase": [
+   "Para el test: la complementaria es de hasta otro 5 % del precio final ofertado, IVA excluido. Sumada a la definitiva, la garantía total puede llegar al 10 %."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ],
+  "razona": [
+   "La complementaria puede llegar hasta el 5 % del precio final ofertado, IVA excluido (art. 107.2). El pliego prevé el máximo.",
+   "Limpia, S.L. se adjudica el contrato por 200.000 € sin IVA.",
+   "5 % de 200.000 € = 10.000 €. (La definitiva serían otros 10.000 €, y el total, 20.000 €.)"
+  ]
+ },
+ "pr-19-005": {
+  "justificaciones": [
+   "No. 7.500 € es el 3 % del presupuesto base de licitación (250.000 €), y ese no es el porcentaje de la definitiva.",
+   "Es esta. 11.250 €: el 5 % del precio final ofertado sin IVA, 225.000 € (**art. 107.1**).",
+   "No. 12.500 € es el 5 % del presupuesto base (250.000 €). La definitiva se calcula sobre el precio final.",
+   "No. 15.000 € es el 5 % del valor estimado (300.000 €), que tampoco es la base."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "Infoequip, S.L. se adjudica el contrato por 225.000 € sin IVA.",
+   "5 % de 225.000 € = 11.250 €."
+  ]
+ },
+ "pr-20-001": {
+  "justificaciones": [
+   "No. 23.000 € es el 5 % del valor estimado (460.000 €): ni el porcentaje ni la base son los legales.",
+   "No. 13.800 € es el 3 % del valor estimado. El porcentaje es el bueno, pero la base es el presupuesto base de licitación.",
+   "Es esta. 12.000 €: el 3 % del presupuesto base de licitación sin IVA, 400.000 € (**art. 106.2**).",
+   "No. 11.400 € es el 3 % del precio ofertado por la adjudicataria (380.000 €). La provisional se calcula sobre el presupuesto base, no sobre una oferta."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "El máximo de la provisional es el 3 % del presupuesto base de licitación, IVA excluido (art. 106.2).",
+   "El presupuesto base es de 400.000 € sin IVA. El valor estimado (460.000 €) y el precio de adjudicación (380.000 €) son distractores.",
+   "3 % de 400.000 € = 12.000 €."
+  ]
+ },
+ "pr-20-002": {
+  "justificaciones": [
+   "No. 9.000 € es el 5 % del valor estimado (180.000 €), que no es la base.",
+   "Es esta. 7.500 €: con precios unitarios la garantía se calcula sobre el presupuesto base de licitación sin IVA (150.000 €), no sobre el precio unitario: 5 % de 150.000 € (**art. 107.3**).",
+   "No. 4.500 € es el 3 % del presupuesto base: el porcentaje de la provisional.",
+   "No. 47,5 € sería el 5 % del precio unitario de 950 €. Con precios unitarios la base es el presupuesto base de licitación."
+  ],
+  "en_clase": [
+   "Para el test, precios unitarios: la garantía no se calcula sobre el precio unitario ofertado, sino sobre el presupuesto base de licitación, IVA excluido. Ejemplo de clase: sillas con presupuesto de 100.000 € y mejor oferta de 100 € por silla: la garantía es el 5 % de 100.000 € (5.000 €), no el 5 % de 100 € (5 €)."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "Cuando el precio se formula en precios unitarios, la garantía se fija sobre el presupuesto base de licitación, IVA excluido (art. 107.3).",
+   "El presupuesto base es de 150.000 € sin IVA. El precio unitario de 950 € y el valor estimado (180.000 €) no sirven de base.",
+   "La definitiva sigue siendo el 5 %: 5 % de 150.000 € = 7.500 €."
+  ],
+  "precepto": "Arts. 107.1 y 107.3 de la LCSP"
+ },
+ "pr-20-003": {
+  "justificaciones": [
+   "No. 5.400 € es el 3 % del presupuesto base de licitación, y no es la garantía total.",
+   "No. 9.000 € es el 5 % del presupuesto base (180.000 €). La base es el precio final, no el presupuesto.",
+   "No. 8.500 € es la complementaria máxima (5 % de 170.000 €), no la total.",
+   "Es esta. 17.000 €: en casos especiales la garantía total puede llegar al 10 % del precio final sin IVA, 170.000 € (**art. 107.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la complementaria es de hasta otro 5 % del precio final ofertado, IVA excluido. Sumada a la definitiva, la garantía total puede llegar al 10 %."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ],
+  "razona": [
+   "En casos especiales, definitiva (5 %) y complementaria (hasta otro 5 %) suman hasta el 10 % del precio final ofertado, IVA excluido (art. 107.2).",
+   "Climatiza Facility Services, S.L. se adjudica el contrato por 170.000 € sin IVA.",
+   "Definitiva: 5 % de 170.000 € = 8.500 €. Complementaria máxima: otros 8.500 €. Total: 17.000 €."
+  ]
+ },
+ "pr-20-004": {
+  "justificaciones": [
+   "No. 6.000 € es el 5 % del presupuesto base de licitación (120.000 €). La definitiva se calcula sobre el precio final.",
+   "Es esta. 5.000 €: el 5 % del precio final ofertado sin IVA, 100.000 € (**art. 107.1**).",
+   "No. 3.600 € es el 3 % del presupuesto base: el porcentaje de la provisional.",
+   "No. 10.000 € es el 10 %, un porcentaje que solo se alcanza como garantía total en casos especiales."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "Mobilia, S.A. se adjudica el contrato por 100.000 € sin IVA.",
+   "5 % de 100.000 € = 5.000 €."
+  ]
+ },
+ "pr-20-005": {
+  "justificaciones": [
+   "Es esta. 4.500 €: el 3 % del presupuesto base de licitación sin IVA, 150.000 € (**art. 106.2**).",
+   "No. 7.500 € es el 5 % del presupuesto base. El máximo de la provisional es el 3 %.",
+   "No. 4.950 € es el 3 % del valor estimado (165.000 €). El porcentaje es el bueno, pero la base es el presupuesto base de licitación.",
+   "No. 4.200 € es el 3 % de la oferta de IT Solutions (140.000 €). La provisional no se calcula sobre ofertas."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "El máximo de la provisional es el 3 % del presupuesto base de licitación, IVA excluido (art. 106.2).",
+   "El presupuesto base es de 150.000 € sin IVA. El valor estimado (165.000 €) y la oferta (140.000 €) son distractores.",
+   "3 % de 150.000 € = 4.500 €."
+  ]
+ },
+ "pr-21-025": {
+  "justificaciones": [
+   "No. No se exige en todos los procedimientos: la regla general es que no procede (**art. 106.1**).",
+   "No. Es al revés: no procede salvo que el órgano de contratación la exija motivadamente. No es «exigible salvo dispensa».",
+   "Es esta. Solo puede exigirse excepcionalmente, por motivos de interés público debidamente justificados en el expediente (**art. 106.1**).",
+   "No. No ha sido suprimida: se puede exigir, aunque solo de forma excepcional."
+  ],
+  "en_clase": [
+   "Regla general: no procede exigir garantía provisional. Solo de forma excepcional, por motivos de interés público y justificándolo en el expediente.",
+   "Ejemplo de clase: a un órgano de contratación le han retirado ofertas varias veces hasta quedarse sin licitadores. Puede justificar en el expediente que, en esa licitación concreta, exige provisional para desincentivar que vuelva a pasar."
+  ],
+  "truco": [
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "pr-21-026": {
+  "justificaciones": [
+   "No. No es hasta la adjudicación: la provisional responde de mantener las ofertas hasta la **perfección** del contrato (**art. 106.1**).",
+   "No es la que pide la ley, aunque en la práctica casi coincide: los contratos se perfeccionan con la formalización (**art. 36.1**), pero el **art. 106.1** dice «perfección».",
+   "Es esta. La provisional responde del mantenimiento de las ofertas hasta la perfección del contrato (**art. 106.1**).",
+   "No. El inicio de la ejecución es posterior a la perfección y no es el límite que fija la ley."
+  ],
+  "ojo": "Si ves a la vez «perfección» y «formalización», elige la palabra de la ley. Pero que no te engañe «adjudicación»: eso es antes.",
+  "en_clase": [
+   "La ley dice «hasta la perfección del contrato», no «hasta la adjudicación». Si retiras la oferta antes de eso, pierdes la garantía provisional."
+  ]
+ },
+ "pr-21-027": {
+  "justificaciones": [
+   "No. 1.500 € es un máximo, no un importe fijo: el pliego puede fijar una cantidad menor. Con «ascenderá a» la opción afirma una cifra exacta.",
+   "Es esta. El límite es el 3 % del presupuesto base de licitación sin IVA: 3 % de 50.000 € = 1.500 €, como máximo (**art. 106.2**).",
+   "No. 1.815 € es el 3 % de 60.500 €, con IVA, y la base excluye el IVA. Además dice «ascenderá», que sería un importe fijo.",
+   "No. Aunque se expresa como máximo, 1.815 € parte de una base con IVA (60.500 €)."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "El tope de la provisional es el 3 % del presupuesto base de licitación, IVA excluido (art. 106.2).",
+   "El presupuesto es 60.500 € con IVA; sin IVA son 50.000 €.",
+   "3 % de 50.000 € = 1.500 €. Es un máximo: el pliego puede fijar una cifra menor.",
+   "Por eso valen las opciones que dicen «podrá alcanzar, como máximo», y no las que dicen «ascenderá a»."
+  ]
+ },
+ "pr-21-028": {
+  "justificaciones": [
+   "No. 12.000 € es el 3 % de 400.000 €, la suma de todos los lotes. La garantía se calcula solo sobre los lotes a los que se licita.",
+   "Es esta. Solo cuentan los lotes a los que ofertas, el 1 y el 4: 100.000 + 10.000 = 110.000 €, y el 3 % son 3.300 € (**art. 106.2**).",
+   "No. 3.000 € es el 3 % del lote 1 solo, y omite el lote 4.",
+   "No. 300 € es el 3 % del lote 4 solo, y omite el lote 1."
+  ],
+  "en_clase": [
+   "Ejemplo de clase: cuatro centros de limpieza en lotes, 400.000 € en total. Si dos autónomos licitan solo por el lote más pequeño, su garantía provisional se calcula sobre ese lote, no sobre los 400.000 €."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "En un contrato dividido en lotes, la provisional se fija solo sobre el importe de los lotes a los que el licitador presenta oferta (art. 106.2).",
+   "Limpiezas Beta ofrece a los lotes 1 y 4: 100.000 € + 10.000 € = 110.000 €.",
+   "3 % de 110.000 € = 3.300 €."
+  ]
+ },
+ "pr-21-029": {
+  "justificaciones": [
+   "Es esta. Provisional: 3 % de 100.000 € = 3.000 €. Definitiva: 5 % de 80.000 € = 4.000 €. Puede aplicar la provisional a la definitiva y completarla con 1.000 € (**arts. 106.4 y 107.1**).",
+   "No. 1.840 € sale de calcular con IVA: 4.840 € (5 % de 96.800 €) menos 3.000 €. Las garantías se calculan sin IVA.",
+   "No. Es falso que «deberá» constituir una garantía nueva: la ley le permite aplicar la provisional a la definitiva (**art. 106.4**). Una nueva por 4.000 € sería una opción suya, no una obligación.",
+   "No. 4.840 € usa el precio con IVA, y además descarta la posibilidad de aplicar la provisional."
+  ],
+  "en_clase": [
+   "Para el test: al adjudicatario no se le devuelve la provisional cuando se adjudica, sino cuando ha constituido la definitiva. Puede aplicar la provisional a la definitiva, o constituir la definitiva entera (y entonces se le devuelve la provisional aparte)."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ],
+  "razona": [
+   "Provisional exigida al máximo: 3 % del presupuesto base sin IVA, 3 % de 100.000 € = 3.000 € (art. 106.2).",
+   "Definitiva: 5 % del precio final sin IVA, 5 % de 80.000 € = 4.000 € (art. 107.1).",
+   "Al adjudicatario se le devuelve la provisional cuando constituye la definitiva, y puede aplicarla a esta o constituir una nueva (art. 106.4).",
+   "Aplicando los 3.000 € ya depositados, le faltan 4.000 € − 3.000 € = 1.000 €."
+  ]
+ },
+ "pr-21-030": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La constituye el licitador que ha presentado la mejor oferta (**art. 107.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La exención no cabe en obras ni en concesión de obras, pero la concesión de **servicios** sí puede eximirse. La opción mete la concesión de servicios donde no toca (**art. 107.1**).",
+   "Es verdadera, así que no se marca. Responde, entre otros conceptos, de la obligación de formalizar el contrato en plazo (**art. 110.a**).",
+   "Es verdadera, así que no se marca. Con precios unitarios se fija sobre el presupuesto base de licitación, IVA excluido (**art. 107.3**)."
+  ],
+  "ojo": "Piden la incorrecta. El señuelo es añadir la concesión de servicios a la lista de contratos donde no se puede eximir.",
+  "en_clase": [
+   "Al contrario que la provisional, aquí la regla general es prestarla. El órgano puede eximir de constituirla, justificándolo en el pliego, sobre todo en tres casos: suministros de bienes consumibles cuya entrega y recepción se hace antes del pago, servicios sociales o de inclusión social o laboral de personas en riesgo de exclusión, y contratos privados de la Administración.",
+   "Para el test: la exención nunca cabe en los contratos de obras ni en los de concesión de obras, que son donde más riesgo hay de incumplimiento o de vicios."
+  ],
+  "truco": [
+   "La exención se corta en obras y en concesión de obras. Concesión de servicios, suministros y servicios sí pueden eximirse si el pliego lo justifica: el examen suele mezclar estos dos grupos."
+  ]
+ },
+ "pr-21-031": {
+  "justificaciones": [
+   "No. Un mes no es el plazo: el acuerdo de devolución debe adoptarse en dos meses desde el fin del plazo de garantía (**art. 111.2**).",
+   "Es esta. Dos meses desde el 15 de septiembre de 2026 llevan al 15 de noviembre de 2026 (**art. 111.2**).",
+   "No. Tres meses (el 15 de diciembre) no es el plazo legal: son dos (**art. 111.2**).",
+   "No. Un año no es el plazo: el art. 111.5 regula otros supuestos distintos, los de recepción y liquidación que no llegan a hacerse."
+  ],
+  "ojo": "El plazo es de dos meses y se cuenta desde el fin del plazo de garantía, no desde que se cumple el contrato.",
+  "en_clase": [
+   "Para el test: la definitiva no se devuelve hasta que vence el plazo de garantía y se cumple bien el contrato, o hasta que se resuelve el contrato sin culpa del contratista. El acuerdo de devolución se adopta y notifica en 2 meses desde el fin del plazo de garantía."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ],
+  "razona": [
+   "El acuerdo de devolución se adopta y notifica en dos meses desde que acaba el plazo de garantía (art. 111.2).",
+   "El plazo de garantía venció el 15 de septiembre de 2026.",
+   "Los plazos por meses se cuentan de fecha a fecha: dos meses después del 15 de septiembre es el 15 de noviembre de 2026."
+  ],
+  "revisar": "El 15 de noviembre de 2026 cae en domingo. Si el último día de un plazo es inhábil, pasa al primer día hábil siguiente (DA 12.ª LCSP, para plazos por días, y art. 30.5 de la Ley 39/2015), es decir, al lunes 16. La pregunta no ofrece esa fecha, así que la mejor opción es el 15 de noviembre."
+ },
+ "pr-21-032": {
+  "justificaciones": [
+   "Es esta. La provisional se extingue automáticamente y se devuelve inmediatamente después de la perfección del contrato (**art. 106.4**).",
+   "No. No es un mes: la ley dice «inmediatamente».",
+   "No. Dos meses es el plazo del acuerdo de devolución de la definitiva (**art. 111.2**), no el de la provisional.",
+   "No. Tampoco tres meses: el art. 106.4 dice «inmediatamente»."
+  ],
+  "en_clase": [
+   "Para el test: la provisional se extingue sola tras la perfección del contrato y se devuelve enseguida a los licitadores que no han sido adjudicatarios."
+  ],
+  "truco": [
+   "Quién devuelve cuándo: la provisional, nada más perfeccionarse el contrato (y al adjudicatario, cuando constituye la definitiva); la definitiva, tras el plazo de garantía y en 2 meses desde que acaba."
+  ]
+ },
+ "pr-21-033": {
+  "justificaciones": [
+   "Es esta. Quince días para reponer o ampliar tras ejecutarse penalidades (**art. 109.2**) y quince días para reajustar tras notificarse la modificación (**art. 109.3**).",
+   "No. Diez días no es el plazo de ninguno de los dos supuestos.",
+   "No. El reajuste también es de quince días, no de diez.",
+   "No. La reposición es de quince días, no de diez, aunque el reajuste sí es de quince."
+  ],
+  "ojo": "Los dos plazos son iguales (15 días), así que aquí no hay que distinguir cuál es cuál.",
+  "en_clase": [
+   "Para el test: si se cobran penalidades o indemnizaciones de la definitiva, el contratista debe reponerla o ampliarla en 15 días desde la ejecución. Si no lo hace, es causa de resolución. Ejemplo de clase: garantía de 5.000 € y se cobran 2.000 € de penalidad; en 15 días tiene que reponer esos 2.000 €.",
+   "Para el test: si una modificación cambia el precio, la garantía se reajusta en 15 días desde que se notifica el acuerdo de modificación. Ejemplo de clase: contrato de 100.000 € con garantía de 5.000 € que sube a 120.000 € (un 20 % más): la garantía sube un 20 %, a 6.000 €, para seguir siendo el 5 %."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ]
+ },
+ "pr-21-034": {
+  "justificaciones": [
+   "Es esta. La complementaria puede llegar al 5 % del precio final sin IVA: 5 % de 80.000 € = 4.000 € (**art. 107.2**).",
+   "No. 4.840 € es el 5 % de 96.800 €, el precio con IVA. La base excluye el IVA.",
+   "No. 8.000 € es el 10 %, es decir, la garantía total, no la complementaria.",
+   "No. 9.680 € es el 10 % del precio con IVA: falla el porcentaje y la base."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ],
+  "razona": [
+   "La complementaria puede llegar hasta el 5 % del precio final ofertado, IVA excluido (art. 107.2).",
+   "La mejor oferta es de 96.800 € con IVA, 80.000 € sin IVA.",
+   "5 % de 80.000 € = 4.000 €."
+  ]
+ },
+ "pr-21-035": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El efectivo es una forma de garantía del **art. 108.1.a**.",
+   "Esta es la falsa, y por eso es la que hay que marcar. Las acciones de sociedades cotizadas no están entre las formas del **art. 108.1**: solo valen los valores de Deuda Pública.",
+   "Es verdadera, así que no se marca. El aval es una forma de garantía del **art. 108.1.b**.",
+   "Es verdadera, así que no se marca. El contrato de seguro de caución es una forma de garantía del **art. 108.1.c**."
+  ],
+  "ojo": "Piden la que NO es. Acciones, bonos privados o cheques suenan a «valores», pero la ley solo admite valores de Deuda Pública.",
+  "en_clase": [
+   "Las garantías pueden prestarse en efectivo o valores de Deuda Pública, mediante aval o mediante seguro de caución. Para hacerlas efectivas, la Administración tiene preferencia sobre cualquier otro acreedor del contratista, sea cual sea su crédito (art. 113.1)."
+  ],
+  "truco": [
+   "La lista del art. 108.1 es cerrada y tiene tres formas: efectivo o valores de Deuda Pública, aval y seguro de caución. Todo lo demás (cheque, tarjeta, acciones, bonos privados, inmuebles, seguro de responsabilidad civil) es el señuelo. La retención en el precio del art. 108.2 solo vale para la definitiva y si el pliego la prevé."
+  ]
+ },
+ "pr-22-007": {
+  "justificaciones": [
+   "No. 108.000 € es el 3 % de 3.600.000 €: el porcentaje de la provisional, no el de la definitiva.",
+   "Es esta. 180.000 €: el 5 % del precio final ofertado sin IVA, 3.600.000 € (**art. 107.1**).",
+   "No. 200.000 € es el 5 % del valor estimado (4.000.000 €), y la base es el precio final.",
+   "No. 217.800 € es el 5 % de 4.356.000 €, el precio con IVA. La base excluye el IVA."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "La UTE se adjudica las obras por 4.356.000 € con IVA, que son 3.600.000 € sin IVA. El valor estimado (4.000.000 €) no es la base.",
+   "5 % de 3.600.000 € = 180.000 €."
+  ]
+ },
+ "pr-22-012": {
+  "justificaciones": [
+   "Es esta. 3.000 €: el 3 % del presupuesto base de licitación sin IVA, 100.000 € (**art. 106.2**).",
+   "No. 3.630 € es el 3 % de 121.000 €, el presupuesto con IVA. La base excluye el IVA.",
+   "No. 5.000 € es el 5 % del presupuesto base. El máximo de la provisional es el 3 %.",
+   "No. 6.000 € es el 3 % de 200.000 €, es decir, el presupuesto más la prórroga. La base de la provisional es el presupuesto base de licitación del contrato."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "El máximo de la provisional es el 3 % del presupuesto base de licitación, IVA excluido (art. 106.2).",
+   "El presupuesto base de la AEPD es de 121.000 € con IVA, 100.000 € sin IVA. La prórroga no entra en el presupuesto base.",
+   "3 % de 100.000 € = 3.000 €."
+  ]
+ },
+ "pr-22-013": {
+  "justificaciones": [
+   "No. El seguro de responsabilidad civil no es una forma de garantía: cubre daños a terceros, no es el seguro de caución.",
+   "No. Un certificado de solvencia bancaria no es un aval: no garantiza el pago y no está en la lista del **art. 108.1**.",
+   "Es esta. La provisional puede prestarse en las formas del **art. 108.1** (**art. 106.2**), y entre ellas está el contrato de seguro de caución.",
+   "No. Los bonos de sociedades privadas no valen: los valores admitidos son solo de Deuda Pública (**art. 108.1.a**)."
+  ],
+  "ojo": "Aunque el art. 108 se titule «garantías definitivas», el art. 106.2 remite a él para la provisional.",
+  "en_clase": [
+   "Las garantías pueden prestarse en efectivo o valores de Deuda Pública, mediante aval o mediante seguro de caución. Para hacerlas efectivas, la Administración tiene preferencia sobre cualquier otro acreedor del contratista, sea cual sea su crédito (art. 113.1)."
+  ],
+  "truco": [
+   "La lista del art. 108.1 es cerrada y tiene tres formas: efectivo o valores de Deuda Pública, aval y seguro de caución. Todo lo demás (cheque, tarjeta, acciones, bonos privados, inmuebles, seguro de responsabilidad civil) es el señuelo. La retención en el precio del art. 108.2 solo vale para la definitiva y si el pliego la prevé."
+  ]
+ },
+ "pr-22-014": {
+  "justificaciones": [
+   "No. La correcta ejecución de las prestaciones la garantiza la definitiva (**art. 110.c**), no la provisional.",
+   "No. Las penalidades las cubre la definitiva (**art. 110.b**).",
+   "No. No es hasta la adjudicación, sino hasta la perfección del contrato (**art. 106.1**).",
+   "Es esta. La provisional responde del mantenimiento de las ofertas hasta la perfección del contrato (**art. 106.1**)."
+  ],
+  "en_clase": [
+   "La ley dice «hasta la perfección del contrato», no «hasta la adjudicación». Si retiras la oferta antes de eso, pierdes la garantía provisional."
+  ],
+  "truco": [
+   "Cuando una pregunta mezcla garantías, ordena: provisional (ofertas, hasta la perfección, 3 % del presupuesto), definitiva (formalizar, penalidades, ejecución, vicios, 5 % del precio final) y complementaria (extra de hasta el 5 % del precio final)."
+  ]
+ },
+ "pr-25-008": {
+  "justificaciones": [
+   "No. 1.500 € es el 3 % del importe de adjudicación (50.000 €): el porcentaje de la provisional.",
+   "Es esta. 2.500 €: el 5 % del precio final ofertado sin IVA, 50.000 € (**art. 107.1**).",
+   "No. 3.000 € es el 5 % del presupuesto base de licitación (60.000 €). La definitiva se calcula sobre el precio de adjudicación.",
+   "No. 3.250 € no es el 5 % de 50.000 €, que es la base correcta."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "El contrato se adjudicó por 60.500 € con IVA, es decir, 50.000 € sin IVA. El presupuesto base (60.000 € sin IVA) no es la base.",
+   "5 % de 50.000 € = 2.500 €."
+  ]
+ },
+ "pr-25-014": {
+  "justificaciones": [
+   "Es esta. Con precios unitarios la garantía se calcula sobre el presupuesto base de licitación sin IVA: 5 % del presupuesto, no del precio unitario (**art. 107.3**).",
+   "No. La presenta solo el licitador con la mejor oferta, cuando se le requiere, no todos los que ofertan (**arts. 107.1 y 150.2**).",
+   "No. Es el 5 % del precio final **sin** IVA, no con IVA (**art. 107.1**).",
+   "No. Eso describe la garantía provisional (**art. 106.4**), no la definitiva."
+  ],
+  "en_clase": [
+   "Para el test, precios unitarios: la garantía no se calcula sobre el precio unitario ofertado, sino sobre el presupuesto base de licitación, IVA excluido. Ejemplo de clase: sillas con presupuesto de 100.000 € y mejor oferta de 100 € por silla: la garantía es el 5 % de 100.000 € (5.000 €), no el 5 % de 100 € (5 €)."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ]
+ },
+ "pr-27-020": {
+  "justificaciones": [
+   "No. Con precios unitarios se atiende al presupuesto base de licitación, no al valor estimado, y el IVA no entra.",
+   "No. El IVA sí se excluye, pero la base no es el valor estimado.",
+   "No. La base es el presupuesto base de licitación, pero sin IVA: el IVA no entra en ninguna base de garantías.",
+   "Es esta. Con precios unitarios, la garantía se fija sobre el presupuesto base de licitación, IVA excluido (**art. 107.3**)."
+  ],
+  "en_clase": [
+   "Para el test, precios unitarios: la garantía no se calcula sobre el precio unitario ofertado, sino sobre el presupuesto base de licitación, IVA excluido. Ejemplo de clase: sillas con presupuesto de 100.000 € y mejor oferta de 100 € por silla: la garantía es el 5 % de 100.000 € (5.000 €), no el 5 % de 100 € (5 €)."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ]
+ },
+ "pr-27-022": {
+  "justificaciones": [
+   "No. La complementaria no es un 5 % fijo, sino de **hasta** un 5 % (**art. 107.2**).",
+   "No. La complementaria no puede llegar al 10 %: ese es el tope de la garantía total, sumada la definitiva.",
+   "No. El tope de la complementaria es el 5 %, no el 10 %, y tampoco es una cifra fija.",
+   "Es esta. En casos especiales se puede exigir una complementaria de hasta un 5 % del precio final ofertado, IVA excluido (**art. 107.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la complementaria es de hasta otro 5 % del precio final ofertado, IVA excluido. Sumada a la definitiva, la garantía total puede llegar al 10 %."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %.",
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "pr-28-007": {
+  "justificaciones": [
+   "Es esta. 90.000 €: el 3 % del presupuesto base de licitación sin IVA, 3.000.000 € (**art. 106.2**).",
+   "No. 99.000 € es el 3 % de 3.300.000 €, el valor estimado. La base es el presupuesto base de licitación.",
+   "No. 108.900 € es el 3 % de 3.630.000 €, el presupuesto con IVA. La base excluye el IVA.",
+   "No. 150.000 € es el 5 % del presupuesto base: el porcentaje de la definitiva con otra base."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "El máximo de la provisional es el 3 % del presupuesto base de licitación, IVA excluido (art. 106.2).",
+   "El presupuesto base, sin IVA, es de 3.000.000 €. El valor estimado (3.300.000 €) es un distractor.",
+   "3 % de 3.000.000 € = 90.000 €."
+  ]
+ },
+ "pr-28-008": {
+  "justificaciones": [
+   "No. Puede prestarse también mediante aval o seguro de caución, no solo en efectivo o valores (**art. 106.2**, que remite al **108.1**).",
+   "No. Se devuelve después de la perfección del contrato, no inmediatamente después de adjudicar (**art. 106.4**).",
+   "Es esta. El adjudicatario puede aplicar el importe de la provisional a la definitiva o constituir esta de nuevo (**art. 106.4**).",
+   "No. De formalizar el contrato en plazo responde la definitiva (**art. 110.a**). La provisional responde de mantener la oferta (**art. 106.1**)."
+  ],
+  "ojo": "La d) tienta porque la penalidad del 3 % por no acreditar la garantía definitiva a tiempo se cobra primero contra la provisional (art. 150.2). Pero eso es una penalidad por retirar la oferta, no la finalidad de la provisional. La penalidad por no formalizar se cobra contra la definitiva (art. 153.4).",
+  "en_clase": [
+   "Para el test: al adjudicatario no se le devuelve la provisional cuando se adjudica, sino cuando ha constituido la definitiva. Puede aplicar la provisional a la definitiva, o constituir la definitiva entera (y entonces se le devuelve la provisional aparte)."
+  ],
+  "truco": [
+   "Cuando una pregunta mezcla garantías, ordena: provisional (ofertas, hasta la perfección, 3 % del presupuesto), definitiva (formalizar, penalidades, ejecución, vicios, 5 % del precio final) y complementaria (extra de hasta el 5 % del precio final)."
+  ]
+ },
+ "pr-28-022": {
+  "justificaciones": [
+   "No. 90.000 € es el 3 % del presupuesto base de licitación (3.000.000 €): el porcentaje de la provisional, no de la definitiva.",
+   "Es esta. 135.000 €: el 5 % del precio final ofertado sin IVA, 2.700.000 € (**art. 107.1**).",
+   "No. 150.000 € es el 5 % del presupuesto base de licitación (3.000.000 €). Esa base solo se usa con precios unitarios (**art. 107.3**), y aquí el precio es a tanto alzado.",
+   "No. 165.000 € es el 5 % del valor estimado (3.300.000 €), y la base es el precio final."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "Construmed, S.A. se adjudica las obras por 2.700.000 € sin IVA. El presupuesto base (3.000.000 €) y el valor estimado (3.300.000 €) son distractores.",
+   "5 % de 2.700.000 € = 135.000 €."
+  ]
+ },
+ "pr-28-023": {
+  "justificaciones": [
+   "No. La garantía no se extingue con la recepción de las obras: se devuelve cuando acaba el plazo de garantía, sin responsabilidades (**art. 111**).",
+   "Es esta. Si se hacen efectivas penalidades sobre la definitiva, el contratista debe reponerla o ampliarla en 15 días desde la ejecución, y si no, hay causa de resolución (**art. 109.2**).",
+   "No. En obras no se puede eximir de la garantía definitiva (**art. 107.1**). La exención se prevé, por ejemplo, en suministros de bienes consumibles.",
+   "No. La responsabilidad del contratista no se limita al importe de la garantía: si no basta, la Administración cobra la diferencia por el procedimiento administrativo de apremio (**art. 113.2**)."
+  ],
+  "en_clase": [
+   "Para el test: si se cobran penalidades o indemnizaciones de la definitiva, el contratista debe reponerla o ampliarla en 15 días desde la ejecución. Si no lo hace, es causa de resolución. Ejemplo de clase: garantía de 5.000 € y se cobran 2.000 € de penalidad; en 15 días tiene que reponer esos 2.000 €.",
+   "Para el test: si la garantía no basta para cubrir las responsabilidades, la Administración cobra la diferencia por el procedimiento administrativo de apremio (art. 113.2)."
+  ],
+  "truco": [
+   "Plazos de este bloque: 10 días hábiles para constituir la definitiva, 15 días para reponerla, 15 días para reajustarla y 2 meses para acordar su devolución. Solo el primero es de días hábiles."
+  ],
+  "precepto": "Arts. 107.1, 109.2 y 111 de la LCSP"
+ },
+ "pr-35-002": {
+  "justificaciones": [
+   "Es esta. En el abierto ordinario cabe exigir garantía provisional, aunque solo excepcionalmente y con justificación (**art. 106.1**).",
+   "No. En el abierto simplificado no procede la garantía provisional (**art. 159.4.b**).",
+   "No. Tampoco en el supersimplificado: en lo que su apartado no prevé se aplica la regulación general del simplificado, y ahí no procede la provisional (**arts. 159.6 y 159.4.b**).",
+   "No. Ninguna de las dos modalidades simplificadas la admite."
+  ],
+  "ojo": "Si te dicen que se exigió provisional, descarta de entrada las dos modalidades simplificadas. Y en el supersimplificado ni siquiera se requiere la garantía definitiva (art. 159.6.f).",
+  "en_clase": [
+   "Regla general: no procede exigir garantía provisional. Solo de forma excepcional, por motivos de interés público y justificándolo en el expediente."
+  ]
+ },
+ "pr-61-011": {
+  "justificaciones": [
+   "No. 34.000 € sería el 2 % de 1.700.000 €, un porcentaje que no existe en estas garantías.",
+   "No. 51.000 € sería el 3 %, porcentaje de la provisional.",
+   "Es esta. 85.000 €: el 5 % del precio final ofertado sin IVA, 1.700.000 € (**art. 107.1**).",
+   "No. 170.000 € sería el 10 %, que solo se alcanza como garantía total con la complementaria."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "El contrato se adjudicó por 1.700.000 € sin IVA.",
+   "5 % de 1.700.000 € = 85.000 €."
+  ]
+ },
+ "pr-61-021": {
+  "justificaciones": [
+   "No. 1.169 € sería el 2 % del presupuesto base de licitación, y en este procedimiento no se puede exigir garantía provisional.",
+   "No. 1.753,50 € sería el 3 % del presupuesto base de licitación, el tope general de la provisional. Pero aquí no se puede exigir.",
+   "No. 2.922,50 € sería el 5 % del presupuesto base, porcentaje de la definitiva. Y tampoco se puede exigir provisional.",
+   "Es esta. El contrato se tramita por el procedimiento abierto simplificado, y en él no procede la garantía provisional (**art. 159.4.b**)."
+  ],
+  "ojo": "El tope general de la provisional es el 3 % del presupuesto base de licitación sin IVA (art. 106.2), pero aquí no hay nada que calcular: en el abierto simplificado no se puede exigir.",
+  "en_clase": [
+   "Regla general: no procede exigir garantía provisional. Solo de forma excepcional, por motivos de interés público y justificándolo en el expediente."
+  ],
+  "truco": [
+   "Fíjate en el verbo: la provisional «podrá exigirse» (es la excepción), la definitiva «se constituye» (es la regla) y la complementaria «podrá» preverse. Un «se exigirá en todo caso» o un «alcanzará» suele ser el señuelo."
+  ]
+ },
+ "pr-65-003": {
+  "justificaciones": [
+   "No. 9.525 € no es el 5 % de 180.000 €, que es la base correcta.",
+   "No. 9.475 € tampoco es el 5 % de 180.000 €.",
+   "Es esta. La garantía definitiva es el 5 % del precio final ofertado, IVA excluido: 5 % de 180.000 € = 9.000 € (**art. 107.1**).",
+   "No. 5.400 € es el 3 % de 180.000 €, y ese no es el porcentaje de la definitiva."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "Soluciones Adapta, S.L. se adjudica el contrato por 180.000 € sin IVA.",
+   "5 % de 180.000 € = 9.000 €."
+  ]
+ },
+ "pr-68-014": {
+  "justificaciones": [
+   "Es esta. No puede ser superior al 3 % del presupuesto base de licitación, excluido el IVA (**art. 106.2**).",
+   "No. Se calcula sobre el presupuesto base de licitación, no sobre el valor estimado. El valor estimado solo es la base en acuerdos marco y sistemas dinámicos.",
+   "No. El límite es el 3 %, no el 2 % (**art. 106.2**).",
+   "No. El límite es el 3 % y la base es el presupuesto base de licitación, no el valor estimado: falla en las dos cosas."
+  ],
+  "en_clase": [
+   "Ejemplo de clase: presupuesto base de licitación de 121.000 € con IVA. Sin IVA son 100.000 €, y el máximo de la provisional es el 3 % de esa cifra: 3.000 €."
+  ],
+  "truco": [
+   "Tres porcentajes y dos bases, todo sin IVA: provisional, hasta el 3 % del presupuesto base de licitación; definitiva, el 5 % del precio final ofertado; complementaria, hasta otro 5 % del precio final. Entre la definitiva y la complementaria, el tope total es el 10 %."
+  ]
+ },
+ "pr-69-006": {
+  "justificaciones": [
+   "Es esta. 14.900 €: el 5 % del precio ofertado sin IVA, 298.000 € (**art. 107.1**).",
+   "No. 15.000 € es el 5 % del presupuesto base (300.000 €), que no es el precio de adjudicación.",
+   "No. 18.029 € es el 5 % de 360.580 €, el precio de adjudicación con IVA. La base excluye el IVA.",
+   "No. 18.150 € es el 5 % de 363.000 €, el presupuesto base con IVA."
+  ],
+  "truco": [
+   "Pregúntate siempre sobre qué se calcula: la provisional, sobre el presupuesto base de licitación (lo que sale en el anuncio); la definitiva, sobre lo que ofrece el adjudicatario. Con precios unitarios, la definitiva vuelve al presupuesto base."
+  ],
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, IVA excluido (art. 107.1).",
+   "Reformas, S.A. se adjudica el contrato por 298.000 € sin IVA, no por los 300.000 € del presupuesto máximo.",
+   "5 % de 298.000 € = 14.900 €."
+  ]
+ }
+}

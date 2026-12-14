@@ -8,7 +8,8 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
 
 1. `tools/normalizar.py` limpia `ley-contratos-todo.json` y crea `tools/preguntas.json`.
 2. Las respuestas razonadas van en `tools/respuestas/*.json`, por id de pregunta (método en `tools/trabajo/INSTRUCCIONES.md`).
-3. `python3 tools/construir.py` valida y genera `data/contratos.js`, `data/subvenciones.js` y `data/mixtos.js`. Un supuesto que mezcla leyes se añade a `MIXTOS` en `construir.py`. Solo entran las preguntas con respuesta.
+3. Los cambios sueltos sobre una respuesta ya escrita van en `tools/ajustes/*.json`, por id, sin tocar su lote: `en_clase`, `truco` y `razona` (listas de textos) se añaden a los apartados «En clase», «Truco para el examen» y «Cómo se razona» de la nota «Ojo»; cualquier otro campo (`justificaciones`, `ojo`, `precepto`, `revisar`...) sustituye al del lote. `tools/notas.py` da forma de apartados y viñetas a la nota, y `js/app.js` la pinta. Hecho: garantías (arts. 106 a 111) en `garantias-106-111.json` abierto simplificado (art. 159) en `abierto-simplificado-159.json` y recurso especial (art. 44) en `recurso-especial-44.json`.
+4. `python3 tools/construir.py` valida y genera `data/contratos.js`, `data/subvenciones.js` y `data/mixtos.js`. Un supuesto que mezcla leyes se añade a `MIXTOS` en `construir.py`. Solo entran las preguntas con respuesta.
 
 ## Lo que más cae
 
