@@ -1,0 +1,598 @@
+{
+ "au-26-014": {
+  "justificaciones": [
+   "No. Las subvenciones a los grupos parlamentarios están excluidas (**art. 4.d LGS**).",
+   "No. Las de la Ley Orgánica de Financiación de los Partidos Políticos están excluidas (**art. 4.c LGS**).",
+   "Es esta. La concurrencia competitiva es el procedimiento ordinario de concesión y está dentro de la ley (**art. 22.1 LGS**).",
+   "No. Los premios sin solicitud previa están excluidos (**art. 4.a LGS**)."
+  ],
+  "truco": [
+   "Las cuatro exclusiones del art. 4 LGS, para descartar rápido: premios sin solicitud, ley electoral, financiación de partidos, grupos parlamentarios y grupos políticos locales. Lo que ves aquí como excluido se descarta; lo que sea concesión ordinaria está dentro."
+  ],
+  "precepto": "Arts. 4 y 22.1 de la Ley 38/2003"
+ },
+ "au-28-004": {
+  "justificaciones": [
+   "No. La concesión directa está permitida en los casos del **art. 22.2 LGS**.",
+   "No. La propuesta la formula un órgano colegiado a través del órgano instructor, no uno unipersonal (**art. 22.1 LGS**).",
+   "No. Excepcionalmente, si lo prevén las bases, procede el prorrateo (**art. 22.1 LGS**).",
+   "Es esta. No pueden otorgarse subvenciones por cuantía superior a la que se determine en la convocatoria (**art. 22.3 LGS**)."
+  ],
+  "truco": [
+   "Prorrateo del importe global máximo: excepcional y solo si lo prevén las bases reguladoras. Las opciones con «con carácter general» o «cuando lo considere el órgano» son falsas."
+  ]
+ },
+ "au-28-005": {
+  "justificaciones": [
+   "No. El Consejo de Ministros no puede decidirlo libremente: debe haber razones del **art. 22.2.c LGS**.",
+   "No. Esa no es una excepción: la concesión directa no depende de lo que prevean las bases de una convocatoria (**art. 22.2 LGS**).",
+   "Es esta. Excepcionalmente, por razones de interés público, social, económico o humanitario que dificulten su convocatoria pública (**art. 22.2.c LGS**).",
+   "No. Sí es posible en los tres casos del **art. 22.2 LGS**."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "au-28-006": {
+  "justificaciones": [
+   "No. El procedimiento ordinario es la concurrencia competitiva (**art. 22.1 LGS**).",
+   "No. El plazo de resolución del reintegro es de 12 meses, no de tres (**art. 42.4 LGS**).",
+   "Es esta. El procedimiento ordinario se tramita en régimen de concurrencia competitiva (**art. 22.1 LGS**).",
+   "No. Las prestaciones del FOGASA no tienen carácter de subvención (**art. 2.4 LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "au-28-010": {
+  "justificaciones": [
+   "No. No es un procedimiento simplificado: es el ordinario (**art. 22.1 LGS**).",
+   "Es esta. La concurrencia competitiva es el procedimiento ordinario de concesión (**art. 22.1 LGS**).",
+   "No. Lo excepcional es la concesión directa (**art. 22.2.c LGS**).",
+   "No. Acreditar razones de interés público es requisito de la concesión directa excepcional, no de la concurrencia competitiva (**art. 22.2.c LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "au-28-021": {
+  "justificaciones": [
+   "Es esta. El prorrateo es excepcional y solo cabe si lo prevén las bases reguladoras (**art. 22.1 LGS**).",
+   "No. No depende de lo que considere el órgano instructor, sino de las bases (**art. 22.1 LGS**).",
+   "No. No es la regla general: es una excepción que debe estar prevista (**art. 22.1 LGS**).",
+   "No. El prorrateo se prevé para la concurrencia competitiva, no para las nominativas (**art. 22.1 LGS**)."
+  ],
+  "truco": [
+   "Prorrateo del importe global máximo: excepcional y solo si lo prevén las bases reguladoras. Las opciones con «con carácter general» o «cuando lo considere el órgano» son falsas."
+  ]
+ },
+ "of-01-001": {
+  "justificaciones": [
+   "Es esta. Para la AGE, sus organismos autónomos y las entidades gestoras de la Seguridad Social, el umbral de servicios es 140.000 € (**art. 22.1.a**).",
+   "No. El umbral de 240.000 € no existe en el **art. 22.1**.",
+   "No. 340.000 € no es umbral de servicios (**art. 22.1**).",
+   "No. 440.000 € no es umbral de servicios (**art. 22.1**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (vigentes desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y de servicios, 5.404.000 €; suministros y servicios de AGE, organismos autónomos y entidades gestoras de la Seguridad Social, 140.000 €; resto de poderes adjudicadores, 216.000 €; servicios sociales y otros del anexo IV, 750.000 €.",
+   "La confusión más rentable del examen, según tus apuntes: el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal (universidad pública, agencia estatal, autoridad administrativa independiente), aplica 216.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "of-01-017": {
+  "justificaciones": [
+   "No. Las obras se sujetan al umbral de 5.404.000 €, no basta con ser de la AGE (**art. 20.1**).",
+   "Es esta. Los servicios de entidades que no son AGE están sujetos a regulación armonizada desde 216.000 € (**art. 22.1.b**).",
+   "No. El umbral de obras y concesiones es 5.404.000 €, no 5.000.000 € (**art. 20.1**).",
+   "No. El umbral de 140.000 € es para la AGE, sus organismos autónomos y la Seguridad Social, no para las entidades locales (**art. 22.1.a**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (vigentes desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y de servicios, 5.404.000 €; suministros y servicios de AGE, organismos autónomos y entidades gestoras de la Seguridad Social, 140.000 €; resto de poderes adjudicadores, 216.000 €; servicios sociales y otros del anexo IV, 750.000 €.",
+   "La confusión más rentable del examen, según tus apuntes: el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal (universidad pública, agencia estatal, autoridad administrativa independiente), aplica 216.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "of-05-014": {
+  "justificaciones": [
+   "No. Un contrato menor de servicios exige un valor estimado inferior a 15.000 € (**art. 118.1**).",
+   "No. El abierto simplificado exige un valor estimado inferior al umbral armonizado, y 140.000 € lo iguala (**art. 159.1**).",
+   "Es esta. Servicios de la AGE con valor estimado igual o superior a 140.000 € están sujetos a regulación armonizada y pueden tramitarse por abierto (**art. 22.1.a**).",
+   "No. El umbral es «igual o superior» a 140.000 €, y este lo alcanza (**art. 22.1.a**)."
+  ],
+  "en_clase": [
+   "En los umbrales la cifra exacta ya es SARA: la ley dice igual o superior. Por eso 140.000 € justos en la AGE o 216.000 € justos en un ayuntamiento ya están sujetos.",
+   "Tres requisitos acumulativos de tus apuntes para que un contrato sea SARA: ser un contrato típico, estar adjudicado por un poder adjudicador (nivel 1 o 2) y alcanzar o superar el umbral. Si falta uno, no es SARA."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ],
+  "razona": [
+   "Quién contrata: un Ministerio, es AGE: umbral de 140.000 €.",
+   "Valor estimado: 140.000 €, justo el umbral. La ley dice igual o superior: es SARA.",
+   "Si es SARA no cabe el simplificado ni el menor: va por abierto ordinario."
+  ]
+ },
+ "of-08-005": {
+  "justificaciones": [
+   "No. Los premios sin solicitud están excluidos (**art. 4.a LGS**).",
+   "No. Las subvenciones de la ley electoral están excluidas (**art. 4.b LGS**).",
+   "Es esta. Las subvenciones previstas nominativamente en los Presupuestos están dentro de la ley y se conceden de forma directa (**art. 22.2.a LGS**).",
+   "No. Las de los grupos parlamentarios de las Cortes están excluidas (**art. 4.d LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ],
+  "precepto": "Arts. 4 y 22.2.a de la Ley 38/2003"
+ },
+ "of-10-002": {
+  "justificaciones": [
+   "No. La concesión directa es excepcional (**art. 22.2 LGS**).",
+   "Es esta. El procedimiento ordinario es la concurrencia competitiva (**art. 22.1 LGS**).",
+   "No. La ley no regula una concesión indirecta (**art. 22 LGS**).",
+   "No. La concurrencia es competitiva por definición, comparando solicitudes (**art. 22.1 LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "of-10-005": {
+  "justificaciones": [
+   "No. La concurrencia competitiva es el procedimiento ordinario (**art. 22.1 LGS**).",
+   "Es esta. Las previstas nominativamente en los Presupuestos Generales del Estado, de las Comunidades Autónomas o de las Entidades Locales (**art. 22.2.a LGS**).",
+   "No. Es cuando venga impuesto por una norma con rango de ley, no inferior (**art. 22.2.b LGS**).",
+   "No. Las excepcionales son por razones de interés público, social, económico o humanitario (**art. 22.2.c LGS**), no por interés presupuestario."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva.",
+   "Rango: la concesión directa por imposición normativa exige una norma con rango de ley. Si la opción dice reglamento o rango inferior, es falsa."
+  ]
+ },
+ "of-10-008": {
+  "justificaciones": [
+   "No. La concesión directa es excepcional (**art. 22.2 LGS**).",
+   "No. La nominativa es una modalidad de concesión directa (**art. 22.2.a LGS**).",
+   "Es esta. El procedimiento ordinario se tramita en concurrencia competitiva (**art. 22.1 LGS**).",
+   "No. La nominativa es una modalidad de concesión directa, no la ordinaria (**art. 22.2.a LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "of-10-012": {
+  "justificaciones": [
+   "Es esta. Se pueden conceder directamente, con carácter excepcional, cuando se acrediten razones de interés público que dificulten su convocatoria (**art. 22.2.c LGS**).",
+   "No. Hay más supuestos que la utilidad pública o el interés social (**art. 22.2 LGS**).",
+   "No. Hay otros supuestos además de los presupuestos (**art. 22.2 LGS**).",
+   "No. La cooperación internacional no es el único régimen especial (**art. 22.2 LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "of-10-015": {
+  "justificaciones": [
+   "No. Las nominativas se conceden de forma directa (**art. 22.2.a LGS**).",
+   "No. Las impuestas por una norma legal se conceden de forma directa (**art. 22.2.b LGS**).",
+   "Es esta. La concurrencia competitiva compara las solicitudes según criterios de valoración fijados previamente (**art. 22.1 LGS**).",
+   "No. Las razones de interés social justifican la concesión directa excepcional (**art. 22.2.c LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "of-10-018": {
+  "justificaciones": [
+   "No. La nominativa está permitida (**art. 22.2.a LGS**).",
+   "No. El ordinario es la concurrencia competitiva (**art. 22.1 LGS**).",
+   "Es esta. Con carácter excepcional se pueden conceder directamente cuando haya razones justificadas que dificulten su convocatoria pública (**art. 22.2.c LGS**).",
+   "No. Las bases pueden prever el prorrateo, excepcionalmente (**art. 22.1 LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva.",
+   "Prorrateo del importe global máximo: excepcional y solo si lo prevén las bases reguladoras. Las opciones con «con carácter general» o «cuando lo considere el órgano» son falsas."
+  ]
+ },
+ "of-10-021": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí es requisito: las bases se publican en el BOE o el diario oficial correspondiente (**art. 9.3 LGS**).",
+   "Es verdadera, así que no se marca. Sí es requisito: debe haber un plan estratégico previo (**art. 8.1 LGS**).",
+   "Es verdadera, así que no se marca. Sí es requisito: la resolución de concesión se notifica (**art. 25 LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Lo que se subvenciona puede estar ya realizado o por desarrollar, así que no se exige la realización previa (**art. 22 LGS**)."
+  ],
+  "truco": [
+   "Pregunta de intruso: de las cuatro, tres son pasos del procedimiento (plan, bases publicadas, notificación). La que no lo es es la que exige haber hecho ya la actividad: la subvención puede ser anterior o posterior."
+  ]
+ },
+ "of-10-032": {
+  "justificaciones": [
+   "No. La concurrencia competitiva es el procedimiento ordinario (**art. 22.1 LGS**).",
+   "No. La ley no habla de evaluación individualizada para las nominativas (**art. 22.2.a LGS**).",
+   "No. La subasta pública no es un procedimiento de concesión de subvenciones (**art. 22 LGS**).",
+   "Es esta. Las nominativas se conceden de forma directa (**art. 22.2.a LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "vo-01-024": {
+  "justificaciones": [
+   "No. El umbral de la AGE es 140.000 €, no 134.000 € (**art. 22.1.a**).",
+   "No. El umbral del resto es 216.000 €, no 212.000 € (**art. 22.1.b**).",
+   "Es esta. Servicios sociales y otros específicos del anexo IV: 750.000 € (**art. 22.1.c**).",
+   "No. Los servicios sí están sujetos a regulación armonizada (**art. 22**)."
+  ],
+  "ojo": "Las otras tres opciones traen cifras desfasadas o inexactas (134.000 y 212.000 eran umbrales anteriores). Los vigentes son 140.000, 216.000 y 750.000.",
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (vigentes desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y de servicios, 5.404.000 €; suministros y servicios de AGE, organismos autónomos y entidades gestoras de la Seguridad Social, 140.000 €; resto de poderes adjudicadores, 216.000 €; servicios sociales y otros del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "vo-05-021": {
+  "justificaciones": [
+   "No. Un menor no llega a 15.000 € (**art. 118.1**).",
+   "No. En el simplificado el valor estimado debe quedar por debajo del umbral armonizado, y 170.000 € lo supera en la AGE (**art. 159.1**).",
+   "Es esta. En la AGE el umbral de servicios es 140.000 €, así que 170.000 € es de regulación armonizada y puede ir por abierto (**art. 22.1.a**).",
+   "No. El umbral de 216.000 € es el de otras Administraciones. Un Ministerio es AGE (**art. 22.1.a**)."
+  ],
+  "en_clase": [
+   "La confusión más rentable del examen, según tus apuntes: el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal (universidad pública, agencia estatal, autoridad administrativa independiente), aplica 216.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ],
+  "razona": [
+   "Quién contrata: un Ministerio, AGE: umbral de 140.000 €.",
+   "Valor estimado: 170.000 €, por encima: SARA.",
+   "Al ser SARA no cabe ni menor ni simplificado: abierto ordinario."
+  ]
+ },
+ "vo-07-013": {
+  "justificaciones": [
+   "No. La concesión directa es excepcional (**art. 22.2 LGS**).",
+   "No. La concesión nominativa es una forma de concesión directa, excepcional (**art. 22.2.a LGS**).",
+   "Es esta. El procedimiento ordinario es la concurrencia competitiva (**art. 22.1 LGS**).",
+   "No. La nominativa es una forma de concesión directa, no el procedimiento ordinario (**art. 22.2.a LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "vo-08-013": {
+  "justificaciones": [
+   "No. Las Mutuas tienen umbral de 216.000 € (**art. 22.1.b**).",
+   "No. Las Entidades Gestoras tienen umbral de 140.000 €, no 216.000 € (**art. 22.1.a**).",
+   "Es esta. Servicios de las Entidades Gestoras y Servicios Comunes de la Seguridad Social, 140.000 € (**art. 22.1.a**).",
+   "No. Los servicios del anexo IV tienen umbral de 750.000 €. El anexo VI no es el de servicios sociales (**art. 22.1.c**)."
+  ],
+  "en_clase": [
+   "La confusión más rentable del examen, según tus apuntes: el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal (universidad pública, agencia estatal, autoridad administrativa independiente), aplica 216.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "vo-15-008": {
+  "justificaciones": [
+   "Es esta. Con carácter excepcional, por razones de interés público, social, económico o humanitario que dificulten su convocatoria pública (**art. 22.2.c LGS**).",
+   "No. La cuantía no es motivo de concesión directa (**art. 22.2 LGS**). Al contrario, no pueden otorgarse subvenciones por encima de lo que fije la convocatoria (**art. 22.3**).",
+   "No. Las nominativas de los Presupuestos de las Entidades Locales sí son directas (**art. 22.2.a LGS**).",
+   "No. Las que impone la norma son de rango legal, no reglamentario (**art. 22.2.b LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva.",
+   "Rango: la concesión directa por imposición normativa exige una norma con rango de ley. Si la opción dice reglamento o rango inferior, es falsa."
+  ]
+ },
+ "pr-03-002": {
+  "justificaciones": [
+   "Es esta. Un Organismo Autónomo estatal tiene umbral de 140.000 € en servicios: 175.000 € lo supera (**art. 22.1.a**).",
+   "No. Sí está sujeto: 175.000 € es superior a 140.000 €."
+  ],
+  "en_clase": [
+   "La confusión más rentable del examen, según tus apuntes: el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal (universidad pública, agencia estatal, autoridad administrativa independiente), aplica 216.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ],
+  "razona": [
+   "Parques Nacionales es un organismo autónomo de la AGE: umbral de 140.000 €.",
+   "175.000 € supera 140.000 €: regulación armonizada."
+  ]
+ },
+ "pr-03-005": {
+  "justificaciones": [
+   "Es esta. Un Ayuntamiento tiene umbral de 216.000 €: 225.000 € lo supera (**art. 22.1.b**).",
+   "No. Sí está sujeto: 225.000 € es superior a 216.000 €."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (vigentes desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y de servicios, 5.404.000 €; suministros y servicios de AGE, organismos autónomos y entidades gestoras de la Seguridad Social, 140.000 €; resto de poderes adjudicadores, 216.000 €; servicios sociales y otros del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "pr-03-008": {
+  "justificaciones": [
+   "Es esta. Una fundación pública tiene umbral de 216.000 € y la ley dice «igual o superior»: 216.000 € lo alcanza (**art. 22.1.b**).",
+   "No. Sí está sujeto: el umbral es «igual o superior» y se alcanza exactamente."
+  ],
+  "en_clase": [
+   "En los umbrales la cifra exacta ya es SARA: la ley dice igual o superior. Por eso 140.000 € justos en la AGE o 216.000 € justos en un ayuntamiento ya están sujetos."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "pr-03-009": {
+  "justificaciones": [
+   "No. No está sujeto: 500.000 € no alcanza el umbral de 750.000 € del anexo IV.",
+   "Es esta. Los servicios del anexo IV tienen umbral de 750.000 €: 500.000 € no lo alcanza (**art. 22.1.c**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (vigentes desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y de servicios, 5.404.000 €; suministros y servicios de AGE, organismos autónomos y entidades gestoras de la Seguridad Social, 140.000 €; resto de poderes adjudicadores, 216.000 €; servicios sociales y otros del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "pr-10-003": {
+  "en_clase": [
+   "Apuntes: no confundas los umbrales SARA con los del recurso especial. Un suministro de 120.000 € de la AGE no es SARA, pero sí admite recurso especial (supera 100.000 €). Todo contrato SARA admite recurso especial, pero no al revés: es la franja REMC sí, SARA no."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ],
+  "razona": [
+   "Ayuntamiento: Administración Pública, contrato administrativo.",
+   "Servicios de un ayuntamiento: umbral de 216.000 €. 195.000 € no lo alcanza: no es SARA.",
+   "Pero supera 100.000 €: cabe recurso especial."
+  ]
+ },
+ "pr-14-010": {
+  "justificaciones": [
+   "No. No está sujeto a regulación armonizada: 120.000 € es inferior al umbral de 140.000 € de la AGE (**art. 22.1.a**).",
+   "No. Ni es SARA, y además sí es recurrible: supera 100.000 € (**art. 44.1.a**).",
+   "No. Sí es recurrible, aunque no sea armonizado: supera 100.000 € (**art. 44.1.a**).",
+   "Es esta. No llega a 140.000 € (no armonizado), pero supera los 100.000 € del **art. 44.1.a** (recurrible)."
+  ],
+  "en_clase": [
+   "Apuntes: no confundas los umbrales SARA con los del recurso especial. Un suministro de 120.000 € de la AGE no es SARA, pero sí admite recurso especial (supera 100.000 €). Todo contrato SARA admite recurso especial, pero no al revés: es la franja REMC sí, SARA no."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "pr-22-010": {
+  "justificaciones": [
+   "Es esta. El valor estimado es de 200.000 € (100.000 € más 100.000 € de prórroga), inferior a los 216.000 € de las entidades que no son AGE (**art. 22.1.b**).",
+   "No. 221.000 € no es el umbral del **art. 22.1.b**: es 216.000 €.",
+   "No. 140.000 € es el umbral de la AGE, organismos autónomos y entidades gestoras, y la AEPD, autoridad administrativa independiente, no entra en ese grupo.",
+   "No. 143.000 € no es el umbral que recoge el **art. 22**: es 140.000 € o 216.000 €."
+  ],
+  "en_clase": [
+   "La confusión más rentable del examen, según tus apuntes: el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal (universidad pública, agencia estatal, autoridad administrativa independiente), aplica 216.000 €."
+  ],
+  "truco": [
+   "Truco: antes de comparar con el umbral, calcula bien el valor estimado. Cuenta también las prórrogas previstas (art. 101), no solo el precio del contrato inicial."
+  ],
+  "razona": [
+   "Valor estimado: contrato inicial 100.000 € más prórroga 100.000 € = 200.000 €.",
+   "AEPD: autoridad administrativa independiente, no es AGE: umbral de 216.000 €.",
+   "200.000 € es menos de 216.000 €: no es SARA."
+  ]
+ },
+ "pr-24-001": {
+  "justificaciones": [
+   "No. 140.000 € es el umbral de la AGE, sus organismos autónomos y las entidades gestoras, y la Junta de Castilla y León no es AGE (**art. 22.1.b**).",
+   "No. El umbral se alcanza con la cifra igual, no solo superior, y no es de 140.000 €.",
+   "Es esta. Para las entidades distintas de la AGE el umbral es igual o superior a 216.000 € (**art. 22.1.b**).",
+   "No. 215.000 € no es el umbral actual y la expresión es «igual o superior»."
+  ],
+  "en_clase": [
+   "En los umbrales la cifra exacta ya es SARA: la ley dice igual o superior. Por eso 140.000 € justos en la AGE o 216.000 € justos en un ayuntamiento ya están sujetos.",
+   "La confusión más rentable del examen, según tus apuntes: el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal (universidad pública, agencia estatal, autoridad administrativa independiente), aplica 216.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "pr-30-001": {
+  "justificaciones": [
+   "Es esta. Servicios de la AGE con 150.000 € superan los 140.000 €, son armonizados y el plazo es de 35 días (**art. 156.2**).",
+   "No. Treinta días es el plazo de las concesiones armonizadas (**art. 156.2**).",
+   "No. Veintiséis días es el de las obras y concesiones no armonizadas (**art. 156.6**).",
+   "No. Quince días es el plazo mínimo de los contratos no armonizados (**art. 156.6**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (vigentes desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y de servicios, 5.404.000 €; suministros y servicios de AGE, organismos autónomos y entidades gestoras de la Seguridad Social, 140.000 €; resto de poderes adjudicadores, 216.000 €; servicios sociales y otros del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Plazos del procedimiento abierto (art. 156), de mayor a menor: SARA, 35 días (30 en concesiones); obras y concesiones no SARA, 26 días; resto de contratos no SARA de Administraciones Públicas, 15 días. Con anuncio previo, 15; con urgencia en SARA, mínimo 15; con ofertas electrónicas, 5 días menos."
+  ],
+  "razona": [
+   "Ministerio: AGE, umbral de servicios 140.000 €. 150.000 € lo supera: SARA.",
+   "SARA en procedimiento abierto: 35 días desde el envío del anuncio a la Oficina de Publicaciones de la UE."
+  ]
+ },
+ "pr-30-005": {
+  "justificaciones": [
+   "No. 35 días es para armonizados, y 180.000 € no llega a 216.000 € (**art. 22.1.b**).",
+   "No. Treinta días es el de las concesiones armonizadas (**art. 156.2**).",
+   "No. Veintiséis días es el de obras y concesiones no armonizadas (**art. 156.6**).",
+   "Es esta. No es armonizado y lo licita una entidad local, por lo que el mínimo es de quince días (**art. 156.6**)."
+  ],
+  "truco": [
+   "Plazos del procedimiento abierto (art. 156), de mayor a menor: SARA, 35 días (30 en concesiones); obras y concesiones no SARA, 26 días; resto de contratos no SARA de Administraciones Públicas, 15 días. Con anuncio previo, 15; con urgencia en SARA, mínimo 15; con ofertas electrónicas, 5 días menos."
+  ],
+  "razona": [
+   "Ayuntamiento: no es AGE, umbral de 216.000 €. 180.000 € no lo alcanza: no SARA.",
+   "Contrato de servicios de una Administración Pública no SARA: 15 días desde el día siguiente a la publicación en el perfil de contratante."
+  ]
+ },
+ "pr-31-003": {
+  "justificaciones": [
+   "No. 35 días es para contratos armonizados, y 190.000 € no llega a 216.000 € (**art. 22.1.b**).",
+   "No. Treinta días es para concesiones armonizadas (**art. 156.2**).",
+   "Es esta. No es armonizado, y se toma el mínimo de quince días de los contratos no armonizados.",
+   "No. Diez días no es un plazo previsto para este procedimiento."
+  ],
+  "ojo": "El art. 156.6 se refiere a contratos de Administraciones Públicas. La fundación es poder adjudicador pero no Administración Pública, y el art. 318 le remite al procedimiento abierto. Aquí se responde con el plazo habitual de quince días.",
+  "truco": [
+   "Plazos del procedimiento abierto (art. 156), de mayor a menor: SARA, 35 días (30 en concesiones); obras y concesiones no SARA, 26 días; resto de contratos no SARA de Administraciones Públicas, 15 días. Con anuncio previo, 15; con urgencia en SARA, mínimo 15; con ofertas electrónicas, 5 días menos."
+  ]
+ },
+ "pr-31-005": {
+  "justificaciones": [
+   "Es esta. Servicio de la AGE con 180.000 €, armonizado: treinta y cinco días (**art. 156.2**).",
+   "No. Treinta días es el de las concesiones (**art. 156.2**).",
+   "No. Veintiséis días es el de contratos de obras y concesiones no armonizados (**art. 156.6**).",
+   "No. Quince días es el mínimo de contratos no armonizados (**art. 156.6**)."
+  ],
+  "en_clase": [
+   "La confusión más rentable del examen, según tus apuntes: el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal (universidad pública, agencia estatal, autoridad administrativa independiente), aplica 216.000 €."
+  ],
+  "truco": [
+   "Plazos del procedimiento abierto (art. 156), de mayor a menor: SARA, 35 días (30 en concesiones); obras y concesiones no SARA, 26 días; resto de contratos no SARA de Administraciones Públicas, 15 días. Con anuncio previo, 15; con urgencia en SARA, mínimo 15; con ofertas electrónicas, 5 días menos."
+  ],
+  "razona": [
+   "Ministerio: AGE, umbral de servicios 140.000 €. 180.000 € lo supera: SARA.",
+   "Abierto ordinario SARA: 35 días."
+  ]
+ },
+ "pr-31-007": {
+  "justificaciones": [
+   "No. 35 días es el plazo general, que la urgencia permite acortar (**art. 156.2**).",
+   "No. Treinta días corresponde a la reducción por medios electrónicos de otros plazos, no a la urgencia.",
+   "Es esta. Con urgencia, el servicio armonizado tiene un mínimo de quince días (**art. 156.3.b**).",
+   "No. Ocho días es la mitad de quince y solo vale para contratos no armonizados con urgencia (**art. 119.2.b**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (vigentes desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y de servicios, 5.404.000 €; suministros y servicios de AGE, organismos autónomos y entidades gestoras de la Seguridad Social, 140.000 €; resto de poderes adjudicadores, 216.000 €; servicios sociales y otros del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Plazos del procedimiento abierto (art. 156), de mayor a menor: SARA, 35 días (30 en concesiones); obras y concesiones no SARA, 26 días; resto de contratos no SARA de Administraciones Públicas, 15 días. Con anuncio previo, 15; con urgencia en SARA, mínimo 15; con ofertas electrónicas, 5 días menos."
+  ],
+  "razona": [
+   "Ministerio: AGE, 140.000 €. 190.000 € lo supera: SARA.",
+   "SARA con urgencia: el plazo no puede ser inferior a 15 días desde el envío del anuncio."
+  ]
+ },
+ "pr-33-004": {
+  "justificaciones": [
+   "No. Veintiséis días es el de obras y concesiones no armonizadas (**art. 156.6**).",
+   "No. Quince días es el plazo ordinario, que la urgencia reduce a la mitad (**art. 119.2.b**).",
+   "No. Ocho días hábiles no es lo que dice la ley: los días son naturales (disposición adicional 12.ª).",
+   "Es esta. No es armonizado (180.000 € no llega a 216.000 €) y la urgencia reduce a ocho los quince días naturales (**arts. 156.6 y 119.2.b**)."
+  ],
+  "truco": [
+   "Plazos del procedimiento abierto (art. 156), de mayor a menor: SARA, 35 días (30 en concesiones); obras y concesiones no SARA, 26 días; resto de contratos no SARA de Administraciones Públicas, 15 días. Con anuncio previo, 15; con urgencia en SARA, mínimo 15; con ofertas electrónicas, 5 días menos."
+  ],
+  "razona": [
+   "Ayuntamiento: umbral 216.000 €. 180.000 € no lo alcanza: no SARA.",
+   "Plazo ordinario: 15 días naturales.",
+   "Con urgencia se reduce a la mitad: 15 entre 2 son 7,5, y se redondea a 8 días naturales."
+  ]
+ },
+ "pr-33-009": {
+  "justificaciones": [
+   "No. 35 días es el plazo general sin reducción, y aquí consta anuncio de información previa (**art. 156.3.a**).",
+   "No. Treinta días es el de concesiones (**art. 156.2**).",
+   "No. Veinte días no es un plazo previsto en el **art. 156**.",
+   "Es esta. Servicio armonizado (200.000 €) con anuncio previo: el plazo se reduce a quince días (**art. 156.3.a**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (vigentes desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y de servicios, 5.404.000 €; suministros y servicios de AGE, organismos autónomos y entidades gestoras de la Seguridad Social, 140.000 €; resto de poderes adjudicadores, 216.000 €; servicios sociales y otros del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Plazos del procedimiento abierto (art. 156), de mayor a menor: SARA, 35 días (30 en concesiones); obras y concesiones no SARA, 26 días; resto de contratos no SARA de Administraciones Públicas, 15 días. Con anuncio previo, 15; con urgencia en SARA, mínimo 15; con ofertas electrónicas, 5 días menos."
+  ],
+  "razona": [
+   "Ministerio de Defensa: AGE, 140.000 €. 200.000 € lo supera: SARA.",
+   "Plazo general: 35 días. Con anuncio de información previa en plazo, se puede reducir a 15."
+  ]
+ },
+ "pr-57-001": {
+  "justificaciones": [
+   "Es esta. El procedimiento ordinario de concesión es la concurrencia competitiva, que compara las solicitudes y las ordena según criterios de valoración (**art. 22.1 LGS**).",
+   "No. Es justo lo contrario de lo que dice el **art. 22.1 LGS**: el ordinario no es la concesión directa."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva."
+  ]
+ },
+ "pr-57-002": {
+  "justificaciones": [
+   "Es esta. Excepcionalmente, si lo prevén las bases, se prorratea el importe global máximo entre los beneficiarios (**art. 22.1 LGS**).",
+   "No. Es lo que dice el **art. 22.1 LGS**, así que la frase es verdadera."
+  ],
+  "truco": [
+   "Prorrateo del importe global máximo: excepcional y solo si lo prevén las bases reguladoras. Las opciones con «con carácter general» o «cuando lo considere el órgano» son falsas."
+  ]
+ },
+ "pr-57-003": {
+  "justificaciones": [
+   "No. La concesión directa por otorgamiento o cuantía impuestos exige una norma de rango legal (**art. 22.2.b LGS**), no reglamentaria.",
+   "Es esta. La frase es falsa por decir «reglamentariamente»: hace falta una norma con rango de ley (**art. 22.2.b LGS**)."
+  ],
+  "truco": [
+   "Rango: la concesión directa por imposición normativa exige una norma con rango de ley. Si la opción dice reglamento o rango inferior, es falsa."
+  ]
+ },
+ "pr-60-010": {
+  "justificaciones": [
+   "No. La concesión directa no se limita a las nominativas (**art. 22.2 LGS**).",
+   "Es esta. Excepcionalmente, si se acreditan razones de interés público, social, económico o humanitario que dificulten convocar (**art. 22.2.c LGS**).",
+   "No. Las acciones de discriminación positiva no son un supuesto legal de concesión directa.",
+   "No. La ley exige una norma de rango legal, no reglamentario (**art. 22.2.b LGS**)."
+  ],
+  "truco": [
+   "Concesión directa en subvenciones (art. 22.2), en tres letras: a) nominativas en los presupuestos, b) impuestas por una norma con rango de ley, c) excepcionales por razones de interés público, social, económico o humanitario que dificulten convocar. Lo ordinario siempre es la concurrencia competitiva.",
+   "Rango: la concesión directa por imposición normativa exige una norma con rango de ley. Si la opción dice reglamento o rango inferior, es falsa."
+  ]
+ },
+ "pr-61-030": {
+  "justificaciones": [
+   "No. Los servicios sociales del anexo IV sí pueden estar sujetos a regulación armonizada (**art. 22.1.c**).",
+   "Es esta. Los servicios sociales y otros específicos del anexo IV son armonizados si su valor estimado es igual o superior a 750.000 € (**art. 22.1.c**).",
+   "No. 216.000 € es el umbral de otros servicios para entes que no son AGE (**art. 22.1.b**).",
+   "No. 140.000 € es el umbral general de servicios para la AGE (**art. 22.1.a**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (vigentes desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y de servicios, 5.404.000 €; suministros y servicios de AGE, organismos autónomos y entidades gestoras de la Seguridad Social, 140.000 €; resto de poderes adjudicadores, 216.000 €; servicios sociales y otros del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ },
+ "pr-66-022": {
+  "justificaciones": [
+   "Es esta. El prorrateo es excepcional y solo si lo prevén las bases reguladoras (**art. 22.1 LGS**).",
+   "No. No basta que el órgano lo considere adecuado: hace falta que lo prevean las bases.",
+   "No. No es la regla general, es excepcional.",
+   "No. El prorrateo es una técnica de la concurrencia competitiva, no de las subvenciones nominativas."
+  ],
+  "truco": [
+   "Prorrateo del importe global máximo: excepcional y solo si lo prevén las bases reguladoras. Las opciones con «con carácter general» o «cuando lo considere el órgano» son falsas."
+  ]
+ },
+ "pr-66-065": {
+  "justificaciones": [
+   "No. El Ayuntamiento de Barcelona no es AGE, así que el umbral es de 216.000 € (**art. 22.1.b**).",
+   "No. Las Entidades Gestoras de la Seguridad Social tienen el umbral de 140.000 € (**art. 22.1.a**).",
+   "Es esta. Una comunidad autónoma no es AGE, así que su umbral de servicios es de 216.000 € (**art. 22.1.b**).",
+   "No. Una universidad pública no es AGE ni organismo autónomo, así que el umbral es de 216.000 € (**art. 22.1.b**)."
+  ],
+  "en_clase": [
+   "La confusión más rentable del examen, según tus apuntes: el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal (universidad pública, agencia estatal, autoridad administrativa independiente), aplica 216.000 €."
+  ],
+  "truco": [
+   "Para estas preguntas, primero quién contrata, luego el número. Si es el Ministerio, un organismo autónomo estatal o una entidad gestora de la Seguridad Social: 140.000 €. Cualquier otro: 216.000 €. Si el servicio es del anexo IV (sociales, sanitarios, educativos): 750.000 € para todos."
+  ]
+ }
+}

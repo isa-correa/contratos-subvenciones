@@ -1,0 +1,645 @@
+{
+ "au-01-012": {
+  "justificaciones": [
+   "No. Las Administraciones Públicas son las que enumera el **art. 3.2**, y los fondos sin personalidad jurídica no están entre ellas.",
+   "No. Los poderes adjudicadores son los del **art. 3.3**, y tampoco incluye a estos fondos.",
+   "Es esta. El **art. 3.1.i** los menciona como parte del sector público. Son el último escalón: sector público, pero ni poder adjudicador ni Administración Pública.",
+   "No. Al revés: están dentro de la ley, como entes del sector público, y por eso deben aplicar sus reglas."
+  ],
+  "en_clase": [
+   "Idea central de tus apuntes: tres niveles concéntricos. Administraciones Públicas (nivel 1) están dentro de los poderes adjudicadores (nivel 2), que están dentro del sector público (nivel 3). Todo el que está en un nivel interior pertenece también a los exteriores, pero no al revés.",
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado."
+  ],
+  "truco": [
+   "Si el ente actúa en el mercado (RENFE, Loterías, una sociedad mercantil que vende), piensa en sector público sin poder adjudicador. Si no se financia con ingresos de mercado, piensa en Administración Pública."
+  ]
+ },
+ "au-01-013": {
+  "justificaciones": [
+   "No. Las Diputaciones Forales y Juntas Generales del País Vasco sí son Administraciones Públicas: el **art. 3.2.a** remite a la letra l) del 3.1.",
+   "Es esta. Las mutuas colaboradoras con la Seguridad Social (**art. 3.1.f**) son sector público y poder adjudicador, pero no Administración Pública (**art. 3.2**).",
+   "No. Las Entidades Gestoras y Servicios Comunes de la Seguridad Social sí son Administración Pública (**art. 3.1.b y 3.2.a**).",
+   "No. Las Ciudades Autónomas de Ceuta y Melilla y la Administración Local están en el **art. 3.1.a**, y el **art. 3.2.a** las declara Administración Pública."
+  ],
+  "ojo": "Pareja que se confunde mucho: las entidades gestoras de la Seguridad Social sí son Administración Pública. Las mutuas, no.",
+  "en_clase": [
+   "Atención de tus apuntes: las entidades gestoras y servicios comunes de la Seguridad Social (INSS, Tesorería General) SÍ son Administración Pública. Las mutuas colaboradoras NO: son PANAP. Es una confusión muy explotada en los tests.",
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social."
+  ],
+  "truco": [
+   "Gestoras de la Seguridad Social, sí Administración Pública. Mutuas, no. Si te preguntan por una de las dos, recuerda que en el examen siempre aparecen juntas."
+  ]
+ },
+ "au-01-015": {
+  "justificaciones": [
+   "No. El **art. 3.2** enumera las Administraciones Públicas y las mutuas no están en esa lista.",
+   "No. Sí forman parte del sector público: el **art. 3.1.f** las incluye expresamente.",
+   "No. Sí son poder adjudicador: el **art. 3.3.c** las cita.",
+   "Es esta. Las mutuas colaboradoras con la Seguridad Social son sector público y poder adjudicador, pero no Administración Pública (**art. 3.1.f, 3.2 y 3.3.c**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social.",
+   "Atención de tus apuntes: las entidades gestoras y servicios comunes de la Seguridad Social (INSS, Tesorería General) SÍ son Administración Pública. Las mutuas colaboradoras NO: son PANAP. Es una confusión muy explotada en los tests."
+  ],
+  "truco": [
+   "Gestoras de la Seguridad Social, sí Administración Pública. Mutuas, no. Si te preguntan por una de las dos, recuerda que en el examen siempre aparecen juntas."
+  ]
+ },
+ "au-01-017": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Es el **art. 3.3.a**.",
+   "Es verdadera, así que no se marca. Es el **art. 3.3.b**.",
+   "Es verdadera, así que no se marca. Es el **art. 3.3.c**.",
+   "Esta es la falsa, y por eso es la que hay que marcar. Las entidades públicas empresariales son sector público (**art. 3.1.g**) pero no figuran en la lista de poderes adjudicadores del **art. 3.3**."
+  ],
+  "ojo": "Pareja que se confunde: fundaciones públicas y mutuas sí son poder adjudicador. Las entidades públicas empresariales y las sociedades mercantiles estatales, no por sí mismas.",
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social.",
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado."
+  ],
+  "truco": [
+   "En las preguntas «cuál NO es poder adjudicador» el intruso casi siempre es una entidad pública empresarial, una sociedad mercantil, un fondo, una corporación de derecho privado o una asociación solo por estar inscrita en un registro."
+  ]
+ },
+ "au-01-018": {
+  "justificaciones": [
+   "No. Las corporaciones de derecho público quedan sujetas a la ley solo cuando cumplen los requisitos de poder adjudicador del **art. 3.3.d** (**art. 3.5**), no en todos los casos.",
+   "Es esta. Las mutuas colaboradoras con la Seguridad Social son poder adjudicador por el **art. 3.3.c**.",
+   "No. La letra d) del **art. 3.3** exige entidades creadas para necesidades de interés general que NO tengan carácter industrial o mercantil.",
+   "No. Una asociación solo es poder adjudicador si la han constituido las entidades enumeradas en el **art. 3.3** (letra e), no por estar inscrita en un registro."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social.",
+   "Cláusula de cierre del poder adjudicador (art. 3.3.d): entidad con personalidad jurídica propia creada para necesidades de interés general sin carácter industrial o mercantil, si un poder adjudicador la financia mayoritariamente, controla su gestión o nombra a más de la mitad de su órgano de administración. Basta con que se cumpla uno de los tres requisitos."
+  ],
+  "truco": [
+   "En las preguntas «cuál NO es poder adjudicador» el intruso casi siempre es una entidad pública empresarial, una sociedad mercantil, un fondo, una corporación de derecho privado o una asociación solo por estar inscrita en un registro."
+  ]
+ },
+ "au-01-020": {
+  "justificaciones": [
+   "No. Las sociedades mercantiles son sector público cuando están participadas mayoritariamente por entes públicos (**art. 3.1.h**), no poder adjudicador sin más.",
+   "No. Los fondos sin personalidad jurídica son sector público (**art. 3.1.i**), no poder adjudicador.",
+   "No. Las entidades públicas empresariales son sector público (**art. 3.1.g**), pero no figuran entre los poderes adjudicadores del **art. 3.3**.",
+   "Es esta. Las Administraciones Públicas son poder adjudicador por el **art. 3.3.a**."
+  ],
+  "en_clase": [
+   "Idea central de tus apuntes: tres niveles concéntricos. Administraciones Públicas (nivel 1) están dentro de los poderes adjudicadores (nivel 2), que están dentro del sector público (nivel 3). Todo el que está en un nivel interior pertenece también a los exteriores, pero no al revés.",
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado."
+  ],
+  "truco": [
+   "En las preguntas «cuál NO es poder adjudicador» el intruso casi siempre es una entidad pública empresarial, una sociedad mercantil, un fondo, una corporación de derecho privado o una asociación solo por estar inscrita en un registro."
+  ]
+ },
+ "of-01-007": {
+  "justificaciones": [
+   "No. Las fundaciones públicas no están en la lista de Administraciones Públicas (**art. 3.2**).",
+   "Es esta. Las fundaciones públicas son poder adjudicador, sin ser Administración Pública (**art. 3.3.b**).",
+   "No. Son sector público, pero sin carácter de Administración Pública (**art. 3.2**).",
+   "No. Sí son poder adjudicador (**art. 3.3.b**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "of-01-025": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí son poder adjudicador (**art. 3.3.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Las corporaciones de derecho privado no están en la lista: solo las de derecho público, y si cumplen los requisitos del **art. 3.3.d** (**art. 3.5**).",
+   "Es verdadera, así que no se marca. Sí son poder adjudicador (**art. 3.3.c**).",
+   "Es verdadera, así que no se marca. Sí son poder adjudicador (**art. 3.3.b**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social.",
+   "Cláusula de cierre del poder adjudicador (art. 3.3.d): entidad con personalidad jurídica propia creada para necesidades de interés general sin carácter industrial o mercantil, si un poder adjudicador la financia mayoritariamente, controla su gestión o nombra a más de la mitad de su órgano de administración. Basta con que se cumpla uno de los tres requisitos."
+  ],
+  "truco": [
+   "En las preguntas «cuál NO es poder adjudicador» el intruso casi siempre es una entidad pública empresarial, una sociedad mercantil, un fondo, una corporación de derecho privado o una asociación solo por estar inscrita en un registro."
+  ]
+ },
+ "of-01-030": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí son poder adjudicador (**art. 3.3.a**).",
+   "Es verdadera, así que no se marca. Sí son poder adjudicador (**art. 3.3.b**).",
+   "Es verdadera, así que no se marca. Sí son poder adjudicador (**art. 3.3.c**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Una asociación solo es poder adjudicador si la constituyen entidades del sector público (**art. 3.3.e**). Estar inscrita en el Registro Nacional de Asociaciones no basta."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social."
+  ],
+  "truco": [
+   "En las preguntas «cuál NO es poder adjudicador» el intruso casi siempre es una entidad pública empresarial, una sociedad mercantil, un fondo, una corporación de derecho privado o una asociación solo por estar inscrita en un registro."
+  ]
+ },
+ "of-08-003": {
+  "justificaciones": [
+   "Es esta. Las Entidades Locales son Administraciones públicas a efectos de la ley (**art. 3.1.b LGS**), y sus ayudas sociales entran en su ámbito.",
+   "No. Las subvenciones a los grupos parlamentarios de las Cortes están excluidas (**art. 4.d LGS**).",
+   "No. Las subvenciones de la ley electoral están excluidas (**art. 4.b LGS**).",
+   "No. Los premios que se otorgan sin solicitud del beneficiario están excluidos (**art. 4.a LGS**)."
+  ],
+  "truco": [
+   "Exclusiones del art. 4 LGS, para memorizar en cuatro: premios sin solicitud, subvenciones de la ley electoral, subvenciones de la ley de financiación de partidos y subvenciones a grupos parlamentarios y a grupos políticos de las corporaciones locales."
+  ],
+  "precepto": "Arts. 3 y 4 de la Ley 38/2003"
+ },
+ "vo-01-004": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí son poder adjudicador (**art. 3.3.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Las entidades públicas empresariales son sector público (**art. 3.1.g**), pero no figuran como poder adjudicador en el **art. 3.3**.",
+   "Es verdadera, así que no se marca. Sí son poder adjudicador (**art. 3.3.c**).",
+   "Es verdadera, así que no se marca. Sí son poder adjudicador (**art. 3.3.b**)."
+  ],
+  "ojo": "Una entidad pública empresarial puede ser poder adjudicador si cumple el art. 3.3.d. La pregunta busca la opción que no figura en la lista.",
+  "en_clase": [
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado.",
+   "Cláusula de cierre del poder adjudicador (art. 3.3.d): entidad con personalidad jurídica propia creada para necesidades de interés general sin carácter industrial o mercantil, si un poder adjudicador la financia mayoritariamente, controla su gestión o nombra a más de la mitad de su órgano de administración. Basta con que se cumpla uno de los tres requisitos."
+  ],
+  "truco": [
+   "En las preguntas «cuál NO es poder adjudicador» el intruso casi siempre es una entidad pública empresarial, una sociedad mercantil, un fondo, una corporación de derecho privado o una asociación solo por estar inscrita en un registro.",
+   "Si el ente actúa en el mercado (RENFE, Loterías, una sociedad mercantil que vende), piensa en sector público sin poder adjudicador. Si no se financia con ingresos de mercado, piensa en Administración Pública."
+  ]
+ },
+ "vo-01-005": {
+  "justificaciones": [
+   "No. No figuran en la lista de Administraciones públicas (**art. 3.2**).",
+   "Es esta. Las fundaciones públicas son poder adjudicador (**art. 3.3.b**).",
+   "No. Son sector público, pero sin carácter de Administración pública (**art. 3.2**).",
+   "No. Sí son poder adjudicador (**art. 3.3.b**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "vo-01-006": {
+  "justificaciones": [
+   "No. Son Administración Pública (**art. 3.2.a**).",
+   "No. Las privadas no son poder adjudicador, solo las públicas (**art. 3.3.b**).",
+   "No. Son Administración Pública (**art. 3.2.a**).",
+   "Es esta. Las mutuas son poder adjudicador sin ser Administración Pública (**art. 3.3.c**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social.",
+   "Atención de tus apuntes: las entidades gestoras y servicios comunes de la Seguridad Social (INSS, Tesorería General) SÍ son Administración Pública. Las mutuas colaboradoras NO: son PANAP. Es una confusión muy explotada en los tests."
+  ],
+  "truco": [
+   "Gestoras de la Seguridad Social, sí Administración Pública. Mutuas, no. Si te preguntan por una de las dos, recuerda que en el examen siempre aparecen juntas."
+  ]
+ },
+ "vo-01-007": {
+  "justificaciones": [
+   "No. No son Administración pública (**art. 3.2**).",
+   "No. Solo lo serían si cumplen los requisitos del **art. 3.3.d**.",
+   "Es esta. Las entidades públicas empresariales forman parte del sector público (**art. 3.1.g**).",
+   "No. Están incluidas en el ámbito de la ley (**art. 3.1.g**)."
+  ],
+  "en_clase": [
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado.",
+   "Cláusula de cierre del poder adjudicador (art. 3.3.d): entidad con personalidad jurídica propia creada para necesidades de interés general sin carácter industrial o mercantil, si un poder adjudicador la financia mayoritariamente, controla su gestión o nombra a más de la mitad de su órgano de administración. Basta con que se cumpla uno de los tres requisitos."
+  ],
+  "truco": [
+   "Si el ente actúa en el mercado (RENFE, Loterías, una sociedad mercantil que vende), piensa en sector público sin poder adjudicador. Si no se financia con ingresos de mercado, piensa en Administración Pública."
+  ]
+ },
+ "vo-07-003": {
+  "justificaciones": [
+   "No. Se aplican la ley y su desarrollo primero, y el derecho privado solo en defecto (**art. 5 LGS**).",
+   "No. Si no hay fondos de la Unión Europea, no manda el derecho comunitario (**art. 5 LGS**).",
+   "No. El orden es otro: primero la ley, luego el derecho administrativo y por último el privado (**art. 5 LGS**).",
+   "Es esta. La LGS y sus normas de desarrollo, luego las restantes normas de derecho administrativo y, en su defecto, las de derecho privado (**art. 5 LGS**)."
+  ],
+  "truco": [
+   "Orden de fuentes de la LGS, de lo más específico a lo más general: la ley y su reglamento, el resto del derecho administrativo y, solo si falta algo, el derecho privado. El derecho comunitario manda solo si hay fondos de la UE."
+  ],
+  "precepto": "Art. 5 de la Ley 38/2003"
+ },
+ "vo-08-005": {
+  "justificaciones": [
+   "No. Las Ciudades Autónomas son Administración Pública (**art. 3.2.a**).",
+   "No. Las Entidades Gestoras y los Servicios Comunes de la Seguridad Social son Administración Pública (**art. 3.2.a**).",
+   "Es esta. Las Mutuas colaboradoras con la Seguridad Social son poder adjudicador sin ser Administración Pública (**art. 3.3.c**).",
+   "No. Las Universidades públicas son Administración Pública (**art. 3.2.a**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social.",
+   "Atención de tus apuntes: las entidades gestoras y servicios comunes de la Seguridad Social (INSS, Tesorería General) SÍ son Administración Pública. Las mutuas colaboradoras NO: son PANAP. Es una confusión muy explotada en los tests."
+  ],
+  "truco": [
+   "Gestoras de la Seguridad Social, sí Administración Pública. Mutuas, no. Si te preguntan por una de las dos, recuerda que en el examen siempre aparecen juntas."
+  ]
+ },
+ "pr-01-001": {
+  "justificaciones": [
+   "Es esta. Las Entidades Gestoras y los Servicios Comunes de la Seguridad Social son Administración Pública (**art. 3.1.b y 3.2.a**).",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública. Ese es el caso de las mutuas, no de las gestoras.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Atención de tus apuntes: las entidades gestoras y servicios comunes de la Seguridad Social (INSS, Tesorería General) SÍ son Administración Pública. Las mutuas colaboradoras NO: son PANAP. Es una confusión muy explotada en los tests.",
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Gestoras de la Seguridad Social, sí Administración Pública. Mutuas, no. Si te preguntan por una de las dos, recuerda que en el examen siempre aparecen juntas."
+  ]
+ },
+ "pr-01-002": {
+  "justificaciones": [
+   "No. No es Administración Pública (**art. 3.2**): es poder adjudicador sin serlo. No las confundas con las gestoras de la Seguridad Social.",
+   "Es esta. Las Mutuas colaboradoras con la Seguridad Social son poder adjudicador sin ser Administración Pública (**art. 3.1.f y 3.3.c**).",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es poder adjudicador (**art. 3.3.c**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social.",
+   "Atención de tus apuntes: las entidades gestoras y servicios comunes de la Seguridad Social (INSS, Tesorería General) SÍ son Administración Pública. Las mutuas colaboradoras NO: son PANAP. Es una confusión muy explotada en los tests."
+  ],
+  "truco": [
+   "Gestoras de la Seguridad Social, sí Administración Pública. Mutuas, no. Si te preguntan por una de las dos, recuerda que en el examen siempre aparecen juntas."
+  ]
+ },
+ "pr-01-003": {
+  "justificaciones": [
+   "Es esta. Los Organismos Autónomos son Administración Pública (**art. 3.1.c y 3.2.a**).",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-01-004": {
+  "justificaciones": [
+   "Es esta. La Administración General del Estado es Administración Pública (**art. 3.1.a y 3.2.a**).",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-01-005": {
+  "justificaciones": [
+   "Es esta. Las Universidades públicas son Administración Pública (**art. 3.1.c y 3.2.a**).",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-01-006": {
+  "justificaciones": [
+   "Es esta. Las Diputaciones Forales forman parte del sector público y son Administración Pública (**art. 3.1.l y 3.2.a**).",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-01-007": {
+  "justificaciones": [
+   "No. No es Administración Pública (**art. 3.2**): es sector público pero no poder adjudicador.",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es sector público pero no poder adjudicador.",
+   "Es esta. Una sociedad mercantil estatal es sector público (**art. 3.1.h**), pero no poder adjudicador si su finalidad es industrial o mercantil, como la de Renfe Viajeros."
+  ],
+  "ojo": "Sería poder adjudicador solo si cumpliera el art. 3.3.d, es decir, si hubiera sido creada para necesidades de interés general sin carácter industrial o mercantil. Renfe Viajeros opera en el mercado.",
+  "en_clase": [
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado."
+  ],
+  "truco": [
+   "Si el ente actúa en el mercado (RENFE, Loterías, una sociedad mercantil que vende), piensa en sector público sin poder adjudicador. Si no se financia con ingresos de mercado, piensa en Administración Pública."
+  ]
+ },
+ "pr-01-008": {
+  "justificaciones": [
+   "Es esta. Las autoridades administrativas independientes son Administración Pública (**art. 3.1.c y 3.2.a**), como la AEPD.",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-01-009": {
+  "justificaciones": [
+   "No. No es Administración Pública (**art. 3.2**): es sector público pero no poder adjudicador.",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es sector público pero no poder adjudicador.",
+   "Es esta. Una entidad pública empresarial es sector público (**art. 3.1.g**), pero no es poder adjudicador por actuar en el mercado, como Renfe-Operadora."
+  ],
+  "ojo": "Renfe-Operadora actúa en el mercado, así que se considera que no cumple el art. 3.3.d. Otras EPE sin carácter mercantil sí podrían ser poder adjudicador.",
+  "en_clase": [
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado."
+  ],
+  "truco": [
+   "Si el ente actúa en el mercado (RENFE, Loterías, una sociedad mercantil que vende), piensa en sector público sin poder adjudicador. Si no se financia con ingresos de mercado, piensa en Administración Pública."
+  ]
+ },
+ "pr-01-010": {
+  "justificaciones": [
+   "Es esta. Las Administraciones de las Comunidades Autónomas son Administración Pública (**art. 3.1.a y 3.2.a**).",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-01-011": {
+  "justificaciones": [
+   "Es esta. Una agencia estatal es entidad de derecho público que no se financia con ingresos de mercado: es Administración Pública por la cláusula de cierre (**art. 3.2.b**).",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Cláusula de cierre de tus apuntes: cualquier otra entidad de derecho público que no se financie mayoritariamente con ingresos de mercado es también Administración Pública (consorcios y agencias estatales entran por aquí, art. 3.2.b)."
+  ],
+  "truco": [
+   "Si el ente actúa en el mercado (RENFE, Loterías, una sociedad mercantil que vende), piensa en sector público sin poder adjudicador. Si no se financia con ingresos de mercado, piensa en Administración Pública."
+  ]
+ },
+ "pr-01-012": {
+  "justificaciones": [
+   "No. No es Administración Pública (**art. 3.2**): es poder adjudicador sin serlo.",
+   "Es esta. Las fundaciones públicas son poder adjudicador y no Administración Pública (**art. 3.1.e y 3.3.b**).",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es poder adjudicador (**art. 3.3.b**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-01-013": {
+  "justificaciones": [
+   "Es esta. Un consorcio con personalidad jurídica propia que no se financia con ingresos de mercado es Administración Pública (**art. 3.2.b**).",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Cláusula de cierre de tus apuntes: cualquier otra entidad de derecho público que no se financie mayoritariamente con ingresos de mercado es también Administración Pública (consorcios y agencias estatales entran por aquí, art. 3.2.b)."
+  ],
+  "truco": [
+   "Si el ente actúa en el mercado (RENFE, Loterías, una sociedad mercantil que vende), piensa en sector público sin poder adjudicador. Si no se financia con ingresos de mercado, piensa en Administración Pública."
+  ]
+ },
+ "pr-01-014": {
+  "justificaciones": [
+   "No. No es Administración Pública (**art. 3.2**): es sector público pero no poder adjudicador.",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es sector público pero no poder adjudicador.",
+   "Es esta. Los fondos sin personalidad jurídica son sector público (**art. 3.1.i**), pero no figuran como poder adjudicador."
+  ],
+  "en_clase": [
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-01-015": {
+  "justificaciones": [
+   "Es esta. Un Ministerio es la Administración General del Estado: Administración Pública (**art. 3.1.a y 3.2.a**).",
+   "No. No es poder adjudicador sin ser Administración Pública (**art. 3.3**): es Administración Pública.",
+   "No. No es una entidad del sector público que quede fuera de los poderes adjudicadores (**art. 3.1**): es Administración Pública."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-09-002": {
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social."
+  ],
+  "truco": [
+   "Quién celebra el contrato decide su carácter: Administración Pública, administrativo; poder adjudicador que no lo es (fundación, mutua), privado. El umbral de regulación armonizada depende del sujeto (AGE y organismos autónomos estatales, 140.000 €; resto, 216.000 €; obras y concesiones, 5.404.000 €)."
+  ],
+  "razona": [
+   "Fundación pública: poder adjudicador sin ser Administración Pública, contrato privado (art. 26.1.b).",
+   "Obras de 6.000.000 €: supera 5.404.000 €, regulación armonizada.",
+   "Obras de más de 3.000.000 € de un poder adjudicador: recurso especial."
+  ]
+ },
+ "pr-09-004": {
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Quién celebra el contrato decide su carácter: Administración Pública, administrativo; poder adjudicador que no lo es (fundación, mutua), privado. El umbral de regulación armonizada depende del sujeto (AGE y organismos autónomos estatales, 140.000 €; resto, 216.000 €; obras y concesiones, 5.404.000 €)."
+  ],
+  "razona": [
+   "Universidad pública: Administración Pública, contrato administrativo.",
+   "Concesión de obras de 4.000.000 €: no llega a 5.404.000 €, no es regulación armonizada.",
+   "Pero supera 3.000.000 €: cabe recurso especial."
+  ]
+ },
+ "pr-09-005": {
+  "en_clase": [
+   "Cláusula de cierre del poder adjudicador (art. 3.3.d): entidad con personalidad jurídica propia creada para necesidades de interés general sin carácter industrial o mercantil, si un poder adjudicador la financia mayoritariamente, controla su gestión o nombra a más de la mitad de su órgano de administración. Basta con que se cumpla uno de los tres requisitos."
+  ],
+  "truco": [
+   "Quién celebra el contrato decide su carácter: Administración Pública, administrativo; poder adjudicador que no lo es (fundación, mutua), privado. El umbral de regulación armonizada depende del sujeto (AGE y organismos autónomos estatales, 140.000 €; resto, 216.000 €; obras y concesiones, 5.404.000 €)."
+  ],
+  "razona": [
+   "Se toma la sociedad como poder adjudicador que no es Administración Pública: contrato privado.",
+   "Servicios de 1.000.000 €: supera 216.000 €, regulación armonizada.",
+   "Más de 100.000 € de un poder adjudicador: recurso especial."
+  ]
+ },
+ "pr-10-001": {
+  "en_clase": [
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado."
+  ],
+  "truco": [
+   "Quién celebra el contrato decide su carácter: Administración Pública, administrativo; poder adjudicador que no lo es (fundación, mutua), privado. El umbral de regulación armonizada depende del sujeto (AGE y organismos autónomos estatales, 140.000 €; resto, 216.000 €; obras y concesiones, 5.404.000 €)."
+  ],
+  "razona": [
+   "Se parte de que la EPE es poder adjudicador sin ser Administración Pública: contrato privado.",
+   "Suministro de 110.000 €: por debajo de 140.000 €, no es regulación armonizada.",
+   "Más de 100.000 € de un poder adjudicador: recurso especial."
+  ]
+ },
+ "pr-10-002": {
+  "en_clase": [
+   "Atención de tus apuntes: las entidades gestoras y servicios comunes de la Seguridad Social (INSS, Tesorería General) SÍ son Administración Pública. Las mutuas colaboradoras NO: son PANAP. Es una confusión muy explotada en los tests."
+  ],
+  "truco": [
+   "Quién celebra el contrato decide su carácter: Administración Pública, administrativo; poder adjudicador que no lo es (fundación, mutua), privado. El umbral de regulación armonizada depende del sujeto (AGE y organismos autónomos estatales, 140.000 €; resto, 216.000 €; obras y concesiones, 5.404.000 €)."
+  ],
+  "razona": [
+   "INSS: entidad gestora de la Seguridad Social, Administración Pública, contrato administrativo.",
+   "Concesión de obras de 4.000.000 €: no llega a 5.404.000 €, no es regulación armonizada.",
+   "Pero supera 3.000.000 €: cabe recurso especial."
+  ]
+ },
+ "pr-10-004": {
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Quién celebra el contrato decide su carácter: Administración Pública, administrativo; poder adjudicador que no lo es (fundación, mutua), privado. El umbral de regulación armonizada depende del sujeto (AGE y organismos autónomos estatales, 140.000 €; resto, 216.000 €; obras y concesiones, 5.404.000 €)."
+  ],
+  "razona": [
+   "Autoridad administrativa independiente: Administración Pública, contrato administrativo.",
+   "Umbral de servicios: 216.000 €, porque no es AGE ni organismo autónomo estatal. 170.000 € no lo alcanza.",
+   "Más de 100.000 €: cabe recurso especial."
+  ]
+ },
+ "pr-10-005": {
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Quién celebra el contrato decide su carácter: Administración Pública, administrativo; poder adjudicador que no lo es (fundación, mutua), privado. El umbral de regulación armonizada depende del sujeto (AGE y organismos autónomos estatales, 140.000 €; resto, 216.000 €; obras y concesiones, 5.404.000 €)."
+  ],
+  "razona": [
+   "Organismo autónomo de una comunidad autónoma: Administración Pública, contrato administrativo.",
+   "Umbral de servicios: 216.000 €, porque no es de la AGE. 170.000 € no lo alcanza.",
+   "Más de 100.000 €: cabe recurso especial."
+  ]
+ },
+ "pr-12-003": {
+  "justificaciones": [
+   "No. Las Entidades Gestoras de la Seguridad Social son Administración Pública (**art. 3.2.a**).",
+   "No. Las fundaciones públicas sí son poder adjudicador (**art. 3.3.b**).",
+   "Es esta. Las autoridades administrativas independientes son Administración Pública y, por tanto, poder adjudicador (**art. 3.2.a y 3.3.a**).",
+   "No. Los fondos sin personalidad jurídica forman parte del sector público (**art. 3.1.i**)."
+  ],
+  "en_clase": [
+   "Idea central de tus apuntes: tres niveles concéntricos. Administraciones Públicas (nivel 1) están dentro de los poderes adjudicadores (nivel 2), que están dentro del sector público (nivel 3). Todo el que está en un nivel interior pertenece también a los exteriores, pero no al revés.",
+   "Truco usado en clase: un plato de huevos con patatas. La yema es la Administración Pública, el huevo entero es el poder adjudicador y el plato completo es el sector público. Si estás en la yema, estás también en el huevo y en el plato."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-14-001": {
+  "justificaciones": [
+   "No. Es Administración Pública, y por tanto poder adjudicador: el ministerio está en el **art. 3.2.a**, no en la categoría de PANAP.",
+   "No. El ministerio sí es poder adjudicador, al ser Administración Pública (**art. 3.3.a**).",
+   "Es esta. La AGE, de la que forma parte el ministerio, es Administración Pública (**art. 3.2.a**).",
+   "No. Está incluido en el ámbito de la LCSP (**art. 3.1.a**)."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales.",
+   "Truco usado en clase: un plato de huevos con patatas. La yema es la Administración Pública, el huevo entero es el poder adjudicador y el plato completo es el sector público. Si estás en la yema, estás también en el huevo y en el plato."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-22-001": {
+  "justificaciones": [
+   "Es esta. El INAEM, organismo autónomo, es Administración Pública (**art. 3.1.c y 3.2.a**).",
+   "No. Es poder adjudicador, pero además Administración Pública: la AP es la categoría que le corresponde (**art. 3.2.a**).",
+   "No. Sí es poder adjudicador, por ser Administración Pública (**art. 3.3.a**).",
+   "No. Está dentro del ámbito de la LCSP (**art. 3.1.c**)."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-22-009": {
+  "justificaciones": [
+   "Es esta. Las autoridades administrativas independientes son Administración Pública (**art. 3.1.c y 3.2.a**), como la AEPD.",
+   "No. Es poder adjudicador, pero por ser Administración Pública: no es PANAP (**art. 3.2.a**).",
+   "No. Es poder adjudicador, por ser Administración Pública (**art. 3.3.a**).",
+   "No. Está dentro del ámbito de la LCSP (**art. 3.1.c**)."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-22-019": {
+  "justificaciones": [
+   "No. No es Administración Pública: es una sociedad mercantil (**art. 3.2**).",
+   "No. Es una sociedad que opera en régimen de mercado, y por tanto no cumple el **art. 3.3.d**.",
+   "Es esta. Es sector público por ser sociedad mercantil estatal (**art. 3.1.h**), pero no poder adjudicador, al actuar en el mercado.",
+   "No. Está dentro del ámbito de la LCSP (**art. 3.1.h**)."
+  ],
+  "ojo": "Se trata la sociedad mercantil estatal de mercado como no poder adjudicador (art. 3.3.d). Si tu fuente la trata de otro modo, hay que revisar.",
+  "en_clase": [
+   "Nivel 3 de tus apuntes: sector público pero ni Administración Pública ni poder adjudicador. Ejemplos: entidades públicas empresariales, sociedades mercantiles estatales (RENFE) y fondos sin personalidad jurídica. Su rasgo común es que se financian mayoritariamente con ingresos de mercado.",
+   "Cláusula de cierre del poder adjudicador (art. 3.3.d): entidad con personalidad jurídica propia creada para necesidades de interés general sin carácter industrial o mercantil, si un poder adjudicador la financia mayoritariamente, controla su gestión o nombra a más de la mitad de su órgano de administración. Basta con que se cumpla uno de los tres requisitos."
+  ],
+  "truco": [
+   "Si el ente actúa en el mercado (RENFE, Loterías, una sociedad mercantil que vende), piensa en sector público sin poder adjudicador. Si no se financia con ingresos de mercado, piensa en Administración Pública."
+  ]
+ },
+ "pr-22-023": {
+  "justificaciones": [
+   "No. Las fundaciones públicas no son Administración Pública (**art. 3.2**).",
+   "Es esta. La fundación pública es poder adjudicador sin ser Administración Pública (**art. 3.1.e y 3.3.b**).",
+   "No. Sí es poder adjudicador, por mandato del **art. 3.3.b**.",
+   "No. Está dentro del ámbito de la LCSP (**art. 3.1.e**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-24-005": {
+  "justificaciones": [
+   "No. Las fundaciones públicas son poderes adjudicadores, pero no Administraciones Públicas (**art. 3.3.b**).",
+   "No. Las sociedades mercantiles estatales no son Administración Pública: son sector público (**art. 3.1.h**).",
+   "Es esta. Las universidades públicas son Administración Pública (**art. 3.1.c y 3.2.a**).",
+   "No. Las mutuas colaboradoras son poderes adjudicadores, pero no Administración Pública (**art. 3.3.c**)."
+  ],
+  "en_clase": [
+   "Nivel 1, Administraciones Públicas, según tus apuntes: AGE, comunidades autónomas, Ceuta y Melilla, entidades locales (con diputaciones forales y juntas generales vascas), entidades gestoras y servicios comunes de la Seguridad Social, organismos autónomos (SEPE, DGT, INAP), universidades públicas, autoridades administrativas independientes, consorcios de Administraciones y agencias estatales.",
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social."
+  ],
+  "truco": [
+   "Método para estas preguntas: pregúntate de dentro hacia fuera. ¿Es AGE, CCAA, entidad local, gestora de la Seguridad Social, organismo autónomo, universidad pública o autoridad independiente? Entonces Administración Pública. Si no, ¿es fundación pública o mutua? Entonces PANAP. Si no, ¿es empresarial o mercantil, o un fondo sin personalidad? Entonces solo sector público."
+  ]
+ },
+ "pr-24-008": {
+  "justificaciones": [
+   "No. Las Entidades Gestoras de la Seguridad Social son Administración Pública (**art. 3.2.a**).",
+   "Es esta. Las mutuas colaboradoras son poderes adjudicadores que no son Administraciones Públicas (**art. 3.3.c**).",
+   "No. Las entidades de carácter industrial o mercantil no son poderes adjudicadores (**art. 3.3.d**).",
+   "No. Los fondos sin personalidad jurídica son sector público, pero no son poder adjudicador (**art. 3.1.i**)."
+  ],
+  "en_clase": [
+   "Acrónimo de examen de tus apuntes: PANAP, Poder Adjudicador No Administración Pública. Memoriza sus dos ejemplos estrella: fundaciones públicas (no las privadas) y mutuas colaboradoras con la Seguridad Social.",
+   "Atención de tus apuntes: las entidades gestoras y servicios comunes de la Seguridad Social (INSS, Tesorería General) SÍ son Administración Pública. Las mutuas colaboradoras NO: son PANAP. Es una confusión muy explotada en los tests."
+  ],
+  "truco": [
+   "Gestoras de la Seguridad Social, sí Administración Pública. Mutuas, no. Si te preguntan por una de las dos, recuerda que en el examen siempre aparecen juntas."
+  ]
+ }
+}

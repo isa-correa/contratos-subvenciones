@@ -1,0 +1,711 @@
+{
+ "au-02-004": {
+  "justificaciones": [
+   "No. No está excluido: el arrendamiento de bienes muebles es un contrato típico de la LCSP, el de suministro (**art. 16.1**).",
+   "No. El contrato de servicios es de prestaciones de hacer (**art. 17**), no de alquilar bienes.",
+   "Es esta. El **art. 16.1** dice que son contratos de suministro los que tienen por objeto adquirir o arrendar productos o bienes muebles.",
+   "No. Un contrato mixto es el que contiene prestaciones de distinta clase (**art. 18**). Arrendar bienes muebles es una sola prestación, de suministro."
+  ],
+  "en_clase": [
+   "Esquema de clase para distinguir los contratos típicos por su objeto: obras = bien inmueble; suministro = bien mueble; servicios = hacer algo (una actividad o un resultado). Las concesiones añaden explotación y riesgo operacional.",
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "au-02-005": {
+  "justificaciones": [
+   "No. El contrato de obras tiene por objeto una obra, un bien inmueble (**art. 13**).",
+   "No. El contrato de servicios consiste en prestaciones de hacer (**art. 17**).",
+   "No. La concesión de servicios es la gestión de un servicio a cambio del derecho a explotarlo, con riesgo operacional (**art. 15**).",
+   "Es esta. Es casi literal el **art. 16.1**: adquisición, arrendamiento financiero o arrendamiento, con o sin opción de compra, de bienes muebles."
+  ],
+  "en_clase": [
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "au-02-009": {
+  "justificaciones": [
+   "No. Un programa de ordenador no es una obra: la obra es el resultado de trabajos de construcción o ingeniería civil sobre un inmueble (**art. 13**).",
+   "Es esta. El **art. 16.3.b** dice que la adquisición de programas de ordenador **desarrollados a medida** se considera contrato de servicios.",
+   "No. Es justo la excepción: el software estándar es suministro, pero el desarrollado a medida es servicios (**art. 16.3.b**).",
+   "No. «Consultoría y asistencia» era un tipo de contrato de la ley antigua. La LCSP actual no lo tiene."
+  ],
+  "ojo": "Programa estándar: suministro. Programa hecho a tu medida: servicios.",
+  "en_clase": [
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Es la excepción que más cae. Y no confundas «a medida» del software con la fabricación de bienes: unas mesas a medida siguen siendo suministro."
+  ]
+ },
+ "au-02-013": {
+  "justificaciones": [
+   "No. En una concesión el contratista explota un servicio a su riesgo (**art. 15**), y aquí solo se compra energía.",
+   "No. El contrato de servicios es de prestaciones de hacer (**art. 17**), y la energía es un bien.",
+   "Es esta. El **art. 16.3.d** considera en todo caso suministro la adquisición de energía primaria o transformada.",
+   "No. La energía no está excluida de la LCSP: es un contrato típico de la ley, el de suministro (**art. 16.3.d**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente como suministro está la adquisición de energía, primaria o transformada (electricidad, gas)."
+  ],
+  "truco": [
+   "Energía, primaria o transformada: siempre suministro. Y nunca excluido: la exclusión del art. 9 es de valores y propiedades incorporales, no de energía."
+  ]
+ },
+ "au-27-018": {
+  "justificaciones": [
+   "No. El plazo máximo de vigencia inicial es de cuatro años, no de tres (**art. 16.2 LGS**).",
+   "Es esta. La duración total de las prórrogas no puede ser superior a la vigencia del periodo inicial, y el conjunto no puede exceder de seis años (**art. 16.2 LGS**).",
+   "No. Sí pueden prorrogarse, por mutuo acuerdo de las partes y antes de que acabe el convenio (**art. 16.2 LGS**).",
+   "No. El convenio se formaliza entre el órgano concedente y la entidad colaboradora, no con el beneficiario (**art. 16.1 LGS**)."
+  ],
+  "truco": [
+   "Convenio de colaboración (Ley 38/2003, art. 16.2): 4 años de vigencia inicial; las prórrogas no pueden pasar de lo que dure el periodo inicial; y el total nunca pasa de 6. Cuatro más dos: son los dos números que hay que recordar."
+  ],
+  "precepto": "Art. 16.2 de la Ley 38/2003"
+ },
+ "of-01-002": {
+  "justificaciones": [
+   "No. La LCSP de 2017 ya no regula el contrato de consultoría y asistencia (**art. 17**).",
+   "Es esta. La adquisición de programas de ordenador desarrollados a medida se considera contrato de servicios (**art. 16.3.b**).",
+   "No. Son suministro los programas estándar, pero no los desarrollados a medida (**art. 16.3.b**).",
+   "No. No hay mezcla de prestaciones: la ley lo califica directamente como servicios (**art. 16.3.b**)."
+  ],
+  "en_clase": [
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Es la excepción que más cae. Y no confundas «a medida» del software con la fabricación de bienes: unas mesas a medida siguen siendo suministro."
+  ]
+ },
+ "of-01-005": {
+  "justificaciones": [
+   "No. Los contratos de fabricación con características fijadas por la entidad son de suministro, no de servicios (**art. 16.3.c**).",
+   "No. La concesión de servicios implica gestionar un servicio con riesgo operacional (**art. 15**), y aquí se entrega un bien.",
+   "Es esta. Los contratos de fabricación con características peculiares fijadas por la entidad contratante son de suministro (**art. 16.3.c**).",
+   "No. No hay una mezcla de prestaciones: la ley los califica de suministro (**art. 16.3.c**)."
+  ],
+  "en_clase": [
+   "Fabricación a medida: aunque la Administración fije las características peculiares del bien e incluso aporte los materiales, sigue siendo suministro (el objeto es un bien mueble), no obras ni servicios.",
+   "Apuntes del art. 299: a los contratos de fabricación se les aplican las normas generales y especiales del contrato de obras que el órgano de contratación determine en el PCAP, salvo las de publicidad y procedimiento de adjudicación, que siguen al suministro. Ejemplo de clase: unos bancos para un parque se ejecutan con normas de obras, pero para saber si valen como contrato menor se mira el umbral del suministro (menos de 15.000 €), no el de obras."
+  ],
+  "truco": [
+   "Si ves «fabricación» con «características peculiares fijadas por la entidad contratante», marca suministro. No te dejes llevar por que suene a obras o a servicios."
+  ]
+ },
+ "of-01-006": {
+  "justificaciones": [
+   "No. Los servicios son prestaciones de hacer, no la adquisición de bienes (**art. 17**).",
+   "Es esta. Adquirir o arrendar productos o bienes muebles es un contrato de suministro (**art. 16.1**).",
+   "No. La obra supone ejecutar una construcción o trabajo del anexo I (**art. 13**).",
+   "No. La gestión de servicios públicos ya no es un tipo de contrato de la LCSP de 2017. Hoy es la concesión de servicios (**art. 15**), y no es lo que se describe."
+  ],
+  "en_clase": [
+   "Esquema de clase para distinguir los contratos típicos por su objeto: obras = bien inmueble; suministro = bien mueble; servicios = hacer algo (una actividad o un resultado). Las concesiones añaden explotación y riesgo operacional.",
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "of-01-016": {
+  "justificaciones": [
+   "Es esta. Es un contrato de suministro de un bien mueble y se rige por la LCSP (**art. 16.1**).",
+   "No. Un convenio entre organismos públicos con ese contenido queda excluido (**art. 6.1**).",
+   "No. El arrendamiento de inmuebles está excluido de la ley (**art. 9.2**).",
+   "No. Un contrato laboral queda excluido de la LCSP (**art. 11.1**)."
+  ],
+  "en_clase": [
+   "Art. 298, en tus apuntes: en el arrendamiento de bienes muebles el mantenimiento corre a cargo del arrendador. El arrendamiento de bienes inmuebles, en cambio, no es suministro ni obras: es un negocio excluido de la LCSP (art. 9)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "of-01-020": {
+  "justificaciones": [
+   "Es esta. Los programas de ordenador desarrollados a medida se consideran contratos de servicios (**art. 16.3.b**).",
+   "No. La regla general es suministro, pero los programas a medida son la excepción (**art. 16.3.b**).",
+   "No. No hay mezcla de prestaciones: es una sola, de servicios (**art. 18**).",
+   "No. Serán administrativos o privados según quién contrate, pero la clase de contrato siempre es de servicios (**art. 16.3.b**)."
+  ],
+  "en_clase": [
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Es la excepción que más cae. Y no confundas «a medida» del software con la fabricación de bienes: unas mesas a medida siguen siendo suministro."
+  ]
+ },
+ "of-01-023": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Está excluido: son los servicios financieros sobre valores e instrumentos financieros (**art. 10**).",
+   "Es verdadera, así que no se marca. Está excluido: son los acuerdos del Estado con otros Estados o sujetos de Derecho Internacional (**art. 7**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La adquisición de energía primaria o transformada no está excluida: es un contrato de suministro (**art. 16.3.d**).",
+   "Es verdadera, así que no se marca. Está excluido: los servicios de arbitraje y conciliación quedan fuera (**art. 11.3**)."
+  ],
+  "ojo": "La pregunta pide lo que NO está excluido. Tres opciones son exclusiones de verdad y la cuarta es un suministro.",
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente como suministro está la adquisición de energía, primaria o transformada (electricidad, gas)."
+  ],
+  "truco": [
+   "Energía, primaria o transformada: siempre suministro. Y nunca excluido: la exclusión del art. 9 es de valores y propiedades incorporales, no de energía."
+  ]
+ },
+ "of-01-024": {
+  "justificaciones": [
+   "Es esta. Adquirir o arrendar bienes muebles, con o sin opción de compra, es contrato de suministro (**art. 16.1**).",
+   "No. La concesión implica gestionar un servicio con riesgo operacional (**art. 15**).",
+   "No. Los servicios son prestaciones de hacer (**art. 17**).",
+   "No. No mezcla prestaciones de distinto tipo (**art. 18**): es una sola, de suministro."
+  ],
+  "en_clase": [
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "of-01-026": {
+  "justificaciones": [
+   "No. Eso define la concesión de servicios (**art. 15.1**).",
+   "No. Eso define el contrato de obras (**art. 13.1**).",
+   "No. Eso define el contrato de servicios (**art. 17**).",
+   "Es esta. Son suministros los que tienen por objeto adquirir o arrendar bienes muebles, incluido el arrendamiento financiero y el arrendamiento con o sin opción de compra (**art. 16.1**)."
+  ],
+  "en_clase": [
+   "Esquema de clase para distinguir los contratos típicos por su objeto: obras = bien inmueble; suministro = bien mueble; servicios = hacer algo (una actividad o un resultado). Las concesiones añaden explotación y riesgo operacional.",
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "of-01-028": {
+  "justificaciones": [
+   "No. El servicio queda para los programas desarrollados a medida, que son la excepción (**art. 16.3.b**).",
+   "No. No se trata de gestionar un servicio con riesgo operacional (**art. 15**).",
+   "Es esta. La adquisición y el arrendamiento de equipos y sistemas informáticos y de telecomunicaciones, y sus programas, es suministro; solo se excluye el software a medida (**art. 16.3.b**).",
+   "No. No hay varias prestaciones de distinta clase (**art. 18**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente: adquisición o arrendamiento de equipos y sistemas de telecomunicaciones o de tratamiento de la información, incluido el software estándar asociado (hardware y programas).",
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Es la excepción que más cae. Y no confundas «a medida» del software con la fabricación de bienes: unas mesas a medida siguen siendo suministro."
+  ]
+ },
+ "of-07-017": {
+  "justificaciones": [
+   "No. No se rigen solo por las normas de obras: la publicidad y la adjudicación siguen al suministro (**art. 299**).",
+   "No. No se rigen por las normas del suministro sin más: en su ejecución se aplican las de obras que fije el pliego (**art. 299**).",
+   "Es esta. Se aplican las normas generales y especiales del contrato de obras que determine el PCAP, salvo las de publicidad y procedimiento de adjudicación, que se acomodan al suministro (**art. 299**).",
+   "No. Está al revés: las normas de publicidad y adjudicación son las del suministro, no las de obras (**art. 299**)."
+  ],
+  "ojo": "La clasificación (art. 16.3.c) es suministro, pero el régimen de ejecución es el de obras que fije el pliego (art. 299). Publicidad y adjudicación, las del suministro.",
+  "en_clase": [
+   "Apuntes del art. 299: a los contratos de fabricación se les aplican las normas generales y especiales del contrato de obras que el órgano de contratación determine en el PCAP, salvo las de publicidad y procedimiento de adjudicación, que siguen al suministro. Ejemplo de clase: unos bancos para un parque se ejecutan con normas de obras, pero para saber si valen como contrato menor se mira el umbral del suministro (menos de 15.000 €), no el de obras."
+  ],
+  "truco": [
+   "Si ves «fabricación» con «características peculiares fijadas por la entidad contratante», marca suministro. No te dejes llevar por que suene a obras o a servicios."
+  ],
+  "precepto": "Art. 299 de la LCSP",
+  "revisar": "La respuesta guardada era la b, pero el art. 299 LCSP dice lo de la c: normas de obras en la ejecución y normas de suministro en publicidad y adjudicación. Se ha cambiado a la c y se ha quitado el aviso antiguo. Si tu plantilla oficial dice b, revísalo.",
+  "correcta": 2
+ },
+ "vo-01-014": {
+  "justificaciones": [
+   "No. La LCSP actual no regula el contrato de consultoría y asistencia (**art. 17**).",
+   "Es esta. Los programas desarrollados a medida son contratos de servicios (**art. 16.3.b**).",
+   "No. Son suministro los programas estándar, no los hechos a medida (**art. 16.3.b**).",
+   "No. No hay varias prestaciones de distinta clase (**art. 18**)."
+  ],
+  "en_clase": [
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Es la excepción que más cae. Y no confundas «a medida» del software con la fabricación de bienes: unas mesas a medida siguen siendo suministro."
+  ]
+ },
+ "vo-01-015": {
+  "justificaciones": [
+   "No. Los valores negociables no son suministro (**art. 16.2**): están excluidos de la LCSP (**art. 9**).",
+   "No. Los programas a medida son servicios (**art. 16.3.b**).",
+   "No. Las propiedades incorporales no son suministro (**art. 16.2**): están excluidas de la LCSP (**art. 9**).",
+   "Es esta. El arrendamiento financiero de bienes muebles es suministro (**art. 16.1**)."
+  ],
+  "en_clase": [
+   "Recordatorio de clase (art. 9): quedan excluidos los negocios sobre valores negociables y propiedades incorporales (patentes, derechos de autor), salvo los programas de ordenador. Por eso una licencia estándar de software sí es suministro.",
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "En las preguntas «cuál NO es suministro» busca el intruso por este orden: programa hecho a medida (servicios), valores negociables o propiedades incorporales (excluidos), edificio (excluido) o un hacer (servicios)."
+  ]
+ },
+ "vo-01-016": {
+  "justificaciones": [
+   "No. La fabricación con características fijadas por el contratante es suministro (**art. 16.3.c**).",
+   "No. No hay gestión de un servicio ni riesgo operacional (**art. 15**).",
+   "Es esta. Son contratos de suministro (**art. 16.3.c**).",
+   "No. No es mixto: la ley los califica de suministro (**art. 16.3.c**)."
+  ],
+  "en_clase": [
+   "Fabricación a medida: aunque la Administración fije las características peculiares del bien e incluso aporte los materiales, sigue siendo suministro (el objeto es un bien mueble), no obras ni servicios.",
+   "Apuntes del art. 299: a los contratos de fabricación se les aplican las normas generales y especiales del contrato de obras que el órgano de contratación determine en el PCAP, salvo las de publicidad y procedimiento de adjudicación, que siguen al suministro. Ejemplo de clase: unos bancos para un parque se ejecutan con normas de obras, pero para saber si valen como contrato menor se mira el umbral del suministro (menos de 15.000 €), no el de obras."
+  ],
+  "truco": [
+   "Si ves «fabricación» con «características peculiares fijadas por la entidad contratante», marca suministro. No te dejes llevar por que suene a obras o a servicios."
+  ]
+ },
+ "vo-01-022": {
+  "justificaciones": [
+   "Es esta. La adquisición de energía primaria o transformada es suministro (**art. 16.3.d**).",
+   "No. No es mixto: la ley la califica de suministro (**art. 16.3.d**).",
+   "No. No es servicios: la energía es un bien que se adquiere (**art. 16.3.d**).",
+   "No. No es concesión: no hay explotación de un servicio a riesgo del contratista (**art. 16.3.d**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente como suministro está la adquisición de energía, primaria o transformada (electricidad, gas)."
+  ],
+  "truco": [
+   "Energía, primaria o transformada: siempre suministro. Y nunca excluido: la exclusión del art. 9 es de valores y propiedades incorporales, no de energía."
+  ]
+ },
+ "vo-07-011": {
+  "justificaciones": [
+   "No. Cuatro años es la vigencia inicial, no el tope con prórrogas (**art. 16.2 LGS**).",
+   "No. Cinco años no es el tope: el límite total es de seis (**art. 16.2 LGS**).",
+   "Es esta. Cuatro años de vigencia inicial y, con prórrogas, seis años en total (**art. 16.2 LGS**).",
+   "No. Diez años supera el tope: son seis (**art. 16.2 LGS**)."
+  ],
+  "truco": [
+   "Convenio de colaboración (Ley 38/2003, art. 16.2): 4 años de vigencia inicial; las prórrogas no pueden pasar de lo que dure el periodo inicial; y el total nunca pasa de 6. Cuatro más dos: son los dos números que hay que recordar."
+  ],
+  "razona": [
+   "Vigencia inicial: 4 años.",
+   "Las prórrogas no pueden pasar de lo que dure el periodo inicial: otros 4 años como máximo.",
+   "Pero el total no puede exceder de 6 años: 4 + 2. Manda el límite total."
+  ],
+  "precepto": "Art. 16.2 de la Ley 38/2003"
+ },
+ "vo-08-007": {
+  "justificaciones": [
+   "No. Sí puede haber contratos mixtos, en las condiciones del art. 34.2 (**art. 18**).",
+   "Es esta. Suministro: adquisición o arrendamiento de productos o bienes (muebles, según la ley) (**art. 16.1**). Es la única opción sin error grave.",
+   "No. Los servicios incluyen los de ejecución sucesiva y precio unitario (**art. 17**), no los excluyen.",
+   "No. La ley no dice que no exista el contrato de concesión de suministro: simplemente la LCSP no lo regula como tipo propio."
+  ],
+  "ojo": "La opción b omite «muebles»: el art. 16.1 habla de productos o bienes muebles. Aun así es la menos mala, porque las demás contradicen la ley.",
+  "en_clase": [
+   "Esquema de clase para distinguir los contratos típicos por su objeto: obras = bien inmueble; suministro = bien mueble; servicios = hacer algo (una actividad o un resultado). Las concesiones añaden explotación y riesgo operacional."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "pr-02-001": {
+  "justificaciones": [
+   "No. La fabricación de un bien mueble no es obra, que es un inmueble (**art. 13**). Es suministro (**art. 16.3.c**).",
+   "Es esta. Los contratos de fabricación con características fijadas por la entidad contratante son de suministro (**art. 16.3.c**).",
+   "No. Se entrega un bien, no se presta un hacer: es suministro (**art. 16.3.c**).",
+   "No. No está excluido de la LCSP: es un contrato típico de suministro (**art. 16.3.c**)."
+  ],
+  "en_clase": [
+   "Fabricación a medida: aunque la Administración fije las características peculiares del bien e incluso aporte los materiales, sigue siendo suministro (el objeto es un bien mueble), no obras ni servicios.",
+   "Apuntes del art. 299: a los contratos de fabricación se les aplican las normas generales y especiales del contrato de obras que el órgano de contratación determine en el PCAP, salvo las de publicidad y procedimiento de adjudicación, que siguen al suministro. Ejemplo de clase: unos bancos para un parque se ejecutan con normas de obras, pero para saber si valen como contrato menor se mira el umbral del suministro (menos de 15.000 €), no el de obras."
+  ],
+  "truco": [
+   "Si ves «fabricación» con «características peculiares fijadas por la entidad contratante», marca suministro. No te dejes llevar por que suene a obras o a servicios."
+  ]
+ },
+ "pr-02-003": {
+  "justificaciones": [
+   "No. La energía no es una obra (**art. 13**). Es suministro (**art. 16.3.d**).",
+   "Es esta. La adquisición de energía primaria o transformada es suministro (**art. 16.3.d**).",
+   "No. La energía es un bien que se adquiere, no un hacer: es suministro (**art. 16.3.d**).",
+   "No. La energía no está excluida de la LCSP: es suministro (**art. 16.3.d**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente como suministro está la adquisición de energía, primaria o transformada (electricidad, gas)."
+  ],
+  "truco": [
+   "Energía, primaria o transformada: siempre suministro. Y nunca excluido: la exclusión del art. 9 es de valores y propiedades incorporales, no de energía."
+  ]
+ },
+ "pr-02-006": {
+  "justificaciones": [
+   "No. Un vehículo es un bien mueble, no una obra (**art. 13**). Su arrendamiento es suministro (**art. 16.1**).",
+   "Es esta. El arrendamiento de bienes muebles, como vehículos, es contrato de suministro (**art. 16.1**).",
+   "No. Alquilar vehículos no es una prestación de hacer: es arrendar bienes muebles, suministro (**art. 16.1**).",
+   "No. Los bienes muebles arrendados no están excluidos: es suministro (**art. 16.1**). Se excluye el arrendamiento de inmuebles (**art. 9**)."
+  ],
+  "en_clase": [
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero).",
+   "Art. 298, en tus apuntes: en el arrendamiento de bienes muebles el mantenimiento corre a cargo del arrendador. El arrendamiento de bienes inmuebles, en cambio, no es suministro ni obras: es un negocio excluido de la LCSP (art. 9)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "pr-02-011": {
+  "justificaciones": [
+   "No. Una licencia de software no es una obra (**art. 13**). Es suministro (**art. 16.3.b**).",
+   "Es esta. La adquisición de programas de ordenador, en forma de licencias, es suministro (**art. 16.3.b**). Solo sería servicios si se desarrollara a medida.",
+   "No. Comprar una licencia estándar no es un hacer: es suministro. Servicios serían los programas a medida (**art. 16.3.b**).",
+   "No. Los programas de ordenador no están excluidos: son la excepción a la exclusión de propiedades incorporales (**art. 16.2**)."
+  ],
+  "en_clase": [
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro.",
+   "Recordatorio de clase (art. 9): quedan excluidos los negocios sobre valores negociables y propiedades incorporales (patentes, derechos de autor), salvo los programas de ordenador. Por eso una licencia estándar de software sí es suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Es la excepción que más cae. Y no confundas «a medida» del software con la fabricación de bienes: unas mesas a medida siguen siendo suministro."
+  ]
+ },
+ "pr-02-015": {
+  "justificaciones": [
+   "No. Los equipos de telecomunicaciones no son una obra (**art. 13**). Son suministro (**art. 16.3.b**).",
+   "Es esta. La adquisición y el arrendamiento de equipos de telecomunicaciones es suministro (**art. 16.3.b**).",
+   "No. Es la compra o alquiler de bienes, no un hacer: suministro (**art. 16.3.b**).",
+   "No. No está excluido de la LCSP: es un contrato típico de suministro (**art. 16.3.b**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente: adquisición o arrendamiento de equipos y sistemas de telecomunicaciones o de tratamiento de la información, incluido el software estándar asociado (hardware y programas)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "pr-06-001": {
+  "justificaciones": [
+   "Es esta. Arrendamiento de bienes muebles: suministro (**art. 16.1**); privado, porque la celebra una fundación del sector público (**art. 26.1.b**); y sujeto a regulación armonizada, porque 250.000 € supera los 216.000 € (**art. 21.1.b**).",
+   "No. Es suministro, no servicios: arrendar bienes muebles lo es (**art. 16.1**).",
+   "No. Es privado: una fundación del sector público no es Administración Pública (**art. 26.1.b**).",
+   "No. Sí está sujeto: 250.000 € supera el umbral de 216.000 € (**art. 21.1.b**)."
+  ],
+  "en_clase": [
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Método para estos casos prácticos en tres pasos: 1) tipo por el objeto (suministro, servicios, obras); 2) administrativo o privado según quién contrata (Administración Pública, administrativo; poder adjudicador que no es Administración, o ente que no es poder adjudicador, privado); 3) regulación armonizada si el valor estimado es igual o superior al umbral (140.000 € AGE, OOAA y entidades gestoras de la Seguridad Social; 216.000 € resto)."
+  ],
+  "razona": [
+   "Tipo: arrendamiento de bienes muebles, suministro.",
+   "Quién contrata: una fundación del sector público, que es poder adjudicador pero no Administración Pública: contrato privado.",
+   "Umbral: no es AGE ni OOAA, así que 216.000 €. El valor estimado, 250.000 €, es igual o superior: regulación armonizada."
+  ]
+ },
+ "pr-06-008": {
+  "justificaciones": [
+   "No. No está sujeto: la AESA no es de las entidades del umbral de 140.000 €, sino del de 216.000 € (**art. 21.1.b**), y 180.000 € no lo alcanza.",
+   "No. Es suministro, no servicios: arrendar equipos lo es (**art. 16.3.b**).",
+   "Es esta. Suministro, administrativo y no sujeto a regulación armonizada: 180.000 € no alcanza el umbral de 216.000 € (**art. 21.1.b**).",
+   "No. Es administrativo: una agencia estatal es Administración Pública (**art. 25.1.a**)."
+  ],
+  "ojo": "El umbral de 140.000 € es solo para la AGE, sus Organismos Autónomos y las Entidades Gestoras y Servicios Comunes de la Seguridad Social. Una agencia estatal queda en el de 216.000 €.",
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente: adquisición o arrendamiento de equipos y sistemas de telecomunicaciones o de tratamiento de la información, incluido el software estándar asociado (hardware y programas)."
+  ],
+  "truco": [
+   "Método para estos casos prácticos en tres pasos: 1) tipo por el objeto (suministro, servicios, obras); 2) administrativo o privado según quién contrata (Administración Pública, administrativo; poder adjudicador que no es Administración, o ente que no es poder adjudicador, privado); 3) regulación armonizada si el valor estimado es igual o superior al umbral (140.000 € AGE, OOAA y entidades gestoras de la Seguridad Social; 216.000 € resto)."
+  ],
+  "razona": [
+   "Tipo: arrendamiento de equipos, suministro.",
+   "Quién contrata: una agencia estatal, Administración Pública: contrato administrativo.",
+   "Umbral: no es AGE ni OOAA, 216.000 €. El valor, 180.000 €, es inferior: no es regulación armonizada."
+  ]
+ },
+ "pr-06-009": {
+  "justificaciones": [
+   "No. No está sujeto: el Ayuntamiento tiene umbral de 216.000 € y 205.000 € no lo alcanza (**art. 21.1.b**).",
+   "Es esta. Suministro (energía), administrativo (Ayuntamiento) y no sujeto a regulación armonizada, porque 205.000 € es menos de 216.000 € (**art. 21.1.b**).",
+   "No. Es suministro, no servicios: la energía eléctrica lo es (**art. 16.3.d**).",
+   "No. Es administrativo: un Ayuntamiento es Administración Pública (**art. 25.1.a**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente como suministro está la adquisición de energía, primaria o transformada (electricidad, gas)."
+  ],
+  "truco": [
+   "Método para estos casos prácticos en tres pasos: 1) tipo por el objeto (suministro, servicios, obras); 2) administrativo o privado según quién contrata (Administración Pública, administrativo; poder adjudicador que no es Administración, o ente que no es poder adjudicador, privado); 3) regulación armonizada si el valor estimado es igual o superior al umbral (140.000 € AGE, OOAA y entidades gestoras de la Seguridad Social; 216.000 € resto)."
+  ],
+  "razona": [
+   "Tipo: adquisición de energía, suministro.",
+   "Quién contrata: un Ayuntamiento, Administración Pública: administrativo.",
+   "Umbral: 216.000 €. El valor, 205.000 €, es inferior: no regulación armonizada."
+  ]
+ },
+ "pr-07-001": {
+  "justificaciones": [
+   "No. Es suministro, no servicios: adquirir programas estándar lo es (**art. 16.3.b**).",
+   "No. No está sujeto: la Diputación tiene umbral de 216.000 € y 215.000 € no lo alcanza (**art. 21.1.b**).",
+   "No. Es administrativo: una Diputación es Administración Pública (**art. 25.1.a**).",
+   "Es esta. Suministro (programa estándar), administrativo (Diputación) y no sujeto a regulación armonizada, porque 215.000 € es menos de 216.000 € (**art. 21.1.b**)."
+  ],
+  "en_clase": [
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Método para estos casos prácticos en tres pasos: 1) tipo por el objeto (suministro, servicios, obras); 2) administrativo o privado según quién contrata (Administración Pública, administrativo; poder adjudicador que no es Administración, o ente que no es poder adjudicador, privado); 3) regulación armonizada si el valor estimado es igual o superior al umbral (140.000 € AGE, OOAA y entidades gestoras de la Seguridad Social; 216.000 € resto)."
+  ],
+  "razona": [
+   "Tipo: programa informático estándar, suministro.",
+   "Quién contrata: una Diputación, Administración Pública: administrativo.",
+   "Umbral: 216.000 €. El valor, 215.000 €, queda 1.000 € por debajo: no regulación armonizada."
+  ]
+ },
+ "pr-07-005": {
+  "justificaciones": [
+   "No. Es privado: una mutua no es Administración Pública (**art. 26.1.b**).",
+   "No. Es suministro, no obras: adquirir un sistema de equipos lo es (**art. 16.3.b**).",
+   "Es esta. Suministro (sistema de equipos), privado (mutua) y sujeto a regulación armonizada, porque 230.000 € supera los 216.000 € (**art. 21.1.b**).",
+   "No. Es suministro y sí está sujeto: 230.000 € supera el umbral de 216.000 € (**art. 21.1.b**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente: adquisición o arrendamiento de equipos y sistemas de telecomunicaciones o de tratamiento de la información, incluido el software estándar asociado (hardware y programas)."
+  ],
+  "truco": [
+   "Método para estos casos prácticos en tres pasos: 1) tipo por el objeto (suministro, servicios, obras); 2) administrativo o privado según quién contrata (Administración Pública, administrativo; poder adjudicador que no es Administración, o ente que no es poder adjudicador, privado); 3) regulación armonizada si el valor estimado es igual o superior al umbral (140.000 € AGE, OOAA y entidades gestoras de la Seguridad Social; 216.000 € resto)."
+  ],
+  "razona": [
+   "Tipo: sistema de control de accesos, equipos: suministro.",
+   "Quién contrata: una mutua colaboradora con la Seguridad Social, poder adjudicador que no es Administración Pública: privado.",
+   "Umbral: 216.000 €. El valor, 230.000 €, lo supera: regulación armonizada."
+  ]
+ },
+ "pr-07-008": {
+  "justificaciones": [
+   "No. Es suministro, no servicios: arrendar con opción de compra lo es (**art. 16.1**).",
+   "Es esta. Suministro (arrendamiento con opción de compra), administrativo y no sujeto a regulación armonizada, porque 138.000 € no alcanza los 140.000 € de la AGE y sus organismos autónomos (**art. 21.1.a**).",
+   "No. Es administrativo: un Organismo Autónomo es Administración Pública (**art. 25.1.a**).",
+   "No. No está sujeto: 138.000 € no alcanza 140.000 € (**art. 21.1.a**)."
+  ],
+  "en_clase": [
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Método para estos casos prácticos en tres pasos: 1) tipo por el objeto (suministro, servicios, obras); 2) administrativo o privado según quién contrata (Administración Pública, administrativo; poder adjudicador que no es Administración, o ente que no es poder adjudicador, privado); 3) regulación armonizada si el valor estimado es igual o superior al umbral (140.000 € AGE, OOAA y entidades gestoras de la Seguridad Social; 216.000 € resto)."
+  ],
+  "razona": [
+   "Tipo: arrendamiento con opción de compra, suministro.",
+   "Quién contrata: un organismo autónomo de la AGE, Administración Pública: administrativo.",
+   "Umbral: 140.000 € (AGE y OOAA). El valor, 138.000 €, queda 2.000 € por debajo: no regulación armonizada."
+  ]
+ },
+ "pr-12-009": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. Los valores negociables no son suministro (**art. 16.2**): están excluidos (**art. 9**).",
+   "Es verdadera, así que no se marca. Sí es suministro: equipos de telecomunicaciones (**art. 16.3.b**).",
+   "Es verdadera, así que no se marca. Sí es suministro: fabricación con características fijadas previamente por el Ministerio (**art. 16.3.c**).",
+   "Es verdadera, así que no se marca. Sí es suministro: adquisición de energía (**art. 16.3.d**)."
+  ],
+  "en_clase": [
+   "Recordatorio de clase (art. 9): quedan excluidos los negocios sobre valores negociables y propiedades incorporales (patentes, derechos de autor), salvo los programas de ordenador. Por eso una licencia estándar de software sí es suministro."
+  ],
+  "truco": [
+   "En las preguntas «cuál NO es suministro» busca el intruso por este orden: programa hecho a medida (servicios), valores negociables o propiedades incorporales (excluidos), edificio (excluido) o un hacer (servicios)."
+  ]
+ },
+ "pr-14-003": {
+  "justificaciones": [
+   "No. No es de servicios: tiene por objeto el arrendamiento de bienes muebles, que la ley incluye en el suministro (**art. 16.1**).",
+   "Es esta. El arrendamiento de bienes muebles, como el mobiliario, es contrato de suministro (**art. 16.1**).",
+   "No. No es administrativo especial: encaja en un tipo nominado, el de suministro (**art. 16.1**).",
+   "No. Lo celebra una Administración Pública, luego es administrativo, no privado (**art. 25.1.a**)."
+  ],
+  "en_clase": [
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "pr-22-018": {
+  "justificaciones": [
+   "No. No es de servicios: es arrendamiento de bienes muebles (**art. 16.1**).",
+   "No. No es administrativo especial: encaja en suministro (**art. 16.1**).",
+   "Es esta. El arrendamiento con opción de compra de bienes muebles, como los terminales, es suministro (**art. 16.1**).",
+   "No. Está sujeto a la LCSP: no es un contrato excluido de su ámbito."
+  ],
+  "en_clase": [
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "pr-24-011": {
+  "justificaciones": [
+   "Es esta. La adquisición de energía primaria o transformada es suministro (**art. 16.3.d**).",
+   "No. No es mixto: la ley lo califica expresamente como suministro (**art. 16.3.d**).",
+   "No. No es de servicios: la energía es un bien que se adquiere (**art. 16.3.d**).",
+   "No. No es concesión de servicios: no hay explotación de un servicio con riesgo operacional (**art. 16.3.d**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente como suministro está la adquisición de energía, primaria o transformada (electricidad, gas)."
+  ],
+  "truco": [
+   "Energía, primaria o transformada: siempre suministro. Y nunca excluido: la exclusión del art. 9 es de valores y propiedades incorporales, no de energía."
+  ]
+ },
+ "pr-25-013": {
+  "justificaciones": [
+   "No. No es de servicios: se entregan bienes elaborados (**art. 16.3.c**).",
+   "No. No es de obras: no hay construcción de un inmueble, sino fabricación de bienes muebles (**art. 16.3.c**).",
+   "Es esta. Los contratos de fabricación con características peculiares fijadas por la entidad son suministro (**art. 16.3.c**).",
+   "No. Está dentro del ámbito de la LCSP: es un suministro típico."
+  ],
+  "en_clase": [
+   "Fabricación a medida: aunque la Administración fije las características peculiares del bien e incluso aporte los materiales, sigue siendo suministro (el objeto es un bien mueble), no obras ni servicios.",
+   "Apuntes del art. 299: a los contratos de fabricación se les aplican las normas generales y especiales del contrato de obras que el órgano de contratación determine en el PCAP, salvo las de publicidad y procedimiento de adjudicación, que siguen al suministro. Ejemplo de clase: unos bancos para un parque se ejecutan con normas de obras, pero para saber si valen como contrato menor se mira el umbral del suministro (menos de 15.000 €), no el de obras."
+  ],
+  "truco": [
+   "Si ves «fabricación» con «características peculiares fijadas por la entidad contratante», marca suministro. No te dejes llevar por que suene a obras o a servicios."
+  ]
+ },
+ "pr-27-001": {
+  "justificaciones": [
+   "Es esta. Los contratos de fabricación con características peculiares fijadas por la entidad son contratos de suministro (**art. 16.3.c**).",
+   "No. No son contratos de obras: se fabrican bienes muebles, no se construye un inmueble (**art. 16.3.c**).",
+   "No. No son contratos de servicios: se entrega un bien (**art. 16.3.c**).",
+   "No. No son contratos mixtos: la ley los califica como suministro (**art. 16.3.c**)."
+  ],
+  "en_clase": [
+   "Fabricación a medida: aunque la Administración fije las características peculiares del bien e incluso aporte los materiales, sigue siendo suministro (el objeto es un bien mueble), no obras ni servicios.",
+   "Apuntes del art. 299: a los contratos de fabricación se les aplican las normas generales y especiales del contrato de obras que el órgano de contratación determine en el PCAP, salvo las de publicidad y procedimiento de adjudicación, que siguen al suministro. Ejemplo de clase: unos bancos para un parque se ejecutan con normas de obras, pero para saber si valen como contrato menor se mira el umbral del suministro (menos de 15.000 €), no el de obras."
+  ],
+  "truco": [
+   "Si ves «fabricación» con «características peculiares fijadas por la entidad contratante», marca suministro. No te dejes llevar por que suene a obras o a servicios."
+  ]
+ },
+ "pr-27-011": {
+  "justificaciones": [
+   "No. Adquirir o arrendar equipos de telecomunicaciones o de tratamiento de la información no es una obra (**art. 16.3.b**).",
+   "Es esta. La adquisición y el arrendamiento de estos equipos, dispositivos y programas son contratos de suministro (**art. 16.3.b**).",
+   "No. El contrato de servicios tiene por objeto prestaciones de hacer, no adquirir equipos (**art. 17**).",
+   "No. El contrato mixto combina prestaciones de distinto tipo, y aquí solo hay suministro (**art. 18**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente: adquisición o arrendamiento de equipos y sistemas de telecomunicaciones o de tratamiento de la información, incluido el software estándar asociado (hardware y programas).",
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Es la excepción que más cae. Y no confundas «a medida» del software con la fabricación de bienes: unas mesas a medida siguen siendo suministro."
+  ]
+ },
+ "pr-51-008": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí es suministro: el arrendamiento de bienes muebles (**art. 16.1**).",
+   "Es verdadera, así que no se marca. Sí es suministro: la fabricación con características fijadas por la Administración (**art. 16.3.c**).",
+   "Es verdadera, así que no se marca. Sí es suministro: la compraventa de equipos informáticos (**art. 16.3.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. No es suministro: el programa informático desarrollado a medida es contrato de servicios (**art. 16.3.b**)."
+  ],
+  "en_clase": [
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Es la excepción que más cae. Y no confundas «a medida» del software con la fabricación de bienes: unas mesas a medida siguen siendo suministro.",
+   "En las preguntas «cuál NO es suministro» busca el intruso por este orden: programa hecho a medida (servicios), valores negociables o propiedades incorporales (excluidos), edificio (excluido) o un hacer (servicios)."
+  ]
+ },
+ "pr-53-005": {
+  "justificaciones": [
+   "Es esta. Los uniformes se fabrican con características fijadas por el contratante, y esos contratos de fabricación son suministro (**art. 16.3.c**).",
+   "No. Aquí el empresario fabrica y entrega los bienes, no presta un servicio (**art. 16.3.c**).",
+   "No. No hay mixto: el objeto es una sola prestación, de suministro (**art. 18**).",
+   "No. No es un contrato administrativo especial: encaja en el tipo nominado de suministro (**art. 16.3.c**)."
+  ],
+  "ojo": "Uniformes es el ejemplo de tus apuntes: cualquier bien mueble fabricado a medida (uniformes, mobiliario) sigue siendo suministro.",
+  "en_clase": [
+   "Fabricación a medida: aunque la Administración fije las características peculiares del bien e incluso aporte los materiales, sigue siendo suministro (el objeto es un bien mueble), no obras ni servicios.",
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Si ves «fabricación» con «características peculiares fijadas por la entidad contratante», marca suministro. No te dejes llevar por que suene a obras o a servicios."
+  ]
+ },
+ "pr-56-015": {
+  "justificaciones": [
+   "Es esta. El convenio dura como máximo cuatro años y, con prórrogas, no puede pasar de seis (**art. 16.2 LGS**).",
+   "No. Es falsa: la prórroga se acuerda por mutuo acuerdo de las partes antes de que acabe el convenio, no mediante autorización escrita del órgano concedente (**art. 16.2 LGS**)."
+  ],
+  "truco": [
+   "Convenio de colaboración (Ley 38/2003, art. 16.2): 4 años de vigencia inicial; las prórrogas no pueden pasar de lo que dure el periodo inicial; y el total nunca pasa de 6. Cuatro más dos: son los dos números que hay que recordar."
+  ],
+  "precepto": "Art. 16.2 de la Ley 38/2003"
+ },
+ "pr-59-004": {
+  "justificaciones": [
+   "No. Un año no es lo que establece el art. 16.2: la vigencia máxima inicial es de cuatro años.",
+   "No. Tres años no es lo que establece el art. 16.2: son cuatro.",
+   "Es esta. El convenio de colaboración no puede durar más de cuatro años, con prórrogas hasta un total de seis (**art. 16.2 LGS**).",
+   "No. Sí viene determinado: cuatro años de vigencia inicial (**art. 16.2 LGS**)."
+  ],
+  "truco": [
+   "Convenio de colaboración (Ley 38/2003, art. 16.2): 4 años de vigencia inicial; las prórrogas no pueden pasar de lo que dure el periodo inicial; y el total nunca pasa de 6. Cuatro más dos: son los dos números que hay que recordar."
+  ],
+  "precepto": "Art. 16.2 de la Ley 38/2003"
+ },
+ "pr-61-016": {
+  "justificaciones": [
+   "No. El arrendamiento de bienes muebles es suministro, no servicio (**art. 16.1**).",
+   "Es esta. Son contratos de suministro la adquisición y el arrendamiento de bienes muebles, como los equipos biométricos (**art. 16.1**).",
+   "No. Es la clase de contrato lo que se pregunta, y no es privado: lo celebra la Administración, así que es administrativo de suministro (**art. 25.1.a**).",
+   "No. No está excluido de la LCSP: es un suministro típico (**art. 16.1**)."
+  ],
+  "en_clase": [
+   "Modalidades de suministro según tus apuntes: comprar bienes muebles, fabricarlos cuando la Administración fija sus características, y arrendarlos (con o sin opción de compra, incluido el leasing o arrendamiento financiero)."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "pr-65-012": {
+  "justificaciones": [
+   "No. No se contrata una prestación de hacer, sino la adquisición de bienes (**art. 16.1**).",
+   "Es esta. La adquisición de las botoneras es suministro, porque tiene por objeto adquirir bienes muebles (**art. 16.1**).",
+   "No. No hay explotación de un servicio por el contratista (**art. 15**).",
+   "No. Lo celebra una Administración Pública, así que es un contrato administrativo (**art. 25.1.a**)."
+  ],
+  "ojo": "Ojo con el contexto: el contrato de mantenimiento de ascensores es de servicios, pero comprar las botoneras de recambio es un suministro aparte.",
+  "en_clase": [
+   "Esquema de clase para distinguir los contratos típicos por su objeto: obras = bien inmueble; suministro = bien mueble; servicios = hacer algo (una actividad o un resultado). Las concesiones añaden explotación y riesgo operacional."
+  ],
+  "truco": [
+   "Primera pregunta ante cualquier contrato de este bloque: ¿lo que se compra o alquila se puede mover? Si sí, es suministro. Si es un edificio, no es ni suministro ni obras: está excluido. Si lo que se contrata es un hacer, es servicios."
+  ]
+ },
+ "pr-66-070": {
+  "justificaciones": [
+   "No. Los contratos de propiedades incorporales no son de suministro (**art. 16.2**).",
+   "No. Los programas de ordenador desarrollados a medida se consideran servicios (**art. 16.3.b**).",
+   "Es esta. La adquisición de energía primaria o transformada es suministro (**art. 16.3.d**).",
+   "No. La redacción del proyecto de obras es un contrato de servicios, no de suministro (**art. 17**)."
+  ],
+  "en_clase": [
+   "Entre los casos que la ley aclara expresamente como suministro está la adquisición de energía, primaria o transformada (electricidad, gas).",
+   "Recordatorio de clase (art. 9): quedan excluidos los negocios sobre valores negociables y propiedades incorporales (patentes, derechos de autor), salvo los programas de ordenador. Por eso una licencia estándar de software sí es suministro."
+  ],
+  "truco": [
+   "En las preguntas «cuál NO es suministro» busca el intruso por este orden: programa hecho a medida (servicios), valores negociables o propiedades incorporales (excluidos), edificio (excluido) o un hacer (servicios)."
+  ]
+ },
+ "pr-68-015": {
+  "justificaciones": [
+   "No. Los equipos y sistemas de telecomunicaciones son suministro (**art. 16.3.b**).",
+   "Es esta. Los programas de ordenador desarrollados a medida se consideran contrato de servicios (**art. 16.3.b**).",
+   "No. La energía primaria es suministro (**art. 16.3.d**).",
+   "No. La energía transformada es suministro (**art. 16.3.d**)."
+  ],
+  "en_clase": [
+   "La trampa clásica del examen, en tus apuntes: un programa de ordenador estándar (Windows, un antivirus) es suministro. Un programa hecho a medida es la única fabricación a medida que se califica como servicios. Cualquier otro bien fabricado a medida (uniformes, mobiliario) sigue siendo suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Es la excepción que más cae. Y no confundas «a medida» del software con la fabricación de bienes: unas mesas a medida siguen siendo suministro."
+  ]
+ }
+}
