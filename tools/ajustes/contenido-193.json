@@ -1,0 +1,278 @@
+{
+ "au-17-008": {
+  "justificaciones": [
+   "No. Falla en dos cosas a la vez: la proporción es de 0,60 euros por cada 1.000 (no 500) y la base excluye el IVA (**art. 193.3**).",
+   "No. La base ya es la de 1.000 euros, pero la cifra es 0,60 y no 0,80, y además el IVA se excluye, no se incluye (**art. 193.3**).",
+   "No. Mezcla la cifra de 0,80 con la base de 500 euros: ninguna de las dos es la legal. Son 0,60 por cada 1.000 (**art. 193.3**).",
+   "Es esta. Las penalidades diarias son de 0,60 euros por cada 1.000 euros del precio del contrato, IVA excluido (**art. 193.3**)."
+  ],
+  "en_clase": [
+   "Demora en el plazo total (apuntes): si es por causas imputables al contratista, la Administración opta entre la resolución o las penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido. El PCAP puede incluir otras penalidades distintas."
+  ],
+  "truco": [
+   "Cifras para grabar: 0,60 euros por cada 1.000 euros, IVA EXCLUIDO, penalidad DIARIA. Múltiplo del 5 %, IVA EXCLUIDO. Las trampas cambian una sola cosa: 0,80 u otra cifra, 500 en vez de 1.000, IVA incluido, semanales o mensuales, 10 % o 15 %.",
+   "En todo el art. 193 el IVA se EXCLUYE. Si una opción dice «IVA incluido», es falsa sin mirar más."
+  ]
+ },
+ "au-17-009": {
+  "justificaciones": [
+   "No. El múltiplo del 5 % es correcto, pero se calcula sobre el precio sin IVA, no con él (**art. 193.4**).",
+   "No. Falla en dos cosas: el múltiplo es del 5 %, no del 10 %, y la base excluye el IVA (**art. 193.4**).",
+   "Es esta. Cada vez que las penalidades alcanzan un múltiplo del 5 % del precio, IVA excluido, el órgano puede resolver o continuar con nuevas penalidades (**art. 193.4**).",
+   "No. Tiene bien la base (IVA excluido), pero el múltiplo legal es del 5 %, no del 10 % (**art. 193.4**)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase (apuntes): contrato de 100.000 euros, IVA excluido. Cada día de retraso son 60 euros (0,60 x 100). Cada vez que lo acumulado alcanza un múltiplo del 5 % del precio (5.000, 10.000, 15.000 euros...), el órgano puede volver a elegir: resolver o seguir imponiendo penalidades."
+  ],
+  "truco": [
+   "Múltiplo del 5 %: el primer importe es el 5 % del precio sin IVA. El 10 % es el segundo múltiplo, el 15 % el tercero. La opción pequeña tipo «3 %» es de relleno.",
+   "En todo el art. 193 el IVA se EXCLUYE. Si una opción dice «IVA incluido», es falsa sin mirar más."
+  ]
+ },
+ "au-17-025": {
+  "justificaciones": [
+   "No. La mora del contratista no precisa intimación previa: llega por el simple paso del tiempo (**art. 193.2**).",
+   "Es esta. El órgano puede incluir en el PCAP penalidades distintas de las legales, siempre que por las características del contrato sean necesarias y se justifique en el expediente (**art. 193.3**).",
+   "No. «En ningún caso» es falso: caben penalidades por plazos parciales si el pliego lo prevé o si la demora hace presumir que no se cumplirá el plazo total (**art. 193.5**).",
+   "No. Para optar por la resolución por demora la causa tiene que ser imputable al contratista (**art. 193.3**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes, art. 193): el contratista debe cumplir el plazo total y también los parciales. Cae en mora por el simple paso del tiempo y no hace falta intimación previa. Ejemplo de clase: una carretera en cinco años (plazo total) con un hito cada año (plazos parciales); llegar tarde al hito del año 2 es incumplir un plazo parcial aunque luego se acabe a tiempo.",
+   "Demora en el plazo total (apuntes): si es por causas imputables al contratista, la Administración opta entre la resolución o las penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido. El PCAP puede incluir otras penalidades distintas.",
+   "Plazos parciales (apuntes): mismas facultades, pero solo si se previó en el PCAP o si la demora parcial hace presumir razonablemente que no se cumplirá el plazo total. Si no pasa ninguna de las dos cosas, no se puede sancionar un retraso parcial. En la carretera: si llegas tarde al hito del año 1 pero vas tan despacio que ya es evidente que no acabarás en cinco años, sí se puede actuar."
+  ],
+  "truco": [
+   "Mora: sin intimación previa. Cualquier opción que diga «previa intimación» o «previo aviso» en la demora es trampa. La mora llega sola con el paso del tiempo.",
+   "Plazos parciales: no se penaliza por defecto. Solo si lo dice el PCAP o si el retraso hace presumir que no se cumplirá el plazo total. Si el enunciado dice que el retraso se recupera después, la respuesta es que no procede penalizar."
+  ]
+ },
+ "of-06-007": {
+  "justificaciones": [
+   "No. La resolución no es obligatoria: la Administración puede optar entre resolver o imponer penalidades (**art. 193.3**).",
+   "Es esta. Si la demora en el plazo total es imputable al contratista, la Administración puede optar entre la resolución o la imposición de penalidades (**art. 193.3**).",
+   "No. Suma dos errores: no hay intimación previa (**art. 193.2**) y la resolución no es obligatoria, es una opción (**art. 193.3**).",
+   "No. Acierta con la opción entre resolver o penalizar, pero añade una intimación previa que la ley no exige (**art. 193.2**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes, art. 193): el contratista debe cumplir el plazo total y también los parciales. Cae en mora por el simple paso del tiempo y no hace falta intimación previa. Ejemplo de clase: una carretera en cinco años (plazo total) con un hito cada año (plazos parciales); llegar tarde al hito del año 2 es incumplir un plazo parcial aunque luego se acabe a tiempo.",
+   "Demora en el plazo total (apuntes): si es por causas imputables al contratista, la Administración opta entre la resolución o las penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido. El PCAP puede incluir otras penalidades distintas."
+  ],
+  "truco": [
+   "La Administración PUEDE optar, no DEBE resolver. Opciones con «procederá a la resolución», «deberá resolver» o «resolución con penalidades a la vez» son falsas: son alternativas.",
+   "Mora: sin intimación previa. Cualquier opción que diga «previa intimación» o «previo aviso» en la demora es trampa. La mora llega sola con el paso del tiempo."
+  ]
+ },
+ "of-06-013": {
+  "justificaciones": [
+   "No. El múltiplo es del 5 %, no del 15 %. El 15 % es solo el tercer múltiplo (**art. 193.4**).",
+   "Es esta. Cada vez que las penalidades alcanzan un múltiplo del 5 % del precio, IVA excluido, el órgano puede resolver o seguir con nuevas penalidades (**art. 193.4**).",
+   "No. El múltiplo es del 5 %, no del 20 % (**art. 193.4**).",
+   "No. El 10 % es el segundo múltiplo del 5 %, no el múltiplo legal (**art. 193.4**)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase (apuntes): contrato de 100.000 euros, IVA excluido. Cada día de retraso son 60 euros (0,60 x 100). Cada vez que lo acumulado alcanza un múltiplo del 5 % del precio (5.000, 10.000, 15.000 euros...), el órgano puede volver a elegir: resolver o seguir imponiendo penalidades."
+  ],
+  "truco": [
+   "Múltiplo del 5 %: el primer importe es el 5 % del precio sin IVA. El 10 % es el segundo múltiplo, el 15 % el tercero. La opción pequeña tipo «3 %» es de relleno."
+  ]
+ },
+ "of-06-016": {
+  "justificaciones": [
+   "No. La cifra legal es de 0,60 euros, no de 0,40 (**art. 193.3**).",
+   "No. La cifra legal es de 0,60 euros, no de 0,50 (**art. 193.3**).",
+   "Es esta. Las penalidades diarias son de 0,60 euros por cada 1.000 euros del precio del contrato, IVA excluido (**art. 193.3**).",
+   "No. La cifra legal es de 0,60 euros, no de 0,80 (**art. 193.3**)."
+  ],
+  "en_clase": [
+   "Demora en el plazo total (apuntes): si es por causas imputables al contratista, la Administración opta entre la resolución o las penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido. El PCAP puede incluir otras penalidades distintas."
+  ],
+  "truco": [
+   "Cifras para grabar: 0,60 euros por cada 1.000 euros, IVA EXCLUIDO, penalidad DIARIA. Múltiplo del 5 %, IVA EXCLUIDO. Las trampas cambian una sola cosa: 0,80 u otra cifra, 500 en vez de 1.000, IVA incluido, semanales o mensuales, 10 % o 15 %."
+  ]
+ },
+ "vo-06-007": {
+  "justificaciones": [
+   "No. La resolución y las penalidades son alternativas, no se imponen a la vez, y la resolución no es obligatoria (**art. 193.3**).",
+   "Es esta. Puede optar entre resolver o imponer penalidades, siempre que la demora sea imputable al contratista (**art. 193.3**).",
+   "No. Suma dos errores: no hay intimación previa (**art. 193.2**) y la resolución no es obligatoria (**art. 193.3**).",
+   "No. Solo puede optar si la demora es imputable al contratista. Si no lo es, no hay ni resolución ni penalidades por esta causa (**art. 193.3**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes, art. 193): el contratista debe cumplir el plazo total y también los parciales. Cae en mora por el simple paso del tiempo y no hace falta intimación previa. Ejemplo de clase: una carretera en cinco años (plazo total) con un hito cada año (plazos parciales); llegar tarde al hito del año 2 es incumplir un plazo parcial aunque luego se acabe a tiempo.",
+   "Demora en el plazo total (apuntes): si es por causas imputables al contratista, la Administración opta entre la resolución o las penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido. El PCAP puede incluir otras penalidades distintas."
+  ],
+  "truco": [
+   "La Administración PUEDE optar, no DEBE resolver. Opciones con «procederá a la resolución», «deberá resolver» o «resolución con penalidades a la vez» son falsas: son alternativas.",
+   "Mora: sin intimación previa. Cualquier opción que diga «previa intimación» o «previo aviso» en la demora es trampa. La mora llega sola con el paso del tiempo."
+  ]
+ },
+ "vo-06-008": {
+  "justificaciones": [
+   "No. El múltiplo del 5 % es correcto, pero se calcula sobre el precio sin IVA (**art. 193.4**).",
+   "Es esta. Cada vez que las penalidades alcanzan un múltiplo del 5 por 100 del precio, IVA excluido, el órgano puede resolver o continuar con nuevas penalidades (**art. 193.4**).",
+   "No. Falla en dos cosas: el múltiplo es del 5 y no del 3, y el IVA se excluye (**art. 193.4**).",
+   "No. Tiene bien la base (IVA excluido), pero el múltiplo es del 5 por ciento, no del 3 (**art. 193.4**)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase (apuntes): contrato de 100.000 euros, IVA excluido. Cada día de retraso son 60 euros (0,60 x 100). Cada vez que lo acumulado alcanza un múltiplo del 5 % del precio (5.000, 10.000, 15.000 euros...), el órgano puede volver a elegir: resolver o seguir imponiendo penalidades."
+  ],
+  "truco": [
+   "Múltiplo del 5 %: el primer importe es el 5 % del precio sin IVA. El 10 % es el segundo múltiplo, el 15 % el tercero. La opción pequeña tipo «3 %» es de relleno.",
+   "En todo el art. 193 el IVA se EXCLUYE. Si una opción dice «IVA incluido», es falsa sin mirar más."
+  ]
+ },
+ "vo-06-009": {
+  "justificaciones": [
+   "No. La resolución es una de las dos opciones, pero las penalidades son diarias, no semanales (**art. 193.3**).",
+   "No. La suspensión no es una opción prevista para la demora total: son la resolución o las penalidades diarias (**art. 193.3**).",
+   "Es esta. Ante la demora en el plazo total imputable al contratista, la Administración puede optar por la resolución o por las penalidades diarias (**art. 193.3**).",
+   "No. Ni la suspensión ni la modificación del contrato son la respuesta legal a la demora (**art. 193.3**)."
+  ],
+  "en_clase": [
+   "Demora en el plazo total (apuntes): si es por causas imputables al contratista, la Administración opta entre la resolución o las penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido. El PCAP puede incluir otras penalidades distintas."
+  ],
+  "truco": [
+   "Cifras para grabar: 0,60 euros por cada 1.000 euros, IVA EXCLUIDO, penalidad DIARIA. Múltiplo del 5 %, IVA EXCLUIDO. Las trampas cambian una sola cosa: 0,80 u otra cifra, 500 en vez de 1.000, IVA incluido, semanales o mensuales, 10 % o 15 %.",
+   "La Administración PUEDE optar, no DEBE resolver. Opciones con «procederá a la resolución», «deberá resolver» o «resolución con penalidades a la vez» son falsas: son alternativas."
+  ]
+ },
+ "vo-13-005": {
+  "justificaciones": [
+   "Es esta. La Administración puede optar por resolver o por penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido (**art. 193.3**).",
+   "No. La proporción es de 0,60 euros, no de 0,45 (**art. 193.3**).",
+   "No. La resolución no es obligatoria: la ley dice que la Administración «podrá optar» (**art. 193.3**).",
+   "No. Suma dos errores: la resolución no es obligatoria y las penalidades son diarias, no mensuales (**art. 193.3**)."
+  ],
+  "en_clase": [
+   "Demora en el plazo total (apuntes): si es por causas imputables al contratista, la Administración opta entre la resolución o las penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido. El PCAP puede incluir otras penalidades distintas."
+  ],
+  "truco": [
+   "Cifras para grabar: 0,60 euros por cada 1.000 euros, IVA EXCLUIDO, penalidad DIARIA. Múltiplo del 5 %, IVA EXCLUIDO. Las trampas cambian una sola cosa: 0,80 u otra cifra, 500 en vez de 1.000, IVA incluido, semanales o mensuales, 10 % o 15 %.",
+   "La Administración PUEDE optar, no DEBE resolver. Opciones con «procederá a la resolución», «deberá resolver» o «resolución con penalidades a la vez» son falsas: son alternativas."
+  ]
+ },
+ "pr-43-008": {
+  "justificaciones": [
+   "Es esta. El contratista debe cumplir el plazo total y los parciales, y la mora llega sin intimación previa (**art. 193.1** y **art. 193.2**).",
+   "No. La mora no se limita al plazo total: el contratista también está obligado a cumplir los plazos parciales (**art. 193.1**).",
+   "No. Acierta con los dos tipos de plazo, pero la mora no requiere intimación previa (**art. 193.2**).",
+   "No. Se equivoca en las dos cosas: no se limita al plazo total (**art. 193.1**) y no exige intimación previa (**art. 193.2**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes, art. 193): el contratista debe cumplir el plazo total y también los parciales. Cae en mora por el simple paso del tiempo y no hace falta intimación previa. Ejemplo de clase: una carretera en cinco años (plazo total) con un hito cada año (plazos parciales); llegar tarde al hito del año 2 es incumplir un plazo parcial aunque luego se acabe a tiempo."
+  ],
+  "truco": [
+   "Mora: sin intimación previa. Cualquier opción que diga «previa intimación» o «previo aviso» en la demora es trampa. La mora llega sola con el paso del tiempo."
+  ]
+ },
+ "pr-43-009": {
+  "justificaciones": [
+   "No. 50 euros no sale de la proporción legal. El cálculo es 500.000 / 1.000 = 500 y 500 x 0,60 = 300 euros (**art. 193.3**).",
+   "Es esta. El precio es 500.000 euros, IVA excluido, y la penalidad diaria legal es de 0,60 euros por cada 1.000 euros, así que son 300 euros al día (**art. 193.3**).",
+   "No. 5.000 euros multiplica por diez el resultado correcto: la penalidad legal es de 300 euros al día (**art. 193.3**).",
+   "No. En la demora en el plazo total la ley fija una penalidad aunque el PCAP no diga nada (**art. 193.3**)."
+  ],
+  "en_clase": [
+   "Atención (apuntes): en el cumplimiento defectuoso y en el incumplimiento parcial las penalidades deben estar en los pliegos. En la demora en el plazo total no: aunque el pliego no diga nada, se aplican los 0,60 euros por 1.000. La cuantía la fija la ley y el pliego solo puede cambiarla por otra distinta.",
+   "Ejemplo de clase (apuntes): contrato de 100.000 euros, IVA excluido. Cada día de retraso son 60 euros (0,60 x 100). Cada vez que lo acumulado alcanza un múltiplo del 5 % del precio (5.000, 10.000, 15.000 euros...), el órgano puede volver a elegir: resolver o seguir imponiendo penalidades."
+  ],
+  "truco": [
+   "Cálculo rápido de la penalidad diaria: precio sin IVA entre 1.000 y por 0,60. Con 100.000 euros: 100 x 0,60 = 60 euros al día. Con 500.000: 500 x 0,60 = 300 euros al día. Con 60.000: 60 x 0,60 = 36 euros al día.",
+   "En todo el art. 193 el IVA se EXCLUYE. Si una opción dice «IVA incluido», es falsa sin mirar más."
+  ],
+  "razona": [
+   "Paso 1: el precio sin IVA es 500.000 euros.",
+   "Paso 2: se divide entre 1.000: 500.",
+   "Paso 3: se multiplica por 0,60 euros: 500 x 0,60 = 300 euros al día."
+  ]
+ },
+ "pr-43-010": {
+  "justificaciones": [
+   "No. 15.000 euros es el 3 % del precio, no un múltiplo del 5 % (**art. 193.4**).",
+   "Es esta. El primer múltiplo del 5 % de 500.000 euros son 25.000 euros, y a partir de ahí el órgano puede resolver (**art. 193.4**).",
+   "No. 50.000 euros es el 10 %, que sería el segundo múltiplo, no el primero (**art. 193.4**).",
+   "No. Haber optado primero por penalidades no impide resolver después: cada múltiplo del 5 % reabre la facultad de resolver (**art. 193.4**)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase (apuntes): contrato de 100.000 euros, IVA excluido. Cada día de retraso son 60 euros (0,60 x 100). Cada vez que lo acumulado alcanza un múltiplo del 5 % del precio (5.000, 10.000, 15.000 euros...), el órgano puede volver a elegir: resolver o seguir imponiendo penalidades."
+  ],
+  "truco": [
+   "Múltiplo del 5 %: el primer importe es el 5 % del precio sin IVA. El 10 % es el segundo múltiplo, el 15 % el tercero. La opción pequeña tipo «3 %» es de relleno.",
+   "Cálculo rápido de la penalidad diaria: precio sin IVA entre 1.000 y por 0,60. Con 100.000 euros: 100 x 0,60 = 60 euros al día. Con 500.000: 500 x 0,60 = 300 euros al día. Con 60.000: 60 x 0,60 = 36 euros al día."
+  ],
+  "razona": [
+   "Paso 1: el precio sin IVA es 500.000 euros.",
+   "Paso 2: el múltiplo es el 5 %: 500.000 x 0,05 = 25.000 euros.",
+   "Paso 3: es el primer múltiplo, así que al llegar a 25.000 euros de penalidades acumuladas se puede resolver."
+  ]
+ },
+ "pr-43-011": {
+  "justificaciones": [
+   "No. En un plazo parcial no se aplica automáticamente ninguna cifra, y menos esta: el pliego no dice nada y el retraso es recuperable (**art. 193.5**).",
+   "No. Los 300 euros al día son la penalidad por demora en el plazo total. En plazos parciales solo se aplica si el pliego lo prevé o si hace presumir que no se cumplirá el plazo total, y aquí ni lo uno ni lo otro (**art. 193.5**).",
+   "No. 5.000 euros al día no corresponde a ninguna regla de la ley, y en este caso ni siquiera procede penalizar (**art. 193.5**).",
+   "Es esta. En los plazos parciales solo cabe penalizar si lo prevé el pliego o si el retraso hace presumir que no se cumplirá el plazo total. Aquí el PCAP calla y el retraso se recupera (**art. 193.5**)."
+  ],
+  "en_clase": [
+   "Plazos parciales (apuntes): mismas facultades, pero solo si se previó en el PCAP o si la demora parcial hace presumir razonablemente que no se cumplirá el plazo total. Si no pasa ninguna de las dos cosas, no se puede sancionar un retraso parcial. En la carretera: si llegas tarde al hito del año 1 pero vas tan despacio que ya es evidente que no acabarás en cinco años, sí se puede actuar."
+  ],
+  "truco": [
+   "Plazos parciales: no se penaliza por defecto. Solo si lo dice el PCAP o si el retraso hace presumir que no se cumplirá el plazo total. Si el enunciado dice que el retraso se recupera después, la respuesta es que no procede penalizar."
+  ]
+ },
+ "pr-62-002": {
+  "justificaciones": [
+   "No. El múltiplo es del 5 %, no del 15 % (**art. 193.4**).",
+   "Es esta. La facultad de resolver o continuar con nuevas penalidades se reabre cada vez que las acumuladas alcanzan un múltiplo del 5 % del precio, IVA excluido (**art. 193.4**).",
+   "No. El múltiplo es del 5 %, no del 20 % (**art. 193.4**).",
+   "No. El 10 % es el segundo múltiplo del 5 %, no el múltiplo legal (**art. 193.4**)."
+  ],
+  "ojo": "El enunciado cita el art. 193.3, pero la regla del múltiplo del 5 % está en el art. 193.4. El 193.3 es la proporción diaria de 0,60 euros.",
+  "en_clase": [
+   "Ejemplo de clase (apuntes): contrato de 100.000 euros, IVA excluido. Cada día de retraso son 60 euros (0,60 x 100). Cada vez que lo acumulado alcanza un múltiplo del 5 % del precio (5.000, 10.000, 15.000 euros...), el órgano puede volver a elegir: resolver o seguir imponiendo penalidades."
+  ],
+  "truco": [
+   "Múltiplo del 5 %: el primer importe es el 5 % del precio sin IVA. El 10 % es el segundo múltiplo, el 15 % el tercero. La opción pequeña tipo «3 %» es de relleno."
+  ]
+ },
+ "pr-63-003": {
+  "justificaciones": [
+   "No. 600 euros saldría de contar 10 días, y la demora es de 20 (**art. 193.3**).",
+   "Es esta. Son 60 euros diarios por 20 días de demora, es decir, 1.200 euros (**art. 193.3**).",
+   "No. 10.000 euros es el 10 % del precio, que es el tope de otras penalidades, no el resultado de este cálculo (**art. 193.3**).",
+   "No. Aunque el pliego no diga nada, en la demora en el plazo total se aplican las penalidades diarias de la ley (**art. 193.3**)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase (apuntes): contrato de 100.000 euros, IVA excluido. Cada día de retraso son 60 euros (0,60 x 100). Cada vez que lo acumulado alcanza un múltiplo del 5 % del precio (5.000, 10.000, 15.000 euros...), el órgano puede volver a elegir: resolver o seguir imponiendo penalidades.",
+   "Atención (apuntes): en el cumplimiento defectuoso y en el incumplimiento parcial las penalidades deben estar en los pliegos. En la demora en el plazo total no: aunque el pliego no diga nada, se aplican los 0,60 euros por 1.000. La cuantía la fija la ley y el pliego solo puede cambiarla por otra distinta."
+  ],
+  "truco": [
+   "Cálculo rápido de la penalidad diaria: precio sin IVA entre 1.000 y por 0,60. Con 100.000 euros: 100 x 0,60 = 60 euros al día. Con 500.000: 500 x 0,60 = 300 euros al día. Con 60.000: 60 x 0,60 = 36 euros al día."
+  ],
+  "razona": [
+   "Paso 1: precio sin IVA 100.000 euros, dividido entre 1.000 son 100.",
+   "Paso 2: 100 x 0,60 euros = 60 euros al día.",
+   "Paso 3: 20 días x 60 euros = 1.200 euros."
+  ]
+ },
+ "pr-67-017": {
+  "justificaciones": [
+   "Es esta. El caso adjudica por 60.000 euros, IVA excluido, así que 0,60 euros por cada 1.000 de precio son 36 euros al día, y diez días son 360 euros (**art. 193.3**).",
+   "No. 420 euros saldría de usar el valor estimado de 70.000 euros (42 euros al día), pero la base es el precio del contrato, es decir, los 60.000 euros de adjudicación sin IVA (**art. 193.3**).",
+   "No. 435,60 euros es 360 más el 21 % de IVA, y la base de la penalidad excluye el IVA (**art. 193.3**).",
+   "No. 3.600 euros multiplica por diez el resultado correcto: son 36 euros al día durante diez días (**art. 193.3**)."
+  ],
+  "en_clase": [
+   "Demora en el plazo total (apuntes): si es por causas imputables al contratista, la Administración opta entre la resolución o las penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido. El PCAP puede incluir otras penalidades distintas."
+  ],
+  "truco": [
+   "Cálculo rápido de la penalidad diaria: precio sin IVA entre 1.000 y por 0,60. Con 100.000 euros: 100 x 0,60 = 60 euros al día. Con 500.000: 500 x 0,60 = 300 euros al día. Con 60.000: 60 x 0,60 = 36 euros al día.",
+   "En todo el art. 193 el IVA se EXCLUYE. Si una opción dice «IVA incluido», es falsa sin mirar más."
+  ],
+  "razona": [
+   "Paso 1: precio sin IVA del caso: 60.000 euros, dividido entre 1.000 son 60.",
+   "Paso 2: 60 x 0,60 euros = 36 euros al día.",
+   "Paso 3: 10 días x 36 euros = 360 euros."
+  ]
+ }
+}

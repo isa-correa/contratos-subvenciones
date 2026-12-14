@@ -1,0 +1,268 @@
+{
+ "au-21-009": {
+  "justificaciones": [
+   "No. Es cierta, pero no es la única persona que concurre, y por eso la respuesta no es esta sola: concurre también quien dicen las otras opciones (**art. 243.1**).",
+   "No. Es cierta (el director de las obras acude), pero no es la única presencia: también están el facultativo de la Administración y el contratista (**art. 243.1**).",
+   "No. Es cierta, pero no es la única. El contratista acude, asistido si lo estima oportuno de su facultativo, junto con las otras dos figuras (**art. 243.1**).",
+   "Es esta. Concurren el facultativo designado por la Administración, el director de las obras y el contratista, asistido si quiere de su facultativo (**art. 243.1**). Las tres primeras son verdaderas y se suman."
+  ],
+  "en_clase": [
+   "Quién va a la recepción (apuntes, art. 243.1): un facultativo designado por la Administración, el director facultativo de la obra, y el contratista, asistido de su propio facultativo si lo estima oportuno. Si la inversión es de 50.000 euros o más (IVA excluido), se pide además representante de la Intervención General, cuya asistencia es potestativa."
+  ],
+  "truco": [
+   "En las preguntas de «todas son correctas»: si las tres primeras son verdaderas por separado, la última gana. Aquí las tres personas se suman, no se excluyen."
+  ]
+ },
+ "au-21-010": {
+  "justificaciones": [
+   "No. Un mes no es el plazo de la certificación final. Es la cifra que se maneja para otros trámites, no para este (**art. 243.1**).",
+   "No. Dos meses tampoco: el plazo general es de tres meses desde la recepción (**art. 243.1**).",
+   "Es esta. El órgano de contratación aprueba la certificación final dentro de los tres meses siguientes a la recepción (**art. 243.1**).",
+   "No. Seis meses supera lo que permite la ley, incluso ampliado: con más de 12 millones y complejidad, el máximo es de cinco meses (**art. 243.1**)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): 3 meses (o 5). La certificación final se aprueba dentro de los tres meses desde la recepción. El PCAP puede ampliarlo hasta cinco meses como máximo solo si el valor estimado supera 12 millones y las operaciones de liquidación y medición son especialmente complejas (los dos requisitos a la vez).",
+   "Idea de la certificación final (apuntes): las certificaciones mensuales eran provisionales; la final es la medición definitiva de todo lo ejecutado, con más calma y precisión, y por eso salda las diferencias."
+  ],
+  "truco": [
+   "Truco de los plazos de la recepción: el 3 de los tres meses de la certificación final se cuenta desde la RECEPCIÓN, no desde la terminación material, ni desde el acta de replanteo, ni desde el fin de la garantía. Y el 5 solo existe con más de 12 millones y complejidad a la vez."
+  ]
+ },
+ "au-21-011": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Las obras en buen estado las da por recibidas el funcionario técnico designado por la Administración, que la representa (**art. 243.2**).",
+   "Es verdadera, así que no se marca. Al recibirlas se levanta el acta (**art. 243.2**).",
+   "Es verdadera, así que no se marca. Con el acta de recepción comienza el plazo de garantía (**art. 243.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La garantía definitiva no se devuelve al recibir las obras: se devuelve o cancela al terminar el plazo de garantía, si el informe del director es favorable (**art. 243.3**). La recepción solo abre ese plazo."
+  ],
+  "en_clase": [
+   "Cuadro del acto de recepción (apuntes): obras en buen estado, el funcionario técnico las da por recibidas, se levanta acta y empieza el plazo de garantía. Obras no recibibles: se hace constar en el acta, el director señala los defectos, da instrucciones precisas y fija un plazo. Si pasa el plazo y no se corrige, podrá concederse otro nuevo plazo improrrogable o declararse resuelto el contrato.",
+   "Informe final (apuntes): dentro de los 15 días anteriores al fin del plazo de garantía, el director facultativo informa sobre el estado de las obras. Si es favorable, el contratista queda exonerado de toda responsabilidad, salvo los vicios ocultos (art. 244); se devuelve o cancela la garantía, se liquida el contrato y se pagan las obligaciones pendientes en 60 días. Si es desfavorable por deficiencias de ejecución, el director da instrucciones y plazo, y el contratista sigue conservando la obra sin cobrar por ampliar la garantía."
+  ],
+  "truco": [
+   "La garantía definitiva no se devuelve al recibir las obras. Se devuelve al terminar el plazo de garantía, con informe favorable. La recepción solo abre ese plazo."
+  ]
+ },
+ "au-21-012": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Si las obras no se pueden recibir, así se hace constar en el acta (**art. 243.2**).",
+   "Es verdadera, así que no se marca. El director de las obras señala los defectos observados (**art. 243.2**).",
+   "Es verdadera, así que no se marca. El director detalla además las instrucciones precisas para remediarlos (**art. 243.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La resolución no es automática ni «en todo caso»: se fija un plazo para remediar y solo si el contratista no lo cumple podrá concederse otro plazo improrrogable o declararse resuelto el contrato (**art. 243.2**)."
+  ],
+  "en_clase": [
+   "Cuadro del acto de recepción (apuntes): obras en buen estado, el funcionario técnico las da por recibidas, se levanta acta y empieza el plazo de garantía. Obras no recibibles: se hace constar en el acta, el director señala los defectos, da instrucciones precisas y fija un plazo. Si pasa el plazo y no se corrige, podrá concederse otro nuevo plazo improrrogable o declararse resuelto el contrato."
+  ],
+  "truco": [
+   "La resolución nunca es automática ni «en todo caso»: primero se da un plazo para corregir, después se puede dar otro improrrogable o resolver. Cuando una opción diga «deberá» resolver o «en todo caso», descártala."
+  ]
+ },
+ "au-21-013": {
+  "justificaciones": [
+   "No. «En ningún caso» es falso: la ley permite un plazo inferior a un año en casos especiales (**art. 243.3**). Aparte, algunas obras sin finalidad práctica duradera (sondeos infructuosos, dragados) ni siquiera tienen plazo de garantía (**art. 243.4**).",
+   "No. El mínimo es un año, no dos, y además «en ningún caso» es falso porque hay casos especiales (**art. 243.3**).",
+   "Es esta. El plazo de garantía de las obras no puede ser inferior a un año, salvo casos especiales (**art. 243.3**). Lo fija el PCAP según la naturaleza y complejidad de la obra.",
+   "No. El «salvo casos especiales» está bien, pero el mínimo general es un año, no dos (**art. 243.3**)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): mínimo 1 año. El plazo de garantía se fija en el PCAP según la naturaleza y complejidad de la obra, y no puede ser inferior a un año salvo casos especiales. Empieza con la recepción de conformidad."
+  ],
+  "truco": [
+   "Garantía de obras: un año como mínimo, «salvo casos especiales». Si una opción dice «en ningún caso» o «dos años», es trampa. Y no confundas el año de garantía con los quince años de los vicios ocultos (art. 244)."
+  ]
+ },
+ "vo-14-007": {
+  "justificaciones": [
+   "Es esta. Tres meses a partir de la recepción (**art. 243.1**).",
+   "No. La referencia no es el acta de replanteo (esa es del inicio de la obra) sino la recepción, y el plazo no son dos meses sino tres (**art. 243.1**).",
+   "No. Seis meses supera incluso el máximo ampliado, que es de cinco meses y solo con más de 12 millones y complejidad (**art. 243.1**). El plazo general es de tres.",
+   "No. No se cuenta desde la última certificación (las mensuales son provisionales) y no es un mes: son tres meses desde la recepción (**art. 243.1**)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): 3 meses (o 5). La certificación final se aprueba dentro de los tres meses desde la recepción. El PCAP puede ampliarlo hasta cinco meses como máximo solo si el valor estimado supera 12 millones y las operaciones de liquidación y medición son especialmente complejas (los dos requisitos a la vez).",
+   "Idea de la certificación final (apuntes): las certificaciones mensuales eran provisionales; la final es la medición definitiva de todo lo ejecutado, con más calma y precisión, y por eso salda las diferencias."
+  ],
+  "truco": [
+   "Truco de los plazos de la recepción: el 3 de los tres meses de la certificación final se cuenta desde la RECEPCIÓN, no desde la terminación material, ni desde el acta de replanteo, ni desde el fin de la garantía. Y el 5 solo existe con más de 12 millones y complejidad a la vez."
+  ]
+ },
+ "vo-14-008": {
+  "justificaciones": [
+   "No. Dieciocho meses no es un mínimo legal. El mínimo es un año, y el PCAP puede dar más (**art. 243.3**).",
+   "No. Sí hay límite inferior: un año, salvo casos especiales (**art. 243.3**).",
+   "Es esta. No podrá ser inferior a un año, salvo casos especiales (**art. 243.3**).",
+   "No. Dos años no es el mínimo. El PCAP puede fijar dos años, pero no está obligado a ello (**art. 243.3**)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): mínimo 1 año. El plazo de garantía se fija en el PCAP según la naturaleza y complejidad de la obra, y no puede ser inferior a un año salvo casos especiales. Empieza con la recepción de conformidad."
+  ],
+  "truco": [
+   "Garantía de obras: un año como mínimo, «salvo casos especiales». Si una opción dice «en ningún caso» o «dos años», es trampa. Y no confundas el año de garantía con los quince años de los vicios ocultos (art. 244)."
+  ]
+ },
+ "pr-50-002": {
+  "justificaciones": [
+   "No. La resolución no es automática y tampoco se habla de incautar la garantía definitiva aquí. Es una de las dos posibilidades, y el art. 243.2 usa «podrá» (**art. 243.2**).",
+   "No. Dar un nuevo plazo no es obligatorio: «podrá» concederse, y además puede declararse resuelto el contrato (**art. 243.2**). «Deberá» es la trampa.",
+   "Es esta. Pasado el plazo sin que el contratista corrija los defectos, podrá concedérsele otro nuevo plazo improrrogable o declararse resuelto el contrato (**art. 243.2**).",
+   "No. No se recibe una obra con defectos «descontando» su reparación de la garantía: sin estado de ser recibida, no hay recepción. Las dos salidas son otro plazo improrrogable o resolver (**art. 243.2**)."
+  ],
+  "en_clase": [
+   "Cuadro del acto de recepción (apuntes): obras en buen estado, el funcionario técnico las da por recibidas, se levanta acta y empieza el plazo de garantía. Obras no recibibles: se hace constar en el acta, el director señala los defectos, da instrucciones precisas y fija un plazo. Si pasa el plazo y no se corrige, podrá concederse otro nuevo plazo improrrogable o declararse resuelto el contrato."
+  ],
+  "truco": [
+   "La resolución nunca es automática ni «en todo caso»: primero se da un plazo para corregir, después se puede dar otro improrrogable o resolver. Cuando una opción diga «deberá» resolver o «en todo caso», descártala."
+  ]
+ },
+ "pr-50-003": {
+  "justificaciones": [
+   "No. Treinta días es el plazo de otros trámites, como la liquidación en contratos que no son de obras (**art. 210.4**). Aquí son tres meses (**art. 243.1**).",
+   "Es esta. Con carácter general, tres meses desde la recepción de las obras (**art. 243.1**).",
+   "No. Tres meses es la cifra buena, pero cuenta desde la recepción, no desde la terminación material (**art. 243.1**).",
+   "No. Tres meses desde el vencimiento del plazo de garantía no existe. La certificación final va antes: cuenta desde la recepción (**art. 243.1**)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): 3 meses (o 5). La certificación final se aprueba dentro de los tres meses desde la recepción. El PCAP puede ampliarlo hasta cinco meses como máximo solo si el valor estimado supera 12 millones y las operaciones de liquidación y medición son especialmente complejas (los dos requisitos a la vez).",
+   "Idea de la certificación final (apuntes): las certificaciones mensuales eran provisionales; la final es la medición definitiva de todo lo ejecutado, con más calma y precisión, y por eso salda las diferencias."
+  ],
+  "truco": [
+   "Truco de los plazos de la recepción: el 3 de los tres meses de la certificación final se cuenta desde la RECEPCIÓN, no desde la terminación material, ni desde el acta de replanteo, ni desde el fin de la garantía. Y el 5 solo existe con más de 12 millones y complejidad a la vez.",
+   "Desde cuándo cuenta cada plazo: certificación final y plazo de garantía, desde la recepción. Los 60 días del pago de obligaciones pendientes, desde el informe favorable y la liquidación, no desde la recepción."
+  ]
+ },
+ "pr-50-004": {
+  "justificaciones": [
+   "Es esta. Hacen falta dos requisitos a la vez: valor estimado superior a 12 millones y operaciones de liquidación y medición especialmente complejas. Entonces los pliegos pueden ampliar el plazo, sin pasar de cinco meses (**art. 243.1**).",
+   "No. El umbral es de 12 millones, no de 10 (**art. 243.1**).",
+   "No. El umbral es de 12 millones, no de 6. El 6 no sale en este artículo (**art. 243.1**).",
+   "No. Falta el primer requisito: no basta la complejidad, hay que superar además los 12 millones de valor estimado. Ambos van acumulados (**art. 243.1**)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): 3 meses (o 5). La certificación final se aprueba dentro de los tres meses desde la recepción. El PCAP puede ampliarlo hasta cinco meses como máximo solo si el valor estimado supera 12 millones y las operaciones de liquidación y medición son especialmente complejas (los dos requisitos a la vez)."
+  ],
+  "truco": [
+   "Truco de los plazos de la recepción: el 3 de los tres meses de la certificación final se cuenta desde la RECEPCIÓN, no desde la terminación material, ni desde el acta de replanteo, ni desde el fin de la garantía. Y el 5 solo existe con más de 12 millones y complejidad a la vez."
+  ]
+ },
+ "pr-50-005": {
+  "justificaciones": [
+   "No. Falla el momento de arranque: el plazo de garantía empieza con la recepción de conformidad, no con la terminación material (**art. 243.2**).",
+   "No. Empieza en la recepción, pero el mínimo es de un año, no de dos (**art. 243.3**).",
+   "No. Fallan las dos cosas: no cuenta desde la terminación material y el mínimo es un año, no dos (**arts. 243.2 y 243.3**).",
+   "Es esta. El plazo de garantía comienza con el acta de recepción de conformidad (**art. 243.2**) y no puede ser inferior a un año salvo casos especiales (**art. 243.3**)."
+  ],
+  "en_clase": [
+   "Cuadro del acto de recepción (apuntes): obras en buen estado, el funcionario técnico las da por recibidas, se levanta acta y empieza el plazo de garantía. Obras no recibibles: se hace constar en el acta, el director señala los defectos, da instrucciones precisas y fija un plazo. Si pasa el plazo y no se corrige, podrá concederse otro nuevo plazo improrrogable o declararse resuelto el contrato.",
+   "Pregunta de examen (apuntes): mínimo 1 año. El plazo de garantía se fija en el PCAP según la naturaleza y complejidad de la obra, y no puede ser inferior a un año salvo casos especiales. Empieza con la recepción de conformidad."
+  ],
+  "truco": [
+   "Garantía de obras: un año como mínimo, «salvo casos especiales». Si una opción dice «en ningún caso» o «dos años», es trampa. Y no confundas el año de garantía con los quince años de los vicios ocultos (art. 244).",
+   "Desde cuándo cuenta cada plazo: certificación final y plazo de garantía, desde la recepción. Los 60 días del pago de obligaciones pendientes, desde el informe favorable y la liquidación, no desde la recepción."
+  ]
+ },
+ "pr-50-006": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Con informe favorable se devuelve o cancela la garantía definitiva (**art. 243.3**).",
+   "Es verdadera, así que no se marca. También se liquida el contrato (**art. 243.3**).",
+   "Es verdadera, así que no se marca. Se abonan, en su caso, las obligaciones pendientes en el plazo de sesenta días (**art. 243.3**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El contratista queda exonerado de toda responsabilidad salvo los vicios ocultos (**art. 244**), por los que responde durante quince años desde la recepción. «Incluida la derivada de vicios ocultos» lo convierte en falso."
+  ],
+  "en_clase": [
+   "Informe final (apuntes): dentro de los 15 días anteriores al fin del plazo de garantía, el director facultativo informa sobre el estado de las obras. Si es favorable, el contratista queda exonerado de toda responsabilidad, salvo los vicios ocultos (art. 244); se devuelve o cancela la garantía, se liquida el contrato y se pagan las obligaciones pendientes en 60 días. Si es desfavorable por deficiencias de ejecución, el director da instrucciones y plazo, y el contratista sigue conservando la obra sin cobrar por ampliar la garantía."
+  ],
+  "truco": [
+   "Desde cuándo cuenta cada plazo: certificación final y plazo de garantía, desde la recepción. Los 60 días del pago de obligaciones pendientes, desde el informe favorable y la liquidación, no desde la recepción."
+  ]
+ },
+ "pr-50-008": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Los tres meses para aprobar la certificación final cuentan desde la recepción (**art. 243.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Los sesenta días para abonar las obligaciones pendientes no cuentan desde la recepción: vienen después del informe favorable del director y de la liquidación, al final del plazo de garantía (**art. 243.3**).",
+   "Es verdadera, así que no se marca. El plazo de garantía empieza con la recepción de conformidad (**art. 243.2**).",
+   "Es verdadera, así que no se marca. Los quince años de responsabilidad por vicios ocultos cuentan desde la recepción (**art. 244.1**)."
+  ],
+  "en_clase": [
+   "Informe final (apuntes): dentro de los 15 días anteriores al fin del plazo de garantía, el director facultativo informa sobre el estado de las obras. Si es favorable, el contratista queda exonerado de toda responsabilidad, salvo los vicios ocultos (art. 244); se devuelve o cancela la garantía, se liquida el contrato y se pagan las obligaciones pendientes en 60 días. Si es desfavorable por deficiencias de ejecución, el director da instrucciones y plazo, y el contratista sigue conservando la obra sin cobrar por ampliar la garantía."
+  ],
+  "truco": [
+   "Desde cuándo cuenta cada plazo: certificación final y plazo de garantía, desde la recepción. Los 60 días del pago de obligaciones pendientes, desde el informe favorable y la liquidación, no desde la recepción."
+  ]
+ },
+ "pr-53-028": {
+  "justificaciones": [
+   "No. Dos meses no es el plazo: son tres desde la recepción (28 de diciembre de 2026), y dos meses darían el 28 de febrero, no el 18 de febrero (**art. 243.1**).",
+   "No. El 18 de marzo parece cuadrar si cuentas desde la terminación material (18 de diciembre). Pero el plazo de tres meses cuenta desde la recepción, el 28 de diciembre (**art. 243.1**).",
+   "No. El 28 de marzo de 2027 es la fecha de fecha a fecha, pero es domingo, día inhábil. El plazo pasa al siguiente día hábil (art. 30.5 Ley 39/2015, supletoria).",
+   "Es esta. Tres meses desde la recepción del 28 de diciembre de 2026 vencen el 28 de marzo de 2027, que es domingo. Pasa al siguiente día hábil: el lunes 29 de marzo (**art. 243.1**, y cómputo de la Ley 39/2015 aplicada supletoriamente)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): 3 meses (o 5). La certificación final se aprueba dentro de los tres meses desde la recepción. El PCAP puede ampliarlo hasta cinco meses como máximo solo si el valor estimado supera 12 millones y las operaciones de liquidación y medición son especialmente complejas (los dos requisitos a la vez)."
+  ],
+  "truco": [
+   "Truco de los plazos de la recepción: el 3 de los tres meses de la certificación final se cuenta desde la RECEPCIÓN, no desde la terminación material, ni desde el acta de replanteo, ni desde el fin de la garantía. Y el 5 solo existe con más de 12 millones y complejidad a la vez.",
+   "Desde cuándo cuenta cada plazo: certificación final y plazo de garantía, desde la recepción. Los 60 días del pago de obligaciones pendientes, desde el informe favorable y la liquidación, no desde la recepción."
+  ],
+  "razona": [
+   "Paso 1: el plazo de tres meses cuenta desde la recepción, no desde la terminación material. Recepción: lunes 28 de diciembre de 2026 (**art. 243.1**).",
+   "Paso 2: los plazos por meses van de fecha a fecha: tres meses desde el 28 de diciembre acaban el 28 de marzo de 2027.",
+   "Paso 3: el 28 de marzo de 2027 es domingo, inhábil. El plazo pasa al siguiente día hábil: el lunes 29 de marzo de 2027."
+  ]
+ },
+ "pr-53-029": {
+  "justificaciones": [
+   "No. Seis meses no es el mínimo: es un año, salvo casos especiales (**art. 243.3**). Y el 18 de diciembre es la terminación, no la recepción.",
+   "No. Un año es correcto, pero el plazo de garantía cuenta desde la recepción (28 de diciembre), no desde la terminación material (18 de diciembre) (**art. 243.2**).",
+   "Es esta. Mínimo un año (**art. 243.3**), contado desde la recepción de conformidad, el 28 de diciembre de 2026 (**art. 243.2**).",
+   "No. Acierta con la fecha de la recepción, pero el mínimo no es de seis meses sino de un año (**art. 243.3**)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): mínimo 1 año. El plazo de garantía se fija en el PCAP según la naturaleza y complejidad de la obra, y no puede ser inferior a un año salvo casos especiales. Empieza con la recepción de conformidad."
+  ],
+  "truco": [
+   "Garantía de obras: un año como mínimo, «salvo casos especiales». Si una opción dice «en ningún caso» o «dos años», es trampa. Y no confundas el año de garantía con los quince años de los vicios ocultos (art. 244).",
+   "Desde cuándo cuenta cada plazo: certificación final y plazo de garantía, desde la recepción. Los 60 días del pago de obligaciones pendientes, desde el informe favorable y la liquidación, no desde la recepción."
+  ]
+ },
+ "pr-62-034": {
+  "justificaciones": [
+   "No. Un mes no es el plazo de la certificación final: son tres meses desde la recepción (**art. 243.1**).",
+   "No. Dos meses tampoco: el plazo general es de tres meses (**art. 243.1**).",
+   "No. La ley no cuenta en días sino en meses para este plazo: son tres meses (**art. 243.1**).",
+   "Es esta. Tres meses contados desde la recepción de las obras (**art. 243.1**)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): 3 meses (o 5). La certificación final se aprueba dentro de los tres meses desde la recepción. El PCAP puede ampliarlo hasta cinco meses como máximo solo si el valor estimado supera 12 millones y las operaciones de liquidación y medición son especialmente complejas (los dos requisitos a la vez)."
+  ],
+  "truco": [
+   "Truco de los plazos de la recepción: el 3 de los tres meses de la certificación final se cuenta desde la RECEPCIÓN, no desde la terminación material, ni desde el acta de replanteo, ni desde el fin de la garantía. Y el 5 solo existe con más de 12 millones y complejidad a la vez."
+  ]
+ },
+ "pr-62-035": {
+  "justificaciones": [
+   "No. Tres meses es el plazo general, el que se puede ampliar. La ampliación es hasta cinco meses (**art. 243.1**).",
+   "Es esta. Con más de 12 millones de valor estimado y operaciones especialmente complejas, el plazo puede ampliarse sin superar cinco meses (**art. 243.1**).",
+   "No. Seis meses supera el máximo legal: el tope es de cinco (**art. 243.1**).",
+   "No. Doce meses supera con mucho el máximo legal. No confundas los 12 millones de euros con los meses del plazo (**art. 243.1**)."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): 3 meses (o 5). La certificación final se aprueba dentro de los tres meses desde la recepción. El PCAP puede ampliarlo hasta cinco meses como máximo solo si el valor estimado supera 12 millones y las operaciones de liquidación y medición son especialmente complejas (los dos requisitos a la vez)."
+  ],
+  "truco": [
+   "Truco de los plazos de la recepción: el 3 de los tres meses de la certificación final se cuenta desde la RECEPCIÓN, no desde la terminación material, ni desde el acta de replanteo, ni desde el fin de la garantía. Y el 5 solo existe con más de 12 millones y complejidad a la vez."
+  ]
+ },
+ "pr-62-036": {
+  "justificaciones": [
+   "Es esta. El plazo de garantía de las obras no puede ser inferior a un año, salvo casos especiales (**art. 243.3**).",
+   "No. Dos años no es el mínimo legal, solo una posibilidad del pliego (**art. 243.3**).",
+   "No. Tres años tampoco es mínimo legal. Lo marca el PCAP, por naturaleza y complejidad de la obra, pero nunca por debajo de un año (**art. 243.3**).",
+   "No. Quince años es el plazo de responsabilidad por vicios ocultos, desde la recepción (**art. 244.1**). Es otro plazo, no el de garantía."
+  ],
+  "en_clase": [
+   "Pregunta de examen (apuntes): mínimo 1 año. El plazo de garantía se fija en el PCAP según la naturaleza y complejidad de la obra, y no puede ser inferior a un año salvo casos especiales. Empieza con la recepción de conformidad."
+  ],
+  "truco": [
+   "Garantía de obras: un año como mínimo, «salvo casos especiales». Si una opción dice «en ningún caso» o «dos años», es trampa. Y no confundas el año de garantía con los quince años de los vicios ocultos (art. 244)."
+  ]
+ }
+}
