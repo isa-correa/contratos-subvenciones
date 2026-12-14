@@ -1,0 +1,323 @@
+{
+ "au-17-002": {
+  "justificaciones": [
+   "No. La suspensión no es automática: la decide el contratista si quiere y avisa antes (**art. 198.5**).",
+   "No. La opción entre resolver o suspender no corresponde a la Administración, sino al contratista, y la resolución exige más de seis meses (**art. 198.5 y 198.6**).",
+   "Es esta. Con una demora superior a cuatro meses el contratista puede suspender, comunicándolo con un mes de antelación (**art. 198.5**).",
+   "No. El derecho a resolver y a indemnización exige una demora superior a seis meses, y con cinco no se alcanza (**art. 198.6**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Escalera de la demora: 30 días, intereses; más de 4 meses, suspender (con aviso de un mes); más de 6 meses, resolver. Cada opción trampa mueve un número a otro escalón: 3, 5 u 8 meses no son ninguno."
+  ]
+ },
+ "au-17-003": {
+  "justificaciones": [
+   "No. Tres meses no es el plazo de pago: el general es de treinta días (**art. 198.4**).",
+   "Es esta. La Administración debe abonar el precio dentro de los treinta días siguientes a la aprobación de las certificaciones o documentos de conformidad (**art. 198.4**).",
+   "No. Diez días no es el plazo que fija la ley para abonar el precio (**art. 198.4**).",
+   "No. La ley habla de treinta días, no de un mes (**art. 198.4**)."
+  ],
+  "ojo": "La ley dice treinta días y no «un mes». Aquí las dos opciones parecen lo mismo, pero solo una repite el texto del art. 198.4.",
+  "en_clase": [
+   "Los dos plazos de 30 días (apuntes, pregunta estrella): la Administración tiene 30 días desde la entrega o la prestación para aprobar las certificaciones o los documentos de conformidad, y otros 30 días desde esa aprobación para pagar. Son independientes y sucesivos. La trampa es proponer 60 días como plazo para pagar: no existe."
+  ],
+  "truco": [
+   "«Treinta días» y «un mes», o «treinta» y «sesenta», son las trampas de este artículo. Para pagar son 30 desde la aprobación. Los 60 solo salen de sumar los dos plazos (30 de aprobar más 30 de pagar) o de otras leyes.",
+   "Mira siempre desde cuándo cuenta: aprobar, desde la entrega o prestación; pagar, desde la aprobación; demora, desde que vence el plazo de pago. Nunca desde la factura."
+  ]
+ },
+ "au-17-015": {
+  "justificaciones": [
+   "No. Con dos meses de demora todavía no puede suspender (**art. 198.5**).",
+   "No. Tres meses tampoco basta: la ley exige más de cuatro (**art. 198.5**).",
+   "Es esta. Si la demora supera los cuatro meses, el contratista puede suspender, avisando con un mes de antelación (**art. 198.5**).",
+   "No. Seis meses es el plazo para poder resolver el contrato (**art. 198.6**), no para suspender."
+  ],
+  "en_clase": [
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Escalera de la demora: 30 días, intereses; más de 4 meses, suspender (con aviso de un mes); más de 6 meses, resolver. Cada opción trampa mueve un número a otro escalón: 3, 5 u 8 meses no son ninguno.",
+   "Los plazos son «superior a»: con exactamente cuatro o seis meses todavía no nace el derecho."
+  ]
+ },
+ "au-17-016": {
+  "justificaciones": [
+   "No. Con dos meses de demora no hay derecho a resolver (**art. 198.6**).",
+   "No. Tres meses no llega al umbral que exige la ley (**art. 198.6**).",
+   "No. Cuatro meses permite suspender, pero no resolver (**art. 198.5**).",
+   "Es esta. Si la demora supera los seis meses, el contratista puede resolver y reclamar los perjuicios (**art. 198.6**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Escalera de la demora: 30 días, intereses; más de 4 meses, suspender (con aviso de un mes); más de 6 meses, resolver. Cada opción trampa mueve un número a otro escalón: 3, 5 u 8 meses no son ninguno.",
+   "Los plazos son «superior a»: con exactamente cuatro o seis meses todavía no nace el derecho."
+  ]
+ },
+ "of-06-019": {
+  "justificaciones": [
+   "Es esta. Treinta días desde la aprobación de las certificaciones de obra o de los documentos de conformidad (**art. 198.4**).",
+   "No. Son treinta, no sesenta (**art. 198.4**).",
+   "No. Son treinta, no noventa (**art. 198.4**).",
+   "No. Son treinta, no veinte (**art. 198.4**)."
+  ],
+  "en_clase": [
+   "Los dos plazos de 30 días (apuntes, pregunta estrella): la Administración tiene 30 días desde la entrega o la prestación para aprobar las certificaciones o los documentos de conformidad, y otros 30 días desde esa aprobación para pagar. Son independientes y sucesivos. La trampa es proponer 60 días como plazo para pagar: no existe."
+  ],
+  "truco": [
+   "«Treinta días» y «un mes», o «treinta» y «sesenta», son las trampas de este artículo. Para pagar son 30 desde la aprobación. Los 60 solo salen de sumar los dos plazos (30 de aprobar más 30 de pagar) o de otras leyes."
+  ]
+ },
+ "vo-06-013": {
+  "justificaciones": [
+   "No. Seis meses da derecho a resolver, no a suspender (**art. 198.6**).",
+   "Es esta. Más de cuatro meses de demora y aviso con un mes de antelación (**art. 198.5**).",
+   "No. El plazo es de cuatro meses, no de cinco (**art. 198.5**).",
+   "No. El plazo es de cuatro meses, no de tres (**art. 198.5**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Escalera de la demora: 30 días, intereses; más de 4 meses, suspender (con aviso de un mes); más de 6 meses, resolver. Cada opción trampa mueve un número a otro escalón: 3, 5 u 8 meses no son ninguno."
+  ]
+ },
+ "vo-06-014": {
+  "justificaciones": [
+   "Es esta. Treinta días desde la aprobación de las certificaciones o de los documentos de conformidad con los servicios prestados (**art. 198.4**).",
+   "No. El plazo es de treinta días, no sesenta (**art. 198.4**).",
+   "No. Se cuenta desde la aprobación de los documentos de conformidad, no desde la entrega (**art. 198.4**).",
+   "No. Son treinta días desde la aprobación, no sesenta desde la entrega (**art. 198.4**)."
+  ],
+  "en_clase": [
+   "Los dos plazos de 30 días (apuntes, pregunta estrella): la Administración tiene 30 días desde la entrega o la prestación para aprobar las certificaciones o los documentos de conformidad, y otros 30 días desde esa aprobación para pagar. Son independientes y sucesivos. La trampa es proponer 60 días como plazo para pagar: no existe.",
+   "Ejemplo de clase: el 1 de marzo se entregan las sillas y llega la factura. La Administración tiene hasta el 31 de marzo para dar la conformidad. Si la da el 10 de marzo, tiene hasta el 9 de abril para pagar. El plazo para aprobar corre desde la entrega, el de pagar desde la aprobación."
+  ],
+  "truco": [
+   "Mira siempre desde cuándo cuenta: aprobar, desde la entrega o prestación; pagar, desde la aprobación; demora, desde que vence el plazo de pago. Nunca desde la factura."
+  ]
+ },
+ "vo-06-015": {
+  "justificaciones": [
+   "No. El plazo de pago es de treinta días (**art. 198.4**).",
+   "No. Con cuatro meses de demora el contratista puede suspender. Resolver exige más de seis meses (**art. 198.5 y 198.6**).",
+   "No. La suspensión exige una demora superior a cuatro meses, no a treinta días (**art. 198.5**). Los treinta días solo dan intereses.",
+   "Es esta. Los abonos a cuenta pueden embargarse para pagar salarios del personal del contratista en la ejecución del contrato (**art. 198.7**)."
+  ],
+  "en_clase": [
+   "Embargo de los abonos a cuenta (apuntes): solo para pagar los salarios y cuotas sociales del personal del contratista en ese contrato y las obligaciones con subcontratistas y suministradores de ese contrato. No para otras deudas del contratista.",
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Escalera de la demora: 30 días, intereses; más de 4 meses, suspender (con aviso de un mes); más de 6 meses, resolver. Cada opción trampa mueve un número a otro escalón: 3, 5 u 8 meses no son ninguno."
+  ]
+ },
+ "vo-13-007": {
+  "justificaciones": [
+   "Es esta. Treinta días desde la aprobación de las certificaciones de obra o de los documentos de conformidad (**art. 198.4**).",
+   "No. El plazo es de treinta días y se cuenta desde la aprobación, no desde la presentación de la factura (**art. 198.4**).",
+   "No. Son treinta días, no sesenta (**art. 198.4**).",
+   "No. Los treinta días son correctos, pero no se cuentan desde la presentación de la factura sino desde la aprobación de los documentos de conformidad (**art. 198.4**)."
+  ],
+  "en_clase": [
+   "Los dos plazos de 30 días (apuntes, pregunta estrella): la Administración tiene 30 días desde la entrega o la prestación para aprobar las certificaciones o los documentos de conformidad, y otros 30 días desde esa aprobación para pagar. Son independientes y sucesivos. La trampa es proponer 60 días como plazo para pagar: no existe."
+  ],
+  "truco": [
+   "«Treinta días» y «un mes», o «treinta» y «sesenta», son las trampas de este artículo. Para pagar son 30 desde la aprobación. Los 60 solo salen de sumar los dos plazos (30 de aprobar más 30 de pagar) o de otras leyes.",
+   "Mira siempre desde cuándo cuenta: aprobar, desde la entrega o prestación; pagar, desde la aprobación; demora, desde que vence el plazo de pago. Nunca desde la factura."
+  ]
+ },
+ "vo-13-008": {
+  "justificaciones": [
+   "No. Debe ser superior a cuatro meses, no «igual o superior» (**art. 198.5**).",
+   "Es esta. Más de cuatro meses de demora y aviso con un mes de antelación (**art. 198.5**).",
+   "No. Seis meses da derecho a resolver, no a suspender (**art. 198.6**).",
+   "No. Más de seis meses da derecho a resolver, no a suspender (**art. 198.6**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Los plazos son «superior a»: con exactamente cuatro o seis meses todavía no nace el derecho.",
+   "Escalera de la demora: 30 días, intereses; más de 4 meses, suspender (con aviso de un mes); más de 6 meses, resolver. Cada opción trampa mueve un número a otro escalón: 3, 5 u 8 meses no son ninguno."
+  ]
+ },
+ "pr-43-016": {
+  "justificaciones": [
+   "No. La ley prevé abonos a cuenta por operaciones preparatorias, como el acopio de materiales (**art. 198.3**).",
+   "Es esta. Sí, en las condiciones señaladas en los pliegos, y debe asegurarse el pago mediante garantía (**art. 198.3**).",
+   "No. Los pagos preparatorios deben asegurarse mediante garantía (**art. 198.3**).",
+   "No. Solo procede en las condiciones que señalen los pliegos, no con independencia de ellos (**art. 198.3**)."
+  ],
+  "en_clase": [
+   "Abonos a cuenta por operaciones preparatorias (apuntes): como el acopio de materiales, aunque aún no se haya hecho nada. Rompen la regla del servicio hecho, así que exigen dos cosas: que los pliegos lo contemplen y que se asegure el pago mediante garantía."
+  ],
+  "truco": [
+   "Dos condiciones, las dos a la vez: lo prevén los pliegos y se asegura con garantía. Si una opción quita una de las dos, es falsa."
+  ]
+ },
+ "pr-43-017": {
+  "justificaciones": [
+   "Es esta. La Administración aprueba la conformidad en treinta días desde la entrega o la prestación del servicio (**art. 198.4**).",
+   "No. Se cuenta desde la entrega o prestación, no desde la factura (**art. 198.4**).",
+   "No. El plazo es de treinta días, no de sesenta (**art. 198.4**).",
+   "No. Ni son sesenta días ni se cuentan desde la factura (**art. 198.4**)."
+  ],
+  "en_clase": [
+   "Los dos plazos de 30 días (apuntes, pregunta estrella): la Administración tiene 30 días desde la entrega o la prestación para aprobar las certificaciones o los documentos de conformidad, y otros 30 días desde esa aprobación para pagar. Son independientes y sucesivos. La trampa es proponer 60 días como plazo para pagar: no existe.",
+   "Ejemplo de clase: el 1 de marzo se entregan las sillas y llega la factura. La Administración tiene hasta el 31 de marzo para dar la conformidad. Si la da el 10 de marzo, tiene hasta el 9 de abril para pagar. El plazo para aprobar corre desde la entrega, el de pagar desde la aprobación."
+  ],
+  "truco": [
+   "Mira siempre desde cuándo cuenta: aprobar, desde la entrega o prestación; pagar, desde la aprobación; demora, desde que vence el plazo de pago. Nunca desde la factura."
+  ]
+ },
+ "pr-43-018": {
+  "justificaciones": [
+   "No. El plazo de pago no cuenta desde la prestación del servicio: esa fecha es la del plazo de aprobar la conformidad (**art. 198.4**).",
+   "No. No cuenta desde la factura (**art. 198.4**).",
+   "Es esta. El plazo de treinta días para pagar se cuenta desde la aprobación del documento de conformidad (**art. 198.4**).",
+   "No. No se espera a que acabe el plazo de aprobación, sino a que se apruebe (**art. 198.4**)."
+  ],
+  "en_clase": [
+   "Los dos plazos de 30 días (apuntes, pregunta estrella): la Administración tiene 30 días desde la entrega o la prestación para aprobar las certificaciones o los documentos de conformidad, y otros 30 días desde esa aprobación para pagar. Son independientes y sucesivos. La trampa es proponer 60 días como plazo para pagar: no existe.",
+   "Ejemplo de clase: el 1 de marzo se entregan las sillas y llega la factura. La Administración tiene hasta el 31 de marzo para dar la conformidad. Si la da el 10 de marzo, tiene hasta el 9 de abril para pagar. El plazo para aprobar corre desde la entrega, el de pagar desde la aprobación."
+  ],
+  "truco": [
+   "Mira siempre desde cuándo cuenta: aprobar, desde la entrega o prestación; pagar, desde la aprobación; demora, desde que vence el plazo de pago. Nunca desde la factura."
+  ]
+ },
+ "pr-43-019": {
+  "justificaciones": [
+   "No. Los intereses de demora se devengan desde que se cumplen los treinta días (**art. 198.4**).",
+   "No. La indemnización por costes de cobro también nace al cumplirse los treinta días (**art. 198.4**).",
+   "No. La suspensión exige una demora superior a cuatro meses, no a tres (**art. 198.5**).",
+   "Es esta. Si la demora supera los seis meses, el contratista puede resolver el contrato (**art. 198.6**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Escalera de la demora: 30 días, intereses; más de 4 meses, suspender (con aviso de un mes); más de 6 meses, resolver. Cada opción trampa mueve un número a otro escalón: 3, 5 u 8 meses no son ninguno."
+  ]
+ },
+ "pr-43-020": {
+  "justificaciones": [
+   "No. Los salarios y cuotas sociales del personal del contratista sí son embargables, así que no es la respuesta (**art. 198.7**).",
+   "No. Las obligaciones con subcontratistas sí son embargables, así que no es la respuesta (**art. 198.7**).",
+   "No. Las obligaciones con suministradores sí son embargables, así que no es la respuesta (**art. 198.7**).",
+   "Es esta. Las indemnizaciones debidas a terceros por daños no figuran entre las finalidades que permiten embargar los abonos a cuenta (**art. 198.7**)."
+  ],
+  "en_clase": [
+   "Embargo de los abonos a cuenta (apuntes): solo para pagar los salarios y cuotas sociales del personal del contratista en ese contrato y las obligaciones con subcontratistas y suministradores de ese contrato. No para otras deudas del contratista."
+  ],
+  "truco": [
+   "Los abonos a cuenta solo se embargan por deudas de ese contrato: sueldos y cuotas, subcontratistas y suministradores. Indemnizaciones a terceros o deudas ajenas, no."
+  ]
+ },
+ "pr-62-004": {
+  "justificaciones": [
+   "No. Noventa días no es lo que establece el **art. 198.4**.",
+   "No. Sesenta días no es lo que establece el **art. 198.4**.",
+   "Es esta. La Administración debe pagar dentro de los treinta días siguientes a la aprobación de la certificación o del documento de conformidad (**art. 198.4**).",
+   "No. Un mes no es lo que establece el **art. 198.4**, que habla de treinta días."
+  ],
+  "ojo": "La ley dice «treinta días», no «un mes»: son cifras distintas.",
+  "en_clase": [
+   "Los dos plazos de 30 días (apuntes, pregunta estrella): la Administración tiene 30 días desde la entrega o la prestación para aprobar las certificaciones o los documentos de conformidad, y otros 30 días desde esa aprobación para pagar. Son independientes y sucesivos. La trampa es proponer 60 días como plazo para pagar: no existe."
+  ],
+  "truco": [
+   "«Treinta días» y «un mes», o «treinta» y «sesenta», son las trampas de este artículo. Para pagar son 30 desde la aprobación. Los 60 solo salen de sumar los dos plazos (30 de aprobar más 30 de pagar) o de otras leyes."
+  ]
+ },
+ "pr-62-005": {
+  "justificaciones": [
+   "Es esta. Con demora superior a cuatro meses el contratista puede suspender, comunicándolo con un mes de antelación (**art. 198.5**).",
+   "No. Cinco meses no es el plazo que fija el **art. 198.5**.",
+   "No. Seis meses es el plazo para pedir la resolución, no para suspender (**art. 198.6**).",
+   "No. Ocho meses es el plazo de suspensión por la Administración que da derecho a resolver (**art. 208**)."
+  ],
+  "en_clase": [
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Escalera de la demora: 30 días, intereses; más de 4 meses, suspender (con aviso de un mes); más de 6 meses, resolver. Cada opción trampa mueve un número a otro escalón: 3, 5 u 8 meses no son ninguno."
+  ]
+ },
+ "pr-62-006": {
+  "justificaciones": [
+   "No. Ocho meses no es lo que establece el **art. 198.6**.",
+   "Es esta. Con una demora en el pago superior a seis meses el contratista puede resolver y pedir los perjuicios (**art. 198.6**).",
+   "No. Cuatro meses permite suspender, no resolver (**art. 198.5**).",
+   "No. Un año no es lo que establece el **art. 198.6**."
+  ],
+  "en_clase": [
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Escalera de la demora: 30 días, intereses; más de 4 meses, suspender (con aviso de un mes); más de 6 meses, resolver. Cada opción trampa mueve un número a otro escalón: 3, 5 u 8 meses no son ninguno."
+  ]
+ },
+ "pr-63-004": {
+  "justificaciones": [
+   "No. Treinta días es solo uno de los dos plazos (**art. 198.4**).",
+   "No. El plazo total son treinta días para la conformidad más treinta para pagar, y no un mes (**art. 198.4**).",
+   "Es esta. Treinta días para aprobar la conformidad desde la entrega y otros treinta desde esa aprobación para pagar: sesenta en total (**art. 198.4**).",
+   "No. La ley cuenta en días, y son sesenta, no dos meses (**art. 198.4**)."
+  ],
+  "en_clase": [
+   "Los dos plazos de 30 días (apuntes, pregunta estrella): la Administración tiene 30 días desde la entrega o la prestación para aprobar las certificaciones o los documentos de conformidad, y otros 30 días desde esa aprobación para pagar. Son independientes y sucesivos. La trampa es proponer 60 días como plazo para pagar: no existe.",
+   "Ejemplo de clase: el 1 de marzo se entregan las sillas y llega la factura. La Administración tiene hasta el 31 de marzo para dar la conformidad. Si la da el 10 de marzo, tiene hasta el 9 de abril para pagar. El plazo para aprobar corre desde la entrega, el de pagar desde la aprobación."
+  ],
+  "truco": [
+   "«Treinta días» y «un mes», o «treinta» y «sesenta», son las trampas de este artículo. Para pagar son 30 desde la aprobación. Los 60 solo salen de sumar los dos plazos (30 de aprobar más 30 de pagar) o de otras leyes."
+  ],
+  "razona": [
+   "Entrega: 1 de marzo de 2025.",
+   "Aprobar la conformidad: hasta 30 días desde la entrega.",
+   "Pagar: hasta 30 días desde la aprobación.",
+   "Máximo total contado desde la entrega: 30 + 30 = 60 días."
+  ]
+ },
+ "pr-63-010": {
+  "justificaciones": [
+   "No. El 7 de febrero es solo el día en que empieza la demora (**art. 198.4**).",
+   "No. El 7 de junio no completa los seis meses (**art. 198.6**).",
+   "No. El 7 de julio no completa los seis meses desde que empieza la demora (**art. 198.6**).",
+   "Es esta. El plazo de pago son 30 días y vence el 6 de febrero, así que la demora empieza el 7 de febrero y al cumplirse los seis meses, el 7 de agosto, nace el derecho a resolver (**art. 198.6**)."
+  ],
+  "ojo": "La demora de pago se cuenta desde que vence el plazo de 30 días del art. 198.4. Con «superior a seis meses» el derecho nace al cumplirse los seis meses, el 7 de agosto, que es la única fecha posible entre las opciones.",
+  "en_clase": [
+   "Demora (apuntes), todos los tramos desde que vence el plazo de pago: cumplidos los 30 días, intereses de demora e indemnización por costes de cobro (Ley 3/2004); más de 4 meses, suspensión del contrato avisando con un mes de antelación; más de 6 meses, resolución del contrato y resarcimiento de perjuicios (causa imputable a la Administración: se devuelve la garantía y se indemniza)."
+  ],
+  "truco": [
+   "Mira siempre desde cuándo cuenta: aprobar, desde la entrega o prestación; pagar, desde la aprobación; demora, desde que vence el plazo de pago. Nunca desde la factura.",
+   "Los plazos son «superior a»: con exactamente cuatro o seis meses todavía no nace el derecho."
+  ],
+  "razona": [
+   "Certificación aprobada el 7 de enero de 2026.",
+   "Treinta días para pagar: vence el 6 de febrero.",
+   "La demora empieza el 7 de febrero.",
+   "Seis meses de demora: 7 de agosto de 2026."
+  ]
+ },
+ "pr-65-021": {
+  "justificaciones": [
+   "No. Son treinta días, pero no desde la presentación de la factura sino desde la aprobación de los documentos de conformidad (**art. 198.4**).",
+   "No. Es de treinta días, no «un mes», y se cuenta desde la aprobación (**art. 198.4**).",
+   "No. Es de treinta días, no «un mes», y no se cuenta desde la factura (**art. 198.4**).",
+   "Es esta. Treinta días siguientes a la fecha de aprobación de los documentos que acrediten la conformidad con los servicios prestados (**art. 198.4**)."
+  ],
+  "en_clase": [
+   "Los dos plazos de 30 días (apuntes, pregunta estrella): la Administración tiene 30 días desde la entrega o la prestación para aprobar las certificaciones o los documentos de conformidad, y otros 30 días desde esa aprobación para pagar. Son independientes y sucesivos. La trampa es proponer 60 días como plazo para pagar: no existe."
+  ],
+  "truco": [
+   "«Treinta días» y «un mes», o «treinta» y «sesenta», son las trampas de este artículo. Para pagar son 30 desde la aprobación. Los 60 solo salen de sumar los dos plazos (30 de aprobar más 30 de pagar) o de otras leyes.",
+   "Mira siempre desde cuándo cuenta: aprobar, desde la entrega o prestación; pagar, desde la aprobación; demora, desde que vence el plazo de pago. Nunca desde la factura."
+  ]
+ }
+}
