@@ -1,0 +1,66 @@
+{
+ "of-02-023": {
+  "justificaciones": [
+   "No. Contra la resolución del recurso especial no cabe alzada: solo cabe el recurso contencioso-administrativo (**art. 59.1**).",
+   "No. No cabe recurso potestativo de reposición contra esta resolución: solo el contencioso-administrativo (**art. 59.1**).",
+   "No. No cabe recurso económico-administrativo: solo el contencioso-administrativo (**art. 59.1**).",
+   "Es esta. Contra la resolución del recurso especial solo cabe el recurso contencioso-administrativo (**art. 59.1**)."
+  ],
+  "en_clase": [
+   "El recurso especial es potestativo y gratuito. La resolución es inmediatamente ejecutiva y frente a ella solo cabe recurso contencioso-administrativo (apuntes, arts. 51 a 60). Contratos estatales: Audiencia Nacional. Contratos de CCAA o entes locales: Tribunal Superior de Justicia (apuntes)."
+  ],
+  "truco": [
+   "Pregunta clásica: contra la resolución del recurso especial 'solo cabe contencioso-administrativo'. Descarta alzada, reposición y económico-administrativo: es un órgano independiente, no hay jerarquía a la que subir."
+  ]
+ },
+ "vo-02-020": {
+  "justificaciones": [
+   "No. No cabe reposición contra la resolución del recurso especial: solo contencioso-administrativo (**art. 59.1**).",
+   "No. No cabe recurso económico-administrativo: solo contencioso-administrativo (**art. 59.1**).",
+   "Es esta. Solo cabe el recurso contencioso-administrativo (**art. 59.1**).",
+   "No. No cabe alzada contra la resolución del recurso especial: solo contencioso-administrativo (**art. 59.1**)."
+  ],
+  "en_clase": [
+   "El recurso especial es potestativo y gratuito. La resolución es inmediatamente ejecutiva y frente a ella solo cabe recurso contencioso-administrativo (apuntes, arts. 51 a 60). Contratos estatales: Audiencia Nacional. Contratos de CCAA o entes locales: Tribunal Superior de Justicia (apuntes)."
+  ],
+  "truco": [
+   "Pregunta clásica: contra la resolución del recurso especial 'solo cabe contencioso-administrativo'. Descarta alzada, reposición y económico-administrativo: es un órgano independiente, no hay jerarquía a la que subir."
+  ]
+ },
+ "vo-09-010": {
+  "justificaciones": [
+   "No. No cabe recurso de alzada contra la resolución del recurso especial (**art. 59.1**): solo el contencioso-administrativo.",
+   "No. Mezcla dos recursos: no cabe reposición, solo contencioso-administrativo (**art. 59.1**). La palabra solo de la ley excluye elegir.",
+   "Es esta. Solo recurso contencioso-administrativo (**art. 59.1**).",
+   "No. Sí cabe recurso: el contencioso-administrativo (**art. 59.1**). Lo que no cabe es ningún recurso administrativo."
+  ],
+  "en_clase": [
+   "El recurso especial es potestativo y gratuito. La resolución es inmediatamente ejecutiva y frente a ella solo cabe recurso contencioso-administrativo (apuntes, arts. 51 a 60). Contratos estatales: Audiencia Nacional. Contratos de CCAA o entes locales: Tribunal Superior de Justicia (apuntes)."
+  ],
+  "truco": [
+   "Pregunta clásica: contra la resolución del recurso especial 'solo cabe contencioso-administrativo'. Descarta alzada, reposición y económico-administrativo: es un órgano independiente, no hay jerarquía a la que subir."
+  ]
+ },
+ "vo-15-019": {
+  "justificaciones": [
+   "No. La multa fija es de 75 a 6.000 euros, no de 65 (**art. 59.2 LGS**). El cambio de una cifra es el truco.",
+   "No. La multa proporcional puede ir del tanto al triple de la cantidad indebidamente obtenida, aplicada o no justificada, no al doble (**art. 59.2 LGS**).",
+   "Es esta. La multa fija está comprendida entre 75 y 6.000 euros (**art. 59.2 LGS**).",
+   "No. Mezcla las dos multas: la que va del tanto al triple es la proporcional, la fija tiene una cuantía entre 75 y 6.000 euros (**art. 59.2 LGS**)."
+  ],
+  "truco": [
+   "Multa de la LGS: fija de 75 a 6.000 euros; proporcional del tanto al TRIPLE de lo indebido. Los números clave: 75, 6.000 y triple."
+  ]
+ },
+ "pr-59-017": {
+  "justificaciones": [
+   "No. Un año no es el límite de la sanción no pecuniaria: puede llegar hasta cinco años (**art. 59.3.b LGS**).",
+   "No. Tres años queda corto: el máximo de la prohibición de actuar como entidad colaboradora es de cinco años (**art. 59.3.b LGS**).",
+   "Es esta. La prohibición de actuar como entidad colaboradora dura hasta cinco años (**art. 59.3.b LGS**).",
+   "No. Seis años se pasa: el plazo máximo es de cinco años, igual que las demás sanciones no pecuniarias (**art. 59.3 LGS**)."
+  ],
+  "truco": [
+   "Las sanciones no pecuniarias de la LGS (perder subvenciones, perder la condición de entidad colaboradora, prohibición de contratar) duran hasta CINCO años y solo para infracciones graves o muy graves."
+  ]
+ }
+}

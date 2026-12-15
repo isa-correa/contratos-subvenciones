@@ -1,0 +1,81 @@
+{
+ "au-05-020": {
+  "justificaciones": [
+   "No. Sí cabe recurso especial contra los contratos administrativos especiales cuando no se puede fijar su precio de licitación o su valor estimado supera el de los contratos de servicios (**art. 44.1**).",
+   "No. El recurso se excluye en la tramitación de **emergencia**, no en la de urgencia. Contra un procedimiento urgente sí se puede recurrir (**art. 44.4**).",
+   "Es esta. El órgano que resuelve el recurso decide de forma motivada sobre las medidas cautelares en los cinco días hábiles siguientes a la solicitud (**art. 49.2**).",
+   "No. El nombramiento del Presidente del Tribunal Administrativo Central de Recursos Contractuales dura seis años y no es prorrogable, no cinco (**art. 45.5**)."
+  ],
+  "en_clase": [
+   "Las personas legitimadas pueden pedir medidas cautelares (incluida la suspensión del procedimiento) incluso antes de interponer el recurso especial. El órgano competente debe resolver de forma motivada en 5 días hábiles. Si la cautelar se acuerda antes de recurrir, decae si no se interpone el recurso dentro de su plazo (apuntes)."
+  ],
+  "truco": [
+   "Medidas cautelares del recurso especial: 5 días hábiles, y siempre hábiles. Los 3 días y los días naturales son trampas.",
+   "Recurso especial: no cabe contra la tramitación de EMERGENCIA, pero sí contra la de urgencia. Se confunden a menudo."
+  ]
+ },
+ "pr-13-019": {
+  "justificaciones": [
+   "Es esta. La decisión motivada sobre la medida cautelar se adopta dentro de los cinco días hábiles siguientes a la presentación del escrito (**art. 49.2**).",
+   "No. El plazo cuenta en días hábiles, no naturales. Cinco días naturales sería un plazo más corto en la práctica y no es el de la ley (**art. 49.2**).",
+   "No. Tres días no es el plazo del órgano que resuelve. Los dos días hábiles de alegaciones los tiene el órgano de contratación, no el tribunal (**art. 49.2**).",
+   "No. Tres días naturales no existe en este precepto: el plazo es de cinco días hábiles (**art. 49.2**)."
+  ],
+  "en_clase": [
+   "Las personas legitimadas pueden pedir medidas cautelares (incluida la suspensión del procedimiento) incluso antes de interponer el recurso especial. El órgano competente debe resolver de forma motivada en 5 días hábiles. Si la cautelar se acuerda antes de recurrir, decae si no se interpone el recurso dentro de su plazo (apuntes)."
+  ],
+  "truco": [
+   "Medidas cautelares del recurso especial: 5 días hábiles, y siempre hábiles. Los 3 días y los días naturales son trampas."
+  ]
+ },
+ "pr-28-015": {
+  "justificaciones": [
+   "No. La suspensión automática solo se produce cuando el acto recurrido es la adjudicación. Aquí el recurso va contra otro acto del procedimiento (**art. 53**).",
+   "No. Pedir la suspensión en el escrito de interposición no la produce por sí sola: hay que solicitarla como medida cautelar y que el órgano la acuerde (**art. 49**).",
+   "Es esta. Si el acto recurrido no es la adjudicación, el recurso no suspende el procedimiento, pero la empresa puede pedir la suspensión como medida cautelar (**art. 53** y **art. 49**).",
+   "No. Es falso que el recurso nunca suspenda: sí suspende cuando se recurre la adjudicación, y además siempre cabe pedir medidas cautelares (**art. 53** y **art. 49**)."
+  ],
+  "en_clase": [
+   "Las personas legitimadas pueden pedir medidas cautelares (incluida la suspensión del procedimiento) incluso antes de interponer el recurso especial. El órgano competente debe resolver de forma motivada en 5 días hábiles. Si la cautelar se acuerda antes de recurrir, decae si no se interpone el recurso dentro de su plazo (apuntes)."
+  ],
+  "truco": [
+   "Suspensión automática: solo cuando lo recurrido es la ADJUDICACIÓN (art. 53). Contra cualquier otro acto (exclusión, inadmisión, pliegos) no se suspende solo, hay que pedir la cautelar."
+  ]
+ },
+ "pr-59-016": {
+  "justificaciones": [
+   "No. Los 18 meses no son el plazo de las actuaciones de control financiero: la ley fija 12 meses, ampliables hasta 12 más (**art. 49.7 LGS**).",
+   "No. Tres meses es el plazo que aparece para otras cosas del procedimiento (por ejemplo, la suspensión del apartado 4), no el máximo de las actuaciones (**art. 49.7 LGS**).",
+   "No. Seis meses se queda corto. El plazo base son 12 meses desde la notificación del inicio (**art. 49.7 LGS**).",
+   "Es esta. Las actuaciones de control financiero concluyen en 12 meses desde la notificación de su inicio, ampliables hasta 12 más si hay especial complejidad u ocultación de información (**art. 49.7 LGS**)."
+  ],
+  "truco": [
+   "Control financiero de subvenciones: 12 meses, ampliables hasta 12 más. No lo mezcles con los 6 meses de otros procedimientos."
+  ]
+ },
+ "pr-61-019": {
+  "justificaciones": [
+   "No. La suspensión automática solo afecta al acto de adjudicación, y aquí lo recurrido es la exclusión de la oferta (**art. 53**).",
+   "No. No se suspende por pedirlo en el escrito de interposición. La suspensión hay que pedirla como medida cautelar (**art. 49**).",
+   "No. Es falso que no se suspenda nunca: se suspende al recurrir la adjudicación, y además cabe solicitar medidas cautelares (**art. 53** y **art. 49**).",
+   "Es esta. Contra la exclusión no hay suspensión automática, pero el recurrente puede solicitar la suspensión como medida cautelar (**art. 49**)."
+  ],
+  "en_clase": [
+   "Las personas legitimadas pueden pedir medidas cautelares (incluida la suspensión del procedimiento) incluso antes de interponer el recurso especial. El órgano competente debe resolver de forma motivada en 5 días hábiles. Si la cautelar se acuerda antes de recurrir, decae si no se interpone el recurso dentro de su plazo (apuntes)."
+  ],
+  "truco": [
+   "Suspensión automática: solo cuando lo recurrido es la ADJUDICACIÓN (art. 53). Contra cualquier otro acto (exclusión, inadmisión, pliegos) no se suspende solo, hay que pedir la cautelar."
+  ]
+ },
+ "pr-69-023": {
+  "justificaciones": [
+   "No. Los convenios deben tener una duración determinada, no indeterminada (**art. 49 Ley 40/2015**).",
+   "No. El límite de cuatro años es correcto, pero sí admite prórroga: se puede acordar unánimemente por hasta cuatro años más (**art. 49 Ley 40/2015**).",
+   "Es esta. Máximo cuatro años, salvo que una norma prevea más, y los firmantes pueden acordar unánimemente una prórroga de hasta cuatro años adicionales (**art. 49 Ley 40/2015**).",
+   "No. El máximo inicial es de cuatro años, no de dos, y la prórroga es de hasta cuatro, no de dos (**art. 49 Ley 40/2015**)."
+  ],
+  "truco": [
+   "Convenios (Ley 40/2015): hasta 4 años, y prórroga unánime de hasta 4 más. Cuatro más cuatro, ocho en total. La duración indeterminada nunca vale."
+  ]
+ }
+}

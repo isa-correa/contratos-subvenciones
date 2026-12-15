@@ -1,0 +1,78 @@
+{
+ "au-21-001": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La demora injustificada en la comprobación del replanteo sí es causa de resolución del contrato de obras (**art. 245.a**).",
+   "Es verdadera, así que no se marca. Suspender la iniciación de las obras más de cuatro meses sí es causa de resolución (**art. 245.b**).",
+   "Es verdadera, así que no se marca. El desistimiento sí es causa de resolución del contrato de obras (**art. 245.d**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La suspensión de las obras por la Administración solo resuelve el contrato si supera ocho meses, no seis (**art. 245.c**)."
+  ],
+  "truco": [
+   "Causas específicas de resolución de obras (art. 245), 'cuatro, cuatro, ocho, desiste': replanteo con demora injustificada (a), suspensión de la iniciación más de 4 meses (b), suspensión de las obras por la Administración más de 8 meses (c) y desistimiento (d).",
+   "Trampas típicas del 245: 'justificada' en vez de injustificada, 3 u 8 meses en la suspensión de la iniciación (son 4), y 4 o 6 meses en la suspensión de obras iniciadas (son 8)."
+  ]
+ },
+ "au-21-015": {
+  "justificaciones": [
+   "No. Es causa la demora injustificada, no la justificada: una demora con justificación no resuelve el contrato (**art. 245.a**).",
+   "No. La suspensión de la iniciación de las obras debe superar cuatro meses, no tres (**art. 245.b**).",
+   "No. La suspensión de las obras por la Administración debe superar ocho meses, no seis (**art. 245.c**).",
+   "Es esta. El desistimiento es causa específica de resolución del contrato de obras (**art. 245.d**)."
+  ],
+  "truco": [
+   "Causas específicas de resolución de obras (art. 245), 'cuatro, cuatro, ocho, desiste': replanteo con demora injustificada (a), suspensión de la iniciación más de 4 meses (b), suspensión de las obras por la Administración más de 8 meses (c) y desistimiento (d).",
+   "Trampas típicas del 245: 'justificada' en vez de injustificada, 3 u 8 meses en la suspensión de la iniciación (son 4), y 4 o 6 meses en la suspensión de obras iniciadas (son 8)."
+  ]
+ },
+ "vo-14-009": {
+  "justificaciones": [
+   "No. Es causa la demora injustificada en la comprobación del replanteo, no la justificada (**art. 245.a**).",
+   "No. La suspensión de la iniciación de las obras debe superar cuatro meses, no ocho (**art. 245.b**).",
+   "No. Mezcla los plazos: la suspensión de obras por la Administración debe superar ocho meses, no cuatro (**art. 245.c**). Los cuatro meses son de la suspensión de la iniciación.",
+   "Es esta. El desistimiento es causa específica de resolución del contrato de obras (**art. 245.d**)."
+  ],
+  "truco": [
+   "Causas específicas de resolución de obras (art. 245), 'cuatro, cuatro, ocho, desiste': replanteo con demora injustificada (a), suspensión de la iniciación más de 4 meses (b), suspensión de las obras por la Administración más de 8 meses (c) y desistimiento (d).",
+   "Trampas típicas del 245: 'justificada' en vez de injustificada, 3 u 8 meses en la suspensión de la iniciación (son 4), y 4 o 6 meses en la suspensión de obras iniciadas (son 8)."
+  ]
+ },
+ "pr-50-009": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La demora injustificada en la comprobación del replanteo es causa específica (**art. 245.a**).",
+   "Es verdadera, así que no se marca. Suspender la iniciación de las obras más de cuatro meses es causa específica (**art. 245.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley exige que la suspensión de las obras por la Administración supere ocho meses, no seis (**art. 245.c**).",
+   "Es verdadera, así que no se marca. El desistimiento es causa específica de resolución (**art. 245.d**)."
+  ],
+  "truco": [
+   "Causas específicas de resolución de obras (art. 245), 'cuatro, cuatro, ocho, desiste': replanteo con demora injustificada (a), suspensión de la iniciación más de 4 meses (b), suspensión de las obras por la Administración más de 8 meses (c) y desistimiento (d).",
+   "Trampas típicas del 245: 'justificada' en vez de injustificada, 3 u 8 meses en la suspensión de la iniciación (son 4), y 4 o 6 meses en la suspensión de obras iniciadas (son 8)."
+  ]
+ },
+ "pr-50-015": {
+  "justificaciones": [
+   "No. El 11 de junio de 2027 son solo cuatro meses desde el 10 de febrero: falta la mitad del plazo (**art. 245.c**).",
+   "No. El 11 de agosto de 2027 son seis meses: todavía no se supera el plazo de ocho (**art. 245.c**).",
+   "Es esta. La suspensión de obras iniciadas debe durar más de ocho meses: desde el 10 de febrero de 2027 se cumplen el 10 de octubre, y se supera el 11 de octubre (**arts. 245.c y 246.4**).",
+   "No. El 11 de febrero de 2028 son doce meses: se cumple el plazo, pero no es la primera fecha posible (**art. 245.c**)."
+  ],
+  "truco": [
+   "Trampas típicas del 245: 'justificada' en vez de injustificada, 3 u 8 meses en la suspensión de la iniciación (son 4), y 4 o 6 meses en la suspensión de obras iniciadas (son 8)."
+  ],
+  "razona": [
+   "Paso 1: es una suspensión de obras ya iniciadas acordada por la Administración, así que la causa es la del art. 245.c: más de ocho meses.",
+   "Paso 2: se suman ocho meses a la fecha de inicio: 10 de febrero de 2027 más 8 meses es el 10 de octubre de 2027.",
+   "Paso 3: hay que superar ese plazo, no igualarlo. El primer día en que se supera es el 11 de octubre de 2027."
+  ]
+ },
+ "pr-62-037": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El desistimiento es causa específica de resolución del contrato de obras (**art. 245.d**).",
+   "Es verdadera, así que no se marca. La demora injustificada en la comprobación del replanteo es causa específica (**art. 245.a**).",
+   "Es verdadera, así que no se marca. Suspender la iniciación de las obras más de cuatro meses es causa específica (**art. 245.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La suspensión de las obras por la Administración debe superar ocho meses, no seis (**art. 245.c**)."
+  ],
+  "truco": [
+   "Causas específicas de resolución de obras (art. 245), 'cuatro, cuatro, ocho, desiste': replanteo con demora injustificada (a), suspensión de la iniciación más de 4 meses (b), suspensión de las obras por la Administración más de 8 meses (c) y desistimiento (d).",
+   "Trampas típicas del 245: 'justificada' en vez de injustificada, 3 u 8 meses en la suspensión de la iniciación (son 4), y 4 o 6 meses en la suspensión de obras iniciadas (son 8)."
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "au-29-010": {
+  "justificaciones": [
+   "No. El Tribunal de Cuentas fiscaliza, pero no exige el reintegro en vía administrativa: eso corresponde al órgano concedente (**art. 41.1 LGS**).",
+   "No. El Consejo de Ministros solo interviene en casos puntuales de concesión, pero no es el órgano que exige el reintegro (**art. 41.1 LGS**).",
+   "Es esta. El órgano concedente exige el reintegro al beneficiario o a la entidad colaboradora mediante la resolución del procedimiento, si aprecia alguna causa del art. 37 (**art. 41.1 LGS**).",
+   "No. La Intervención General controla (control financiero) y su informe puede iniciar el procedimiento, pero quien exige el reintegro es el concedente (**arts. 41.1 y 42.2 LGS**)."
+  ],
+  "truco": [
+   "Reintegro de subvenciones: lo exige el órgano que CONCEDIÓ la subvención. Ni el Tribunal de Cuentas, ni el Consejo de Ministros, ni la IGAE (esa controla)."
+  ]
+ },
+ "au-29-017": {
+  "justificaciones": [
+   "No. El reintegro no es sancionador: la obligación de reintegrar es independiente de las sanciones que puedan exigirse (**art. 40.1 LGS**).",
+   "Es esta. El órgano concedente es el competente para exigir el reintegro mediante la resolución del procedimiento (**art. 41.1 LGS**).",
+   "No. El plazo máximo para resolver y notificar es de 12 meses desde el acuerdo de iniciación, no de 6 (**art. 42.4 LGS**).",
+   "No. Al revés: en la tramitación se garantiza en todo caso el derecho del interesado a la audiencia (**art. 42.3 LGS**)."
+  ],
+  "truco": [
+   "Procedimiento de reintegro: no es sancionador (es independiente de las sanciones), 12 meses para resolver y audiencia siempre. Cada opción falsa suele cambiar uno de esos tres datos."
+  ]
+ },
+ "pr-13-008": {
+  "justificaciones": [
+   "No. La indemnización no se entiende delegada junto con la competencia para contratar: es la excepción expresa de la regla (**art. 41.4**).",
+   "No. Ni siquiera con delegación expresa: la facultad de acordar la indemnización no es susceptible de delegación (**art. 41.4**).",
+   "Es esta. La indemnización por perjuicios en caso de nulidad no se puede delegar, así que resuelve el órgano delegante, el ministro. El subsecretario eleva el expediente (**art. 41.4**).",
+   "No. No hay alternativa entre los dos: solo resuelve el órgano delegante, el ministro (**art. 41.4**)."
+  ],
+  "en_clase": [
+   "Cuando el órgano de contratación delega la competencia para contratar, la competencia para la revisión de oficio (nulidad o lesividad) se entiende delegada junto con ella, salvo que se diga lo contrario (apuntes).",
+   "Lo único que NO se puede delegar es la facultad de acordar la indemnización en caso de nulidad: la resuelve siempre el órgano delegante, por ejemplo el ministro (apuntes)."
+  ],
+  "truco": [
+   "Indemnización en la revisión de oficio: el que delega conserva lo que no se delega. Si la opción dice 'el subsecretario' o 'indistintamente', es falsa."
+  ]
+ },
+ "pr-60-022": {
+  "justificaciones": [
+   "No. El Ministro no es el órgano concedente en este caso, y el reintegro lo exige el concedente (**art. 41.1 LGS**).",
+   "Es esta. El reintegro lo exige el órgano concedente, que en el caso es el Secretario de Estado de Cultura (**art. 41.1 LGS**).",
+   "No. El Ministerio de Hacienda no concedió la subvención, así que no es el competente para exigir su reintegro (**art. 41.1 LGS**).",
+   "No. El subdirector general solo tramita: no es el órgano concedente, que es quien exige el reintegro (**art. 41.1 LGS**)."
+  ],
+  "truco": [
+   "Reintegro de subvenciones: lo exige el órgano que CONCEDIÓ la subvención. Ni el Tribunal de Cuentas, ni el Consejo de Ministros, ni la IGAE (esa controla)."
+  ]
+ },
+ "pr-67-007": {
+  "justificaciones": [
+   "No. Si se notifica por varios cauces, vale la fecha de la primera notificación practicada, no la de la electrónica (art. 41.7 Ley 39/2015).",
+   "No. La notificación electrónica se entiende practicada cuando se accede a su contenido, no con la mera puesta a disposición en la sede (art. 43.2 Ley 39/2015).",
+   "No. El aviso de puesta a disposición es solo un recordatorio: que no se practique no impide que la notificación sea plenamente válida (art. 41.6 Ley 39/2015).",
+   "Es esta. Aunque el interesado haya elegido papel, la notificación se pone también a disposición en la sede electrónica o en la dirección electrónica habilitada única (art. 41.1 Ley 39/2015)."
+  ],
+  "truco": [
+   "Notificaciones (Ley 39/2015): vale la fecha de la PRIMERA practicada, la electrónica se entiende hecha al ACCEDER (o a los 10 días naturales si no accedes) y el aviso es solo cortesía: no afecta a la validez."
+  ],
+  "revisar": "Es Ley 39/2015, no LCSP ni LGS: las citas de los arts. 41 y 43 son de memoria, no hay texto de esa ley en la carpeta de trabajo."
+ }
+}

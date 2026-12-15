@@ -1,0 +1,18 @@
+{
+ "pr-14-018": {
+  "justificaciones": [
+   "No. El español no está exento: si el contrato de obras alcanza 500.000 euros, la clasificación es requisito indispensable (**art. 77.1.a**). La exención es solo para no españoles de la UE o EEE (**art. 78.1**).",
+   "Es esta. Al alemán, empresario no español de un Estado de la UE, no se le exige clasificación, pero sí acreditar su solvencia con los requisitos del anuncio y los pliegos (**art. 78.1**).",
+   "No. Argentina no es Estado de la UE ni del EEE, así que no entra en la exención y necesita clasificación (**art. 78.1**).",
+   "No. Es falsa: hay un empresario, el alemán, que sí queda exento de clasificación (**art. 78.1**)."
+  ],
+  "ojo": "El enunciado no da el valor estimado: se da por supuesto que el contrato de obras alcanza 500.000 euros (art. 77.1.a). Si fuera menor, el español podría acreditar la solvencia por los pliegos.",
+  "en_clase": [
+   "No se exige clasificación a los empresarios no españoles de la UE o del EEE, concurran solos o en unión. Siguen obligados a acreditar su solvencia (apuntes)."
+  ],
+  "truco": [
+   "Exención de clasificación: solo empresarios NO españoles de la UE o del EEE. Un español nunca queda exento por esa vía, y uno de fuera del EEE (argentino, estadounidense...) tampoco.",
+   "Obras de valor estimado igual o superior a 500.000 euros: clasificación imprescindible (art. 77.1.a). Por debajo, se puede acreditar la solvencia con clasificación o con los requisitos de los pliegos."
+  ]
+ }
+}

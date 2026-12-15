@@ -1,0 +1,61 @@
+{
+ "au-26-017": {
+  "justificaciones": [
+   "No. 'Exclusivamente' es falso: la LGS solo es supletoria respecto de las normas de aplicación directa de la UE (**art. 6.2 LGS**).",
+   "Es esta. Las subvenciones con fondos UE se rigen por las normas comunitarias aplicables y por las normas nacionales de desarrollo o transposición (**art. 6.1 LGS**).",
+   "No. No basta el reglamento de un fondo concreto: también se aplican las normas nacionales de desarrollo o transposición (**art. 6.1 LGS**).",
+   "No. El derecho internacional no es el régimen que fija la ley: son las normas de la Unión y las nacionales de desarrollo (**art. 6.1 LGS**)."
+  ],
+  "truco": [
+   "Fondos UE: primero las normas comunitarias y las nacionales de desarrollo; la LGS solo es supletoria de las de aplicación directa. 'Exclusivamente nacional' o 'la LGS prevalece' son trampas."
+  ]
+ },
+ "of-01-012": {
+  "justificaciones": [
+   "Es esta. Las encomiendas de gestión reguladas en la legislación de régimen jurídico del sector público están excluidas de la LCSP (**art. 6.3**).",
+   "No. Las encomiendas no son contratos: son un encargo de gestión excluido de la ley. Los convenios entre Administraciones son otra figura excluida, del apartado 1 (**art. 6.1 y 6.3**).",
+   "No. Los convenios con particulares (personas sujetas a derecho privado) son otra figura excluida, la del apartado 2, no la encomienda (**art. 6.2**).",
+   "No. No son un contrato de servicios precisamente porque están excluidas de la LCSP (**art. 6.3**)."
+  ],
+  "en_clase": [
+   "Las encomiendas de gestión (Ley 40/2015) son un encargo de una Administración a otra para una actividad material o técnica sin medios propios. Quedan excluidas de la LCSP, y se rigen en lo esencial por la Ley 40/2015 (apuntes)."
+  ],
+  "truco": [
+   "Art. 6 LCSP: excluidos los convenios (entre Administraciones y con privados) y las encomiendas de gestión. Ninguno es un contrato, por eso no hay 'tipo de contrato' que valga."
+  ]
+ },
+ "of-08-011": {
+  "justificaciones": [
+   "No. Se rigen primero por las normas comunitarias; la LGS es solo supletoria y el derecho privado nacional no entra en ese orden (**art. 6 LGS**).",
+   "Es esta. Rigen las normas comunitarias y las nacionales de desarrollo o transposición, y la LGS es supletoria de las de aplicación directa (**art. 6.1 y 6.2 LGS**).",
+   "No. 'Exclusivamente' es falso: las normas comunitarias de aplicación directa se aplican por sí mismas, no solo a través de normas nacionales de transposición (**art. 6 LGS**).",
+   "No. Es al revés: los procedimientos de concesión y control de la LGS tienen carácter supletorio, no preferente (**art. 6.2 LGS**)."
+  ],
+  "truco": [
+   "Fondos UE: primero las normas comunitarias y las nacionales de desarrollo; la LGS solo es supletoria de las de aplicación directa. 'Exclusivamente nacional' o 'la LGS prevalece' son trampas."
+  ]
+ },
+ "pr-02-014": {
+  "justificaciones": [
+   "No. Un contrato de obras tiene por objeto una obra, no un servicio público pagado con tarifa. Esta relación es una exclusión (**art. 11.2**).",
+   "No. No hay entrega de bienes con precio: es una relación excluida de la ley (**art. 11.2**).",
+   "No. Aunque se preste un servicio, la LCSP excluye expresamente los servicios públicos que se pagan con tarifa, tasa o precio público de aplicación general (**art. 11.2**).",
+   "Es esta. La relación consistente en un servicio público cuya utilización exige tarifa, tasa o precio público de aplicación general queda excluida de la LCSP (**art. 11.2**)."
+  ],
+  "ojo": "El precepto indicado (art. 6) no es el correcto: esta exclusión está en el art. 11.2 LCSP, no en el art. 6 (convenios y encomiendas).",
+  "truco": [
+   "Servicio público cuyo usuario paga tarifa, tasa o precio público de aplicación general: relación excluida, no contrato (art. 11.2 LCSP). No lo confundas con la concesión de servicios."
+  ],
+  "precepto": "art. 11.2"
+ },
+ "pr-56-002": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. Dice 'exclusivamente la normativa española', pero se rigen por las normas comunitarias y las nacionales de desarrollo (**art. 6.1 LGS**).",
+   "Es verdadera, así que no se marca. Reproduce el art. 6.1: normas comunitarias aplicables y normas nacionales de desarrollo o transposición (**art. 6.1 LGS**)."
+  ],
+  "truco": [
+   "Fondos UE: primero las normas comunitarias y las nacionales de desarrollo; la LGS solo es supletoria de las de aplicación directa. 'Exclusivamente nacional' o 'la LGS prevalece' son trampas.",
+   "En 'respuesta incorrecta' con dos opciones, la falsa suele cambiar 'y' por 'exclusivamente'."
+  ]
+ }
+}

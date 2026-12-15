@@ -1,0 +1,90 @@
+{
+ "au-14-020": {
+  "justificaciones": [
+   "No. Los quince días son correctos, pero se cuentan desde el perfeccionamiento del contrato, no desde su adjudicación (**art. 154.1**).",
+   "No. El punto de partida (el perfeccionamiento) es correcto, pero el plazo es de quince días, no de diez (**art. 154.1**).",
+   "No. Falla en las dos cosas: el plazo es de quince días, no diez, y se cuenta desde el perfeccionamiento, no desde la adjudicación (**art. 154.1**).",
+   "Es esta. La formalización se publica en el perfil de contratante en un plazo no superior a quince días tras el perfeccionamiento del contrato (**art. 154.1**)."
+  ],
+  "en_clase": [
+   "El anuncio de formalización se publica en los mismos sitios que el de licitación: en el perfil de contratante, en un plazo no superior a 15 días (naturales) tras el perfeccionamiento; además en el DOUE si el contrato es SARA; y además en el BOE si lo celebra la AGE o una entidad vinculada con naturaleza de Administración Pública (apuntes)."
+  ],
+  "truco": [
+   "Formalización: 15 días desde el PERFECCIONAMIENTO (no desde la adjudicación), naturales. Las trampas cambian el plazo (10, 5) o el punto de partida.",
+   "No mezcles: adjudicación se publica en 15 días naturales (art. 151). Formalización, 15 días naturales desde el perfeccionamiento (art. 154). Ambos son 15, pero cambia el hito de partida."
+  ]
+ },
+ "vo-12-007": {
+  "justificaciones": [
+   "Es esta. Plazo no superior a 15 días tras el perfeccionamiento del contrato, publicando junto con la formalización el correspondiente contrato (**art. 154.1**).",
+   "No. La ley no dice 'inmediatamente': fija un plazo máximo de 15 días tras el perfeccionamiento (**art. 154.1**).",
+   "No. Diez días se queda corto: el plazo es de 15 días (**art. 154.1**).",
+   "No. Cinco días tampoco: el plazo es de 15 (**art. 154.1**)."
+  ],
+  "en_clase": [
+   "El anuncio de formalización se publica en los mismos sitios que el de licitación: en el perfil de contratante, en un plazo no superior a 15 días (naturales) tras el perfeccionamiento; además en el DOUE si el contrato es SARA; y además en el BOE si lo celebra la AGE o una entidad vinculada con naturaleza de Administración Pública (apuntes)."
+  ],
+  "truco": [
+   "Formalización: 15 días desde el PERFECCIONAMIENTO (no desde la adjudicación), naturales. Las trampas cambian el plazo (10, 5) o el punto de partida."
+  ]
+ },
+ "pr-29-012": {
+  "justificaciones": [
+   "No. Al ser un organismo autónomo estatal (vinculado a la AGE con naturaleza de Administración Pública), además del perfil hay que publicar en el BOE (**art. 154.2**).",
+   "Es esta. 115.000 euros en suministro no llega al umbral SARA de 140.000 (Administración General del Estado), así que no hay DOUE: perfil de contratante más BOE (**art. 154.1 y 154.2**).",
+   "No. El DOUE solo se exige si el contrato es de regulación armonizada, y aquí no llega al umbral. Además falta el BOE (**art. 154.1 y 154.2**).",
+   "No. Incluye el DOUE, que solo se exige en contratos de regulación armonizada. Con 115.000 euros no lo es (**art. 154.1**)."
+  ],
+  "en_clase": [
+   "El anuncio de formalización se publica en los mismos sitios que el de licitación: en el perfil de contratante, en un plazo no superior a 15 días (naturales) tras el perfeccionamiento; además en el DOUE si el contrato es SARA; y además en el BOE si lo celebra la AGE o una entidad vinculada con naturaleza de Administración Pública (apuntes)."
+  ],
+  "truco": [
+   "Formalización: perfil siempre; BOE si es AGE o ente con naturaleza de Administración Pública; DOUE solo si es SARA. Cuenta el importe: obras bajo 5.404.000 euros y suministros o servicios bajo 140.000 (AGE) no son SARA."
+  ],
+  "revisar": "Los umbrales de regulación armonizada se actualizan cada dos años (en 2026: 140.000, 216.000 y 5.404.000 euros). Esta cifra de memoria conviene comprobarla en el Reglamento de la UE vigente."
+ },
+ "pr-29-013": {
+  "justificaciones": [
+   "No. Diez días no es el plazo legal: son quince (**art. 154.1**).",
+   "No. Ni diez ni hábiles: el plazo es de quince días y son naturales (**art. 154.1** y DA 12.ª).",
+   "Es esta. Quince días naturales desde el perfeccionamiento: la ley no dice hábiles, y los días de la LCSP son naturales salvo que se diga lo contrario (**art. 154.1** y DA 12.ª).",
+   "No. Quince es el número correcto, pero no son hábiles: el art. 154.1 no los califica así y por la DA 12.ª son naturales (**art. 154.1** y DA 12.ª)."
+  ],
+  "en_clase": [
+   "Regla de la DA 12.ª: los plazos de la LCSP fijados en días son naturales salvo que la ley diga expresamente hábiles (apuntes)."
+  ],
+  "truco": [
+   "Formalización: 15 días desde el PERFECCIONAMIENTO (no desde la adjudicación), naturales. Las trampas cambian el plazo (10, 5) o el punto de partida."
+  ]
+ },
+ "pr-38-014": {
+  "justificaciones": [
+   "No. Con un contrato armonizado de un organismo autónomo estatal hay que publicar además en el BOE y en el DOUE (**art. 154.1 y 154.2**).",
+   "No. En un contrato armonizado el DOUE es obligatorio, no potestativo (**art. 154.1**).",
+   "Es esta. Perfil de contratante, BOE (AGE o ente con naturaleza de Administración Pública) y DOUE (contrato sujeto a regulación armonizada) (**art. 154.1 y 154.2**).",
+   "No. La formalización sí se publica, junto con el contrato. La notificación individual es lo propio de la adjudicación, no de la formalización (**art. 154.1**)."
+  ],
+  "ojo": "El enunciado no da el valor estimado de las obras; la clave presume que el contrato es de regulación armonizada (por eso exige el DOUE).",
+  "en_clase": [
+   "El anuncio de formalización se publica en los mismos sitios que el de licitación: en el perfil de contratante, en un plazo no superior a 15 días (naturales) tras el perfeccionamiento; además en el DOUE si el contrato es SARA; y además en el BOE si lo celebra la AGE o una entidad vinculada con naturaleza de Administración Pública (apuntes)."
+  ],
+  "truco": [
+   "Formalización: perfil siempre; BOE si es AGE o ente con naturaleza de Administración Pública; DOUE solo si es SARA. Cuenta el importe: obras bajo 5.404.000 euros y suministros o servicios bajo 140.000 (AGE) no son SARA."
+  ]
+ },
+ "pr-61-014": {
+  "justificaciones": [
+   "No. El DOUE solo se exige si el contrato es SARA, y aquí no se dice que lo sea. Sí van el perfil y el BOE, pero no el DOUE (**art. 154.1 y 154.2**).",
+   "No. Falta el BOE, que obliga en contratos de la AGE, y sobra el DOUE, que solo se exige en contratos SARA (**art. 154.1 y 154.2**).",
+   "Es esta. Como mínimo, perfil de contratante y, al ser contrato de la AGE o ente con naturaleza de Administración Pública, también el BOE (**art. 154.1 y 154.2**).",
+   "No. Quedarse solo en el perfil es insuficiente: el art. 154.2 obliga a publicar además en el BOE los contratos de la AGE (**art. 154.2**)."
+  ],
+  "ojo": "El enunciado no dice el valor del contrato de obras ni si es SARA: la clave usa 'al menos' y presume que no lo es.",
+  "en_clase": [
+   "El anuncio de formalización se publica en los mismos sitios que el de licitación: en el perfil de contratante, en un plazo no superior a 15 días (naturales) tras el perfeccionamiento; además en el DOUE si el contrato es SARA; y además en el BOE si lo celebra la AGE o una entidad vinculada con naturaleza de Administración Pública (apuntes)."
+  ],
+  "truco": [
+   "Formalización: perfil siempre; BOE si es AGE o ente con naturaleza de Administración Pública; DOUE solo si es SARA. Cuenta el importe: obras bajo 5.404.000 euros y suministros o servicios bajo 140.000 (AGE) no son SARA."
+  ]
+ }
+}

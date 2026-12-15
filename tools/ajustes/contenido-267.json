@@ -1,0 +1,44 @@
+{
+ "au-22-003": {
+  "justificaciones": [
+   "No. Se llama tarifa, no precio, y tampoco es tributaria: es una prestación patrimonial de carácter público no tributario (**art. 267.1**).",
+   "Es esta. La retribución del concesionario se denomina tarifa y es una prestación patrimonial de carácter público no tributario (**art. 267.1**).",
+   "No. La naturaleza no tributaria es correcta, pero el nombre es tarifa, no precio (**art. 267.1**).",
+   "No. El nombre tarifa es correcto, pero no es tributaria: es una prestación patrimonial de carácter público no tributario (**art. 267.1**)."
+  ],
+  "en_clase": [
+   "Las tarifas son la retribución que percibe el concesionario por la utilización de la obra, en la forma prevista en el PCAP. Paga el usuario o la Administración (el 'peaje en la sombra'). Su naturaleza es de prestación patrimonial de carácter público no tributario: no es impuesto, ni tasa, ni precio público (apuntes)."
+  ],
+  "truco": [
+   "Concesión de obras: se llama TARIFA (no precio) y es NO tributaria. Las dos palabras suelen ir cruzadas en las opciones: busca 'tarifa' + 'no tributario'."
+  ]
+ },
+ "au-22-004": {
+  "justificaciones": [
+   "No. Las tarifas son máximas, no mínimas, y el concesionario no puede cobrar más de lo fijado (**art. 267.2**).",
+   "No. Las tarifas son máximas, no mínimas, aunque bajar sea posible (**art. 267.2**).",
+   "Es esta. Las tarifas tienen carácter de máximas, y el concesionario puede aplicar tarifas inferiores cuando lo estime conveniente (**art. 267.2**).",
+   "No. Son máximas, pero eso impide aplicar tarifas superiores: solo se pueden rebajar (**art. 267.2**)."
+  ],
+  "en_clase": [
+   "Las fija el órgano de contratación en el acuerdo de adjudicación (la tarifa ofertada es un criterio de adjudicación). Tienen carácter de máximas: el concesionario puede aplicar tarifas inferiores, nunca superiores (apuntes)."
+  ],
+  "truco": [
+   "Tarifas = máximas. Se puede cobrar menos, nunca más. Si ves 'mínimas', descártala."
+  ]
+ },
+ "pr-62-041": {
+  "justificaciones": [
+   "No. La tarifa no es una tasa local por uso del dominio público: es una prestación patrimonial pública de otra naturaleza (**art. 267.1**).",
+   "No. Es una prestación patrimonial de carácter público, pero no de naturaleza tributaria (**art. 267.1**).",
+   "Es esta. Las tarifas de la concesión de obras son una prestación patrimonial de carácter público no tributario (**art. 267.1**).",
+   "No. No es un ingreso de derecho privado: tiene carácter público, aunque no tributario (**art. 267.1**)."
+  ],
+  "en_clase": [
+   "Las tarifas son la retribución que percibe el concesionario por la utilización de la obra, en la forma prevista en el PCAP. Paga el usuario o la Administración (el 'peaje en la sombra'). Su naturaleza es de prestación patrimonial de carácter público no tributario: no es impuesto, ni tasa, ni precio público (apuntes)."
+  ],
+  "truco": [
+   "Concesión de obras: se llama TARIFA (no precio) y es NO tributaria. Las dos palabras suelen ir cruzadas en las opciones: busca 'tarifa' + 'no tributario'."
+  ]
+ }
+}

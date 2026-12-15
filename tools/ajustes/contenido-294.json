@@ -1,0 +1,48 @@
+{
+ "au-22-011": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. El rescate es causa de resolución cuando la Administración asume el servicio por gestión directa, no por gestión indirecta (**art. 294.c**).",
+   "Es verdadera, así que no se marca. La ejecución hipotecaria declarada desierta es la causa de la letra a) (**art. 294.a**).",
+   "Es verdadera, así que no se marca. La imposibilidad de explotar el servicio por acuerdos posteriores de la Administración es la causa de la letra e) (**art. 294.e**).",
+   "Es verdadera, así que no se marca. La demora superior a seis meses en entregar la contraprestación es la causa de la letra b) (**art. 294.b**)."
+  ],
+  "ojo": "El rescate del art. 294.c es 'para su gestión directa'. La opción a) cambia a 'indirecta' y por eso falla. Las otras tres son causas de resolución tal como están escritas.",
+  "en_clase": [
+   "Causas de resolución de la concesión de servicios (además de las del art. 211, salvo sus letras d y e): ejecución hipotecaria declarada desierta; demora superior a 6 meses de la Administración en entregar la contraprestación o medios auxiliares; rescate del servicio; supresión del servicio por razones de interés público; imposibilidad de explotar por acuerdos posteriores de la Administración; y secuestro o intervención por más de 3 años sin que el contratista garantice sus obligaciones (apuntes).",
+   "El rescate es la declaración unilateral con la que el órgano contratante da por terminada la concesión. Se adopta para la gestión directa por la Administración y exige acreditar que esa gestión directa es más eficaz y eficiente que la concesional (apuntes)."
+  ],
+  "truco": [
+   "Rescate = gestión DIRECTA por la Administración. Si la opción dice 'indirecta', cambia una palabra y es falsa.",
+   "Seis causas (a a f): hipoteca desierta, demora de 6 meses, rescate, supresión, imposibilidad por acuerdos posteriores y secuestro. La falsa suele tocar un número o una palabra."
+  ]
+ },
+ "au-22-012": {
+  "justificaciones": [
+   "No. Un mes es muy poco: la causa exige una demora superior a seis meses (**art. 294.b**).",
+   "No. Dos meses tampoco llega: la causa exige más de seis (**art. 294.b**).",
+   "No. Tres meses no basta: hace falta superar los seis meses (**art. 294.b**).",
+   "Es esta. La demora de la Administración en entregar la contraprestación o los medios auxiliares debe ser superior a seis meses (**art. 294.b**)."
+  ],
+  "en_clase": [
+   "Causas de resolución de la concesión de servicios (además de las del art. 211, salvo sus letras d y e): ejecución hipotecaria declarada desierta; demora superior a 6 meses de la Administración en entregar la contraprestación o medios auxiliares; rescate del servicio; supresión del servicio por razones de interés público; imposibilidad de explotar por acuerdos posteriores de la Administración; y secuestro o intervención por más de 3 años sin que el contratista garantice sus obligaciones (apuntes)."
+  ],
+  "truco": [
+   "Demora de la Administración en pagar o entregar medios: MÁS de 6 meses (no 1, 2, 3 ni 4). Misma cifra que en la concesión de obras (art. 279)."
+  ]
+ },
+ "pr-62-043": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La imposibilidad de la explotación por acuerdos posteriores de la Administración es la letra e) (**art. 294.e**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La causa específica exige una demora de más de seis meses, y cuatro no llegan (**art. 294.b**).",
+   "Es verdadera, así que no se marca. El rescate para la gestión directa por razones de interés público es la letra c) (**art. 294.c**).",
+   "Es verdadera, así que no se marca. El secuestro o intervención por plazo superior al legal sin que el contratista garantice sus obligaciones es la letra f) (**art. 294.f**)."
+  ],
+  "en_clase": [
+   "Causas de resolución de la concesión de servicios (además de las del art. 211, salvo sus letras d y e): ejecución hipotecaria declarada desierta; demora superior a 6 meses de la Administración en entregar la contraprestación o medios auxiliares; rescate del servicio; supresión del servicio por razones de interés público; imposibilidad de explotar por acuerdos posteriores de la Administración; y secuestro o intervención por más de 3 años sin que el contratista garantice sus obligaciones (apuntes)."
+  ],
+  "truco": [
+   "Demora de la Administración en pagar o entregar medios: MÁS de 6 meses (no 1, 2, 3 ni 4). Misma cifra que en la concesión de obras (art. 279).",
+   "Seis causas (a a f): hipoteca desierta, demora de 6 meses, rescate, supresión, imposibilidad por acuerdos posteriores y secuestro. La falsa suele tocar un número o una palabra."
+  ]
+ }
+}

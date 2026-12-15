@@ -1,0 +1,31 @@
+{
+ "vo-02-010": {
+  "justificaciones": [
+   "No. La LCSP no fija los requisitos ni los plazos de las acciones por causas civiles: remite al Derecho civil (**art. 43**). Solo regula el procedimiento.",
+   "No. La Ley 39/2015 se aplica a la revisión de oficio, que es el procedimiento. Pero los requisitos y plazos de las acciones son los del ordenamiento civil (**art. 43**).",
+   "No. La Ley 33/2003 es la del Patrimonio de las Administraciones Públicas, no regula la invalidez civil de los contratos (**art. 43**).",
+   "Es esta. La invalidez por causas civiles se sujeta a los requisitos y plazos de ejercicio de las acciones del ordenamiento civil (**art. 43**)."
+  ],
+  "en_clase": [
+   "Las causas de invalidez del Código Civil (por ejemplo, un vicio del consentimiento) también pueden hacer nulo o anulable un contrato. Los requisitos y plazos para apreciarlas y ejercer la acción se rigen por el Código Civil, no por la LCSP (apuntes)."
+  ],
+  "truco": [
+   "Reparto del art. 43: lo de fondo (requisitos y plazos de las acciones) es civil; lo de forma (el procedimiento) es administrativo si contrata una Administración Pública."
+  ]
+ },
+ "pr-13-010": {
+  "justificaciones": [
+   "No. Una causa civil no provoca por sí sola la nulidad de pleno derecho: según su naturaleza hará el contrato nulo o anulable, y eso lo fija el Derecho civil (**art. 43**).",
+   "No. Lo que se somete al ordenamiento civil son los requisitos y plazos de las acciones. El procedimiento para hacerlas valer, si contrata una Administración, es el de los actos anulables, no el civil (**art. 43**).",
+   "Es esta. Los requisitos y plazos de ejercicio de las acciones son los del ordenamiento civil (**art. 43**).",
+   "No. Los contratos pueden ser inválidos también por causas civiles, además de por las de Derecho administrativo (**art. 43**)."
+  ],
+  "en_clase": [
+   "Las causas de invalidez del Código Civil (por ejemplo, un vicio del consentimiento) también pueden hacer nulo o anulable un contrato. Los requisitos y plazos para apreciarlas y ejercer la acción se rigen por el Código Civil, no por la LCSP (apuntes).",
+   "El procedimiento para declarar esa causa civil es el mismo que el de las causas administrativas: la revisión de oficio del art. 41 (apuntes)."
+  ],
+  "truco": [
+   "Reparto del art. 43: lo de fondo (requisitos y plazos de las acciones) es civil; lo de forma (el procedimiento) es administrativo si contrata una Administración Pública."
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "au-12-016": {
+  "justificaciones": [
+   "No. La subasta electrónica no es un procedimiento de adjudicación: es un proceso que se celebra dentro de un procedimiento (abierto, restringido o licitación con negociación) (**art. 143.2**).",
+   "Es esta. La subasta electrónica podrá desarrollarse en varias fases sucesivas (**art. 143.8**).",
+   "No. En cada fase se comunica como mínimo la clasificación de cada licitador. La información sobre la mejor oferta u otros datos solo se facilita si lo prevé el pliego, y sin dar identidades (**art. 143.8**).",
+   "No. No solo se basa en los precios: si el contrato se adjudica con varios criterios, también en nuevos valores de elementos objetivos cuantificables (**art. 143.3**)."
+  ],
+  "en_clase": [
+   "La subasta electrónica no es un procedimiento de adjudicación (los procedimientos son abierto, restringido, negociados, diálogo competitivo, licitación con negociación y asociación para la innovación). Es una herramienta dentro de un procedimiento para que los licitadores mejoren sus ofertas (apuntes).",
+   "Puede desarrollarse en varias fases sucesivas. En cada una se comunica a los licitadores, como mínimo, su clasificación en cada momento. Si los pliegos lo prevén, se pueden dar otros datos, pero nunca la identidad de los demás licitadores (apuntes)."
+  ],
+  "truco": [
+   "Subasta electrónica: no es un procedimiento, se hace después de evaluar, se puja por cifras (nunca por juicios de valor) y al licitador solo se le dice SU puesto."
+  ]
+ },
+ "vo-11-018": {
+  "justificaciones": [
+   "No. Si hay varios criterios de adjudicación, la subasta se basa en los precios y además en nuevos valores de elementos objetivos, no únicamente en los precios (**art. 143.3.b**).",
+   "No. Cambia la palabra clave: los elementos son objetivos, cuantificables y expresables en cifras o porcentajes, no subjetivos (**art. 143.3.b**).",
+   "No. Mezcla supuestos: cuando solo cuenta el precio, la subasta recae únicamente en los precios, sin otros valores (**art. 143.3.a**).",
+   "Es esta. Cuando el contrato se adjudica atendiendo exclusivamente al precio, la subasta se basa únicamente en los precios (**art. 143.3.a**)."
+  ],
+  "en_clase": [
+   "Sobre qué se puja: si el contrato se adjudica atendiendo solo al precio, la subasta se basa únicamente en los precios. Si hay varios criterios, en los precios y en nuevos valores de elementos objetivos de la oferta, cuantificables y expresables en cifras o porcentajes (apuntes).",
+   "Ejemplo de la profe: se puede pujar con el plazo de entrega, los años de garantía o las plazas de un autobús, porque se miden con una cifra. No con la estética o la calidad de un proyecto, que dependen de un juicio de valor (apuntes)."
+  ],
+  "truco": [
+   "En el art. 143.3 la palabra clave es OBJETIVOS (elementos objetivos, cuantificables). Si ves 'subjetivos', es falsa."
+  ]
+ },
+ "pr-26-017": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. La subasta no exige que todos los criterios sean fórmulas: se basa en los precios y en nuevos valores de elementos objetivos cuantificables, y el contrato puede tener otros criterios evaluados en la primera evaluación completa (**art. 143.3**).",
+   "Es verdadera, así que no se marca. Antes de la subasta el órgano efectúa una primera evaluación completa de las ofertas (**art. 143.5**).",
+   "Es verdadera, así que no se marca. Las ofertas se clasifican mediante un dispositivo electrónico con métodos de evaluación automatizados (**art. 143.1**).",
+   "Es verdadera, así que no se marca. En cada fase se comunica a los licitadores, de forma continua e instantánea, su clasificación (**art. 143.8**)."
+  ],
+  "en_clase": [
+   "Tras una primera evaluación completa de las ofertas se puede celebrar una subasta electrónica: proceso electrónico repetitivo para presentar mejoras de las ofertas, con un dispositivo que las clasifica con métodos de evaluación automatizados (apuntes).",
+   "Sobre qué se puja: si el contrato se adjudica atendiendo solo al precio, la subasta se basa únicamente en los precios. Si hay varios criterios, en los precios y en nuevos valores de elementos objetivos de la oferta, cuantificables y expresables en cifras o porcentajes (apuntes).",
+   "Puede desarrollarse en varias fases sucesivas. En cada una se comunica a los licitadores, como mínimo, su clasificación en cada momento. Si los pliegos lo prevén, se pueden dar otros datos, pero nunca la identidad de los demás licitadores (apuntes)."
+  ],
+  "truco": [
+   "Subasta electrónica: no es un procedimiento, se hace después de evaluar, se puja por cifras (nunca por juicios de valor) y al licitador solo se le dice SU puesto."
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "au-10-001": {
+  "justificaciones": [
+   "Es esta. Durante las consultas el órgano no puede revelar a los participantes las soluciones propuestas por los otros, que solo conoce él (**art. 115.3**).",
+   "No. 'En todo caso' es excesivo: con carácter general debe tener en cuenta los resultados, pero si no lo hace basta dejar constancia de los motivos en el informe (**art. 115.3**).",
+   "No. La participación en la consulta no impide intervenir después en el procedimiento de contratación (**art. 115.3**).",
+   "No. Es justo lo contrario: de las consultas no puede resultar un objeto tan concreto que solo se ajuste a las características técnicas de uno de los consultados (**art. 115.2**)."
+  ],
+  "en_clase": [
+   "Durante el proceso no se pueden revelar a otros participantes las propuestas de cada uno (apuntes). Al hacer los pliegos, con carácter general se tienen en cuenta los resultados; si no, se deja constancia motivada.",
+   "Para el test (apuntes): participar en las consultas no impide participar después en la licitación. Lo que no se puede es sacar ventaja; si no se evita, la última solución es excluir a la empresa."
+  ],
+  "truco": [
+   "Truco: ordena las frases en negativas rotundas. Participar en la consulta NO impide licitar; NO se pueden revelar soluciones ajenas; NO puede salir un objeto hecho a medida de uno. Si una opción afirma lo contrario, es falsa.",
+   "Ojo a 'en todo caso' en los pliegos: la ley dice 'con carácter general' y permite no seguir los resultados si se motiva en el informe."
+  ]
+ },
+ "vo-11-001": {
+  "justificaciones": [
+   "No. La ley lo prohíbe: no puede resultar un objeto tan concreto que solo se ajuste a las características técnicas de uno de los consultados (**art. 115.2**).",
+   "Es esta. En ningún caso puede el órgano revelar a los participantes las soluciones propuestas por los otros participantes (**art. 115.3**).",
+   "No. La participación en la consulta no impide la posterior intervención en el procedimiento de contratación (**art. 115.3**). Lo que se evita son las ventajas indebidas.",
+   "No. Con carácter general el órgano sí debe tener en cuenta los resultados al elaborar los pliegos; si no lo hace, debe dejar constancia de los motivos (**art. 115.3**)."
+  ],
+  "ojo": "El precepto indicado (art. 115.5) no existe: el art. 115 solo tiene tres apartados y la regla de no revelar soluciones está en el 115.3.",
+  "en_clase": [
+   "Para el test (apuntes): de las consultas nunca puede salir un objeto tan concreto que solo encaje con uno de los consultados, ni ventajas en la adjudicación para los participantes. Ejemplo: un pliego que describe un modelo que solo fabrica una empresa consultada.",
+   "Durante el proceso no se pueden revelar a otros participantes las propuestas de cada uno (apuntes). Al hacer los pliegos, con carácter general se tienen en cuenta los resultados; si no, se deja constancia motivada."
+  ],
+  "truco": [
+   "Truco: ordena las frases en negativas rotundas. Participar en la consulta NO impide licitar; NO se pueden revelar soluciones ajenas; NO puede salir un objeto hecho a medida de uno. Si una opción afirma lo contrario, es falsa."
+  ]
+ },
+ "pr-23-001": {
+  "justificaciones": [
+   "No. Publicar el objeto de la consulta en el perfil de contratante es obligatorio, y el informe de las consultas se publica en todo caso (**art. 115.1 y 115.3**).",
+   "No. De las consultas no puede resultar un objeto que solo se ajuste a las características técnicas de uno de los consultados (**art. 115.2**).",
+   "No. En ningún caso durante la consulta puede el órgano revelar a los participantes las soluciones propuestas por los demás (**art. 115.3**).",
+   "Es esta. La participación en la consulta no impide la posterior intervención en el procedimiento de contratación (**art. 115.3**)."
+  ],
+  "en_clase": [
+   "La profe (apuntes): con las consultas preliminares el órgano puede hacer estudios de mercado y preguntar a los operadores activos. Antes de empezar debe publicar el objeto de la consulta en el perfil de contratante. Ejemplo: preguntar a varios fabricantes qué impresora conviene.",
+   "Para el test (apuntes): participar en las consultas no impide participar después en la licitación. Lo que no se puede es sacar ventaja; si no se evita, la última solución es excluir a la empresa."
+  ],
+  "truco": [
+   "Truco: ordena las frases en negativas rotundas. Participar en la consulta NO impide licitar; NO se pueden revelar soluciones ajenas; NO puede salir un objeto hecho a medida de uno. Si una opción afirma lo contrario, es falsa."
+  ]
+ }
+}

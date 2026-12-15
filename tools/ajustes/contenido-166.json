@@ -1,0 +1,44 @@
+{
+ "au-16-011": {
+  "justificaciones": [
+   "Es esta. Los aspectos económicos y técnicos que serán objeto de negociación se determinan en el pliego de cláusulas administrativas particulares (**art. 166.2**).",
+   "No. El pliego de prescripciones técnicas define la prestación, pero no fija qué aspectos se negocian (**art. 166.2**).",
+   "No. Los pliegos de cláusulas administrativas generales son normas comunes y no fijan los aspectos de cada negociación (**art. 166.2**).",
+   "No. Las proposiciones de los interesados son lo que se negocia, no lo que determina qué se negocia (**art. 166.2**)."
+  ],
+  "en_clase": [
+   "En los procedimientos con negociación, la adjudicación recae en el licitador justificadamente elegido por el órgano de contratación tras negociar las condiciones del contrato con uno o varios candidatos. Es lo opuesto al abierto y al restringido, donde se abren las ofertas y gana la mejor sin más. El PCAP determina los aspectos económicos y técnicos que se negocian (apuntes)."
+  ],
+  "truco": [
+   "Qué se negocia lo fija el PCAP (cláusulas administrativas particulares), no el PPT. El PPT describe la prestación técnica, pero lo negociable (precio, plazos) es cuestión administrativa."
+  ]
+ },
+ "vo-05-034": {
+  "justificaciones": [
+   "No. Lo ordinario son el abierto y el restringido. El procedimiento con negociación solo se usa en los supuestos de los arts. 167 y 168 (**art. 131.2**).",
+   "No. No siempre exigen anuncio de licitación: en los casos del art. 168 (negociado sin publicidad) no se publica (**art. 166.3**).",
+   "No. Lo negociable lo fija el pliego de cláusulas administrativas particulares, no el de prescripciones técnicas (**art. 166.2**).",
+   "Es esta. Salvo las circunstancias excepcionales del art. 168, los órganos de contratación deben publicar un anuncio de licitación (**art. 166.3**)."
+  ],
+  "en_clase": [
+   "Hay que publicar anuncio de licitación, salvo en las circunstancias excepcionales del art. 168 (negociado sin publicidad). Estos procedimientos solo se usan en los casos de los arts. 167 y 168 (apuntes)."
+  ],
+  "truco": [
+   "Qué se negocia lo fija el PCAP (cláusulas administrativas particulares), no el PPT. El PPT describe la prestación técnica, pero lo negociable (precio, plazos) es cuestión administrativa."
+  ]
+ },
+ "vo-12-018": {
+  "justificaciones": [
+   "No. Eso describe el procedimiento abierto: cualquier empresario presenta oferta y no hay negociación (**art. 156.1**).",
+   "No. Eso describe el procedimiento restringido: cualquier empresa pide participar, pero solo los seleccionados ofertan (**art. 160.1**).",
+   "Es esta. En el procedimiento con negociación, la adjudicación recae en el licitador justificadamente elegido por el órgano de contratación tras negociar las condiciones con uno o varios candidatos (**art. 166.1**).",
+   "No. Eso describe el diálogo competitivo, que busca soluciones que sirvan de base para que los candidatos elegidos presenten oferta (**art. 172.1**)."
+  ],
+  "en_clase": [
+   "En los procedimientos con negociación, la adjudicación recae en el licitador justificadamente elegido por el órgano de contratación tras negociar las condiciones del contrato con uno o varios candidatos. Es lo opuesto al abierto y al restringido, donde se abren las ofertas y gana la mejor sin más. El PCAP determina los aspectos económicos y técnicos que se negocian (apuntes)."
+  ],
+  "truco": [
+   "Para identificar procedimientos por su definición: abierto = cualquiera presenta oferta; restringido = solicitud de participación y solo invitados; negociación = se negocia con candidatos; diálogo competitivo = se buscan soluciones."
+  ]
+ }
+}

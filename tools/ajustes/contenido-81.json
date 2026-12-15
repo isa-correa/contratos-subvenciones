@@ -1,0 +1,27 @@
+{
+ "vo-02-036": {
+  "justificaciones": [
+   "No. Los acuerdos de clasificación los adoptan las Comisiones Clasificadoras del Estado y también los órganos equivalentes de las Comunidades Autónomas, no solo las primeras (**art. 80.1**).",
+   "No. Una empresa sí puede tener clasificación de obras y de servicios a la vez, incluso de comisiones distintas. Lo que no cabe es la misma clasificación de la Junta y de una Comunidad a la vez (**art. 80.2**).",
+   "Es esta. Los acuerdos de las Comisiones Clasificadoras del Estado se inscriben de oficio en el ROLECSP (**art. 81**).",
+   "No. Los acuerdos autonómicos se inscriben de oficio en el registro de la Comunidad si lo tiene, pero además se comunican al ROLECSP. Por eso el 'únicamente' es falso (**art. 81**)."
+  ],
+  "en_clase": [
+   "Clasificaciones del Estado: las Comisiones Clasificadoras del Estado las inscriben de oficio directamente en el ROLECSP. Clasificaciones de las Comunidades Autónomas: se inscriben de oficio en su registro autonómico (si existe) y se comunican al ROLECSP para su inscripción, no de oficio, porque el ROLECSP no depende de ellas (apuntes)."
+  ],
+  "truco": [
+   "Esquema del art. 81: Estado, directo al ROLECSP. Comunidad, primero a su registro y luego se comunica al ROLECSP. Si una opción dice 'únicamente' en el registro autonómico, es falsa."
+  ]
+ },
+ "pr-67-024": {
+  "justificaciones": [
+   "No. El informe del servicio es preceptivo, no facultativo, y el plazo es de diez días, no de quince (**art. 81.1 LPACAP**).",
+   "No. El plazo de diez días es correcto, pero el informe es preceptivo, no facultativo (**art. 81.1 LPACAP**).",
+   "Es esta. El informe del servicio cuyo funcionamiento pudo causar la lesión es preceptivo, no vinculante, y no puede tardar más de diez días (**art. 81.1 LPACAP**).",
+   "No. Es preceptivo y el plazo es de diez días, pero no es vinculante: quien resuelve no queda atado por él (**art. 81.1 LPACAP**)."
+  ],
+  "truco": [
+   "Responsabilidad patrimonial: informe del servicio preceptivo, no vinculante, 10 días máximo. No lo confundas con el dictamen del Consejo de Estado."
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "au-18-018": {
+  "justificaciones": [
+   "Es esta. Fuera de las excepciones de la ley (sucesión, cesión, revisión de precios y ampliación de plazo), los contratos administrativos solo se modifican por razones de interés público (**art. 203.1**).",
+   "No. El interés privado no justifica modificar un contrato administrativo: la modificación es una potestad de la Administración ligada al interés público (**art. 203.1**).",
+   "No. La urgencia por sí sola no es un motivo de modificación. Hacen falta razones de interés público y cumplir los casos de la ley (**art. 203.1**).",
+   "No. La modificación no depende de la decisión del contratista. Lo que decide es la Administración, y solo con la conformidad del contratista en algún caso concreto (**art. 206**)."
+  ],
+  "en_clase": [
+   "Los contratos administrativos, durante su vigencia, solo pueden modificarse por razones de interés público y en los supuestos y con las condiciones de los arts. 204 y 205 (apuntes).",
+   "Art. 204: modificaciones previstas en el PCAP (hasta el 20 % del precio inicial, IVA excluido). Art. 205: modificaciones no previstas, excepcionales, con requisitos estrictos (apuntes)."
+  ],
+  "truco": [
+   "Modificación = potestad de la Administración, y solo por interés público. Si ves 'interés privado', 'urgencia' o 'decisión del contratista', es falsa."
+  ]
+ },
+ "au-18-022": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La modificación se formaliza conforme al art. 153, en documento administrativo (**art. 203.3**).",
+   "Es verdadera, así que no se marca. Toda modificación se publica en el perfil de contratante en cinco días desde su aprobación (**art. 207.3**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La modificación puede estar prevista en el pliego (**art. 203.2.a**), pero también cabe, de forma excepcional, sin previsión si se cumplen las condiciones del **art. 205** (**art. 203.2.b**).",
+   "Es verdadera, así que no se marca. En ningún caso se puede alterar la naturaleza global del contrato inicial (**art. 204.2**)."
+  ],
+  "en_clase": [
+   "Se puede modificar, excepcionalmente, cuando no estaba prevista en el pliego o cuando, estando prevista, no se ajusta al art. 204 (apuntes).",
+   "Toda modificación debe formalizarse conforme al art. 153 (documento administrativo) y publicarse conforme a los arts. 207 y 63 (perfil de contratante) (apuntes).",
+   "En ningún supuesto se puede alterar la naturaleza global del contrato: se altera si se sustituyen las obras, suministros o servicios por otros diferentes o se cambia el tipo de contrato (apuntes)."
+  ],
+  "truco": [
+   "'Únicamente cuando esté prevista en el pliego' es falso: la excepción del art. 205 permite modificar sin previsión.",
+   "Toda modificación se publica en el perfil de contratante en 5 días, esté o no prevista en el pliego. El 'únicamente cuando no estaba prevista' es la trampa."
+  ]
+ },
+ "pr-44-001": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Los contratos solo se modifican por razones de interés público (**art. 203.1**).",
+   "Es verdadera, así que no se marca. Excepcionalmente se puede modificar aunque el pliego no lo prevea, si se cumplen las condiciones del **art. 205** (**art. 203.2.b**).",
+   "Es verdadera, así que no se marca. Con carácter general las modificaciones se formalizan en documento administrativo conforme al art. 153 (**art. 203.3**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Toda modificación se publica en el perfil de contratante en cinco días, esté prevista o no en el pliego (**art. 207.3**)."
+  ],
+  "en_clase": [
+   "Toda modificación debe formalizarse conforme al art. 153 (documento administrativo) y publicarse conforme a los arts. 207 y 63 (perfil de contratante) (apuntes).",
+   "Se puede modificar, excepcionalmente, cuando no estaba prevista en el pliego o cuando, estando prevista, no se ajusta al art. 204 (apuntes)."
+  ],
+  "truco": [
+   "Toda modificación se publica en el perfil de contratante en 5 días, esté o no prevista en el pliego. El 'únicamente cuando no estaba prevista' es la trampa."
+  ]
+ }
+}

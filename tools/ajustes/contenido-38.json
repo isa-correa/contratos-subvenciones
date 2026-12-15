@@ -1,0 +1,48 @@
+{
+ "au-29-002": {
+  "justificaciones": [
+   "No. Un 30 % no es el incremento que fija la ley: el interés de demora sube un 25 % sobre el interés legal del dinero (**art. 38.2 LGS**).",
+   "No. Un 50 % es demasiado: el incremento legal es del 25 % sobre el interés legal del dinero (**art. 38.2 LGS**).",
+   "No. Un 75 % no existe en la ley. El interés de demora es el interés legal del dinero más un 25 % (**art. 38.2 LGS**).",
+   "Es esta. El interés de demora en subvenciones es el interés legal del dinero incrementado en un 25 %, salvo que la Ley de Presupuestos Generales del Estado fije otro (**art. 38.2 LGS**)."
+  ],
+  "truco": [
+   "Interés de demora en subvenciones: interés legal del dinero + 25 %. Si dudas entre 25 y 50, piensa en el interés de demora tributario, que usa otra regla. Aquí el 25 % es el único número que sale.",
+   "La ley de presupuestos puede cambiar el porcentaje del interés. Por eso todos los enunciados dicen 'salvo que la LPGE establezca otro': es parte de la regla, no un matiz."
+  ]
+ },
+ "of-11-002": {
+  "justificaciones": [
+   "No. 'Pagos en formalización' no es una categoría que use la Ley de Subvenciones para los reintegros (**art. 38.1 LGS**).",
+   "No. Se parece a la buena, pero la ley no dice 'ingresos del Tesoro Público': dice ingresos de **derecho público** (**art. 38.1 LGS**).",
+   "Es esta. Las cantidades a reintegrar tienen la consideración de ingresos de derecho público, y para cobrarlas se aplica la Ley General Presupuestaria (**art. 38.1 LGS**).",
+   "No. 'Pagos indebidos' es una expresión de otros ámbitos del gasto público, pero no es la naturaleza que la ley da al reintegro (**art. 38.1 LGS**)."
+  ],
+  "truco": [
+   "Reintegro = ingreso de derecho público (se cobra por vía administrativa y de apremio). No es ingreso del Tesoro ni pago indebido, que son etiquetas inventadas para despistar."
+  ]
+ },
+ "of-11-006": {
+  "justificaciones": [
+   "No. El procedimiento de reintegro no tiene carácter presupuestario; la ley le da otra naturaleza (**art. 38.4 LGS**).",
+   "No. Tampoco es patrimonial: aunque se recupere dinero, el procedimiento se rige por reglas administrativas (**art. 38.4 LGS**).",
+   "Es esta. Los procedimientos para exigir el reintegro de las subvenciones tienen siempre carácter administrativo (**art. 38.4 LGS**).",
+   "No. El reintegro no es un procedimiento sancionador. Las infracciones y sanciones tienen su propio procedimiento, distinto del de reintegro (**art. 38.4 LGS**)."
+  ],
+  "truco": [
+   "Los procedimientos de reintegro son SIEMPRE administrativos. Si ves sancionador, es otro procedimiento distinto (infracciones y sanciones, título IV de la ley)."
+  ]
+ },
+ "pr-59-013": {
+  "justificaciones": [
+   "No. Un 20 % se queda corto: el interés de demora es el interés legal del dinero más un 25 % (**art. 38.2 LGS**).",
+   "No. Un 30 % no es la cifra de la ley, que fija un incremento del 25 % sobre el interés legal del dinero (**art. 38.2 LGS**).",
+   "Es esta. El interés de demora en subvenciones es el interés legal del dinero incrementado en un 25 %, salvo que la Ley de Presupuestos fije otro (**art. 38.2 LGS**).",
+   "No. Un 40 % es excesivo: el incremento legal es del 25 % (**art. 38.2 LGS**)."
+  ],
+  "truco": [
+   "Interés de demora en subvenciones: interés legal del dinero + 25 %. Si dudas entre 25 y 50, piensa en el interés de demora tributario, que usa otra regla. Aquí el 25 % es el único número que sale.",
+   "La ley de presupuestos puede cambiar el porcentaje del interés. Por eso todos los enunciados dicen 'salvo que la LPGE establezca otro': es parte de la regla, no un matiz."
+  ]
+ }
+}

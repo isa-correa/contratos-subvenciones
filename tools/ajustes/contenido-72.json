@@ -1,0 +1,51 @@
+{
+ "vo-09-019": {
+  "justificaciones": [
+   "Es esta. Si la sentencia penal firme prevé la duración, la prohibición dura lo que ella diga (**art. 72.6**).",
+   "No. El tope de cinco años solo se aplica cuando la sentencia penal no ha fijado el plazo. Si lo fija, vale el de la sentencia (**art. 72.6**).",
+   "No. Tres años es el máximo para el resto de supuestos de prohibición, no para los casos en que la sentencia penal ya fija la duración (**art. 72.6**).",
+   "No. Mezcla dos reglas: añade un tope de cinco años a lo que fija la sentencia. Ese tope solo existe cuando la sentencia no establece plazo (**art. 72.6**)."
+  ],
+  "ojo": "La regla está en el art. 72.6 (no en el 72.2, que trata quién aprecia la prohibición). Los topes de cinco y tres años solo se aplican cuando la sentencia no fija el plazo.",
+  "truco": [
+   "Primero mira si la sentencia fija la duración. Si la fija, manda lo que diga la sentencia, sin límite añadido. Solo si calla se aplican los topes de 5 y 3 años.",
+   "Duración máxima de la prohibición de contratar: si la sentencia penal firme no fija plazo, 5 años desde la condena. En el resto de supuestos, 3 años. Memoriza el orden: la penal es la grave, así que la más larga."
+  ],
+  "precepto": "art. 72.6"
+ },
+ "pr-13-032": {
+  "justificaciones": [
+   "No. Cinco años rige solo para la sentencia penal firme que no fija duración. En el resto de supuestos el máximo es de tres (**art. 72.6**).",
+   "No. Tres años rige para el resto de supuestos, no para la sentencia penal firme sin plazo, que llega a cinco (**art. 72.6**).",
+   "Es esta. Máximo de cinco años desde la condena si la sentencia penal no fija la duración, y de tres años en el resto de supuestos (**art. 72.6**).",
+   "No. Están al revés: los cinco años son para la sentencia penal firme sin plazo y los tres para el resto (**art. 72.6**)."
+  ],
+  "truco": [
+   "Duración máxima de la prohibición de contratar: si la sentencia penal firme no fija plazo, 5 años desde la condena. En el resto de supuestos, 3 años. Memoriza el orden: la penal es la grave, así que la más larga."
+  ]
+ },
+ "pr-24-029": {
+  "justificaciones": [
+   "No. Tres años es el máximo del resto de supuestos de prohibición. Para la sentencia penal firme que no fija plazo, el tope es mayor (**art. 72.6**).",
+   "No. Cuatro años no es un plazo que fije el art. 72.6, que solo habla de cinco y de tres (**art. 72.6**).",
+   "No. Un año no aparece en el art. 72.6. Es un plazo inventado para despistar (**art. 72.6**).",
+   "Es esta. Si la sentencia penal firme no fija la duración, esta no podrá exceder de cinco años desde la fecha de la condena (**art. 72.6**)."
+  ],
+  "truco": [
+   "Duración máxima de la prohibición de contratar: si la sentencia penal firme no fija plazo, 5 años desde la condena. En el resto de supuestos, 3 años. Memoriza el orden: la penal es la grave, así que la más larga.",
+   "Cuatro años y un año no existen en el art. 72.6: son relleno. Solo valen 5 (sentencia penal sin plazo) y 3 (resto)."
+  ]
+ },
+ "pr-66-068": {
+  "justificaciones": [
+   "No. Tres años es el límite del resto de supuestos de prohibición, no el de la sentencia penal firme sin plazo (**art. 72.6**).",
+   "No. Cuatro años no es plazo legal en el art. 72.6, que solo habla de cinco y de tres (**art. 72.6**).",
+   "No. Un año tampoco figura en el art. 72.6 (**art. 72.6**).",
+   "Es esta. Cuando la sentencia penal firme no fija la duración, no puede exceder de cinco años desde la fecha de la condena (**art. 72.6**)."
+  ],
+  "truco": [
+   "Duración máxima de la prohibición de contratar: si la sentencia penal firme no fija plazo, 5 años desde la condena. En el resto de supuestos, 3 años. Memoriza el orden: la penal es la grave, así que la más larga.",
+   "Cuatro años y un año no existen en el art. 72.6: son relleno. Solo valen 5 (sentencia penal sin plazo) y 3 (resto)."
+  ]
+ }
+}

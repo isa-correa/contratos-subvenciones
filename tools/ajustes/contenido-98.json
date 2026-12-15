@@ -1,0 +1,31 @@
+{
+ "vo-03-009": {
+  "justificaciones": [
+   "Es esta. Si la entidad a la que se atribuye el contrato no reúne la solvencia necesaria, no hay subrogación y el contrato se resuelve por culpa del adjudicatario (**art. 98.1**).",
+   "No. Se resuelve, pero la culpa no es del ente adjudicador: la ley la imputa al adjudicatario (**art. 98.1**).",
+   "No. La ley no permite seguir con el contrato a cambio de garantías complementarias cuando falta la solvencia (**art. 98.1**).",
+   "No. No se suspende la ejecución a la espera de que la entidad alcance la solvencia: el contrato se resuelve (**art. 98.1**)."
+  ],
+  "en_clase": [
+   "La sucesión del art. 98 ocurre cuando la empresa contratista desaparece como persona jurídica (fusión, escisión, aportación o transmisión) y otra la sucede automáticamente. Si la entidad sucesora no reúne las condiciones de aptitud (capacidad, solvencia, habilitación), la subrogación no puede producirse y el contrato se resuelve, por culpa del adjudicatario y no de la Administración (apuntes).",
+   "No confundir sucesión con cesión: la cesión (art. 214) es un negocio voluntario, la sucesión del art. 98 es automática por un cambio en la empresa (apuntes)."
+  ],
+  "truco": [
+   "Sucesión sin solvencia: se RESUELVE y la culpa es del adjudicatario. Ni se suspende, ni se continúa con garantías extra, ni es culpa de la Administración."
+  ]
+ },
+ "pr-21-010": {
+  "justificaciones": [
+   "Es esta. Atlas Proyectos no reúne la solvencia, así que no hay subrogación y el contrato se resuelve por culpa del adjudicatario, aunque la causa sea una escisión (**art. 98.1**).",
+   "No. La Administración no tiene culpa en la escisión de la empresa: la culpa se imputa al adjudicatario (**art. 98.1**).",
+   "No. La ley no prevé suspender la ejecución hasta que la nueva sociedad alcance la solvencia, sino resolver (**art. 98.1**).",
+   "No. Tampoco se continúa con garantías complementarias: sin solvencia no hay subrogación posible (**art. 98.1**)."
+  ],
+  "en_clase": [
+   "La sucesión del art. 98 ocurre cuando la empresa contratista desaparece como persona jurídica (fusión, escisión, aportación o transmisión) y otra la sucede automáticamente. Si la entidad sucesora no reúne las condiciones de aptitud (capacidad, solvencia, habilitación), la subrogación no puede producirse y el contrato se resuelve, por culpa del adjudicatario y no de la Administración (apuntes)."
+  ],
+  "truco": [
+   "Sucesión sin solvencia: se RESUELVE y la culpa es del adjudicatario. Ni se suspende, ni se continúa con garantías extra, ni es culpa de la Administración."
+  ]
+ }
+}

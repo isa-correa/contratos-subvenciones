@@ -1,0 +1,47 @@
+{
+ "au-18-002": {
+  "justificaciones": [
+   "Es esta. Los contratos se extinguen por su cumplimiento o por resolución (**art. 209**).",
+   "No. La ley no menciona la rescisión como forma de extinción. Las dos son cumplimiento y resolución (**art. 209**).",
+   "No. Falta el cumplimiento, que es la forma normal de extinguirse, y la rescisión no figura en la ley (**art. 209**).",
+   "No. Añade una tercera forma, la rescisión, que no existe. Solo hay dos: cumplimiento y resolución (**art. 209**)."
+  ],
+  "en_clase": [
+   "Los contratos se extinguen de dos maneras: por su cumplimiento (acaba bien) o por su resolución (acaba mal, por una causa legal antes de cumplirse la totalidad de la prestación) (apuntes)."
+  ],
+  "truco": [
+   "Extinción = CUMPLIMIENTO o RESOLUCIÓN. Solo dos, y 'rescisión' no está. Si una opción añade una tercera forma, es falsa."
+  ]
+ },
+ "pr-45-004": {
+  "justificaciones": [
+   "Es esta. Los contratos administrativos se extinguen por su cumplimiento o por resolución (**art. 209**).",
+   "No. Que termine el plazo de duración no es en sí una forma de extinción. Lo que extingue es el cumplimiento de la prestación o la resolución (**art. 209**).",
+   "No. La suspensión paraliza la ejecución un tiempo, pero no extingue el contrato (**art. 209**).",
+   "No. El plazo de garantía sin objeciones extingue la responsabilidad del contratista, no el contrato. El contrato ya estaba cumplido desde la recepción (**art. 209**)."
+  ],
+  "en_clase": [
+   "Los contratos se extinguen de dos maneras: por su cumplimiento (acaba bien) o por su resolución (acaba mal, por una causa legal antes de cumplirse la totalidad de la prestación) (apuntes).",
+   "El contrato se entiende cumplido con el acto formal y positivo de recepción o conformidad. El plazo de garantía empieza después y, al terminar sin objeciones, queda extinguida la responsabilidad del contratista, no el contrato (apuntes)."
+  ],
+  "truco": [
+   "No extinguen el contrato: la suspensión, el plazo de garantía (extingue la responsabilidad del contratista) ni el mero fin del plazo de duración."
+  ]
+ },
+ "pr-62-010": {
+  "justificaciones": [
+   "No. El mutuo acuerdo no es una forma de extinción sino una causa de resolución, y solo en los casos del art. 212 (**art. 211.1.c**). La forma de extinción es la resolución (**art. 209**).",
+   "Es esta. Los contratos se extinguen por su cumplimiento o por resolución (**art. 209**).",
+   "No. Ni el mutuo acuerdo ni la expiración del plazo son formas de extinción por sí solas. Las dos formas son cumplimiento y resolución (**art. 209**).",
+   "No. El incumplimiento es una causa de resolución (**art. 211.1.f**), no una forma de extinción distinta. Las formas son cumplimiento y resolución (**art. 209**)."
+  ],
+  "en_clase": [
+   "Los contratos se extinguen de dos maneras: por su cumplimiento (acaba bien) o por su resolución (acaba mal, por una causa legal antes de cumplirse la totalidad de la prestación) (apuntes).",
+   "Las causas de resolución (art. 211) son, entre otras, mutuo acuerdo (solo en los casos del art. 212), demora del contratista y el incumplimiento de la obligación principal (apuntes)."
+  ],
+  "truco": [
+   "El mutuo acuerdo y el incumplimiento no son formas de extinción: son CAUSAS de resolución (art. 211). La forma de extinción sigue siendo la resolución.",
+   "Extinción = CUMPLIMIENTO o RESOLUCIÓN. Solo dos, y 'rescisión' no está. Si una opción añade una tercera forma, es falsa."
+  ]
+ }
+}

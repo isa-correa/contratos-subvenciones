@@ -1,0 +1,67 @@
+{
+ "au-03-007": {
+  "justificaciones": [
+   "No. El presupuesto base de licitación incluye IVA y sirve para fijar el gasto máximo, no para saber si un contrato es SARA.",
+   "Es esta. El **art. 19.1** dice que están sujetos a regulación armonizada los contratos cuyo valor estimado, calculado conforme al art. 101, sea igual o superior a los umbrales.",
+   "No. El precio es lo que paga la Administración, y no es el criterio de la regulación armonizada (**art. 19.1**), que atiende al valor estimado.",
+   "No. El importe de adjudicación se conoce al final. Para saber si un contrato es SARA hay que mirar desde el principio el valor estimado (**art. 19.1**)."
+  ],
+  "en_clase": [
+   "Para saber si un contrato es SARA se atiende al valor estimado, que es un concepto distinto del presupuesto base de licitación y del importe de adjudicación (apuntes, arts. 99, 100 y 101).",
+   "Para que un contrato sea SARA deben cumplirse tres requisitos a la vez: ser un contrato típico (obras, concesión de obras, concesión de servicios, suministro o servicios), ser adjudicado por un poder adjudicador (nivel 1 o nivel 2) y alcanzar o superar el umbral económico aplicable (apuntes)."
+  ],
+  "truco": [
+   "Truco: SARA se mide siempre por el VALOR ESTIMADO, sin IVA y mirando todo el contrato (prórrogas, modificaciones). Ni presupuesto base de licitación, ni precio, ni adjudicación."
+  ]
+ },
+ "au-27-004": {
+  "justificaciones": [
+   "No. Es justo lo contrario: la normativa reguladora sí podrá exigir un importe de financiación propia para cubrir la actividad subvencionada (**art. 19.1 LGS**).",
+   "No. Dicho así, en ningún caso, es falso: el importe de la subvención puede calcularse como un porcentaje del coste de la actividad, y el art. 19 LGS no lo prohíbe.",
+   "Es esta. El importe de la subvención no puede superar el coste de la actividad subvencionada, ni aislada ni en concurrencia con otras ayudas (**art. 19.3 LGS**).",
+   "No. La compatibilidad con otras ayudas la determina la normativa reguladora, así que no es incompatible en todo caso (**art. 19.2 LGS**)."
+  ],
+  "truco": [
+   "En el art. 19 LGS desconfía de los absolutos: 'no podrá exigir', 'en ningún caso', 'incompatible en todo caso'. Lo único absoluto de verdad es el tope del coste (19.3)."
+  ]
+ },
+ "pr-12-013": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. El contrato puede ser administrativo o privado: el carácter administrativo no es requisito de la regulación armonizada (**art. 19.1**).",
+   "Es verdadera, así que no se marca. Ser contrato de obras, concesión de obras, concesión de servicios, suministro o servicios sí es requisito (**art. 19.1**).",
+   "Es verdadera, así que no se marca. Que la entidad contratante sea poder adjudicador sí es requisito (**art. 19.1**).",
+   "Es verdadera, así que no se marca. Que el valor estimado alcance el umbral correspondiente sí es requisito (**art. 19.1**)."
+  ],
+  "en_clase": [
+   "Para que un contrato sea SARA deben cumplirse tres requisitos a la vez: ser un contrato típico (obras, concesión de obras, concesión de servicios, suministro o servicios), ser adjudicado por un poder adjudicador (nivel 1 o nivel 2) y alcanzar o superar el umbral económico aplicable (apuntes)."
+  ],
+  "truco": [
+   "En las preguntas de 'NO es requisito' fíjate en lo que sobra: el carácter administrativo o privado del contrato NO es requisito de SARA. Los tres requisitos son contrato típico, poder adjudicador y umbral."
+  ]
+ },
+ "pr-22-020": {
+  "justificaciones": [
+   "No. Loterías y Apuestas del Estado S.M.E. es una sociedad mercantil estatal: no es poder adjudicador (**art. 3.1.h y 3.3**), así que no puede ser SARA, y tampoco recurrible.",
+   "No. Falla en que dice que sí está sujeto a regulación armonizada: sin poder adjudicador no hay SARA (**art. 19.1**). Acierta solo en que no cabe recurso especial.",
+   "Es esta. Sin la condición de poder adjudicador no hay regulación armonizada (**art. 19.1**) ni recurso especial en materia de contratación (**art. 44.1**).",
+   "No. Acierta en que no es SARA, pero falla en el recurso especial: solo cabe en contratos de poderes adjudicadores (**art. 44.1**), y esta sociedad mercantil no lo es."
+  ],
+  "ojo": "Se trata la sociedad mercantil estatal como no poder adjudicador (art. 3.3). Si tu fuente la trata de otro modo, hay que revisar.",
+  "en_clase": [
+   "Hay tres niveles concéntricos: nivel 1 Administraciones Públicas, nivel 2 poderes adjudicadores (fundaciones públicas, mutuas) y nivel 3 sector público sin ser poder adjudicador (entidades públicas empresariales, sociedades mercantiles estatales, fondos sin personalidad) (apuntes, art. 3)."
+  ],
+  "truco": [
+   "Sociedad mercantil estatal (como Loterías) = nivel 3: es sector público pero NO poder adjudicador. Sin poder adjudicador no hay SARA ni recurso especial."
+  ],
+  "revisar": "La clave depende de que Loterías (sociedad mercantil estatal) no sea poder adjudicador, algo que el enunciado no razona: sale de aplicar el art. 3."
+ },
+ "pr-56-018": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El importe de la subvención no puede superar el coste de la actividad subvencionada (**art. 19.3 LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La compatibilidad con otras subvenciones para la misma finalidad la regula la normativa reguladora, y no está prohibida en todo caso (**art. 19.2 LGS**)."
+  ],
+  "truco": [
+   "Si la pregunta de subvenciones dice 'en ningún caso' y no es el tope del coste, sospecha: la compatibilidad de ayudas la decide la normativa reguladora (art. 19.2 LGS)."
+  ]
+ }
+}

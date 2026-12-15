@@ -1,0 +1,33 @@
+{
+ "au-22-005": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La ejecución hipotecaria declarada desierta sí es causa de resolución (**art. 279.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La demora del órgano de contratación en entregar la contraprestación resuelve el contrato solo si supera los seis meses, no tres (**art. 279.b**).",
+   "Es verdadera, así que no se marca. El rescate de la explotación de las obras por el órgano de contratación sí es causa de resolución (**art. 279.c**).",
+   "Es verdadera, así que no se marca. La supresión de la explotación de las obras por razones de interés público sí es causa de resolución (**art. 279.d**)."
+  ],
+  "en_clase": [
+   "Causas de resolución de la concesión de obras, además de las del art. 211 (salvo sus letras d y e): ejecución hipotecaria declarada desierta, demora de más de 6 meses del órgano de contratación en entregar la contraprestación, terrenos o medios, rescate, supresión de la explotación por interés público, imposibilidad de explotar por acuerdos de la Administración posteriores al contrato, y secuestro o intervención por más de 3 años sin garantizar el concesionario (apuntes).",
+   "Rescate: declaración unilateral del órgano de contratación, por razones de interés público, que da por terminada la concesión aunque el concesionario la gestione bien, para gestión directa. Se indemniza al concesionario (apuntes)."
+  ],
+  "truco": [
+   "Demora de la Administración en la concesión de obras: más de SEIS meses (no 3). Y es la causa b. El secuestro son 3 años; no mezcles 3 meses con 3 años."
+  ]
+ },
+ "vo-14-012": {
+  "justificaciones": [
+   "No. La demora que da lugar a resolución es de más de seis meses, no de tres (**art. 279.b**).",
+   "No. La causa es la supresión de la explotación por razones de interés público, no de interés particular (**art. 279.d**).",
+   "Es esta. La ejecución hipotecaria declarada desierta (o la imposibilidad de iniciarla por falta de interesados) es causa de resolución (**art. 279.a**).",
+   "No. Se trata de acuerdos adoptados por la Administración concedente con posterioridad al contrato, no con anterioridad (**art. 279.e**)."
+  ],
+  "en_clase": [
+   "Causas de resolución de la concesión de obras, además de las del art. 211 (salvo sus letras d y e): ejecución hipotecaria declarada desierta, demora de más de 6 meses del órgano de contratación en entregar la contraprestación, terrenos o medios, rescate, supresión de la explotación por interés público, imposibilidad de explotar por acuerdos de la Administración posteriores al contrato, y secuestro o intervención por más de 3 años sin garantizar el concesionario (apuntes).",
+   "Ejecución hipotecaria desierta: el banco que financió la obra la saca a subasta porque el concesionario no paga, y nadie puja (apuntes)."
+  ],
+  "truco": [
+   "Demora de la Administración en la concesión de obras: más de SEIS meses (no 3). Y es la causa b. El secuestro son 3 años; no mezcles 3 meses con 3 años.",
+   "Acuerdos de la Administración que impiden explotar: POSTERIORES al contrato. Los anteriores no cuentan. Y la supresión de la explotación es por interés PÚBLICO, nunca particular."
+  ]
+ }
+}

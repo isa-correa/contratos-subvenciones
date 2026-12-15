@@ -1,0 +1,66 @@
+{
+ "au-17-024": {
+  "justificaciones": [
+   "No. La garantía definitiva solo se usa en segundo lugar, cuando la penalidad no puede deducirse de los pagos al contratista (**art. 194.2**).",
+   "No. La garantía provisional no se utiliza para hacer efectivas las penalidades, y además desaparece tras la adjudicación (**art. 194.2**).",
+   "No. La garantía complementaria no es el primer recurso: antes se deducen los pagos pendientes (**art. 194.2**).",
+   "Es esta. Las penalidades, inmediatamente ejecutivas, se hacen efectivas primero deduciéndolas de las cantidades que deban abonarse al contratista, y solo después sobre la garantía (**art. 194.2**)."
+  ],
+  "en_clase": [
+   "Quién impone las penalidades y cómo se cobran (art. 194.2): las impone el órgano de contratación (ministro, secretario de Estado, director del organismo...), a propuesta del responsable del contrato si se hubiese designado, y el acuerdo es inmediatamente ejecutivo. Se hacen efectivas, por este orden: 1) deduciendo las cantidades que deban abonarse al contratista; 2) si no se puede, sobre la garantía constituida (apuntes)."
+  ],
+  "truco": [
+   "Penalidad: primero se descuenta del pago, y solo si no se puede, de la garantía. Si la opción empieza por la garantía, es la trampa."
+  ]
+ },
+ "of-06-009": {
+  "justificaciones": [
+   "No. El responsable del contrato propone la penalidad, pero no la impone (**art. 194.2**).",
+   "No. La mesa de contratación actúa en la adjudicación y no impone penalidades durante la ejecución (**art. 194.2**).",
+   "No. La Junta Consultiva es un órgano de consulta y no impone penalidades (**art. 194.2**).",
+   "Es esta. Las penalidades se imponen por acuerdo del órgano de contratación, a propuesta del responsable del contrato si se hubiese designado (**art. 194.2**)."
+  ],
+  "en_clase": [
+   "Quién impone las penalidades y cómo se cobran (art. 194.2): las impone el órgano de contratación (ministro, secretario de Estado, director del organismo...), a propuesta del responsable del contrato si se hubiese designado, y el acuerdo es inmediatamente ejecutivo. Se hacen efectivas, por este orden: 1) deduciendo las cantidades que deban abonarse al contratista; 2) si no se puede, sobre la garantía constituida (apuntes).",
+   "El órgano de contratación no puede vigilar en persona cada detalle de la ejecución, por eso interviene el responsable del contrato, que propone pero no impone (apuntes)."
+  ],
+  "truco": [
+   "Penalidades: las impone el ÓRGANO DE CONTRATACIÓN. Responsable del contrato = propone. Mesa y Junta Consultiva = no intervienen en la ejecución."
+  ]
+ },
+ "vo-06-010": {
+  "justificaciones": [
+   "No. El responsable del contrato solo propone, no acuerda la penalidad (**art. 194.2**).",
+   "No. La mesa de contratación no interviene en la ejecución del contrato (**art. 194.2**).",
+   "No. La Junta Consultiva no impone penalidades, solo asesora (**art. 194.2**).",
+   "Es esta. Las impone el órgano de contratación, a propuesta del responsable del contrato (**art. 194.2**)."
+  ],
+  "en_clase": [
+   "Quién impone las penalidades y cómo se cobran (art. 194.2): las impone el órgano de contratación (ministro, secretario de Estado, director del organismo...), a propuesta del responsable del contrato si se hubiese designado, y el acuerdo es inmediatamente ejecutivo. Se hacen efectivas, por este orden: 1) deduciendo las cantidades que deban abonarse al contratista; 2) si no se puede, sobre la garantía constituida (apuntes).",
+   "El órgano de contratación no puede vigilar en persona cada detalle de la ejecución, por eso interviene el responsable del contrato, que propone pero no impone (apuntes)."
+  ],
+  "truco": [
+   "Penalidades: las impone el ÓRGANO DE CONTRATACIÓN. Responsable del contrato = propone. Mesa y Junta Consultiva = no intervienen en la ejecución."
+  ]
+ },
+ "pr-43-012": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La penalidad se impone por acuerdo del órgano de contratación (**art. 194.2**).",
+   "Es verdadera, así que no se marca. El acuerdo se adopta a propuesta del responsable del contrato, si se ha designado (**art. 194.2**).",
+   "Es verdadera, así que no se marca. El acuerdo de imposición es inmediatamente ejecutivo (**art. 194.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. No se cobra primero de la garantía: se deduce de los pagos mensuales, y solo si no puede deducirse se va a la garantía (**art. 194.2**)."
+  ],
+  "en_clase": [
+   "Quién impone las penalidades y cómo se cobran (art. 194.2): las impone el órgano de contratación (ministro, secretario de Estado, director del organismo...), a propuesta del responsable del contrato si se hubiese designado, y el acuerdo es inmediatamente ejecutivo. Se hacen efectivas, por este orden: 1) deduciendo las cantidades que deban abonarse al contratista; 2) si no se puede, sobre la garantía constituida (apuntes).",
+   "El art. 194.2 dice 'si se hubiese designado' como si fuera potestativo, pero el art. 62 obliga a designar siempre un responsable del contrato. Si preguntan por el literal del 194, la respuesta incluye 'si se hubiese designado' (apuntes)."
+  ],
+  "truco": [
+   "Penalidad: primero se descuenta del pago, y solo si no se puede, de la garantía. Si la opción empieza por la garantía, es la trampa."
+  ],
+  "razona": [
+   "Paso 1: hay pagos mensuales, luego hay de dónde deducir.",
+   "Paso 2: la penalidad se descuenta primero de esos pagos.",
+   "Paso 3: la garantía solo entra si la deducción no es posible."
+  ]
+ }
+}
