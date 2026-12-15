@@ -1,0 +1,103 @@
+{
+ "au-26-007": {
+  "justificaciones": [
+   "No. Las subvenciones de la Ley Orgánica de Financiación de los Partidos Políticos están excluidas (**art. 4.c LGS**).",
+   "Es esta. Las subvenciones previstas nominativamente en los Presupuestos no están excluidas: se conceden de forma directa, pero siguen sujetas a la ley (**art. 22.2.a LGS**).",
+   "No. Las subvenciones de la Ley Orgánica del Régimen Electoral General están excluidas (**art. 4.b LGS**).",
+   "No. Los premios que se otorgan sin solicitud previa del beneficiario están excluidos (**art. 4.a LGS**)."
+  ],
+  "truco": [
+   "LGS art. 4, lista corta de exclusiones: premios SIN solicitud previa (a), ley electoral (b), financiación de partidos (c) y grupos parlamentarios y políticos (d). Mnemotecnia: premios, elecciones, partidos, grupos.",
+   "Subvención nominativa: no está excluida. Se concede de forma directa (art. 22.2.a LGS) pero sigue sujeta a la ley."
+  ]
+ },
+ "au-26-013": {
+  "justificaciones": [
+   "No. Están excluidas, no incluidas (**art. 4.b LGS**).",
+   "No. Si están excluidas, no se les aplica la ley, y por tanto tampoco su Reglamento de desarrollo, el RD 887/2006 (**art. 4.b LGS**, el Reglamento de memoria).",
+   "No. Siguen siendo subvenciones: lo que ocurre es que la ley las excluye de su ámbito (**art. 4.b LGS**).",
+   "Es esta. Las subvenciones de la Ley Orgánica del Régimen Electoral General están excluidas del ámbito de aplicación de la ley (**art. 4.b LGS**)."
+  ],
+  "truco": [
+   "LGS art. 4, lista corta de exclusiones: premios SIN solicitud previa (a), ley electoral (b), financiación de partidos (c) y grupos parlamentarios y políticos (d). Mnemotecnia: premios, elecciones, partidos, grupos.",
+   "Excluida no significa 'no es subvención': sigue siendo subvención, pero la ley no se le aplica. Y 'no comprendida en el ámbito' y 'excluida' dicen lo mismo en la práctica."
+  ]
+ },
+ "of-08-007": {
+  "justificaciones": [
+   "Es esta. Los premios otorgados previa solicitud del beneficiario sí están incluidos: solo quedan fuera los que se dan sin solicitud (**art. 4.a LGS**).",
+   "No. Las subvenciones de la Ley Orgánica del Régimen Electoral General están excluidas (**art. 4.b LGS**).",
+   "No. Las subvenciones de la Ley Orgánica de Financiación de los Partidos Políticos están excluidas (**art. 4.c LGS**).",
+   "No. Las subvenciones a los grupos parlamentarios de las Cortes Generales están excluidas (**art. 4.d LGS**)."
+  ],
+  "truco": [
+   "Premio con solicitud previa: dentro de la LGS. Premio sin solicitud previa: fuera. Es la trampa más repetida de este artículo.",
+   "LGS art. 4, lista corta de exclusiones: premios SIN solicitud previa (a), ley electoral (b), financiación de partidos (c) y grupos parlamentarios y políticos (d). Mnemotecnia: premios, elecciones, partidos, grupos."
+  ]
+ },
+ "of-08-009": {
+  "justificaciones": [
+   "Es esta. Las subvenciones a los grupos parlamentarios de las Cámaras de las Cortes Generales están expresamente excluidas (**art. 4.d LGS**).",
+   "No. Están excluidas, no incluidas (**art. 4.d LGS**).",
+   "No. La ley las menciona justamente para excluirlas y no distingue por cámaras regionales: también excluye las de las Asambleas autonómicas y los grupos políticos locales (**art. 4.d LGS**).",
+   "No. La exclusión no depende de la representación del grupo en las Comunidades Autónomas (**art. 4.d LGS**)."
+  ],
+  "truco": [
+   "LGS art. 4, lista corta de exclusiones: premios SIN solicitud previa (a), ley electoral (b), financiación de partidos (c) y grupos parlamentarios y políticos (d). Mnemotecnia: premios, elecciones, partidos, grupos."
+  ]
+ },
+ "vo-15-003": {
+  "justificaciones": [
+   "Es esta. Los premios con solicitud previa no están excluidos. Los que se dan sin solicitud, sí (**art. 4.a LGS**).",
+   "No. La ley electoral sí está excluida (**art. 4.b LGS**), así que no cumple lo que pide el enunciado.",
+   "No. La financiación de partidos está excluida (**art. 4.c LGS**), así que tampoco es la respuesta.",
+   "No. Solo la primera es correcta: las otras dos están excluidas, así que 'todas' es falso (**art. 4 LGS**)."
+  ],
+  "truco": [
+   "Premio con solicitud previa: dentro de la LGS. Premio sin solicitud previa: fuera. Es la trampa más repetida de este artículo.",
+   "LGS art. 4, lista corta de exclusiones: premios SIN solicitud previa (a), ley electoral (b), financiación de partidos (c) y grupos parlamentarios y políticos (d). Mnemotecnia: premios, elecciones, partidos, grupos."
+  ]
+ },
+ "pr-55-004": {
+  "justificaciones": [
+   "No. Un premio concedido sin solicitud previa está excluido de la ley, así que no se le aplica la Ley 38/2003 (**art. 4.a LGS**).",
+   "No. Dice lo mismo en fondo que la d, pero la clave recoge como correcta la fórmula literal del art. 4: 'quedan excluidos del ámbito de aplicación' (**art. 4 LGS**).",
+   "No. La ley no dice que el premio 'no tenga carácter de subvención': dice que queda excluido del ámbito de la ley (**art. 4.a LGS**).",
+   "Es esta. Quedan excluidos del ámbito de aplicación los premios que se otorguen sin la previa solicitud del beneficiario (**art. 4.a LGS**)."
+  ],
+  "ojo": "El enunciado no contiene la pregunta final: solo el caso (premio de oficio sin solicitud). Las opciones suponen 'Quedan excluidos / se les aplica la ley'.",
+  "truco": [
+   "Premio con solicitud previa: dentro de la LGS. Premio sin solicitud previa: fuera. Es la trampa más repetida de este artículo.",
+   "Excluida no significa 'no es subvención': sigue siendo subvención, pero la ley no se le aplica. Y 'no comprendida en el ámbito' y 'excluida' dicen lo mismo en la práctica."
+  ],
+  "revisar": "Las opciones b y d dicen en la práctica lo mismo (no comprendido en el ámbito y excluido). La clave marca d por ser la fórmula literal del art. 4 LGS; b se descarta solo por redacción."
+ },
+ "pr-55-007": {
+  "justificaciones": [
+   "No. Las subvenciones de la ley de financiación de partidos están excluidas de la Ley 38/2003, así que no se les aplica (**art. 4.c LGS**).",
+   "No. Dice lo mismo en fondo que la d, pero la clave recoge como correcta la fórmula literal del art. 4: 'quedan excluidas del ámbito de aplicación' (**art. 4.c LGS**).",
+   "No. Siguen siendo subvenciones: la ley no las califica como 'no subvenciones', sino que las excluye de su ámbito (**art. 4.c LGS**).",
+   "Es esta. Quedan excluidas las subvenciones de la Ley Orgánica 3/1987 de Financiación de los Partidos Políticos (**art. 4.c LGS**)."
+  ],
+  "ojo": "El enunciado no contiene la pregunta final: solo el hecho (subvención de la ley de financiación de partidos). Las opciones suponen 'Quedan excluidas / se les aplica la ley'.",
+  "truco": [
+   "LGS art. 4, lista corta de exclusiones: premios SIN solicitud previa (a), ley electoral (b), financiación de partidos (c) y grupos parlamentarios y políticos (d). Mnemotecnia: premios, elecciones, partidos, grupos.",
+   "Excluida no significa 'no es subvención': sigue siendo subvención, pero la ley no se le aplica. Y 'no comprendida en el ámbito' y 'excluida' dicen lo mismo en la práctica."
+  ],
+  "revisar": "Las opciones b y d dicen en la práctica lo mismo (no comprendido en el ámbito y excluido). La clave marca d por ser la fórmula literal del art. 4 LGS; b se descarta solo por redacción."
+ },
+ "pr-66-062": {
+  "justificaciones": [
+   "Es esta. Se rigen por sus normas especiales, y los principios de la LCSP se aplican para resolver dudas y lagunas (**art. 4**).",
+   "No. No se rigen exclusivamente por el derecho privado: tienen su norma especial y, para dudas y lagunas, los principios de la LCSP (**art. 4**).",
+   "No. Los principios de la LCSP se aplican para dudas y lagunas, no la LCSP entera como supletoria (**art. 4**). Es la trampa de 'en defecto de estas, la Ley'.",
+   "No. No se rigen exclusivamente por derecho administrativo: se rigen por sus normas especiales, con los principios de la LCSP como apoyo (**art. 4**)."
+  ],
+  "en_clase": [
+   "El art. 4 LCSP fija la regla general: los negocios y contratos excluidos no se rigen por la LCSP sino por su normativa específica. Aun así, sus principios (libertad de acceso, transparencia, no discriminación...) se aplican de forma supletoria para resolver dudas y lagunas (apuntes)."
+  ],
+  "truco": [
+   "Excluido de la LCSP: se rige por su norma especial, y los principios de la LCSP solo rellenan dudas y lagunas. Ni derecho privado en exclusiva, ni derecho administrativo en exclusiva, ni la LCSP entera como supletoria."
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "au-16-010": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Un proyecto o soluciones innovadoras es el supuesto b del art. 167 (**art. 167.b**).",
+   "Es verdadera, así que no se marca. No poder fijar con precisión las especificaciones técnicas es el supuesto d (**art. 167.d**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Que no se pueda fijar el valor estimado a precios de mercado no está entre los seis supuestos del **art. 167**. La ley habla de especificaciones técnicas, no de valor estimado.",
+   "Es verdadera, así que no se marca. Haber recibido solo ofertas irregulares o inaceptables en un procedimiento abierto o restringido previo es el supuesto e (**art. 167.e**)."
+  ],
+  "en_clase": [
+   "La profe lista seis supuestos (a a f) y los resume con una idea cada uno: a) adaptar lo que hay en el mercado, b) innovación, c) complejidad o riesgo, d) no sabe describir bien lo que quiere, e) fracaso de un procedimiento ordinario anterior, f) atención social con arraigo y continuidad (apuntes)."
+  ],
+  "truco": [
+   "Para el 167 piensa en 'no me sirve lo que hay': adaptar (a), innovar (b), complejidad (c), no sé describirlo (d), fracasó el ordinario (e), atención social (f). Nada de valor estimado ni de servicios intelectuales."
+  ]
+ },
+ "au-16-016": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Los contratos declarados secretos o reservados admiten negociado sin publicidad (**art. 168.a.3.º**).",
+   "Es verdadera, así que no se marca. Los productos fabricados solo para investigación, experimentación, estudio o desarrollo permiten negociado sin publicidad en suministros (**art. 168.c.1.º**).",
+   "Es verdadera, así que no se marca. Si solo puede encargarse a un empresario por falta de competencia técnica, cabe negociado sin publicidad (**art. 168.a.2.º**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Los servicios sociales personalísimos son un supuesto de licitación con negociación, que sí exige anuncio de licitación (**art. 167.f**, **art. 169.1**)."
+  ],
+  "ojo": "El enunciado cita 'arts. 167.f y 168' porque mezcla las dos cosas: la opción d sale del 167.f (con anuncio) y las otras tres del 168 (sin anuncio).",
+  "en_clase": [
+   "Letra f: servicios sociales personalísimos, si el arraigo de la persona en su entorno es determinante y se trata de dar continuidad a quien ya era beneficiario (apuntes)."
+  ],
+  "truco": [
+   "No confundas: negociado SIN publicidad (art. 168, casos de exclusividad, urgencia, secreto, suministros especiales) y licitación CON negociación (art. 167, lleva anuncio). Si el caso suena a 'no hay competencia' o 'secreto', es el 168."
+  ]
+ },
+ "of-05-012": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. Los servicios intelectuales de especial complejidad no figuran en el **art. 167**. Se citan como ámbito adecuado del restringido (**art. 160.4**) y del diálogo competitivo (**art. 172.4**).",
+   "Es verdadera, así que no se marca. Un trabajo previo de diseño o adaptación por los licitadores es el supuesto a (**art. 167.a**).",
+   "Es verdadera, así que no se marca. Haber recibido solo ofertas irregulares o inaceptables en procedimientos abiertos o restringidos previos es el supuesto e (**art. 167.e**).",
+   "Es verdadera, así que no se marca. No poder fijar con precisión las especificaciones técnicas es el supuesto d (**art. 167.d**)."
+  ],
+  "en_clase": [
+   "La profe lista seis supuestos (a a f) y los resume con una idea cada uno: a) adaptar lo que hay en el mercado, b) innovación, c) complejidad o riesgo, d) no sabe describir bien lo que quiere, e) fracaso de un procedimiento ordinario anterior, f) atención social con arraigo y continuidad (apuntes).",
+   "El restringido es el procedimiento adecuado para servicios intelectuales de especial complejidad (consultoría, arquitectura, ingeniería), porque solo ofertan los más solventes (apuntes del art. 160)."
+  ],
+  "truco": [
+   "Si ves 'servicios intelectuales de especial complejidad', piensa en restringido (art. 160.4) o diálogo competitivo, nunca como supuesto del art. 167."
+  ]
+ },
+ "of-05-015": {
+  "justificaciones": [
+   "No. El restringido y el abierto simplificado no son los que la ley prevé para esta causa. La causa de no poder precisar las especificaciones lleva a la licitación con negociación y al diálogo competitivo (**art. 167.d**).",
+   "No. La asociación para la innovación responde a necesidades que no cubre el mercado (**art. 177**), y el negociado sin publicidad exige los supuestos tasados del **art. 168**, entre los que no está este.",
+   "Es esta. La causa d del **art. 167** permite la licitación con negociación, y el diálogo competitivo comparte los mismos supuestos (**art. 172.3**).",
+   "No. El negociado sin publicidad solo vale en los supuestos del **art. 168**, y el abierto simplificado no es una vía prevista para esta causa (**art. 167.d**)."
+  ],
+  "en_clase": [
+   "Letra d: el órgano no puede establecer con suficiente precisión las especificaciones técnicas. Truco de la profe: no sabe describir bien lo que quiere (apuntes).",
+   "Atención: un artículo, dos procedimientos. Los casos del art. 167 valen para la licitación con negociación y también para el diálogo competitivo, porque los arts. 172 y siguientes se remiten a él. La profe dice que es una pregunta frecuente (apuntes)."
+  ],
+  "truco": [
+   "Si preguntan qué procedimientos valen cuando no se pueden fijar bien las especificaciones, la respuesta es la pareja: licitación con negociación y diálogo competitivo."
+  ]
+ },
+ "vo-05-035": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. Los servicios intelectuales complejos son el terreno del restringido (**art. 160.4**), no un supuesto de licitación con negociación (**art. 167**).",
+   "Es verdadera, así que no se marca. Trabajo previo de diseño o adaptación por los licitadores es el supuesto a (**art. 167.a**).",
+   "Es verdadera, así que no se marca. Ofertas solo irregulares o inaceptables en abiertos o restringidos previos es el supuesto e (**art. 167.e**).",
+   "Es verdadera, así que no se marca. Un proyecto o soluciones innovadoras es el supuesto b (**art. 167.b**)."
+  ],
+  "en_clase": [
+   "La profe lista seis supuestos (a a f) y los resume con una idea cada uno: a) adaptar lo que hay en el mercado, b) innovación, c) complejidad o riesgo, d) no sabe describir bien lo que quiere, e) fracaso de un procedimiento ordinario anterior, f) atención social con arraigo y continuidad (apuntes).",
+   "El restringido es el procedimiento adecuado para servicios intelectuales de especial complejidad (consultoría, arquitectura, ingeniería), porque solo ofertan los más solventes (apuntes del art. 160)."
+  ],
+  "truco": [
+   "Si ves 'servicios intelectuales de especial complejidad', piensa en restringido (art. 160.4) o diálogo competitivo, nunca como supuesto del art. 167."
+  ]
+ },
+ "vo-05-041": {
+  "justificaciones": [
+   "No. El restringido y el abierto simplificado no están previstos para esta causa. La ley envía a la licitación con negociación y al diálogo competitivo (**art. 167.d**).",
+   "No. La asociación para la innovación es para necesidades que no puede cubrir el mercado (**art. 177**), y el negociado sin publicidad solo opera en los supuestos tasados del **art. 168**.",
+   "Es esta. La causa d del **art. 167** abre la licitación con negociación, y el diálogo competitivo se remite a los mismos supuestos (**art. 172.3**). Que sea un contrato de obras no cambia nada: el 167 vale para obras, suministros y servicios.",
+   "No. El negociado sin publicidad solo opera en los supuestos tasados del **art. 168**, y el abierto simplificado no está previsto para esta causa."
+  ],
+  "en_clase": [
+   "Letra d: el órgano no puede establecer con suficiente precisión las especificaciones técnicas. Truco de la profe: no sabe describir bien lo que quiere (apuntes).",
+   "Atención: un artículo, dos procedimientos. Los casos del art. 167 valen para la licitación con negociación y también para el diálogo competitivo, porque los arts. 172 y siguientes se remiten a él. La profe dice que es una pregunta frecuente (apuntes)."
+  ],
+  "truco": [
+   "Si preguntan qué procedimientos valen cuando no se pueden fijar bien las especificaciones, la respuesta es la pareja: licitación con negociación y diálogo competitivo."
+  ]
+ },
+ "vo-12-019": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. Un contrato secreto o reservado no es supuesto del 167: es un caso de negociado sin publicidad (**art. 168.a.3.º**).",
+   "Es verdadera, así que no se marca. Un proyecto o soluciones innovadoras es el supuesto b (**art. 167.b**).",
+   "Es verdadera, así que no se marca. No poder fijar con precisión las especificaciones técnicas es el supuesto d (**art. 167.d**).",
+   "Es verdadera, así que no se marca. Necesitar negociaciones previas por la naturaleza, complejidad, configuración jurídica o financiera o los riesgos es el supuesto c (**art. 167.c**)."
+  ],
+  "en_clase": [
+   "La profe lista seis supuestos (a a f) y los resume con una idea cada uno: a) adaptar lo que hay en el mercado, b) innovación, c) complejidad o riesgo, d) no sabe describir bien lo que quiere, e) fracaso de un procedimiento ordinario anterior, f) atención social con arraigo y continuidad (apuntes)."
+  ],
+  "truco": [
+   "No confundas: negociado SIN publicidad (art. 168, casos de exclusividad, urgencia, secreto, suministros especiales) y licitación CON negociación (art. 167, lleva anuncio). Si el caso suena a 'no hay competencia' o 'secreto', es el 168."
+  ]
+ },
+ "pr-37-006": {
+  "justificaciones": [
+   "No. Los productos fabricados solo para investigación son un supuesto del negociado sin publicidad, no de la licitación con negociación (**art. 168.c.1.º**).",
+   "Es esta. Un proyecto o soluciones innovadoras es el supuesto b del **art. 167**, que permite la licitación con negociación (**art. 167.b**).",
+   "No. Los suministros en mercados organizados o bolsas de materias primas son un supuesto del negociado sin publicidad (**art. 168.c.3.º**).",
+   "No. Los servicios intelectuales de especial complejidad son propios del restringido (**art. 160.4**), no un supuesto del **art. 167**."
+  ],
+  "en_clase": [
+   "La profe lista seis supuestos (a a f) y los resume con una idea cada uno: a) adaptar lo que hay en el mercado, b) innovación, c) complejidad o riesgo, d) no sabe describir bien lo que quiere, e) fracaso de un procedimiento ordinario anterior, f) atención social con arraigo y continuidad (apuntes)."
+  ],
+  "truco": [
+   "No confundas: negociado SIN publicidad (art. 168, casos de exclusividad, urgencia, secreto, suministros especiales) y licitación CON negociación (art. 167, lleva anuncio). Si el caso suena a 'no hay competencia' o 'secreto', es el 168.",
+   "Si ves 'servicios intelectuales de especial complejidad', piensa en restringido (art. 160.4) o diálogo competitivo, nunca como supuesto del art. 167."
+  ]
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "au-02-012": {
+  "justificaciones": [
+   "No. Que colaboren varias entidades del sector público no hace mixto un contrato. Lo que lo hace mixto es el contenido de las prestaciones (**art. 18.1**).",
+   "Es esta. Contrato mixto es el que contiene prestaciones correspondientes a otro u otros de distinta clase, por ejemplo suministrar equipos e instalarlos (**art. 18.1**).",
+   "No. Quién financia el contrato no tiene nada que ver con que sea mixto: lo decide el tipo de las prestaciones (**art. 18.1**).",
+   "No. Tampoco: da igual quién lo financie y quién lo gestione. Un contrato es mixto por mezclar prestaciones de distinta clase (**art. 18.1**)."
+  ],
+  "en_clase": [
+   "Contratos mixtos: los que contienen prestaciones de contratos de distinta clase, directamente vinculadas entre sí, con una relación de complementariedad. No basta con contratarlas a la vez, tienen que estar relacionadas. Ejemplo típico: comprar un aire acondicionado (suministro) e instalarlo (obra) en el mismo contrato (apuntes)."
+  ],
+  "truco": [
+   "Mixto de obras, suministros o servicios: manda la prestación PRINCIPAL. Las trampas son 'secundaria', 'la que elija el adjudicatario' y 'mayor valor estimado' (esta solo vale en dos casos)."
+  ]
+ },
+ "au-03-013": {
+  "justificaciones": [
+   "Es esta. Si el mixto mezcla prestaciones de obras, suministros o servicios, se atiende al carácter de la prestación principal (**art. 18.1.a**).",
+   "No. La prestación secundaria no decide nada: el criterio es el de la principal (**art. 18.1.a**).",
+   "No. El adjudicatario no elige la norma aplicable: la determina el carácter de la prestación principal (**art. 18.1.a**).",
+   "No. El mayor valor estimado solo decide en dos casos: servicios especiales del anexo IV frente a otros servicios, y servicios frente a suministros. Para el resto manda la prestación principal (**art. 18.1.a**)."
+  ],
+  "en_clase": [
+   "Hay que distinguir fases: para la preparación y adjudicación se atiende al carácter de la prestación principal; los efectos, el cumplimiento y la extinción se rigen por lo que digan los pliegos de cláusulas administrativas particulares (apuntes).",
+   "La ley solo aclara cuál es la prestación principal en dos combinaciones: servicios especiales del Anexo IV con otros servicios, o servicios con suministros. Ahí es la de mayor valor estimado. En las demás (por ejemplo obra y suministro) la ley no lo dice y no hay que inventarlo: se atiende al carácter de la prestación principal y punto (apuntes)."
+  ],
+  "truco": [
+   "Mixto de obras, suministros o servicios: manda la prestación PRINCIPAL. Las trampas son 'secundaria', 'la que elija el adjudicatario' y 'mayor valor estimado' (esta solo vale en dos casos).",
+   "Mayor valor estimado solo decide en dos combinaciones: servicios Anexo IV con otros servicios, y servicios con suministros. Con obras en el mix no se usa."
+  ]
+ },
+ "au-27-011": {
+  "justificaciones": [
+   "Es esta. La Base de Datos Nacional de Subvenciones opera como sistema nacional de publicidad de subvenciones (**art. 18.1 LGS**).",
+   "No. El BOE publica los extractos de las convocatorias (que le traslada la BDNS), pero el sistema nacional de publicidad es la BDNS (**art. 18.1 LGS**).",
+   "No. Ese registro no es el que el art. 18 designa como sistema nacional de publicidad. El que lo es se llama Base de Datos Nacional de Subvenciones (**art. 18.1 LGS**).",
+   "No. Tampoco ese registro: el sistema nacional de publicidad de subvenciones es la BDNS, no un registro de subvenciones y ayudas del sector público (**art. 18.1 LGS**)."
+  ],
+  "truco": [
+   "BDNS = sistema nacional de publicidad de subvenciones (art. 18.1 y 20.8 LGS). Los beneficiarios, no las entidades colaboradoras, dan publicidad de lo percibido (art. 18.3).",
+   "El art. 18 de la LGS es el de publicidad de subvenciones y habla de la BDNS. El art. 18 de la LCSP es el de contratos mixtos. Mira la ley del enunciado."
+  ]
+ },
+ "vo-01-021": {
+  "justificaciones": [
+   "Es esta. Para mixtos de obras, suministros o servicios se atiende al carácter de la prestación principal (**art. 18.1.a**).",
+   "No. La prestación secundaria no es el criterio: lo es la principal (**art. 18.1.a**).",
+   "No. El adjudicatario no elige: la norma de adjudicación depende de la prestación principal (**art. 18.1.a**).",
+   "No. La de mayor valor estimado decide solo en dos combinaciones (servicios del anexo IV con otros servicios, y servicios con suministros). La regla general es la prestación principal (**art. 18.1.a**)."
+  ],
+  "en_clase": [
+   "La ley solo aclara cuál es la prestación principal en dos combinaciones: servicios especiales del Anexo IV con otros servicios, o servicios con suministros. Ahí es la de mayor valor estimado. En las demás (por ejemplo obra y suministro) la ley no lo dice y no hay que inventarlo: se atiende al carácter de la prestación principal y punto (apuntes)."
+  ],
+  "truco": [
+   "Mixto de obras, suministros o servicios: manda la prestación PRINCIPAL. Las trampas son 'secundaria', 'la que elija el adjudicatario' y 'mayor valor estimado' (esta solo vale en dos casos).",
+   "Mayor valor estimado solo decide en dos combinaciones: servicios Anexo IV con otros servicios, y servicios con suministros. Con obras en el mix no se usa."
+  ]
+ },
+ "vo-08-010": {
+  "justificaciones": [
+   "No. El mayor valor estimado solo decide en dos casos concretos (servicios del anexo IV con otros servicios, y servicios con suministros). La regla general es la prestación principal (**art. 18.1.a**).",
+   "No. Se atiende a la prestación principal, no a la secundaria, y sin distinguir si son o no separables en este supuesto. La separabilidad solo importa en mixtos con concesiones o con contratos no regulados por la ley (**art. 18.1.b y 18.2**).",
+   "No. Sí pueden concurrir obras, suministros y servicios en un mismo contrato mixto: lo que fija la ley es qué norma de adjudicación se aplica (**art. 18.1.a**).",
+   "Es esta. Se atiende al carácter de la prestación principal para determinar las normas de adjudicación (**art. 18.1.a**)."
+  ],
+  "en_clase": [
+   "La ley solo aclara cuál es la prestación principal en dos combinaciones: servicios especiales del Anexo IV con otros servicios, o servicios con suministros. Ahí es la de mayor valor estimado. En las demás (por ejemplo obra y suministro) la ley no lo dice y no hay que inventarlo: se atiende al carácter de la prestación principal y punto (apuntes)."
+  ],
+  "truco": [
+   "Mixto de obras, suministros o servicios: manda la prestación PRINCIPAL. Las trampas son 'secundaria', 'la que elija el adjudicatario' y 'mayor valor estimado' (esta solo vale en dos casos).",
+   "Mayor valor estimado solo decide en dos combinaciones: servicios Anexo IV con otros servicios, y servicios con suministros. Con obras en el mix no se usa."
+  ]
+ },
+ "pr-12-011": {
+  "justificaciones": [
+   "No. No se aplican las normas de obras 'sin más': depende de cuál sea la prestación principal, que no tiene por qué ser la obra (**art. 18.1.a**).",
+   "No. Tampoco las de suministro 'sin más': hay que mirar cuál es la prestación principal (**art. 18.1.a**).",
+   "Es esta. En un mixto de suministro y obra, la ley no da fórmula numérica y manda atender al carácter de la prestación principal (**art. 18.1.a**).",
+   "No. El mayor valor estimado solo decide cuando se mezclan servicios del anexo IV con otros servicios, o servicios con suministros. Aquí hay obra de por medio (**art. 18.1.a**)."
+  ],
+  "ojo": "El mayor valor estimado se usa solo cuando el mixto es de servicios y suministros (o servicios del anexo IV con otros servicios). Con obras de por medio, vale la prestación principal.",
+  "en_clase": [
+   "Contratos mixtos: los que contienen prestaciones de contratos de distinta clase, directamente vinculadas entre sí, con una relación de complementariedad. No basta con contratarlas a la vez, tienen que estar relacionadas. Ejemplo típico: comprar un aire acondicionado (suministro) e instalarlo (obra) en el mismo contrato (apuntes).",
+   "La ley solo aclara cuál es la prestación principal en dos combinaciones: servicios especiales del Anexo IV con otros servicios, o servicios con suministros. Ahí es la de mayor valor estimado. En las demás (por ejemplo obra y suministro) la ley no lo dice y no hay que inventarlo: se atiende al carácter de la prestación principal y punto (apuntes).",
+   "Hay que distinguir fases: para la preparación y adjudicación se atiende al carácter de la prestación principal; los efectos, el cumplimiento y la extinción se rigen por lo que digan los pliegos de cláusulas administrativas particulares (apuntes)."
+  ],
+  "truco": [
+   "Mayor valor estimado solo decide en dos combinaciones: servicios Anexo IV con otros servicios, y servicios con suministros. Con obras en el mix no se usa.",
+   "Dos fases, dos reglas: preparación y adjudicación, prestación principal; efectos, cumplimiento y extinción, lo que digan los pliegos (art. 122.2)."
+  ]
+ },
+ "pr-12-012": {
+  "justificaciones": [
+   "No. Los efectos, cumplimiento y extinción de un mixto no se rigen automáticamente por las normas del suministro: los determinan los pliegos (**art. 18.1 y 122.2**).",
+   "No. Tampoco por las del contrato de servicios sin más. Es lo que digan los pliegos (**art. 18.1 y 122.2**).",
+   "No. El mayor valor estimado, cuando se usa, sirve para decidir la prestación principal en la adjudicación, no para los efectos (**art. 18.1**).",
+   "Es esta. Los efectos, el cumplimiento y la extinción del mixto los determinan los pliegos de cláusulas administrativas particulares, conforme al art. 122.2 (**art. 18.1**)."
+  ],
+  "en_clase": [
+   "Hay que distinguir fases: para la preparación y adjudicación se atiende al carácter de la prestación principal; los efectos, el cumplimiento y la extinción se rigen por lo que digan los pliegos de cláusulas administrativas particulares (apuntes)."
+  ],
+  "truco": [
+   "Dos fases, dos reglas: preparación y adjudicación, prestación principal; efectos, cumplimiento y extinción, lo que digan los pliegos (art. 122.2)."
+  ]
+ },
+ "pr-56-017": {
+  "justificaciones": [
+   "No. Falsa: la BDNS puede dar información pública sobre sanciones firmes por infracciones muy graves, no por graves y muy graves (**art. 20.9 LGS**).",
+   "Es esta. La BDNS opera como sistema nacional de publicidad de las subvenciones (**art. 18.1 LGS**, y también **art. 20.8 LGS**)."
+  ],
+  "truco": [
+   "BDNS = sistema nacional de publicidad de subvenciones (art. 18.1 y 20.8 LGS). Los beneficiarios, no las entidades colaboradoras, dan publicidad de lo percibido (art. 18.3)."
+  ]
+ },
+ "pr-56-020": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. Quienes deben dar publicidad de las subvenciones y ayudas percibidas son los beneficiarios, no las entidades colaboradoras (**art. 18.3 LGS**).",
+   "Es verdadera, así que no se marca. No se publican las subvenciones si publicar los datos del beneficiario puede vulnerar el honor o la intimidad de personas físicas y así lo prevé su normativa reguladora (**art. 20.8.b LGS**)."
+  ],
+  "ojo": "La segunda opción no está en el art. 18.3 sino en el art. 20.8.b LGS (publicación de subvenciones concedidas), que es donde se limita la publicidad por honor e intimidad. Se confirma que es verdadera con el texto de la ley, así que la clave (la primera es la falsa) es correcta.",
+  "truco": [
+   "BDNS = sistema nacional de publicidad de subvenciones (art. 18.1 y 20.8 LGS). Los beneficiarios, no las entidades colaboradoras, dan publicidad de lo percibido (art. 18.3)."
+  ]
+ }
+}

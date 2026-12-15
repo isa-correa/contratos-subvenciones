@@ -1,0 +1,75 @@
+{
+ "au-28-009": {
+  "justificaciones": [
+   "No. Con 'siempre' falla: se puede prescindir de la audiencia cuando no se tengan en cuenta otros hechos ni alegaciones que los de los interesados, y la propuesta pasa entonces a ser definitiva (**art. 24.4 LGS**).",
+   "No. Falla la parte 'o a solicitud': en concurrencia competitiva se inicia siempre de oficio (**art. 23.1 LGS**).",
+   "No. Se inicia siempre de oficio, no a solicitud del interesado. Lo que sí hay es una convocatoria a la que se presentan solicitudes (**art. 23.1 LGS**).",
+   "Es esta. Las propuestas de resolución provisional y definitiva no crean derecho alguno a favor del beneficiario propuesto mientras no se le notifique la resolución de concesión (**art. 24.6 LGS**)."
+  ],
+  "truco": [
+   "Dos propuestas en concurrencia competitiva: provisional (con 10 días de alegaciones) y definitiva (se notifica para aceptación). Ninguna de las dos crea derecho hasta que se notifica la resolución de concesión.",
+   "En concurrencia competitiva el procedimiento se inicia siempre de oficio (art. 23.1 LGS). Si ves 'a solicitud del interesado', es trampa."
+  ]
+ },
+ "au-28-029": {
+  "justificaciones": [
+   "No. La resolución no sale directa: antes hay propuesta de resolución provisional y, tras las alegaciones, propuesta definitiva (**art. 24.4 LGS**).",
+   "Es esta. El instructor formula la propuesta de resolución provisional, motivada, que se notifica a los interesados con 10 días para alegaciones (**art. 24.4 LGS**).",
+   "No. Primero va la provisional, no la definitiva, y con alegaciones. Solo si se prescinde de la audiencia (por no haber otros hechos ni alegaciones) la propuesta es ya definitiva (**art. 24.4 LGS**).",
+   "No. La propuesta provisional debe estar debidamente motivada. Quitar la motivación es lo que hace falsa la opción (**art. 24.4 LGS**)."
+  ],
+  "truco": [
+   "En el art. 24 el número que cae es 10 días: alegaciones a la propuesta provisional y emisión de informes (salvo que se fije otro plazo). No confundas con los 15 días ni con 1 mes.",
+   "Dos propuestas en concurrencia competitiva: provisional (con 10 días de alegaciones) y definitiva (se notifica para aceptación). Ninguna de las dos crea derecho hasta que se notifica la resolución de concesión."
+  ]
+ },
+ "pr-57-008": {
+  "justificaciones": [
+   "No. Falla porque la instrucción no la hace el órgano concedente por defecto: corresponde al órgano que se designe en la convocatoria (**art. 24.1 LGS**).",
+   "Es esta. La frase es falsa: la instrucción corresponde al órgano que designe la convocatoria, que puede no ser el concedente (**art. 24.1 LGS**)."
+  ],
+  "truco": [
+   "En las de verdadero o falso sobre este artículo, fíjate en quién hace qué: instruye el órgano que designe la convocatoria, evalúa el órgano colegiado, concede el órgano competente (art. 25)."
+  ]
+ },
+ "pr-57-009": {
+  "justificaciones": [
+   "Es esta. La propuesta de resolución definitiva se notifica a los propuestos como beneficiarios para que comuniquen su aceptación en el plazo previsto, cuando proceda según las bases reguladoras (**art. 24.5 LGS**).",
+   "No. Es verdadera: la ley prevé esta notificación para recabar la aceptación de los propuestos como beneficiarios (**art. 24.5 LGS**)."
+  ],
+  "truco": [
+   "Dos propuestas en concurrencia competitiva: provisional (con 10 días de alegaciones) y definitiva (se notifica para aceptación). Ninguna de las dos crea derecho hasta que se notifica la resolución de concesión."
+  ]
+ },
+ "pr-57-010": {
+  "justificaciones": [
+   "Es esta. Las propuestas provisional y definitiva no crean derecho alguno a favor del beneficiario propuesto frente a la Administración hasta que se notifique la resolución de concesión (**art. 24.6 LGS**).",
+   "No. Es verdadera: ni la propuesta provisional ni la definitiva generan derecho antes de la notificación de la concesión (**art. 24.6 LGS**)."
+  ],
+  "truco": [
+   "Dos propuestas en concurrencia competitiva: provisional (con 10 días de alegaciones) y definitiva (se notifica para aceptación). Ninguna de las dos crea derecho hasta que se notifica la resolución de concesión."
+  ]
+ },
+ "pr-59-007": {
+  "justificaciones": [
+   "No. Los 15 días no son el plazo de alegaciones del art. 24.4: son 10 días (**art. 24.4 LGS**).",
+   "Es esta. A la propuesta de resolución provisional se concede un plazo de 10 días para presentar alegaciones (**art. 24.4 LGS**).",
+   "No. Un mes es demasiado: el plazo legal de alegaciones es de 10 días (**art. 24.4 LGS**).",
+   "No. 20 días tampoco: son 10 días (**art. 24.4 LGS**)."
+  ],
+  "truco": [
+   "En el art. 24 el número que cae es 10 días: alegaciones a la propuesta provisional y emisión de informes (salvo que se fije otro plazo). No confundas con los 15 días ni con 1 mes."
+  ]
+ },
+ "pr-69-017": {
+  "justificaciones": [
+   "Es esta. El recusado manifiesta a su inmediato superior, en el día siguiente, si se da o no en él la causa alegada (**art. 24.3 Ley 40/2015**).",
+   "No. No son 48 horas. El plazo es 'el día siguiente' (**art. 24.3 Ley 40/2015**).",
+   "No. Tres días es el plazo del superior para resolver si el recusado niega la causa, no el del recusado para manifestarse (**art. 24 Ley 40/2015**).",
+   "No. Cinco días no aparece en este trámite: el recusado dispone del día siguiente (**art. 24.3 Ley 40/2015**)."
+  ],
+  "truco": [
+   "En la recusación hay dos plazos que se cruzan: el recusado contesta al día siguiente, el superior resuelve en tres días si el recusado niega la causa."
+  ]
+ }
+}
