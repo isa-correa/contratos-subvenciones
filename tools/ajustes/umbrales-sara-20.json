@@ -1,0 +1,367 @@
+{
+ "au-03-003": {
+  "justificaciones": [
+   "No. En suministros el umbral no es 500.000 €: es 140.000 € para la AGE y 216.000 € para el resto (**art. 21**).",
+   "Es esta. El **art. 20.1** sujeta a regulación armonizada los contratos de obras, concesión de obras y concesión de servicios cuyo valor estimado sea igual o superior a 5.404.000 €.",
+   "No. En servicios, la AGE tiene umbral de 140.000 € (**art. 22.1.a**), no 139.000 €. El valor estimado igual a 139.000 € no alcanza el umbral.",
+   "No. No hay un umbral único de 750.000 € para todos los contratos. Esa cifra es solo para los servicios sociales y otros del anexo IV (**art. 22.1.c**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para obras y concesiones solo existe un umbral, 5.404.000 €, igual para cualquier poder adjudicador. Si ves 140.000 o 216.000 en una opción de obras, es falsa."
+  ]
+ },
+ "au-03-012": {
+  "justificaciones": [
+   "No. 2.548.000 € no es ningún umbral vigente (**art. 20.1**).",
+   "No. 3.350.000 € tampoco: es un número intermedio puesto para confundir (**art. 20.1**).",
+   "No. 4.548.000 € tampoco. El umbral de obras y concesiones es 5.404.000 € (**art. 20.1**).",
+   "Es esta. El **art. 20.1** sujeta a regulación armonizada las obras y las concesiones de obras y de servicios desde 5.404.000 €."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para obras y concesiones solo existe un umbral, 5.404.000 €, igual para cualquier poder adjudicador. Si ves 140.000 o 216.000 en una opción de obras, es falsa."
+  ]
+ },
+ "au-27-012": {
+  "justificaciones": [
+   "No. La ley habla solo de infracciones muy graves (**art. 20.9 LGS**).",
+   "Es esta. Puede suministrar información pública sobre las sanciones firmes por infracciones muy graves (**art. 20.9 LGS**).",
+   "No. Las leves no se publican (**art. 20.9 LGS**).",
+   "No. Sí puede, en el caso de las muy graves (**art. 20.9 LGS**)."
+  ],
+  "truco": [
+   "BDNS: la custodia la tiene la IGAE (Intervención General de la Administración del Estado). Solo publica sanciones firmes por infracciones muy graves. No se publica el beneficiario si ello perjudica el honor o la intimidad personal o familiar."
+  ],
+  "precepto": "Art. 20.9 de la Ley 38/2003"
+ },
+ "of-01-008": {
+  "justificaciones": [
+   "Es esta. El umbral para obras, concesión de obras y concesión de servicios es de 5.404.000 € (**art. 20.1**).",
+   "No. 6.404.000 € no es el umbral (**art. 20.1**).",
+   "No. 7.404.000 € no es el umbral (**art. 20.1**).",
+   "No. 8.404.000 € no es el umbral (**art. 20.1**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para obras y concesiones solo existe un umbral, 5.404.000 €, igual para cualquier poder adjudicador. Si ves 140.000 o 216.000 en una opción de obras, es falsa."
+  ]
+ },
+ "of-09-003": {
+  "justificaciones": [
+   "Es esta. No se publican si la publicación puede ser contraria al honor o a la intimidad personal o familiar de las personas físicas (**art. 20.8.b LGS**).",
+   "No. La concurrencia competitiva no exime de publicar (**art. 20.8 LGS**).",
+   "No. Cofinanciar con Fondos Estructurales no exime de publicar (**art. 20.8 LGS**).",
+   "No. Ser persona física no exime por sí solo: hace falta riesgo para el honor o la intimidad (**art. 20.8.b LGS**)."
+  ],
+  "truco": [
+   "BDNS: la custodia la tiene la IGAE (Intervención General de la Administración del Estado). Solo publica sanciones firmes por infracciones muy graves. No se publica el beneficiario si ello perjudica el honor o la intimidad personal o familiar."
+  ],
+  "precepto": "Art. 20.8 de la Ley 38/2003"
+ },
+ "of-09-006": {
+  "justificaciones": [
+   "No. La Dirección General de Presupuestos no la administra: lo hace la IGAE (**art. 20.3 LGS**).",
+   "No. Esa Subsecretaría no la administra: lo hace la IGAE (**art. 20.3 LGS**).",
+   "Es esta. La Intervención General de la Administración del Estado administra y custodia la BDNS (**art. 20.3 LGS**).",
+   "No. Fondos Europeos no la administra: lo hace la IGAE (**art. 20.3 LGS**)."
+  ],
+  "truco": [
+   "BDNS: la custodia la tiene la IGAE (Intervención General de la Administración del Estado). Solo publica sanciones firmes por infracciones muy graves. No se publica el beneficiario si ello perjudica el honor o la intimidad personal o familiar."
+  ],
+  "precepto": "Art. 20.3 de la Ley 38/2003"
+ },
+ "of-09-019": {
+  "justificaciones": [
+   "Es esta. La Intervención General de la Administración del Estado (**art. 20.3 LGS**).",
+   "No. La Secretaría de Estado de Hacienda no la administra: lo hace la IGAE (**art. 20.3 LGS**).",
+   "No. La Agencia Tributaria no la administra: lo hace la IGAE (**art. 20.3 LGS**).",
+   "No. Sí hay una respuesta correcta: la a (**art. 20.3 LGS**)."
+  ],
+  "truco": [
+   "BDNS: la custodia la tiene la IGAE (Intervención General de la Administración del Estado). Solo publica sanciones firmes por infracciones muy graves. No se publica el beneficiario si ello perjudica el honor o la intimidad personal o familiar."
+  ],
+  "precepto": "Art. 20.3 de la Ley 38/2003"
+ },
+ "of-09-022": {
+  "justificaciones": [
+   "No. El Ministerio de Hacienda no es el órgano que la custodia: lo es la IGAE (**art. 20.3 LGS**).",
+   "Es esta. La Intervención General de la Administración del Estado (**art. 20.3 LGS**).",
+   "No. Economía no la administra: lo hace la IGAE (**art. 20.3 LGS**).",
+   "No. La AIReF no la administra: lo hace la IGAE (**art. 20.3 LGS**)."
+  ],
+  "truco": [
+   "BDNS: la custodia la tiene la IGAE (Intervención General de la Administración del Estado). Solo publica sanciones firmes por infracciones muy graves. No se publica el beneficiario si ello perjudica el honor o la intimidad personal o familiar."
+  ],
+  "precepto": "Art. 20.3 de la Ley 38/2003"
+ },
+ "vo-08-011": {
+  "justificaciones": [
+   "No. El umbral vigente es 5.404.000 €, no 5.000.000 € (**art. 20.1**).",
+   "Es esta. Obras y concesiones, valor estimado igual o superior a 5.404.000 € (**art. 20.1**).",
+   "No. Las concesiones son de obras y de servicios, no de suministros, y el umbral es 5.404.000 € (**art. 20.1**).",
+   "No. El umbral es 5.404.000 €, no 2.500.000 € (**art. 20.1**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para obras y concesiones solo existe un umbral, 5.404.000 €, igual para cualquier poder adjudicador. Si ves 140.000 o 216.000 en una opción de obras, es falsa."
+  ]
+ },
+ "vo-15-007": {
+  "justificaciones": [
+   "No. Se refiere a infracciones muy graves, no graves (**art. 20.9 LGS**).",
+   "No. Está al revés: las sanciones se imponen por infracciones (**art. 20.9 LGS**).",
+   "Es esta. Sanciones firmes impuestas por infracciones muy graves (**art. 20.9 LGS**).",
+   "No. Está al revés: no hay infracciones impuestas por sanciones (**art. 20.9 LGS**)."
+  ],
+  "truco": [
+   "BDNS: la custodia la tiene la IGAE (Intervención General de la Administración del Estado). Solo publica sanciones firmes por infracciones muy graves. No se publica el beneficiario si ello perjudica el honor o la intimidad personal o familiar."
+  ],
+  "precepto": "Art. 20.9 de la Ley 38/2003"
+ },
+ "pr-03-010": {
+  "justificaciones": [
+   "No. Habría sido sí si fuera poder adjudicador, porque 5.500.000 € supera 5.404.000 € (**art. 20**), pero no lo es.",
+   "Es esta. RENFE-Operadora es una EPE sin carácter de poder adjudicador, así que sus contratos no son de regulación armonizada aunque superen el umbral (**arts. 3.1.g y 20**)."
+  ],
+  "ojo": "La respuesta depende de tratar a RENFE como no poder adjudicador. Si se considerara poder adjudicador, serían SARA.",
+  "en_clase": [
+   "Tres requisitos acumulativos de tus apuntes para que un contrato sea SARA: contrato típico, adjudicado por un poder adjudicador (nivel 1 o 2) y valor estimado igual o superior al umbral. Si falta uno, no es SARA.",
+   "Apuntes: una sociedad mercantil estatal o una entidad pública empresarial (nivel 3) no es poder adjudicador, así que nunca celebra contratos SARA. Hace falta ser nivel 1 o 2."
+  ]
+ },
+ "pr-12-014": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí está sujeto: 5.404.000 € alcanza el umbral de las obras (**art. 20**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Los servicios sociales del anexo IV tienen umbral de 750.000 € y 250.000 € no lo alcanza (**art. 22.1.c**).",
+   "Es verdadera, así que no se marca. Sí está sujeto: 140.000 € alcanza el umbral de suministros de un organismo autónomo (**art. 21.1.a**).",
+   "Es verdadera, así que no se marca. Sí está sujeto: 215.000 € supera el umbral de 140.000 € de servicios de un organismo autónomo (**art. 22.1.a**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €.",
+   "La confusión más rentable del examen (apuntes): el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal, aplica 216.000 €."
+  ],
+  "truco": [
+   "Truco de intruso: si el contrato lo celebra un organismo autónomo de la AGE, usa 140.000 €. La excepción es el servicio del anexo IV, que sube a 750.000 €."
+  ]
+ },
+ "pr-12-015": {
+  "justificaciones": [
+   "No. Paradores, S.M.E., es sociedad mercantil que actúa en el mercado y no es poder adjudicador (**art. 3.3.d**), así que no hay regulación armonizada.",
+   "No. Una fundación pública tiene umbral de 216.000 € y 215.000 € no lo alcanza (**art. 22.1.b**).",
+   "No. El Ministerio tiene umbral de 140.000 € y 139.000 € no lo alcanza (**art. 21.1.a**).",
+   "Es esta. Una mutua tiene umbral de 216.000 € en servicios y 218.000 € lo supera (**art. 22.1.b**)."
+  ],
+  "ojo": "Paradores se descarta por no ser poder adjudicador. Si lo fuera, 5.600.000 € superaría el umbral de obras.",
+  "en_clase": [
+   "Tres requisitos acumulativos de tus apuntes para que un contrato sea SARA: contrato típico, adjudicado por un poder adjudicador (nivel 1 o 2) y valor estimado igual o superior al umbral. Si falta uno, no es SARA.",
+   "Apuntes: una sociedad mercantil estatal o una entidad pública empresarial (nivel 3) no es poder adjudicador, así que nunca celebra contratos SARA. Hace falta ser nivel 1 o 2."
+  ],
+  "truco": [
+   "El umbral se compara con el valor estimado, no con el PBL ni con el precio. Una opción que diga «presupuesto base de licitación» está mal."
+  ]
+ },
+ "pr-14-020": {
+  "justificaciones": [
+   "No. La concesión de servicios no tiene umbral de 140.000 € (**art. 20.1**).",
+   "No. La concesión de servicios tampoco tiene umbral de 216.000 € (**art. 20.1**).",
+   "Es esta. Obras, concesión de obras y concesión de servicios están sujetas a regulación armonizada desde 5.404.000 € (**art. 20.1**).",
+   "No. 3.000.000 € es el umbral del recurso especial, no de la regulación armonizada (**art. 44**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €.",
+   "Apuntes: no confundas los umbrales SARA con los del recurso especial. El umbral de 3.000.000 € es del recurso especial en obras, no de la regulación armonizada."
+  ],
+  "truco": [
+   "Para obras y concesiones solo existe un umbral, 5.404.000 €, igual para cualquier poder adjudicador. Si ves 140.000 o 216.000 en una opción de obras, es falsa."
+  ]
+ },
+ "pr-22-002": {
+  "justificaciones": [
+   "No. No supera el umbral: 4.000.000 € es menor que 5.404.000 € (**art. 20.1**).",
+   "No. 5.538.000 € no es el umbral que recoge el **art. 20.1**.",
+   "No. 5.440.000 € no es el umbral que recoge el **art. 20.1**.",
+   "Es esta. El umbral de las obras es 5.404.000 € (**art. 20.1**) y 4.000.000 € no lo alcanza."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para obras y concesiones solo existe un umbral, 5.404.000 €, igual para cualquier poder adjudicador. Si ves 140.000 o 216.000 en una opción de obras, es falsa."
+  ]
+ },
+ "pr-24-021": {
+  "justificaciones": [
+   "No. Las concesiones de servicios pueden estar sujetas a regulación armonizada (**art. 20.1**).",
+   "No. 5.350.000 € no es el umbral vigente (**art. 20.1**).",
+   "No. 5.382.000 € no es el umbral vigente (**art. 20.1**).",
+   "Es esta. El umbral de las concesiones de servicios es 5.404.000 € (**art. 20.1**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para obras y concesiones solo existe un umbral, 5.404.000 €, igual para cualquier poder adjudicador. Si ves 140.000 o 216.000 en una opción de obras, es falsa."
+  ]
+ },
+ "pr-27-006": {
+  "justificaciones": [
+   "No. Las obras de una comunidad autónoma son armonizadas desde 5.404.000 € (**art. 20.1**), no desde 140.000 €.",
+   "No. Un ayuntamiento no es la AGE, así que sus servicios son armonizados desde 216.000 € (**art. 22.1.b**).",
+   "Es esta. Las entidades gestoras de la Seguridad Social tienen el umbral reducido de 140.000 € en suministros (**art. 21.1.a**).",
+   "No. Una universidad pública no es la AGE ni uno de sus organismos autónomos, y le corresponde el umbral de 216.000 € (**art. 22.1.b**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €.",
+   "La confusión más rentable del examen (apuntes): el umbral de 140.000 € es solo para la AGE, sus organismos autónomos y las entidades gestoras de la Seguridad Social. Cualquier otro poder adjudicador, aunque sea estatal, aplica 216.000 €."
+  ],
+  "truco": [
+   "Truco: el 140.000 € solo lo tienen la AGE, sus organismos autónomos y las gestoras de la Seguridad Social. De cuatro opciones con cuatro sujetos distintos, solo una entra en ese grupo."
+  ]
+ },
+ "pr-28-002": {
+  "justificaciones": [
+   "No. El umbral de las obras es 5.404.000 €, no 140.000 €, y se mide por el valor estimado (**art. 20.1**).",
+   "No. 3.000.000 € es el umbral del recurso especial, no el de regulación armonizada (**art. 44**).",
+   "No. El umbral se mide por el valor estimado y no por el presupuesto base de licitación (**art. 20.1**).",
+   "Es esta. No es armonizado porque su valor estimado (3.300.000 €) es inferior a 5.404.000 € (**art. 20.1**)."
+  ],
+  "en_clase": [
+   "Apuntes: no confundas los umbrales SARA con los del recurso especial. El umbral de 3.000.000 € es del recurso especial en obras, no de la regulación armonizada."
+  ],
+  "truco": [
+   "El umbral se compara con el valor estimado, no con el PBL ni con el precio. Una opción que diga «presupuesto base de licitación» está mal."
+  ]
+ },
+ "pr-30-002": {
+  "justificaciones": [
+   "No. 35 días es para contratos armonizados, y una obra de 3.000.000 € no lo es (**art. 156.2**).",
+   "No. Treinta días es el de las concesiones armonizadas (**art. 156.2**).",
+   "Es esta. No es armonizado (menos de 5.404.000 €) y las obras de las Administraciones Públicas tienen un mínimo de veintiséis días (**art. 156.6**).",
+   "No. Quince días es el plazo general de los no armonizados, pero en obras es de veintiséis (**art. 156.6**)."
+  ],
+  "truco": [
+   "Plazos del abierto (art. 156): SARA, 35 días (30 en concesiones); no SARA de Administraciones Públicas, 15 días; obras y concesiones no SARA, 26 días. Con urgencia, mitad en no SARA (26 pasa a 13, 15 a 8); en SARA, mínimo 15. Con anuncio previo en SARA, 15."
+  ],
+  "razona": [
+   "Ayuntamiento, obra de 3.000.000 €: por debajo de 5.404.000 €, no SARA.",
+   "Obra no SARA de una Administración Pública: 26 días."
+  ]
+ },
+ "pr-31-002": {
+  "justificaciones": [
+   "No. 35 días es el plazo general, reducible con anuncio previo (**art. 156.3.a**).",
+   "No. Veintiséis días es el de obras no armonizadas, y esta obra de 5.500.000 € sí es armonizada (**art. 156.6**).",
+   "Es esta. Obra armonizada con anuncio previo de información: el plazo baja a quince días (**art. 156.3.a**).",
+   "No. Trece días no es un plazo previsto en el **art. 156** para armonizados."
+  ],
+  "truco": [
+   "Plazos del abierto (art. 156): SARA, 35 días (30 en concesiones); no SARA de Administraciones Públicas, 15 días; obras y concesiones no SARA, 26 días. Con urgencia, mitad en no SARA (26 pasa a 13, 15 a 8); en SARA, mínimo 15. Con anuncio previo en SARA, 15."
+  ],
+  "razona": [
+   "Obra de 5.500.000 €: supera 5.404.000 €, SARA.",
+   "Plazo general SARA: 35 días.",
+   "Con anuncio previo de información, se reduce a 15 días."
+  ]
+ },
+ "pr-31-006": {
+  "justificaciones": [
+   "No. 35 días es para armonizados, y 4.000.000 € no llega a 5.404.000 € (**art. 20.1**).",
+   "No. Treinta días es el de concesiones armonizadas (**art. 156.2**).",
+   "Es esta. No es armonizado y es una obra de una Administración Pública, así que el mínimo es de veintiséis días (**art. 156.6**).",
+   "No. Quince días es el mínimo general, pero las obras tienen veintiséis (**art. 156.6**)."
+  ],
+  "truco": [
+   "Plazos del abierto (art. 156): SARA, 35 días (30 en concesiones); no SARA de Administraciones Públicas, 15 días; obras y concesiones no SARA, 26 días. Con urgencia, mitad en no SARA (26 pasa a 13, 15 a 8); en SARA, mínimo 15. Con anuncio previo en SARA, 15."
+  ]
+ },
+ "pr-33-008": {
+  "justificaciones": [
+   "No. 35 días es para armonizados, y 4.500.000 € no llega a 5.404.000 € (**art. 20.1**).",
+   "Es esta. Obra no armonizada de una Administración Pública: mínimo de veintiséis días (**art. 156.6**).",
+   "No. Veinte días es el plazo del abierto simplificado, que no consta aquí (**art. 159**).",
+   "No. Quince días es el plazo general, pero en obras es de veintiséis (**art. 156.6**)."
+  ],
+  "truco": [
+   "Plazos del abierto (art. 156): SARA, 35 días (30 en concesiones); no SARA de Administraciones Públicas, 15 días; obras y concesiones no SARA, 26 días. Con urgencia, mitad en no SARA (26 pasa a 13, 15 a 8); en SARA, mínimo 15. Con anuncio previo en SARA, 15."
+  ]
+ },
+ "pr-33-010": {
+  "justificaciones": [
+   "No. Treinta días es de concesiones armonizadas, y 5.400.000 € queda justo por debajo de 5.404.000 € (**art. 20.1**).",
+   "No. Veintiséis días es el plazo ordinario de las concesiones no armonizadas, que la urgencia reduce a la mitad (**art. 119.2.b**).",
+   "No. Quince días es el mínimo general no armonizado, pero en concesiones es de veintiséis (**art. 156.6**).",
+   "Es esta. No es armonizada (5.400.000 € es inferior a 5.404.000 €) y la urgencia reduce a la mitad los veintiséis días: trece días (**arts. 156.6 y 119.2.b**)."
+  ],
+  "truco": [
+   "Plazos del abierto (art. 156): SARA, 35 días (30 en concesiones); no SARA de Administraciones Públicas, 15 días; obras y concesiones no SARA, 26 días. Con urgencia, mitad en no SARA (26 pasa a 13, 15 a 8); en SARA, mínimo 15. Con anuncio previo en SARA, 15."
+  ],
+  "razona": [
+   "Concesión de servicios de 5.400.000 €: por debajo de 5.404.000 €, no SARA.",
+   "Plazo ordinario de una concesión no SARA: 26 días.",
+   "Con urgencia, la mitad: 13 días."
+  ]
+ },
+ "pr-36-003": {
+  "justificaciones": [
+   "No. Veintiséis días es el plazo ordinario de las obras no armonizadas, y la urgencia lo reduce (**art. 119.2.b**).",
+   "No. Quince días es el plazo de contratos no armonizados que no son obras (**art. 156.6**).",
+   "Es esta. No es armonizado (3.500.000 €) y la urgencia reduce a la mitad los veintiséis días de las obras: trece días (**arts. 156.6 y 119.2.b**).",
+   "No. Ocho días es la mitad de quince, que no es el plazo de las obras (**art. 156.6**)."
+  ],
+  "truco": [
+   "Plazos del abierto (art. 156): SARA, 35 días (30 en concesiones); no SARA de Administraciones Públicas, 15 días; obras y concesiones no SARA, 26 días. Con urgencia, mitad en no SARA (26 pasa a 13, 15 a 8); en SARA, mínimo 15. Con anuncio previo en SARA, 15."
+  ],
+  "razona": [
+   "Obra de 3.500.000 €: no SARA.",
+   "Plazo ordinario en obras no SARA: 26 días.",
+   "Con urgencia, la mitad: 13 días."
+  ]
+ },
+ "pr-56-019": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. La responsable de administrar y custodiar la BDNS es la Intervención General de la Administración del Estado, no el Tribunal de Cuentas (**art. 20.3 LGS**).",
+   "No. Es correcta: las administraciones concedentes remiten a la BDNS las convocatorias y las resoluciones de concesión (**art. 20.8 LGS**)."
+  ],
+  "truco": [
+   "BDNS: la custodia la tiene la IGAE (Intervención General de la Administración del Estado). Solo publica sanciones firmes por infracciones muy graves. No se publica el beneficiario si ello perjudica el honor o la intimidad personal o familiar."
+  ],
+  "precepto": "Art. 20 de la Ley 38/2003"
+ },
+ "pr-65-001": {
+  "justificaciones": [
+   "Es esta. Es un contrato de obras y solo está sujeto a regulación armonizada si el valor estimado es igual o superior a 5.404.000 € (**art. 20.1**).",
+   "No. 216.000 € es el umbral de suministros y servicios de entidades distintas de la AGE, no el de obras (**art. 22.1.b**).",
+   "No. 140.000 € es el umbral de suministros y servicios de la AGE, no el de obras (**art. 22.1.a**).",
+   "No. Ser una agencia estatal no sustituye al umbral del valor estimado (**art. 20.1**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para obras y concesiones solo existe un umbral, 5.404.000 €, igual para cualquier poder adjudicador. Si ves 140.000 o 216.000 en una opción de obras, es falsa."
+  ]
+ },
+ "pr-69-003": {
+  "justificaciones": [
+   "No. El Ministerio sí es poder adjudicador, es una Administración Pública (**art. 3.3.a**).",
+   "No. 140.000 € no es el umbral de las obras (**art. 20.1**).",
+   "No. El umbral para las obras no es 140.000 € aunque se excluya el IVA (**art. 20.1**).",
+   "Es esta. Es un contrato de obras de 300.000 €, inferior al umbral armonizado de 5.404.000 € (**art. 20**)."
+  ],
+  "en_clase": [
+   "Tabla de umbrales de tus apuntes (desde el 1 de enero de 2026, valor estimado igual o superior): obras, concesión de obras y concesión de servicios, 5.404.000 € para cualquier poder adjudicador; suministros y servicios de AGE, organismos autónomos y gestoras de la Seguridad Social, 140.000 €; resto, 216.000 €; servicios del anexo IV, 750.000 €."
+  ],
+  "truco": [
+   "Para obras y concesiones solo existe un umbral, 5.404.000 €, igual para cualquier poder adjudicador. Si ves 140.000 o 216.000 en una opción de obras, es falsa."
+  ]
+ }
+}

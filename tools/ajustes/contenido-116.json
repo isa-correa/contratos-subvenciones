@@ -1,0 +1,238 @@
+{
+ "au-10-005": {
+  "justificaciones": [
+   "No. La publicación en el perfil de contratante no es opcional: el art. 116.1 dice que «deberá ser publicado». «Pudiendo» es la trampa (**art. 116.1**).",
+   "No. Falla en dos cosas: sí hay que motivar la necesidad, y el sitio de publicación es el perfil de contratante, no la Plataforma de contratación (**art. 116.1**).",
+   "Es esta. El expediente se inicia por el órgano de contratación motivando la necesidad del contrato y debe publicarse en el perfil de contratante (**art. 116.1**).",
+   "No. Publica bien en el perfil de contratante, pero falla al decir que no hace falta motivar: el expediente se inicia precisamente motivando la necesidad (**art. 116.1**)."
+  ],
+  "en_clase": [
+   "Cómo empieza el expediente (apuntes, art. 116): se inicia motivando la necesidad del contrato (informe de necesidad) y debe publicarse en el perfil de contratante. La celebración de contratos por las Administraciones requiere, como regla general, un expediente previo."
+  ],
+  "truco": [
+   "Truco: el expediente SIEMPRE empieza por la necesidad motivada. Si una opción dice convocatoria, pliego o gasto, es un paso posterior. Si dice «sin necesidad de motivar», es falsa.",
+   "Dos palabras para memorizar: «motivar necesidad» y «perfil de contratante». Las opciones que cambian el perfil por «Plataforma de contratación» o lo hacen «opcional» son trampa."
+  ]
+ },
+ "au-10-010": {
+  "justificaciones": [
+   "No. La convocatoria de la licitación llega después, cuando el expediente ya está completo y aprobado (**art. 117.1**).",
+   "No. La aprobación del pliego es un paso posterior: los pliegos se incorporan al expediente, no lo inician (**art. 116.3**).",
+   "No. El gasto se aprueba en la misma resolución que aprueba el expediente, es decir, al final de la preparación y no al principio (**art. 117.1**).",
+   "Es esta. El expediente se inicia por el órgano de contratación motivando la necesidad del contrato (**art. 116.1**)."
+  ],
+  "en_clase": [
+   "Cómo empieza el expediente (apuntes, art. 116): se inicia motivando la necesidad del contrato (informe de necesidad) y debe publicarse en el perfil de contratante. La celebración de contratos por las Administraciones requiere, como regla general, un expediente previo."
+  ],
+  "truco": [
+   "Truco: el expediente SIEMPRE empieza por la necesidad motivada. Si una opción dice convocatoria, pliego o gasto, es un paso posterior. Si dice «sin necesidad de motivar», es falsa."
+  ]
+ },
+ "au-10-014": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La elección del procedimiento de licitación se justifica en el expediente (**art. 116.4.a**).",
+   "Es verdadera, así que no se marca. La clasificación que se exija a los participantes se justifica en el expediente (**art. 116.4.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La mesa de contratación no figura en la lista de lo que se justifica en el expediente (**art. 116.4**). La mesa es un órgano de asistencia, no una decisión que haya que razonar ahí.",
+   "Es verdadera, así que no se marca. Los criterios de solvencia técnica y económica se justifican en el expediente (**art. 116.4.c**)."
+  ],
+  "en_clase": [
+   "Qué se justifica en el expediente (apuntes): elección del procedimiento, clasificación exigida, criterios de solvencia, criterios de adjudicación, condiciones especiales de ejecución, valor estimado, necesidad, informe de insuficiencia de medios en servicios y decisión de no dividir en lotes. El profesor insiste en que la lista no es cerrada: hay más aspectos que justificar.",
+   "Solvencia y adjudicación (apuntes): un criterio de solvencia es un requisito para poder participar, y si no lo cumples quedas fuera. Uno de adjudicación da puntos extra. Un mismo dato nunca sirve para ambas cosas. Ejemplo de clase: tener autobuses es solvencia en un transporte de viajeros, y que sean eléctricos puede ser adjudicación."
+  ],
+  "truco": [
+   "Lista del art. 116.4 con la regla mnemotécnica: PROCEDIMIENTO, CLASIFICACIÓN, SOLVENCIA y ADJUDICACIÓN y CONDICIONES, VALOR ESTIMADO, NECESIDAD, MEDIOS (solo servicios), NO LOTES. Lo que no suena a esto (mesa de contratación, composición de órganos) es el intruso."
+  ]
+ },
+ "au-10-016": {
+  "justificaciones": [
+   "No es solo esta. La necesidad se justifica (**art. 116.4.e**), pero también son ciertas las otras dos, así que la respuesta es «todas».",
+   "No es solo esta. El informe de insuficiencia de medios en servicios es cierto (**art. 116.4.f**), pero las otras también lo son, así que la respuesta es «todas».",
+   "No es solo esta. La decisión de no dividir en lotes se justifica (**art. 116.4.g**), pero las otras también lo son, así que la respuesta es «todas».",
+   "Es esta. Las tres cosas se justifican en el expediente: la necesidad (**art. 116.4.e**), el informe de insuficiencia de medios en servicios (**art. 116.4.f**) y la decisión de no dividir en lotes (**art. 116.4.g**)."
+  ],
+  "en_clase": [
+   "Qué se justifica en el expediente (apuntes): elección del procedimiento, clasificación exigida, criterios de solvencia, criterios de adjudicación, condiciones especiales de ejecución, valor estimado, necesidad, informe de insuficiencia de medios en servicios y decisión de no dividir en lotes. El profesor insiste en que la lista no es cerrada: hay más aspectos que justificar."
+  ],
+  "truco": [
+   "Lista del art. 116.4 con la regla mnemotécnica: PROCEDIMIENTO, CLASIFICACIÓN, SOLVENCIA y ADJUDICACIÓN y CONDICIONES, VALOR ESTIMADO, NECESIDAD, MEDIOS (solo servicios), NO LOTES. Lo que no suena a esto (mesa de contratación, composición de órganos) es el intruso.",
+   "Informe de insuficiencia de medios: solo SERVICIOS. Si una opción añade suministros u obras, es falsa. Servicios es lo que la Administración podría hacer con personal propio, por eso se justifica que no tiene medios.",
+   "Lotes: se justifica NO dividir, no dividir. La división es la regla general y lo excepcional (lo que hay que explicar) es no dividir."
+  ]
+ },
+ "au-11-002": {
+  "justificaciones": [
+   "No. En el procedimiento negociado sí hay pliegos: solo se sustituyen en el diálogo competitivo y en los contratos basados en acuerdo marco con nueva licitación (**art. 116.3**).",
+   "Es esta. En los contratos menores el expediente solo exige informe de necesidad, aprobación del gasto y factura, sin PCAP (**art. 118**).",
+   "No. El PCAP es exigible como regla general, aunque tiene excepciones. «Nunca» y «a criterio del órgano» son trampas (**art. 116.3**).",
+   "No. «Siempre, sin excepción» es falso: en los contratos menores no se exige PCAP (**art. 118**) y hay sustitutos en el diálogo competitivo y los acuerdos marco (**art. 116.3**)."
+  ],
+  "en_clase": [
+   "Qué se incorpora al expediente (apuntes): el PCAP, el PPT y el certificado de existencia de crédito.",
+   "Excepciones al PCAP y al PPT (apuntes): en el diálogo competitivo se sustituyen por un documento descriptivo, porque el objeto se va definiendo mediante el diálogo. En la nueva licitación de un contrato basado en un acuerdo marco se sustituyen por un documento de licitación."
+  ],
+  "truco": [
+   "Contrato menor: solo informe de necesidad, aprobación del gasto y factura (y presupuesto en obras). No hay pliegos ni expediente completo, por eso es la excepción típica a «el PCAP es exigible»."
+  ]
+ },
+ "of-04-002": {
+  "justificaciones": [
+   "Es esta. El expediente se inicia por el órgano de contratación motivando la necesidad del contrato (**art. 116.1**).",
+   "No. La convocatoria de la licitación llega después de aprobar el expediente (**art. 117.1**).",
+   "No. El pliego se incorpora al expediente cuando ya está iniciado, no lo inicia (**art. 116.3**).",
+   "No. El gasto se aprueba junto con el expediente, al cierre de la preparación (**art. 117.1**)."
+  ],
+  "en_clase": [
+   "Cómo empieza el expediente (apuntes, art. 116): se inicia motivando la necesidad del contrato (informe de necesidad) y debe publicarse en el perfil de contratante. La celebración de contratos por las Administraciones requiere, como regla general, un expediente previo."
+  ],
+  "truco": [
+   "Truco: el expediente SIEMPRE empieza por la necesidad motivada. Si una opción dice convocatoria, pliego o gasto, es un paso posterior. Si dice «sin necesidad de motivar», es falsa."
+  ]
+ },
+ "of-04-014": {
+  "justificaciones": [
+   "No. Suministros se queda fuera: el informe de insuficiencia de medios solo se exige en los contratos de servicios (**art. 116.4.f**).",
+   "Es esta. El informe de insuficiencia de medios se justifica únicamente en los contratos de servicios (**art. 116.4.f**).",
+   "No. Es el caso contrario: en suministros no se exige (**art. 116.4.f**). Solo en servicios.",
+   "No. Es la opción más amplia y por eso sospechosa: ni obras ni suministros llevan este informe, solo servicios (**art. 116.4.f**)."
+  ],
+  "truco": [
+   "Informe de insuficiencia de medios: solo SERVICIOS. Si una opción añade suministros u obras, es falsa. Servicios es lo que la Administración podría hacer con personal propio, por eso se justifica que no tiene medios."
+  ]
+ },
+ "vo-04-001": {
+  "justificaciones": [
+   "Es esta. El informe de insuficiencia de medios se justifica únicamente en los contratos de servicios (**art. 116.4.f**).",
+   "No. En suministros no se exige este informe (**art. 116.4.f**). Solo en servicios.",
+   "No. Servicios sí, pero suministros no: el informe se limita a los contratos de servicios (**art. 116.4.f**).",
+   "No. Es la opción más amplia y por eso sospechosa: obras y suministros no llevan este informe, solo servicios (**art. 116.4.f**)."
+  ],
+  "truco": [
+   "Informe de insuficiencia de medios: solo SERVICIOS. Si una opción añade suministros u obras, es falsa. Servicios es lo que la Administración podría hacer con personal propio, por eso se justifica que no tiene medios."
+  ]
+ },
+ "vo-04-002": {
+  "justificaciones": [
+   "No. La convocatoria llega mucho después, con el expediente ya completo y aprobado (**art. 117.1**).",
+   "Es esta. El expediente se inicia por el órgano de contratación motivando la necesidad del contrato (**art. 116.1**).",
+   "No. El pliego se incorpora al expediente más tarde, no lo inicia (**art. 116.3**).",
+   "No. El gasto se aprueba al aprobar el expediente, no al iniciarlo (**art. 117.1**)."
+  ],
+  "en_clase": [
+   "Cómo empieza el expediente (apuntes, art. 116): se inicia motivando la necesidad del contrato (informe de necesidad) y debe publicarse en el perfil de contratante. La celebración de contratos por las Administraciones requiere, como regla general, un expediente previo."
+  ],
+  "truco": [
+   "Truco: el expediente SIEMPRE empieza por la necesidad motivada. Si una opción dice convocatoria, pliego o gasto, es un paso posterior. Si dice «sin necesidad de motivar», es falsa."
+  ]
+ },
+ "vo-04-003": {
+  "justificaciones": [
+   "No. En la asociación para la innovación sí hay pliegos: el documento descriptivo solo sustituye a los pliegos en el diálogo competitivo (**art. 116.3**).",
+   "No. El concurso de proyectos no está entre los casos de sustitución. El documento descriptivo es propio del diálogo competitivo (**art. 116.3**).",
+   "Es esta. En el diálogo competitivo los pliegos se sustituyen por el documento descriptivo (**art. 116.3** y **art. 174.1**), porque el objeto se va definiendo mediante el diálogo.",
+   "No. El encargo a medios propios no es un contrato ni un procedimiento de adjudicación, y se regula en el art. 32 (**art. 32**)."
+  ],
+  "en_clase": [
+   "Excepciones al PCAP y al PPT (apuntes): en el diálogo competitivo se sustituyen por un documento descriptivo, porque el objeto se va definiendo mediante el diálogo. En la nueva licitación de un contrato basado en un acuerdo marco se sustituyen por un documento de licitación."
+  ],
+  "truco": [
+   "Tres sustitutos del pliego: diálogo competitivo, documento DESCRIPTIVO. Acuerdo marco con nueva licitación, documento de LICITACIÓN. En todos los demás procedimientos (abierto, negociado, asociación para la innovación) hay pliegos. No los cruces: descriptivo con diálogo y licitación con acuerdo marco."
+  ]
+ },
+ "vo-11-002": {
+  "justificaciones": [
+   "No. En el diálogo competitivo el sustituto se llama documento descriptivo, no «documento de licitación» (**art. 116.3**).",
+   "Es esta. En los contratos basados en acuerdo marco con nueva licitación, los pliegos se sustituyen por el documento de licitación (**art. 116.3**).",
+   "No. La asociación para la innovación mantiene los pliegos, no los sustituye por ningún documento descriptivo (**art. 116.3**).",
+   "No. Acierta con el supuesto (acuerdo marco con nueva licitación) pero falla en el nombre: es documento de licitación, no descriptivo (**art. 116.3**)."
+  ],
+  "en_clase": [
+   "Excepciones al PCAP y al PPT (apuntes): en el diálogo competitivo se sustituyen por un documento descriptivo, porque el objeto se va definiendo mediante el diálogo. En la nueva licitación de un contrato basado en un acuerdo marco se sustituyen por un documento de licitación."
+  ],
+  "truco": [
+   "Tres sustitutos del pliego: diálogo competitivo, documento DESCRIPTIVO. Acuerdo marco con nueva licitación, documento de LICITACIÓN. En todos los demás procedimientos (abierto, negociado, asociación para la innovación) hay pliegos. No los cruces: descriptivo con diálogo y licitación con acuerdo marco."
+  ]
+ },
+ "pr-23-002": {
+  "justificaciones": [
+   "No. Los pliegos se incorporan al expediente después de iniciado, no lo inician (**art. 116.3**).",
+   "No. La aprobación del gasto se produce al aprobar el expediente (**art. 117.1**), no al iniciarlo.",
+   "Es esta. El expediente se inicia por el órgano de contratación motivando la necesidad del contrato, aquí el mantenimiento de la climatización (**art. 116.1**).",
+   "No. La elección del procedimiento se justifica dentro del expediente (**art. 116.4.a**), pero no es lo que lo inicia."
+  ],
+  "en_clase": [
+   "Cómo empieza el expediente (apuntes, art. 116): se inicia motivando la necesidad del contrato (informe de necesidad) y debe publicarse en el perfil de contratante. La celebración de contratos por las Administraciones requiere, como regla general, un expediente previo.",
+   "Qué se justifica en el expediente (apuntes): elección del procedimiento, clasificación exigida, criterios de solvencia, criterios de adjudicación, condiciones especiales de ejecución, valor estimado, necesidad, informe de insuficiencia de medios en servicios y decisión de no dividir en lotes. El profesor insiste en que la lista no es cerrada: hay más aspectos que justificar."
+  ],
+  "truco": [
+   "Truco: el expediente SIEMPRE empieza por la necesidad motivada. Si una opción dice convocatoria, pliego o gasto, es un paso posterior. Si dice «sin necesidad de motivar», es falsa."
+  ]
+ },
+ "pr-23-003": {
+  "justificaciones": [
+   "No. Es la opción que sí se incorpora: el PCAP se incorpora siempre salvo en los supuestos de sustitución, y el abierto no lo es (**art. 116.3**).",
+   "Es esta. Es la que NO se incorpora. El documento descriptivo sustituye a los pliegos solo en el diálogo competitivo, y aquí el procedimiento es abierto (**art. 116.3**).",
+   "No. Es la opción que sí se incorpora: el PPT va en el expediente en el procedimiento abierto (**art. 116.3**).",
+   "No. Es la opción que sí se incorpora: el certificado de existencia de crédito va en el expediente (**art. 116.3**)."
+  ],
+  "en_clase": [
+   "Qué se incorpora al expediente (apuntes): el PCAP, el PPT y el certificado de existencia de crédito.",
+   "Excepciones al PCAP y al PPT (apuntes): en el diálogo competitivo se sustituyen por un documento descriptivo, porque el objeto se va definiendo mediante el diálogo. En la nueva licitación de un contrato basado en un acuerdo marco se sustituyen por un documento de licitación."
+  ],
+  "truco": [
+   "Tres sustitutos del pliego: diálogo competitivo, documento DESCRIPTIVO. Acuerdo marco con nueva licitación, documento de LICITACIÓN. En todos los demás procedimientos (abierto, negociado, asociación para la innovación) hay pliegos. No los cruces: descriptivo con diálogo y licitación con acuerdo marco."
+  ]
+ },
+ "pr-23-004": {
+  "justificaciones": [
+   "Es esta. Las condiciones especiales de ejecución se justifican adecuadamente en el expediente (**art. 116.4.c**).",
+   "No. La clasificación solo se exige en obras y servicios, no en suministros, así que aquí no hay nada que justificar sobre ella (**art. 116.4.b**).",
+   "No. El informe de insuficiencia de medios solo se exige en los contratos de servicios, y este es un suministro de equipos (**art. 116.4.f**).",
+   "No. Está dado la vuelta: lo que se justifica es la decisión de NO dividir en lotes, no la de dividir (**art. 116.4.g**)."
+  ],
+  "ojo": "Ojo con la trampa de la opción d: dividir en lotes es lo normal y no hay que justificarlo. Lo que sí se justifica es no dividir. Aquí el contrato sí está dividido en lotes, así que esa justificación no se pide.",
+  "en_clase": [
+   "Qué se justifica en el expediente (apuntes): elección del procedimiento, clasificación exigida, criterios de solvencia, criterios de adjudicación, condiciones especiales de ejecución, valor estimado, necesidad, informe de insuficiencia de medios en servicios y decisión de no dividir en lotes. El profesor insiste en que la lista no es cerrada: hay más aspectos que justificar.",
+   "Condiciones especiales de ejecución (apuntes): están vinculadas al objeto pero no son su prestación esencial, y suelen ser sociales o medioambientales. Ejemplo de clase: en un transporte de viajeros, llevar los residuos del transporte a un punto limpio."
+  ],
+  "truco": [
+   "Lista del art. 116.4 con la regla mnemotécnica: PROCEDIMIENTO, CLASIFICACIÓN, SOLVENCIA y ADJUDICACIÓN y CONDICIONES, VALOR ESTIMADO, NECESIDAD, MEDIOS (solo servicios), NO LOTES. Lo que no suena a esto (mesa de contratación, composición de órganos) es el intruso.",
+   "Lotes: se justifica NO dividir, no dividir. La división es la regla general y lo excepcional (lo que hay que explicar) es no dividir.",
+   "Informe de insuficiencia de medios: solo SERVICIOS. Si una opción añade suministros u obras, es falsa. Servicios es lo que la Administración podría hacer con personal propio, por eso se justifica que no tiene medios."
+  ]
+ },
+ "pr-27-025": {
+  "justificaciones": [
+   "No. En la asociación para la innovación sí hay pliegos: no se sustituyen por el documento de licitación (**art. 116.3**).",
+   "Es esta. En los contratos basados en un acuerdo marco con nueva licitación entre las empresas parte, los pliegos se sustituyen por el documento de licitación (**art. 116.3**).",
+   "No. En el diálogo competitivo se sustituyen, pero por el documento descriptivo (**art. 174.1**), no por el de licitación.",
+   "No. El encargo a medios propios se rige por el art. 32 y no tiene este documento (**art. 32**)."
+  ],
+  "en_clase": [
+   "Excepciones al PCAP y al PPT (apuntes): en el diálogo competitivo se sustituyen por un documento descriptivo, porque el objeto se va definiendo mediante el diálogo. En la nueva licitación de un contrato basado en un acuerdo marco se sustituyen por un documento de licitación."
+  ],
+  "truco": [
+   "Tres sustitutos del pliego: diálogo competitivo, documento DESCRIPTIVO. Acuerdo marco con nueva licitación, documento de LICITACIÓN. En todos los demás procedimientos (abierto, negociado, asociación para la innovación) hay pliegos. No los cruces: descriptivo con diálogo y licitación con acuerdo marco."
+  ]
+ },
+ "pr-27-026": {
+  "justificaciones": [
+   "No. En las obras no se exige informe de insuficiencia de medios (**art. 116.4.f**). Hay otras cosas que justificar, como la clasificación, pero este informe no.",
+   "Es esta. En los contratos de servicios el expediente debe incluir la justificación de la insuficiencia de medios (**art. 116.4.f**).",
+   "No. En el suministro no se exige este informe (**art. 116.4.f**).",
+   "No. «Todos los contratos típicos» es demasiado amplio: solo se exige en servicios (**art. 116.4.f**)."
+  ],
+  "truco": [
+   "Informe de insuficiencia de medios: solo SERVICIOS. Si una opción añade suministros u obras, es falsa. Servicios es lo que la Administración podría hacer con personal propio, por eso se justifica que no tiene medios."
+  ]
+ },
+ "pr-41-007": {
+  "justificaciones": [
+   "No. Prescindir del expediente no es una especialidad del abierto simplificado: en ninguna de sus modalidades se puede, porque sigue exigiendo expediente (**art. 116.1**).",
+   "No. Tampoco en el abreviado del art. 159.6: es una versión más rápida del simplificado, pero sigue necesitando expediente (**art. 116.1** y **art. 159.6**).",
+   "Es esta. Solo se puede prescindir motivadamente del expediente en la emergencia (**art. 120.1.a**), no en el procedimiento abierto simplificado ni en su versión abreviada."
+  ],
+  "truco": [
+   "Prescindir del expediente de contratación: solo en la EMERGENCIA (catástrofe, grave peligro, defensa nacional). Si una pregunta ofrece quitar el expediente en un procedimiento ordinario o simplificado, es falsa. Ni el simplificado ni el abreviado se libran del expediente."
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "au-27-016": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley no obliga a ejecutar sin subcontratar: el beneficiario puede subcontratar hasta el porcentaje que fijen las bases (**art. 29 LGS**). Lo que sí debe es ejecutar la actividad (**art. 14.1.a LGS**).",
+   "Es verdadera, así que no se marca. Someterse a las actuaciones de comprobación es obligación del beneficiario (**art. 14.1.c LGS**).",
+   "Es verdadera, así que no se marca. Conservar los documentos justificativos es obligación del beneficiario (**art. 14.1.g LGS**).",
+   "Es verdadera, así que no se marca. Justificar el cumplimiento y la aplicación de los fondos es obligación del beneficiario (**art. 14.1.b LGS**)."
+  ],
+  "truco": [
+   "Obligaciones del beneficiario (art. 14 LGS): cumplir, justificar, comprobar, comunicar otras ayudas, estar al corriente, llevar libros, conservar documentos, difundir y reintegrar. Entregar fondos a los beneficiarios es de la entidad colaboradora (art. 15)."
+  ]
+ },
+ "au-27-019": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. Entregar los fondos a los beneficiarios es obligación de la entidad colaboradora, no del beneficiario (**art. 15.1.a LGS**).",
+   "Es verdadera, así que no se marca. Cumplir los requisitos y condiciones es obligación del beneficiario (**art. 14.1.b LGS**).",
+   "Es verdadera, así que no se marca. Comunicar otras subvenciones que financian las actividades subvencionadas es obligación del beneficiario (**art. 14.1.d LGS**).",
+   "Es verdadera, así que no se marca. Someterse a las actuaciones de comprobación es obligación del beneficiario (**art. 14.1.c LGS**)."
+  ],
+  "truco": [
+   "Obligaciones del beneficiario (art. 14 LGS): cumplir, justificar, comprobar, comunicar otras ayudas, estar al corriente, llevar libros, conservar documentos, difundir y reintegrar. Entregar fondos a los beneficiarios es de la entidad colaboradora (art. 15)."
+  ]
+ },
+ "au-28-007": {
+  "justificaciones": [
+   "Es esta. El beneficiario acredita estar al corriente con Hacienda y la Seguridad Social antes de que se dicte la propuesta de resolución de concesión (**art. 14.1.e LGS**).",
+   "No. La comunicación de otras ayudas se hace tan pronto como se conozcan y siempre antes de la justificación, no dentro de ella (**art. 14.1.d LGS**).",
+   "No. Los gastos de procedimientos judiciales y administrativos no son subvencionables (**art. 31.7 LGS**).",
+   "No. Los intereses deudores de cuentas bancarias no son subvencionables. Son gastos financieros que la ley excluye (**art. 31.7 LGS**)."
+  ],
+  "truco": [
+   "Estar al corriente con Hacienda y Seguridad Social: se acredita antes de la propuesta de resolución de concesión, no antes de la solicitud ni después de cobrar.",
+   "Comunicar otras ayudas: solo las que financian las mismas actividades subvencionadas, tan pronto se conozcan y siempre antes de justificar. No es en la justificación ni vale para ayudas de distinta finalidad."
+  ]
+ },
+ "vo-01-009": {
+  "justificaciones": [
+   "No. Los contratos regulados en la legislación laboral están excluidos de la LCSP (**art. 11.1**).",
+   "Es esta. El contrato de concesión de obras es uno de los tipos de contrato típicos que regula la LCSP (**art. 14**).",
+   "No. La prestación de un servicio público cuyo usuario paga una tarifa o tasa de aplicación general está excluida, porque la regula otro derecho (**art. 11.2**).",
+   "No. Los servicios relacionados con campañas políticas adjudicados por un partido político están excluidos (**art. 11.5**)."
+  ],
+  "en_clase": [
+   "Contraprestación de la concesión de obras (apuntes): consiste en el derecho a explotar la obra, solo o acompañado de un precio que nunca sustituye a la explotación, solo la complementa. Ejemplo clásico de la profe: autopista de peaje."
+  ],
+  "truco": [
+   "Palabra clave de concesiones: riesgo operacional. Si el enunciado dice precio cierto, recuperación de la inversión garantizada o riesgo asumido por la Administración, no es concesión."
+  ]
+ },
+ "vo-01-013": {
+  "justificaciones": [
+   "No. En la concesión no hay precio cierto como única contrapartida. El concesionario explota la obra y asume riesgo, solo o acompañado de un precio (**art. 14.1 y 14.4**).",
+   "Es esta. El derecho de explotación de la obra implica transferir al concesionario un riesgo operacional (**art. 14.4**).",
+   "No. Es justo lo contrario: el riesgo lo asume el concesionario, no el poder adjudicador (**art. 14.4**).",
+   "No. Un precio cierto puede acompañar al derecho de explotación, pero la opción lo presenta como lo que implica el derecho, y lo que implica es el riesgo operacional. Un precio cierto sin riesgo no es concesión (**art. 14.4**)."
+  ],
+  "en_clase": [
+   "Riesgo operacional (apuntes): es un elemento característico e imprescindible de la concesión de obras y de la de servicios. Puede ser de demanda (nadie usa la obra), de suministro (hay demanda pero la obra no la satisface) o ambos. Si no hay transferencia de riesgo operacional, no hay concesión: la recuperación de la inversión nunca está garantizada."
+  ],
+  "truco": [
+   "Palabra clave de concesiones: riesgo operacional. Si el enunciado dice precio cierto, recuperación de la inversión garantizada o riesgo asumido por la Administración, no es concesión."
+  ]
+ },
+ "vo-01-017": {
+  "justificaciones": [
+   "No. En el contrato de obras no se transfiere riesgo operacional: el contratista cobra un precio. El riesgo operacional es propio de las concesiones (**art. 13 y art. 14.4**).",
+   "No. En el contrato de servicios el contratista cobra un precio. El riesgo operacional aparece solo en la concesión de servicios (**art. 17 y art. 15.2**).",
+   "No. En el contrato de suministro se cobra un precio por los bienes entregados. No hay riesgo operacional (**art. 16**).",
+   "Es esta. El riesgo operacional caracteriza las dos concesiones, la de obras y la de servicios (**arts. 14.4 y 15.2**)."
+  ],
+  "en_clase": [
+   "Riesgo operacional (apuntes): es un elemento característico e imprescindible de la concesión de obras y de la de servicios. Puede ser de demanda (nadie usa la obra), de suministro (hay demanda pero la obra no la satisface) o ambos. Si no hay transferencia de riesgo operacional, no hay concesión: la recuperación de la inversión nunca está garantizada."
+  ],
+  "truco": [
+   "Palabra clave de concesiones: riesgo operacional. Si el enunciado dice precio cierto, recuperación de la inversión garantizada o riesgo asumido por la Administración, no es concesión."
+  ]
+ },
+ "pr-07-006": {
+  "justificaciones": [
+   "No. No es concesión de servicios: se construye un aparcamiento y se explota. Eso es concesión de obras (**art. 14**).",
+   "No. No es un contrato de obras puro: el adjudicatario cobra explotando el aparcamiento y asume el riesgo operacional, y eso es concesión de obras (**art. 14**).",
+   "No. Es concesión de obras, pero no es SARA: 5.000.000 € no llega al umbral de 5.404.000 € (**art. 20**).",
+   "Es esta. Es concesión de obras (construye y explota con riesgo operacional), administrativa (la celebra un ayuntamiento) y no SARA, porque 5.000.000 € no alcanza 5.404.000 € (**arts. 14, 25.1.a y 20**)."
+  ],
+  "en_clase": [
+   "Contraprestación de la concesión de obras (apuntes): consiste en el derecho a explotar la obra, solo o acompañado de un precio que nunca sustituye a la explotación, solo la complementa. Ejemplo clásico de la profe: autopista de peaje.",
+   "Riesgo operacional (apuntes): es un elemento característico e imprescindible de la concesión de obras y de la de servicios. Puede ser de demanda (nadie usa la obra), de suministro (hay demanda pero la obra no la satisface) o ambos. Si no hay transferencia de riesgo operacional, no hay concesión: la recuperación de la inversión nunca está garantizada."
+  ],
+  "truco": [
+   "Obras o concesión de obras: en las dos se construye. Si además se explota y se cobra a los usuarios asumiendo riesgo, es concesión. Luego mira el valor estimado frente a 5.404.000 € para saber si es SARA."
+  ],
+  "razona": [
+   "Paso 1: se construye y se explota cobrando tarifas a los usuarios, con riesgo operacional. Es concesión de obras (art. 14).",
+   "Paso 2: lo adjudica un ayuntamiento, que es Administración Pública. Es administrativo (art. 25).",
+   "Paso 3: compara el valor estimado con el umbral: 5.000.000 < 5.404.000, así que no es SARA (art. 20)."
+  ],
+  "revisar": "Se aplica el umbral de 5.404.000 € vigente en el texto legal del repositorio (se actualiza cada dos años por orden ministerial). Si el test se hizo con otro umbral, el valor de 5.000.000 € podría cambiar de lado."
+ },
+ "pr-12-008": {
+  "justificaciones": [
+   "No. Puede ir acompañado de un precio. La contraprestación es el derecho de explotación, solo o acompañado del de percibir un precio (**art. 14.1**).",
+   "No. El precio no es necesario. El derecho de explotación puede ir solo o con precio (**art. 14.1**).",
+   "No. El riesgo operacional se exige siempre, sin excepción. No hay supuesto en que el concesionario no lo asuma (**art. 14.4**).",
+   "Es esta. El derecho de explotación debe implicar transferir al concesionario un riesgo operacional (**art. 14.4**)."
+  ],
+  "en_clase": [
+   "Contraprestación de la concesión de obras (apuntes): consiste en el derecho a explotar la obra, solo o acompañado de un precio que nunca sustituye a la explotación, solo la complementa. Ejemplo clásico de la profe: autopista de peaje.",
+   "Riesgo operacional (apuntes): es un elemento característico e imprescindible de la concesión de obras y de la de servicios. Puede ser de demanda (nadie usa la obra), de suministro (hay demanda pero la obra no la satisface) o ambos. Si no hay transferencia de riesgo operacional, no hay concesión: la recuperación de la inversión nunca está garantizada."
+  ],
+  "truco": [
+   "Palabra clave de concesiones: riesgo operacional. Si el enunciado dice precio cierto, recuperación de la inversión garantizada o riesgo asumido por la Administración, no es concesión."
+  ]
+ },
+ "pr-14-016": {
+  "justificaciones": [
+   "No. En la concesión no hay precio cierto pagado por la entidad contratante. La contrapartida es explotar el servicio y cobrar a los usuarios (**art. 15.1**).",
+   "Es esta. Es correcto cobrar los ingresos del servicio si el empresario asume el riesgo operacional, de demanda, de suministro o ambos (**arts. 14.4 y 15.2**).",
+   "No. Si se garantizase la recuperación de la inversión no habría transferencia de riesgo operacional, y sin riesgo no hay concesión (**art. 14.4**).",
+   "No. El derecho a explotar el servicio basta por sí solo. El precio es un complemento posible, no un requisito (**art. 15.1**)."
+  ],
+  "en_clase": [
+   "Riesgo operacional (apuntes): es un elemento característico e imprescindible de la concesión de obras y de la de servicios. Puede ser de demanda (nadie usa la obra), de suministro (hay demanda pero la obra no la satisface) o ambos. Si no hay transferencia de riesgo operacional, no hay concesión: la recuperación de la inversión nunca está garantizada."
+  ],
+  "truco": [
+   "Palabra clave de concesiones: riesgo operacional. Si el enunciado dice precio cierto, recuperación de la inversión garantizada o riesgo asumido por la Administración, no es concesión."
+  ]
+ },
+ "pr-27-010": {
+  "justificaciones": [
+   "No. Es incompleta: el riesgo operacional abarca el de demanda o el de suministro, o ambos, no solo la demanda (**art. 14.4**).",
+   "No. Es incompleta: el riesgo operacional no se limita al de suministro. Puede ser también de demanda (**art. 14.4**).",
+   "Es esta. El riesgo operacional abarca el riesgo de demanda o el de suministro, o ambos (**art. 14.4**).",
+   "No. Si el concesionario no asumiera riesgo alguno, no habría concesión. El riesgo operacional es imprescindible (**art. 14.4**)."
+  ],
+  "en_clase": [
+   "Riesgo operacional (apuntes): es un elemento característico e imprescindible de la concesión de obras y de la de servicios. Puede ser de demanda (nadie usa la obra), de suministro (hay demanda pero la obra no la satisface) o ambos. Si no hay transferencia de riesgo operacional, no hay concesión: la recuperación de la inversión nunca está garantizada."
+  ],
+  "truco": [
+   "Palabra clave de concesiones: riesgo operacional. Si el enunciado dice precio cierto, recuperación de la inversión garantizada o riesgo asumido por la Administración, no es concesión."
+  ]
+ },
+ "pr-56-013": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. La comunicación obligatoria se refiere a otras ayudas que financien las mismas actividades subvencionadas, no a las de distinta finalidad (**art. 14.1.d LGS**).",
+   "Es verdadera, así que no se marca. Hay que acreditar, antes de dictarse la propuesta de resolución de concesión, que se está al corriente con Hacienda y la Seguridad Social (**art. 14.1.e LGS**)."
+  ],
+  "truco": [
+   "Comunicar otras ayudas: solo las que financian las mismas actividades subvencionadas, tan pronto se conozcan y siempre antes de justificar. No es en la justificación ni vale para ayudas de distinta finalidad.",
+   "Estar al corriente con Hacienda y Seguridad Social: se acredita antes de la propuesta de resolución de concesión, no antes de la solicitud ni después de cobrar."
+  ]
+ },
+ "pr-59-002": {
+  "justificaciones": [
+   "No. El 31 de octubre no es la fecha del informe de seguimiento del plan estratégico. La fecha correcta es el 30 de abril (**art. 14.2 Reglamento**).",
+   "Es esta. El informe sobre el grado de avance del plan estratégico, sus efectos y repercusiones presupuestarias y financieras se emite antes del 30 de abril de cada año (**art. 14.2 Reglamento**).",
+   "No. El 31 de diciembre es el cierre del año natural, no la fecha del informe del plan estratégico, que es el 30 de abril (**art. 14.2 Reglamento**).",
+   "No. El 30 de septiembre no es la fecha del informe de seguimiento. Es abril, no septiembre (**art. 14.2 Reglamento**)."
+  ],
+  "revisar": "Dato del Reglamento de la LGS (RD 887/2006). El repositorio no tiene su texto y la cita de artículo y la fecha (30 de abril) se mantienen de la comprobación previa por web. Conviene contrastarlo."
+ },
+ "pr-67-023": {
+  "justificaciones": [
+   "Es esta. Presentó la reclamación por un asunto particular, no por su condición de empleada, así que podía elegir entre presencial y electrónico (**art. 14.1 y 14.2.e LPACAP**).",
+   "No. La responsabilidad patrimonial no tiene ninguna excepción por materia. El motivo correcto es que ella es persona física y no actúa como empleada (**art. 14 LPACAP**).",
+   "No. Los empleados públicos solo están obligados en los trámites que hagan por razón de su condición de empleados. Una gestión particular no cuenta (**art. 14.2.e LPACAP**).",
+   "No. La presunción de capacidad se aplica a los obligados, y ella no lo está en este trámite. Las personas físicas eligen el medio (**art. 14.1 LPACAP**)."
+  ],
+  "ojo": "El enunciado dice que acudió para una gestión particular, no por su cargo. Por eso no es un trámite como empleada.",
+  "truco": [
+   "Art. 14 LPACAP, obligados a relacionarse electrónicamente: personas jurídicas, entidades sin personalidad, profesiones con colegiación obligatoria, representantes de obligados y empleados públicos (solo por razón de su condición). Las personas físicas eligen."
+  ]
+ },
+ "pr-69-012": {
+  "justificaciones": [
+   "No. D. Faustino es una persona física y las personas físicas no están obligadas. No hay obligación que trasladar al representante (**art. 14.1 y 14.2.d LPACAP**).",
+   "Es esta. El representante solo está obligado si lo está el representado. D. Faustino, persona física, puede elegir el medio, así que Julio tampoco está obligado (**art. 14.2.d LPACAP**).",
+   "No. Ser representante no obliga por sí solo a relacionarse electrónicamente. Depende de que lo esté quien se representa (**art. 14.2.d LPACAP**).",
+   "No. Falla el dato: D. Faustino es persona física, no persona jurídica, y solo las jurídicas están obligadas por esa vía (**art. 14.2.a LPACAP**)."
+  ],
+  "truco": [
+   "Art. 14 LPACAP, obligados a relacionarse electrónicamente: personas jurídicas, entidades sin personalidad, profesiones con colegiación obligatoria, representantes de obligados y empleados públicos (solo por razón de su condición). Las personas físicas eligen."
+  ]
+ },
+ "pr-69-019": {
+  "justificaciones": [
+   "Es esta. Los empleados públicos están obligados a relacionarse electrónicamente en los trámites que hagan por razón de su condición de empleado. Aquí la plaza se ofrece solo al personal del MAPA (**art. 14.2.e LPACAP**).",
+   "No. Las personas físicas eligen el medio, pero no los obligados, entre ellos los empleados públicos en trámites de su condición. Es una excepción a la regla general (**art. 14.1 y 14.2.e LPACAP**).",
+   "No. No solo están obligadas las personas jurídicas. También lo están los empleados públicos en estos trámites (**art. 14.2.e LPACAP**).",
+   "No. Para los obligados la vía electrónica no es solo un derecho, es una obligación. Para el resto sí es un derecho de elección (**art. 14.2 LPACAP**)."
+  ],
+  "ojo": "La plaza se convoca únicamente al personal del MAPA, por lo que el trámite lo hace como empleado.",
+  "truco": [
+   "Art. 14 LPACAP, obligados a relacionarse electrónicamente: personas jurídicas, entidades sin personalidad, profesiones con colegiación obligatoria, representantes de obligados y empleados públicos (solo por razón de su condición). Las personas físicas eligen."
+  ]
+ }
+}

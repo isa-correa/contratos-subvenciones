@@ -1,0 +1,283 @@
+{
+ "au-11-001": {
+  "justificaciones": [
+   "No. Sí puede darse: un PCAP puede contradecir a un PCAG siempre que no contradiga la ley, y para ello hay un trámite previo (**art. 122.6 LCSP**).",
+   "No. La ley no exige que apruebe las cláusulas el órgano que aprobó el PCAG (en la AGE, el Consejo de Ministros). Lo que exige es un informe previo de otro órgano (**art. 122.6 LCSP**).",
+   "No, o al menos no es la respuesta que piden. El Servicio Jurídico informa la aprobación de cualquier PCAP en el sector público estatal (**art. 122.7**), pero para las estipulaciones contrarias al PCAG el informe específico es el de la Junta Consultiva (**art. 122.6**).",
+   "Es esta. Cuando el PCAP propone estipulaciones contrarias a los pliegos generales, la Junta Consultiva de Contratación Pública del Estado debe informar con carácter previo (**art. 122.6 LCSP**)."
+  ],
+  "en_clase": [
+   "Estipulaciones contrarias a los pliegos generales (apuntes): un PCAP puede contradecir un PCAG siempre que no contradiga la ley, pero entonces la Junta Consultiva de Contratación Pública del Estado debe informar con carácter previo todos los PCAP que lo propongan. Ejemplo de clase: si la ley dijera que el acopio debe estar listo antes de las 10:00 y el PCAG lo adelantara a las 9:00, un PCAP podría volver a fijar las 10:00 con informe de la Junta, pero nunca las 11:00.",
+   "No confundir los dos informes (apuntes): para incluir estipulaciones contrarias a los pliegos generales informa la Junta Consultiva. El informe del Servicio Jurídico (por ejemplo, la Abogacía del Estado) es otro distinto y se exige en el sector público estatal para aprobar cualquier PCAP o modelo, salvo que se ajuste a un modelo ya informado."
+  ],
+  "truco": [
+   "Pregunta «quién informa»: estipulaciones contrarias al pliego general, Junta Consultiva de Contratación Pública del Estado (siempre antes). Servicio Jurídico, informe general del PCAP. Consejo de Estado, nunca aquí. Órgano de contratación, es quien aprueba, no quien informa."
+  ],
+  "revisar": "La opción c no es falsa del todo: el art. 122.7 exige informe del Servicio Jurídico para aprobar cualquier PCAP en el sector público estatal. Se da por buena la d porque es el informe específico de las estipulaciones contrarias al PCAG (art. 122.6). Decide si la pregunta te parece ambigua."
+ },
+ "au-11-004": {
+  "justificaciones": [
+   "No. Los pliegos se aprueban antes de la licitación, no con ella. El hito con el que pueden coincidir es la autorización del gasto (**art. 122.1 LCSP**).",
+   "Es esta. Los PCAP se aprueban previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación (**art. 122.1 LCSP**).",
+   "No. Está al revés: aprobarlos después de autorizar el gasto no es posible. Solo caben «antes» o «a la vez» (**art. 122.1 LCSP**).",
+   "No. El informe del Servicio Jurídico es un trámite de la aprobación (**art. 122.7**), pero no es el hito que fija la ley para el momento de aprobar los pliegos."
+  ],
+  "en_clase": [
+   "Quién y cuándo (apuntes, pregunta de examen): los pliegos de cláusulas administrativas particulares (PCAP) los aprueba el órgano de contratación, previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación o, si no hay licitación, antes de la adjudicación. Lo habitual es hacerlo todo en un solo acto: una resolución que aprueba el expediente, el gasto, los pliegos y abre el procedimiento (apuntes)."
+  ],
+  "truco": [
+   "Escalera de los pliegos: pliegos, luego gasto (o a la vez), luego licitación, luego adjudicación. Los pliegos van siempre pegados al principio. Si una opción dice «después de» el gasto o «junto con» la licitación, es trampa.",
+   "El hito de referencia del art. 122.1 es la autorización del gasto, no la retención de crédito, ni la licitación ni el informe jurídico. La licitación solo marca el tope absoluto (antes de licitar)."
+  ]
+ },
+ "au-11-005": {
+  "justificaciones": [
+   "No. El informe no depende de que lo pida el órgano de contratación: es obligatorio cuando se dan los supuestos de la ley (**art. 122.6 LCSP**).",
+   "No. «En todo caso» es la palabra trampa. No se informan todos los pliegos, solo los que proponen estipulaciones contrarias a los pliegos generales (**art. 122.6 LCSP**).",
+   "Es esta. La Junta Consultiva de Contratación Pública del Estado informa con carácter previo los PCAP que incluyan estipulaciones contrarias a los pliegos generales (**art. 122.6 LCSP**).",
+   "No. «En ningún caso» es falso: hay un supuesto en que el informe es obligatorio, el de las estipulaciones contrarias a los pliegos generales (**art. 122.6 LCSP**)."
+  ],
+  "en_clase": [
+   "Estipulaciones contrarias a los pliegos generales (apuntes): un PCAP puede contradecir un PCAG siempre que no contradiga la ley, pero entonces la Junta Consultiva de Contratación Pública del Estado debe informar con carácter previo todos los PCAP que lo propongan. Ejemplo de clase: si la ley dijera que el acopio debe estar listo antes de las 10:00 y el PCAG lo adelantara a las 9:00, un PCAP podría volver a fijar las 10:00 con informe de la Junta, pero nunca las 11:00.",
+   "No confundir los dos informes (apuntes): para incluir estipulaciones contrarias a los pliegos generales informa la Junta Consultiva. El informe del Servicio Jurídico (por ejemplo, la Abogacía del Estado) es otro distinto y se exige en el sector público estatal para aprobar cualquier PCAP o modelo, salvo que se ajuste a un modelo ya informado."
+  ],
+  "truco": [
+   "Pregunta «quién informa»: estipulaciones contrarias al pliego general, Junta Consultiva de Contratación Pública del Estado (siempre antes). Servicio Jurídico, informe general del PCAP. Consejo de Estado, nunca aquí. Órgano de contratación, es quien aprueba, no quien informa."
+  ]
+ },
+ "au-11-006": {
+  "justificaciones": [
+   "No. Es al revés: los contratos se ajustan al contenido de los PCAP y sus cláusulas son parte integrante de ellos (**art. 122.4 LCSP**). Los pliegos solo se modifican por error material, de hecho o aritmético (**art. 122.1**).",
+   "Es esta. Los PCAP deben estar aprobados antes de la licitación o, si no la hay, antes de la adjudicación (**art. 122.1 LCSP**).",
+   "No. Los aprueba el órgano de contratación, no el órgano que solicita el contrato (**art. 122.5 LCSP**).",
+   "No. Cada pliego cumple una función distinta: el PCAP fija las bases jurídicas y el de prescripciones técnicas define la prestación (**art. 124**). Uno no sustituye al otro."
+  ],
+  "en_clase": [
+   "Quién y cuándo (apuntes, pregunta de examen): los pliegos de cláusulas administrativas particulares (PCAP) los aprueba el órgano de contratación, previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación o, si no hay licitación, antes de la adjudicación. Lo habitual es hacerlo todo en un solo acto: una resolución que aprueba el expediente, el gasto, los pliegos y abre el procedimiento (apuntes).",
+   "Órgano que aprueba (apuntes): el órgano de contratación, que además puede aprobar modelos de pliegos particulares para categorías de contratos de naturaleza análoga (por ejemplo, «los servicios de limpieza», no «todos los servicios»)."
+  ],
+  "truco": [
+   "Escalera de los pliegos: pliegos, luego gasto (o a la vez), luego licitación, luego adjudicación. Los pliegos van siempre pegados al principio. Si una opción dice «después de» el gasto o «junto con» la licitación, es trampa.",
+   "Quién aprueba un PCAP: el órgano de contratación. El responsable del contrato, el órgano que pide el contrato o el Consejo de Ministros son distractores típicos."
+  ]
+ },
+ "au-11-008": {
+  "justificaciones": [
+   "Es esta. Si no hay licitación, los pliegos deben estar aprobados antes de la adjudicación (**art. 122.1 LCSP**).",
+   "No. La formalización viene después de adjudicar: para entonces ya se habría adjudicado sin pliegos aprobados (**art. 122.1 LCSP**).",
+   "No. La ejecución es muy posterior: nadie puede adjudicar ni ejecutar sin saber qué reglas rigen el contrato (**art. 122.1 LCSP**).",
+   "No. La liquidación es la última fase del contrato, cuando ya se ha ejecutado. No es el tope que marca la ley (**art. 122.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Quién y cuándo (apuntes, pregunta de examen): los pliegos de cláusulas administrativas particulares (PCAP) los aprueba el órgano de contratación, previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación o, si no hay licitación, antes de la adjudicación. Lo habitual es hacerlo todo en un solo acto: una resolución que aprueba el expediente, el gasto, los pliegos y abre el procedimiento (apuntes).",
+   "Caso sin licitación (apuntes): en un procedimiento negociado sin publicidad nadie presenta ofertas en respuesta a un anuncio, así que el tope para tener aprobados los pliegos es la adjudicación."
+  ],
+  "truco": [
+   "Escalera de los pliegos: pliegos, luego gasto (o a la vez), luego licitación, luego adjudicación. Los pliegos van siempre pegados al principio. Si una opción dice «después de» el gasto o «junto con» la licitación, es trampa."
+  ]
+ },
+ "au-11-010": {
+  "justificaciones": [
+   "No. Sí pueden corregirse: la ley admite modificar los pliegos por error material, de hecho o aritmético (**art. 122.1 LCSP**).",
+   "No. No son solo los de hecho: también los aritméticos (**art. 122.1 LCSP**). Recortar la lista es la trampa.",
+   "No. No son solo los aritméticos: también los de hecho (**art. 122.1 LCSP**). Recortar la lista es la trampa.",
+   "Es esta. Los pliegos pueden modificarse por error material, de hecho o aritmético. En otro caso, la modificación conlleva la retroacción de actuaciones (**art. 122.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Modificación posterior (apuntes): una vez aprobados, solo pueden modificarse por error material, de hecho o aritmético. En otro caso, la modificación conlleva la retroacción de actuaciones, es decir, volver atrás el procedimiento (por ejemplo, abrir de nuevo el plazo de ofertas).",
+   "Ejemplos de la profe (apuntes): error de hecho, el PCAP sitúa las oficinas que hay que limpiar en el número 15 de una avenida cuando están en el 115, se corrige sin más. Error aritmético, la suma de los importes de los lotes está mal hecha, se corrige sin más. En cambio, si el pliego exigía que los licitadores fueran empresas españolas, corregirlo no es un simple error: hay que retrotraer las actuaciones."
+  ],
+  "truco": [
+   "Tres palabras que salvan el art. 122.1: «error material, de hecho o aritmético». Si una opción las recorta («solo de hecho», «solo aritméticos»), es incompleta. Si dice «en ningún caso», es falsa.",
+   "Mira de qué lado va la retroacción: con error material no hay retroacción; con cualquier otro cambio sí. Las opciones trampa la ponen al revés."
+  ]
+ },
+ "of-04-004": {
+  "justificaciones": [
+   "No. Se aprueban antes de la autorización del gasto o con ella, nunca después (**art. 122.1 LCSP**).",
+   "No. «Pero no conjuntamente» es falso: también pueden aprobarse a la vez que la autorización del gasto, lo que es lo habitual (**art. 122.1 LCSP**).",
+   "No. «Y no previamente» es falso: también pueden aprobarse antes de la autorización del gasto (**art. 122.1 LCSP**).",
+   "Es esta. Previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación (**art. 122.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Quién y cuándo (apuntes, pregunta de examen): los pliegos de cláusulas administrativas particulares (PCAP) los aprueba el órgano de contratación, previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación o, si no hay licitación, antes de la adjudicación. Lo habitual es hacerlo todo en un solo acto: una resolución que aprueba el expediente, el gasto, los pliegos y abre el procedimiento (apuntes)."
+  ],
+  "truco": [
+   "Escalera de los pliegos: pliegos, luego gasto (o a la vez), luego licitación, luego adjudicación. Los pliegos van siempre pegados al principio. Si una opción dice «después de» el gasto o «junto con» la licitación, es trampa.",
+   "El hito de referencia del art. 122.1 es la autorización del gasto, no la retención de crédito, ni la licitación ni el informe jurídico. La licitación solo marca el tope absoluto (antes de licitar)."
+  ]
+ },
+ "vo-04-016": {
+  "justificaciones": [
+   "No. «Pero no conjuntamente» es falso: pueden aprobarse a la vez que la autorización del gasto (**art. 122.1 LCSP**).",
+   "No. «En ningún caso antes de la licitación» es lo contrario de lo que dice la ley: los pliegos se aprueban siempre antes de licitar (**art. 122.1 LCSP**).",
+   "Es esta. Previamente a la autorización del gasto o conjuntamente con ella (**art. 122.1 LCSP**).",
+   "No. Nunca se aprueban después de la autorización del gasto (**art. 122.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Quién y cuándo (apuntes, pregunta de examen): los pliegos de cláusulas administrativas particulares (PCAP) los aprueba el órgano de contratación, previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación o, si no hay licitación, antes de la adjudicación. Lo habitual es hacerlo todo en un solo acto: una resolución que aprueba el expediente, el gasto, los pliegos y abre el procedimiento (apuntes)."
+  ],
+  "truco": [
+   "Escalera de los pliegos: pliegos, luego gasto (o a la vez), luego licitación, luego adjudicación. Los pliegos van siempre pegados al principio. Si una opción dice «después de» el gasto o «junto con» la licitación, es trampa.",
+   "El hito de referencia del art. 122.1 es la autorización del gasto, no la retención de crédito, ni la licitación ni el informe jurídico. La licitación solo marca el tope absoluto (antes de licitar)."
+  ]
+ },
+ "vo-04-018": {
+  "justificaciones": [
+   "No. Sí pueden modificarse, pero solo por error material, de hecho o aritmético (**art. 122.1 LCSP**).",
+   "No. La retroacción se pone al revés: con error material no hay retroacción. La retroacción llega cuando se modifica por otra causa (**art. 122.1 LCSP**).",
+   "Es esta. Solo por error material, de hecho o aritmético. En otro caso, la modificación obliga a retrotraer actuaciones (**art. 122.1 LCSP**).",
+   "No. La ley no habla de «antes de su publicación». Lo relevante es el motivo del cambio: error material, de hecho o aritmético (**art. 122.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Modificación posterior (apuntes): una vez aprobados, solo pueden modificarse por error material, de hecho o aritmético. En otro caso, la modificación conlleva la retroacción de actuaciones, es decir, volver atrás el procedimiento (por ejemplo, abrir de nuevo el plazo de ofertas).",
+   "Ejemplos de la profe (apuntes): error de hecho, el PCAP sitúa las oficinas que hay que limpiar en el número 15 de una avenida cuando están en el 115, se corrige sin más. Error aritmético, la suma de los importes de los lotes está mal hecha, se corrige sin más. En cambio, si el pliego exigía que los licitadores fueran empresas españolas, corregirlo no es un simple error: hay que retrotraer las actuaciones.",
+   "Aviso de la profe (apuntes): modificar los pliegos fuera del error material no está prohibido, se puede, pero obliga a retrotraer. Un distractor típico dirá que «no pueden modificarse en ningún caso» o que la modificación «es nula de pleno derecho»."
+  ],
+  "truco": [
+   "Tres palabras que salvan el art. 122.1: «error material, de hecho o aritmético». Si una opción las recorta («solo de hecho», «solo aritméticos»), es incompleta. Si dice «en ningún caso», es falsa.",
+   "Mira de qué lado va la retroacción: con error material no hay retroacción; con cualquier otro cambio sí. Las opciones trampa la ponen al revés."
+  ]
+ },
+ "vo-11-008": {
+  "justificaciones": [
+   "Es esta. Antes de la autorización del gasto o con ella, y siempre antes de licitar o, si no hay licitación, antes de adjudicar (**art. 122.1 LCSP**).",
+   "No. El hito es la autorización del gasto, no la retención de crédito (**art. 122.1 LCSP**).",
+   "No. Dice «después de la licitación», cuando es siempre antes. Además, empieza mal con «posteriormente a la autorización del gasto» (**art. 122.1 LCSP**).",
+   "No. «Posteriormente» a la autorización del gasto es falso: los pliegos van antes del gasto o a la vez (**art. 122.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Quién y cuándo (apuntes, pregunta de examen): los pliegos de cláusulas administrativas particulares (PCAP) los aprueba el órgano de contratación, previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación o, si no hay licitación, antes de la adjudicación. Lo habitual es hacerlo todo en un solo acto: una resolución que aprueba el expediente, el gasto, los pliegos y abre el procedimiento (apuntes).",
+   "Caso sin licitación (apuntes): en un procedimiento negociado sin publicidad nadie presenta ofertas en respuesta a un anuncio, así que el tope para tener aprobados los pliegos es la adjudicación."
+  ],
+  "truco": [
+   "Escalera de los pliegos: pliegos, luego gasto (o a la vez), luego licitación, luego adjudicación. Los pliegos van siempre pegados al principio. Si una opción dice «después de» el gasto o «junto con» la licitación, es trampa.",
+   "El hito de referencia del art. 122.1 es la autorización del gasto, no la retención de crédito, ni la licitación ni el informe jurídico. La licitación solo marca el tope absoluto (antes de licitar)."
+  ]
+ },
+ "vo-11-009": {
+  "justificaciones": [
+   "No. El órgano de contratación aprueba los pliegos (**art. 122.5**), pero no es quien informa de las estipulaciones contrarias al PCAG: informa la Junta Consultiva (**art. 122.6 LCSP**).",
+   "No. La Junta Consultiva sí es la que informa, pero antes, no después. El informe es previo (**art. 122.6 LCSP**).",
+   "No. El Consejo de Ministros aprueba los pliegos generales de prescripciones técnicas (**art. 123**), pero no informa estas estipulaciones: lo hace la Junta Consultiva (**art. 122.6 LCSP**).",
+   "Es esta. La Junta Consultiva de Contratación Pública del Estado informa con carácter previo los PCAP con estipulaciones contrarias a los pliegos generales (**art. 122.6 LCSP**)."
+  ],
+  "en_clase": [
+   "Estipulaciones contrarias a los pliegos generales (apuntes): un PCAP puede contradecir un PCAG siempre que no contradiga la ley, pero entonces la Junta Consultiva de Contratación Pública del Estado debe informar con carácter previo todos los PCAP que lo propongan. Ejemplo de clase: si la ley dijera que el acopio debe estar listo antes de las 10:00 y el PCAG lo adelantara a las 9:00, un PCAP podría volver a fijar las 10:00 con informe de la Junta, pero nunca las 11:00.",
+   "No confundir los dos informes (apuntes): para incluir estipulaciones contrarias a los pliegos generales informa la Junta Consultiva. El informe del Servicio Jurídico (por ejemplo, la Abogacía del Estado) es otro distinto y se exige en el sector público estatal para aprobar cualquier PCAP o modelo, salvo que se ajuste a un modelo ya informado."
+  ],
+  "truco": [
+   "Pregunta «quién informa»: estipulaciones contrarias al pliego general, Junta Consultiva de Contratación Pública del Estado (siempre antes). Servicio Jurídico, informe general del PCAP. Consejo de Estado, nunca aquí. Órgano de contratación, es quien aprueba, no quien informa."
+  ]
+ },
+ "pr-23-015": {
+  "justificaciones": [
+   "No. La aprobación es previa o conjunta con la autorización del gasto, no con la licitación. Los pliegos nunca se aprueban «conjuntamente con» la licitación, sino siempre antes de ella (**art. 122.1 LCSP**).",
+   "No. Los aprueba el órgano de contratación, no el responsable del contrato (**art. 122.5 LCSP**). Y el responsable del contrato aparece más tarde, en la ejecución (**art. 62**).",
+   "Es esta. Los aprueba el órgano de contratación, previamente a la autorización del gasto o conjuntamente con ella (**arts. 122.5 y 122.1 LCSP**).",
+   "No. Falla en las dos cosas: no los aprueba el responsable del contrato (**art. 122.5**) y el referente no es la licitación sino la autorización del gasto (**art. 122.1**)."
+  ],
+  "en_clase": [
+   "Órgano que aprueba (apuntes): el órgano de contratación, que además puede aprobar modelos de pliegos particulares para categorías de contratos de naturaleza análoga (por ejemplo, «los servicios de limpieza», no «todos los servicios»).",
+   "Quién y cuándo (apuntes, pregunta de examen): los pliegos de cláusulas administrativas particulares (PCAP) los aprueba el órgano de contratación, previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación o, si no hay licitación, antes de la adjudicación. Lo habitual es hacerlo todo en un solo acto: una resolución que aprueba el expediente, el gasto, los pliegos y abre el procedimiento (apuntes)."
+  ],
+  "truco": [
+   "Quién aprueba un PCAP: el órgano de contratación. El responsable del contrato, el órgano que pide el contrato o el Consejo de Ministros son distractores típicos.",
+   "El hito de referencia del art. 122.1 es la autorización del gasto, no la retención de crédito, ni la licitación ni el informe jurídico. La licitación solo marca el tope absoluto (antes de licitar)."
+  ]
+ },
+ "pr-23-016": {
+  "justificaciones": [
+   "No. No hace falta desistir ni empezar de cero. Un error material en un pliego se corrige modificándolo (**art. 122.1 LCSP**).",
+   "Es esta. Poner el número 25 en lugar del 52 es un error material (de hecho), y estos errores se corrigen modificando el pliego sin retroacción de actuaciones (**art. 122.1 LCSP**).",
+   "No. Retrotraer al inicio de la licitación solo se exige si el cambio no es un error material, por ejemplo, si cambia un requisito que alteraba quién se presentó (**art. 122.1 LCSP**).",
+   "No. No hay retroacción, ni a la licitación ni a la aprobación del pliego, cuando el cambio es por error material, de hecho o aritmético (**art. 122.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Modificación posterior (apuntes): una vez aprobados, solo pueden modificarse por error material, de hecho o aritmético. En otro caso, la modificación conlleva la retroacción de actuaciones, es decir, volver atrás el procedimiento (por ejemplo, abrir de nuevo el plazo de ofertas).",
+   "Ejemplos de la profe (apuntes): error de hecho, el PCAP sitúa las oficinas que hay que limpiar en el número 15 de una avenida cuando están en el 115, se corrige sin más. Error aritmético, la suma de los importes de los lotes está mal hecha, se corrige sin más. En cambio, si el pliego exigía que los licitadores fueran empresas españolas, corregirlo no es un simple error: hay que retrotraer las actuaciones."
+  ],
+  "truco": [
+   "Tres palabras que salvan el art. 122.1: «error material, de hecho o aritmético». Si una opción las recorta («solo de hecho», «solo aritméticos»), es incompleta. Si dice «en ningún caso», es falsa.",
+   "Mira de qué lado va la retroacción: con error material no hay retroacción; con cualquier otro cambio sí. Las opciones trampa la ponen al revés."
+  ]
+ },
+ "pr-23-017": {
+  "justificaciones": [
+   "No. No son «no esenciales»: la ley las califica de esenciales, y precisamente por eso su incumplimiento es causa de resolución (**art. 122.2 LCSP**).",
+   "No. Falla en las dos cosas: son esenciales y su incumplimiento sí es causa de resolución (**art. 122.2**).",
+   "No. Son esenciales, pero «no constituirá causa de resolución» es falso: su incumplimiento sí es causa de resolución (**art. 211.1.f**).",
+   "Es esta. Las obligaciones de tratamiento de datos que debe recoger el pliego son esenciales a efectos de la letra f) del **art. 211.1** y su incumplimiento es causa de resolución (**art. 122.2 LCSP**)."
+  ],
+  "en_clase": [
+   "Protección de datos (apuntes): los pliegos deben mencionar expresamente la obligación de respetar la normativa de protección de datos (no mencionarla es causa de nulidad, art. 39). Si el contratista trata datos personales por cuenta del responsable, el pliego recoge además sus obligaciones y estas se califican como esenciales: su incumplimiento es causa de resolución.",
+   "No confundir nulidad y resolución (apuntes): no mencionar en los pliegos la protección de datos lleva a la nulidad (el contrato nace viciado). Incumplir en la ejecución las obligaciones de tratamiento calificadas como esenciales lleva a la resolución (el contrato válido se extingue)."
+  ],
+  "razona": [
+   "Paso 1: el contratista trata datos personales por cuenta del responsable, así que el pliego debe recoger esas obligaciones (art. 122.2).",
+   "Paso 2: la ley dice que se califican «en todo caso» como esenciales (art. 122.2, remisión al art. 211.1.f).",
+   "Paso 3: incumplir una obligación esencial es causa de resolución del contrato (art. 211.1.f)."
+  ]
+ },
+ "pr-23-018": {
+  "justificaciones": [
+   "No. La estipulación no es nula: un PCAP puede contradecir a un pliego general si no contradice la ley (**art. 122.6 LCSP**). La nulidad de pleno derecho es de los **arts. 39 y siguientes**, no de esto.",
+   "Es esta. Es admisible, pero antes debe informar la Junta Consultiva de Contratación Pública del Estado (**art. 122.6 LCSP**).",
+   "No. No hace falta dictamen del Consejo de Estado. El informe que pide la ley es el de la Junta Consultiva (**art. 122.6 LCSP**).",
+   "No. En la AGE el informe del Servicio Jurídico se exige para aprobar cualquier pliego (**art. 122.7**), pero para estas estipulaciones contrarias al pliego general no basta: hay que pedir el de la Junta Consultiva (**art. 122.6**)."
+  ],
+  "en_clase": [
+   "Estipulaciones contrarias a los pliegos generales (apuntes): un PCAP puede contradecir un PCAG siempre que no contradiga la ley, pero entonces la Junta Consultiva de Contratación Pública del Estado debe informar con carácter previo todos los PCAP que lo propongan. Ejemplo de clase: si la ley dijera que el acopio debe estar listo antes de las 10:00 y el PCAG lo adelantara a las 9:00, un PCAP podría volver a fijar las 10:00 con informe de la Junta, pero nunca las 11:00.",
+   "No confundir los dos informes (apuntes): para incluir estipulaciones contrarias a los pliegos generales informa la Junta Consultiva. El informe del Servicio Jurídico (por ejemplo, la Abogacía del Estado) es otro distinto y se exige en el sector público estatal para aprobar cualquier PCAP o modelo, salvo que se ajuste a un modelo ya informado."
+  ],
+  "truco": [
+   "Pregunta «quién informa»: estipulaciones contrarias al pliego general, Junta Consultiva de Contratación Pública del Estado (siempre antes). Servicio Jurídico, informe general del PCAP. Consejo de Estado, nunca aquí. Órgano de contratación, es quien aprueba, no quien informa."
+  ]
+ },
+ "pr-27-030": {
+  "justificaciones": [
+   "Es esta. Los PCAP se aprueban antes de la autorización del gasto o con ella, y siempre antes de la licitación (**art. 122.1 LCSP**).",
+   "No. Aprobarlos «posteriormente» a la autorización del gasto contradice el **art. 122.1**: solo valen «antes» o «a la vez».",
+   "No. Los pliegos no se aprueban junto con la licitación, sino antes de ella (**art. 122.1 LCSP**).",
+   "No. «En todo caso, con carácter previo» es demasiado cerrado: también pueden aprobarse a la vez que la autorización del gasto (**art. 122.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Quién y cuándo (apuntes, pregunta de examen): los pliegos de cláusulas administrativas particulares (PCAP) los aprueba el órgano de contratación, previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación o, si no hay licitación, antes de la adjudicación. Lo habitual es hacerlo todo en un solo acto: una resolución que aprueba el expediente, el gasto, los pliegos y abre el procedimiento (apuntes)."
+  ],
+  "truco": [
+   "Escalera de los pliegos: pliegos, luego gasto (o a la vez), luego licitación, luego adjudicación. Los pliegos van siempre pegados al principio. Si una opción dice «después de» el gasto o «junto con» la licitación, es trampa.",
+   "El hito de referencia del art. 122.1 es la autorización del gasto, no la retención de crédito, ni la licitación ni el informe jurídico. La licitación solo marca el tope absoluto (antes de licitar)."
+  ]
+ },
+ "pr-67-010": {
+  "justificaciones": [
+   "No. Los tres meses ya incluyen dictar y notificar: no se suman diez días para notificar (**art. 122.2 Ley 39/2015**).",
+   "No. Un mes más diez días no es plazo de la alzada, y además el plazo para notificar ya está dentro del máximo (**art. 122.2 Ley 39/2015**).",
+   "Es esta. El plazo máximo para dictar y notificar la resolución del recurso de alzada es de tres meses (**art. 122.2 Ley 39/2015**).",
+   "No. Un mes es el plazo que tiene el señor Flores para interponer la alzada si el acto es expreso (**art. 122.1**) y el que tiene la Administración para resolver la reposición (**art. 124.2**), no el de la alzada."
+  ],
+  "truco": [
+   "Alzada (Ley 39/2015, de memoria): un mes para interponerla si el acto es expreso, tres meses para que la Administración dicte y notifique la resolución. En reposición, la Administración tiene un mes para resolver."
+  ],
+  "revisar": "Cita de memoria: no hay texto de la Ley 39/2015 en los apuntes. Art. 122.2 (tres meses para dictar y notificar la alzada, silencio desestimatorio) y art. 124.2 (un mes en reposición)."
+ },
+ "pr-69-021": {
+  "justificaciones": [
+   "No. El 24 de noviembre de 2024 es domingo, y el último día de un plazo que cae en día inhábil pasa al primer hábil siguiente (**art. 30.5 Ley 39/2015**).",
+   "Es esta. Es una alzada, con plazo de un mes (**art. 122.1 Ley 39/2015**). Las listas se publican el jueves 24 de octubre de 2024, se cuenta desde el día siguiente y por meses, de fecha a fecha (**art. 30.4**): vence el 24 de noviembre, domingo, inhábil, así que pasa al lunes 25 (**art. 30.5**).",
+   "No. El sábado 23 de noviembre es inhábil, y además es un día antes del vencimiento real. Un plazo no se adelanta, se prorroga al siguiente día hábil (**art. 30.5 Ley 39/2015**).",
+   "No. El 24 de enero de 2025 correspondería a tres meses desde el 24 de octubre. Es el plazo para resolver la alzada (**art. 122.2**), no el de interponerla (**art. 122.1**), que es de un mes."
+  ],
+  "truco": [
+   "Plazos por meses: de fecha a fecha, empezando a contar el día siguiente a la notificación o publicación. Si el último día cae en sábado, domingo o festivo, pasa al primer hábil siguiente.",
+   "Alzada (Ley 39/2015, de memoria): un mes para interponerla si el acto es expreso, tres meses para que la Administración dicte y notifique la resolución. En reposición, la Administración tiene un mes para resolver."
+  ],
+  "razona": [
+   "Paso 1: recurso de alzada contra una resolución expresa, plazo de un mes (art. 122.1 Ley 39/2015).",
+   "Paso 2: las listas definitivas se publican el jueves 24 de octubre de 2024; el plazo empieza el viernes 25 de octubre (art. 30.4).",
+   "Paso 3: por meses, de fecha a fecha, vence el 24 de noviembre de 2024, que es domingo y por tanto inhábil.",
+   "Paso 4: pasa al primer día hábil siguiente, el lunes 25 de noviembre de 2024 (art. 30.5)."
+  ],
+  "revisar": "Cita de memoria: no hay texto de la Ley 39/2015 en los apuntes. Arts. 122.1 (alzada, un mes), 122.2 (tres meses para resolver), 30.2, 30.4 y 30.5. La fecha de publicación (jueves 24 de octubre de 2024) la he comprobado en el enunciado del caso y con el calendario."
+ }
+}

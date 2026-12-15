@@ -1,0 +1,236 @@
+{
+ "au-17-001": {
+  "justificaciones": [
+   "Es esta. Cada penalidad por cumplimiento defectuoso llega como máximo al 10 % del precio del contrato, IVA excluido (**art. 192.1**).",
+   "No. El 10 % es correcto, pero se calcula sobre el precio sin IVA, no con IVA incluido (**art. 192.1**).",
+   "No. El 50 % es el tope del total de las penalidades, no el de cada una (**art. 192.1**).",
+   "No. El 20 % no aparece en el **art. 192.1** y además esta opción incluye el IVA, que no entra en la base."
+  ],
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €."
+  ],
+  "truco": [
+   "Truco: 10 para cada penalidad y 50 para el total. La cifra pequeña va con 'cada una' y la grande con 'el total'.",
+   "Truco: la base siempre es el precio del contrato sin IVA. Descarta cualquier opción con IVA incluido, con valor estimado o con presupuesto base de licitación."
+  ]
+ },
+ "au-17-007": {
+  "justificaciones": [
+   "Es esta. Cada penalidad llega al 10 % del precio sin IVA y el total de las penalidades al 50 % del precio (**art. 192.1**).",
+   "No. Pone el 20 % para cada penalidad y el tope por penalidad es el 10 % (**art. 192.1**).",
+   "No. Repite el 20 % por penalidad (idéntica a la anterior) y el tope legal por penalidad es el 10 % (**art. 192.1**).",
+   "No. El 10 % por penalidad es correcto, pero el total no puede pasar del 50 %, no del 60 % (**art. 192.1**)."
+  ],
+  "ojo": "Las opciones b y c son idénticas; ninguna de las dos es la correcta.",
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €."
+  ],
+  "truco": [
+   "Truco: 10 para cada penalidad y 50 para el total. La cifra pequeña va con 'cada una' y la grande con 'el total'.",
+   "Truco: si dos opciones son idénticas o casi, mira qué número cambia entre ellas y recuerda la pareja 10 y 50. Las demás combinaciones (20, 60) son trampas."
+  ]
+ },
+ "au-17-022": {
+  "justificaciones": [
+   "No. En el incumplimiento parcial la Administración puede optar entre resolver o penalizar, no está obligada a resolver (**art. 192.2**).",
+   "No. Tampoco está obligada a penalizar: es una opción, y además las penalidades solo caben si el PCAP las prevé (**art. 192.2**).",
+   "Es esta. Puede optar por imponer penalidades, siempre que el PCAP las haya previsto (**art. 192.2**). Esta opción solo recoge la vía naranja, pero es la única que no dice nada falso.",
+   "No. Las penalidades diarias de 0,60 € por cada 1.000 € son las de la demora en el plazo total (**art. 193.3**), no las del incumplimiento parcial."
+  ],
+  "en_clase": [
+   "Naranja y roja (apuntes): la profe lo resume con tarjetas. Naranja es imponer penalidades y el contrato sigue; roja es resolver el contrato. En el cumplimiento defectuoso solo cabe la naranja. En el incumplimiento parcial cabe naranja o roja.",
+   "Previsión en el pliego (apuntes): las penalidades solo se pueden imponer si están previstas en los pliegos; si el pliego no dice nada, no se puede penalizar. En cambio, la resolución por un incumplimiento parcial grave cabe aunque el pliego no diga nada.",
+   "No confundir con la demora (apuntes): en el retraso del plazo total (art. 193) la ley fija ya 0,60 € por cada 1.000 € del precio, IVA excluido, aunque el pliego no diga nada. En el defectuoso y el parcial, las penalidades deben estar en los pliegos."
+  ],
+  "truco": [
+   "Truco: defectuoso es solo naranja (penalidad). Parcial es naranja o roja (penalidad o resolver). La resolución nunca necesita estar en el pliego; la penalidad, sí."
+  ]
+ },
+ "of-06-012": {
+  "justificaciones": [
+   "Es esta. Cada penalidad por cumplimiento defectuoso no puede superar el 10 % del precio del contrato, IVA excluido (**art. 192.1**).",
+   "No. El 10 % está bien, pero la base es el precio sin IVA; con IVA incluido sube el tope indebidamente (**art. 192.1**).",
+   "No. El 50 % es el límite del total de penalidades, no el de cada una (**art. 192.1**).",
+   "No. Falla en el porcentaje (el tope por penalidad es el 10 %, no el 20 %) y en la base (sin IVA) (**art. 192.1**)."
+  ],
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €."
+  ],
+  "truco": [
+   "Truco: 10 para cada penalidad y 50 para el total. La cifra pequeña va con 'cada una' y la grande con 'el total'.",
+   "Truco: la base siempre es el precio del contrato sin IVA. Descarta cualquier opción con IVA incluido, con valor estimado o con presupuesto base de licitación."
+  ]
+ },
+ "vo-06-004": {
+  "justificaciones": [
+   "Es esta. Cada penalidad no supera el 10 % del precio del contrato, IVA excluido (**art. 192.1**).",
+   "No. El porcentaje es correcto, pero el precio se toma sin IVA, no con IVA incluido (**art. 192.1**).",
+   "No. El 50 % es el tope del total de penalidades, no el de cada una (**art. 192.1**).",
+   "No. El tope por penalidad es el 10 %, no el 20 %, y además la base no incluye el IVA (**art. 192.1**)."
+  ],
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €."
+  ],
+  "truco": [
+   "Truco: 10 para cada penalidad y 50 para el total. La cifra pequeña va con 'cada una' y la grande con 'el total'.",
+   "Truco: la base siempre es el precio del contrato sin IVA. Descarta cualquier opción con IVA incluido, con valor estimado o con presupuesto base de licitación."
+  ]
+ },
+ "vo-06-005": {
+  "justificaciones": [
+   "No. La resolución no es automática: la Administración puede optar entre resolver o penalizar (**art. 192.2**).",
+   "No. Tampoco la penalidad es obligada: la Administración elige entre ella y la resolución (**art. 192.2**).",
+   "Es esta. Podrá optar entre resolver el contrato o imponer las penalidades que fije el PCAP (**art. 192.2**). Es la tarjeta roja o la naranja.",
+   "No. Los 0,60 € por cada 1.000 € del precio son las penalidades diarias por demora en el plazo total (**art. 193.3**), no las del incumplimiento parcial."
+  ],
+  "en_clase": [
+   "Naranja y roja (apuntes): la profe lo resume con tarjetas. Naranja es imponer penalidades y el contrato sigue; roja es resolver el contrato. En el cumplimiento defectuoso solo cabe la naranja. En el incumplimiento parcial cabe naranja o roja.",
+   "Previsión en el pliego (apuntes): las penalidades solo se pueden imponer si están previstas en los pliegos; si el pliego no dice nada, no se puede penalizar. En cambio, la resolución por un incumplimiento parcial grave cabe aunque el pliego no diga nada.",
+   "No confundir con la demora (apuntes): en el retraso del plazo total (art. 193) la ley fija ya 0,60 € por cada 1.000 € del precio, IVA excluido, aunque el pliego no diga nada. En el defectuoso y el parcial, las penalidades deben estar en los pliegos."
+  ],
+  "truco": [
+   "Truco: defectuoso es solo naranja (penalidad). Parcial es naranja o roja (penalidad o resolver). La resolución nunca necesita estar en el pliego; la penalidad, sí."
+  ]
+ },
+ "vo-06-006": {
+  "justificaciones": [
+   "No. El 10 % es el tope de cada penalidad, no el del total. La pregunta habla del total (**art. 192.1**).",
+   "No. El 10 % es el límite de cada penalidad, y además esta opción añade el IVA, que no entra en la base (**art. 192.1**).",
+   "No. El total no puede pasar del 50 %, no del 20 %, y el IVA tampoco entra en la base (**art. 192.1**).",
+   "Es esta. El total de las penalidades por incumplir compromisos o condiciones especiales de ejecución no supera el 50 % del precio, IVA excluido (**art. 192.1**)."
+  ],
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €.",
+   "Condiciones especiales (apuntes): el art. 192.1 equipara al cumplimiento defectuoso el incumplimiento de los compromisos o de las condiciones especiales de ejecución (art. 202). Por eso tienen los mismos topes del 10 % y el 50 %."
+  ],
+  "truco": [
+   "Truco: 10 para cada penalidad y 50 para el total. La cifra pequeña va con 'cada una' y la grande con 'el total'.",
+   "Truco: la base siempre es el precio del contrato sin IVA. Descarta cualquier opción con IVA incluido, con valor estimado o con presupuesto base de licitación."
+  ]
+ },
+ "vo-13-004": {
+  "justificaciones": [
+   "No. Está al revés: el 50 % es el tope del total y el 10 % el de cada una (**art. 192.1**).",
+   "No. Cada penalidad no pasa del 10 %, no del 20 %. El 50 % del total sí está bien (**art. 192.1**).",
+   "No. El 10 % por penalidad es correcto, pero el total llega al 50 % y no se queda en el 20 % (**art. 192.1**).",
+   "Es esta. Cada penalidad hasta el 10 % del precio sin IVA y el total hasta el 50 % del precio (**art. 192.1**)."
+  ],
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €."
+  ],
+  "truco": [
+   "Truco: 10 para cada penalidad y 50 para el total. La cifra pequeña va con 'cada una' y la grande con 'el total'.",
+   "Truco: si dos opciones son idénticas o casi, mira qué número cambia entre ellas y recuerda la pareja 10 y 50. Las demás combinaciones (20, 60) son trampas."
+  ]
+ },
+ "pr-43-006": {
+  "justificaciones": [
+   "No. El 10 % de 600.000 € son 60.000 €, no 30.000 €. Además, el total puede llegar al 50 % (300.000 €), no solo a 60.000 € (**art. 192.1**).",
+   "Es esta. Cada penalidad llega al 10 % del precio (60.000 €) y el total al 50 % (300.000 €) (**art. 192.1**).",
+   "No. El tope por penalidad está bien (60.000 €), pero el total es el 50 % (300.000 €), no 360.000 €, que sería el 60 % (**art. 192.1**).",
+   "No. El total sí tiene límite: el 50 % del precio, es decir, 300.000 € (**art. 192.1**)."
+  ],
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €."
+  ],
+  "truco": [
+   "Truco de cálculo: halla el 10 % de una penalidad, multiplícalo por el número de incumplimientos y compáralo con el 50 % del precio. Te quedas con el menor de los dos."
+  ],
+  "razona": [
+   "Paso 1: el precio es 600.000 €, IVA excluido, y la base es el precio.",
+   "Paso 2: tope de cada penalidad, 10 % de 600.000 = 60.000 €.",
+   "Paso 3: tope del total, 50 % de 600.000 = 300.000 €."
+  ]
+ },
+ "pr-43-007": {
+  "justificaciones": [
+   "No. La resolución no es obligada: la Administración puede optar entre resolver o penalizar (**art. 192.2**).",
+   "No. Invierte la regla: lo que depende del PCAP son las penalidades, no la resolución (**art. 192.2**).",
+   "Es esta. Entregó 800 de 1.000, incumplimiento parcial: puede resolver o, si el PCAP las prevé, imponer penalidades (**art. 192.2**).",
+   "No. Solo las penalidades han de estar previstas en el PCAP. La resolución por incumplimiento parcial grave cabe aunque el pliego no diga nada (**art. 192.2**)."
+  ],
+  "en_clase": [
+   "Naranja y roja (apuntes): la profe lo resume con tarjetas. Naranja es imponer penalidades y el contrato sigue; roja es resolver el contrato. En el cumplimiento defectuoso solo cabe la naranja. En el incumplimiento parcial cabe naranja o roja.",
+   "Previsión en el pliego (apuntes): las penalidades solo se pueden imponer si están previstas en los pliegos; si el pliego no dice nada, no se puede penalizar. En cambio, la resolución por un incumplimiento parcial grave cabe aunque el pliego no diga nada."
+  ],
+  "truco": [
+   "Truco: defectuoso es solo naranja (penalidad). Parcial es naranja o roja (penalidad o resolver). La resolución nunca necesita estar en el pliego; la penalidad, sí."
+  ]
+ },
+ "pr-62-001": {
+  "justificaciones": [
+   "No. El 10 % es el tope de cada penalidad, no el del total. Aquí se pregunta por la cuantía total (**art. 192.1**).",
+   "No. Se mezclan dos errores: el 10 % es el tope de cada una y la base es el precio, no el valor estimado (**art. 192.1**).",
+   "Es esta. El total de las penalidades por cumplimiento defectuoso no puede superar el 50 % del precio, IVA excluido (**art. 192.1**).",
+   "No. El 50 % es correcto, pero se calcula sobre el precio sin IVA, no sobre el valor estimado (**art. 192.1**)."
+  ],
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €."
+  ],
+  "truco": [
+   "Truco: 10 para cada penalidad y 50 para el total. La cifra pequeña va con 'cada una' y la grande con 'el total'.",
+   "Truco: la base siempre es el precio del contrato sin IVA. Descarta cualquier opción con IVA incluido, con valor estimado o con presupuesto base de licitación."
+  ]
+ },
+ "pr-62-007": {
+  "justificaciones": [
+   "No. Mezcla el 50 %, que es el tope del total, con el valor estimado y el IVA incluido; la base es el precio sin IVA (**art. 192.1**).",
+   "Es esta. Cada penalidad por cumplimiento defectuoso no puede superar el 10 % del precio del contrato, IVA excluido (**art. 192.1**).",
+   "No. El 20 % no es el tope por penalidad; lo es el 10 % (**art. 192.1**).",
+   "No. El 50 % es el tope del total de penalidades, no el de cada una (**art. 192.1**)."
+  ],
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €."
+  ],
+  "truco": [
+   "Truco: 10 para cada penalidad y 50 para el total. La cifra pequeña va con 'cada una' y la grande con 'el total'.",
+   "Truco: la base siempre es el precio del contrato sin IVA. Descarta cualquier opción con IVA incluido, con valor estimado o con presupuesto base de licitación."
+  ]
+ },
+ "pr-63-005": {
+  "justificaciones": [
+   "No. 9.000 € sería el 10 % del presupuesto base de licitación (90.000 €), que no es la base de cálculo (**art. 192.1**).",
+   "No. 10.000 € sería el 10 % del valor estimado (100.000 €), que tampoco es la base. Además, no es la suma de las dos penalidades (**art. 192.1**).",
+   "Es esta. Cada penalidad llega al 10 % del precio (8.000 €); dos suman 16.000 €, por debajo del tope total (**art. 192.1**).",
+   "No. 40.000 € es el tope total del 50 % del precio, pero con solo dos penalidades no se alcanza (**art. 192.1**)."
+  ],
+  "ojo": "El enunciado da tres cifras (80.000, 100.000 y 90.000). Solo vale el precio, 80.000 €.",
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €.",
+   "Condiciones especiales (apuntes): el art. 192.1 equipara al cumplimiento defectuoso el incumplimiento de los compromisos o de las condiciones especiales de ejecución (art. 202). Por eso tienen los mismos topes del 10 % y el 50 %."
+  ],
+  "truco": [
+   "Truco: la base siempre es el precio del contrato sin IVA. Descarta cualquier opción con IVA incluido, con valor estimado o con presupuesto base de licitación.",
+   "Truco de cálculo: halla el 10 % de una penalidad, multiplícalo por el número de incumplimientos y compáralo con el 50 % del precio. Te quedas con el menor de los dos."
+  ],
+  "razona": [
+   "Paso 1: la base es el precio del contrato, 80.000 € sin IVA, no el valor estimado ni el presupuesto base.",
+   "Paso 2: máximo por penalidad, 10 % de 80.000 = 8.000 €.",
+   "Paso 3: dos incumplimientos, 2 x 8.000 = 16.000 €.",
+   "Paso 4: tope total, 50 % de 80.000 = 40.000 €. 16.000 es menor, así que se aplica 16.000 €."
+  ]
+ },
+ "pr-63-006": {
+  "justificaciones": [
+   "No. 216.000 € sale de multiplicar seis penalidades por el 10 % del precio, pero supera el tope total del 50 % (**art. 192.1**).",
+   "Es esta. Seis penalidades de 36.000 € suman 216.000 €, pero el total no puede pasar del 50 % del precio, 180.000 € (**art. 192.1**).",
+   "No. 252.000 € supera el tope total del 50 % del precio (180.000 €) (**art. 192.1**).",
+   "No. 288.000 € supera el tope total del 50 % del precio (180.000 €) (**art. 192.1**)."
+  ],
+  "ojo": "Aquí sí actúa el tope total: la suma de las penalidades se recorta al 50 % del precio.",
+  "en_clase": [
+   "Límites de las penalidades (apuntes): deben ser proporcionales a la gravedad del incumplimiento y respetar dos topes sobre el precio del contrato, IVA excluido (no sobre el valor estimado): cada una hasta el 10 %, y el total hasta el 50 %. Ejemplo de la profe: contrato de 200.000 € sin IVA, una penalidad no pasa de 20.000 € y el total no pasa de 100.000 €.",
+   "Condiciones especiales (apuntes): el art. 192.1 equipara al cumplimiento defectuoso el incumplimiento de los compromisos o de las condiciones especiales de ejecución (art. 202). Por eso tienen los mismos topes del 10 % y el 50 %."
+  ],
+  "truco": [
+   "Truco: la base siempre es el precio del contrato sin IVA. Descarta cualquier opción con IVA incluido, con valor estimado o con presupuesto base de licitación.",
+   "Truco de cálculo: halla el 10 % de una penalidad, multiplícalo por el número de incumplimientos y compáralo con el 50 % del precio. Te quedas con el menor de los dos."
+  ],
+  "razona": [
+   "Paso 1: la base es el precio, 360.000 € sin IVA (no vale el valor estimado de 480.000 ni el PBL de 420.000).",
+   "Paso 2: máximo por penalidad, 10 % de 360.000 = 36.000 €.",
+   "Paso 3: seis incumplimientos, 6 x 36.000 = 216.000 €.",
+   "Paso 4: tope total, 50 % de 360.000 = 180.000 €. Como 216.000 lo supera, el máximo es 180.000 €."
+  ]
+ }
+}

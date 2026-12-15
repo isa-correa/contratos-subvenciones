@@ -1,0 +1,326 @@
+{
+ "au-05-001": {
+  "justificaciones": [
+   "No. El perfil del contratante es donde se publica la información del contrato, no el lugar donde se celebra (**art. 36.4**).",
+   "Es esta. El **art. 36.4** dice que, salvo que el clausulado indique otra cosa, los contratos del sector público se celebran donde esté la sede del órgano de contratación.",
+   "No. «En todo caso» es falso: el clausulado puede fijar otro lugar (**art. 36.4**).",
+   "No. La sede del contratista no decide el lugar de celebración (**art. 36.4**)."
+  ],
+  "en_clase": [
+   "Lugar de celebración (apuntes): salvo que se indique otra cosa, donde esté la sede del órgano de contratación (por ejemplo, Madrid si lo adjudica un ministerio de la AGE)."
+  ],
+  "truco": [
+   "Dos trampas con el lugar: «en todo caso» (el clausulado puede cambiarlo) y «sede del contratista» (siempre es la del órgano de contratación)."
+  ]
+ },
+ "au-05-007": {
+  "justificaciones": [
+   "No. La formalización perfecciona la regla general, no los contratos específicos de un sistema dinámico (**art. 36.3**).",
+   "No. El anuncio de formalización es un trámite de publicidad, no perfecciona el contrato (**art. 154**).",
+   "No. La aprobación del expediente es un trámite previo a la licitación: el contrato aún no existe (**art. 117**).",
+   "Es esta. El **art. 36.3** dice que los contratos basados en un acuerdo marco y los específicos de un sistema dinámico se perfeccionan con la adjudicación."
+  ],
+  "en_clase": [
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente).",
+   "Por qué existen (apuntes): el acuerdo marco y el sistema dinámico sirven para agilizar adjudicaciones urgentes (como la bolsa de interinos, pero de contratistas). Exigir formalizar cada vez rompería esa celeridad, así que la perfección se adelanta a la adjudicación."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación.",
+   "Trampa habitual: «publicación», «aprobación del expediente», «escritura pública» o «inicio de la ejecución» como momento de perfección. Ninguna perfecciona el contrato."
+  ]
+ },
+ "au-12-003": {
+  "justificaciones": [
+   "No. No es «en todo caso» en el DOUE, pues cabe la alternativa del perfil de contratante.",
+   "No. Tampoco es «en todo caso» el perfil de contratante, pues cabe el DOUE.",
+   "Es esta. Se publican, a elección del órgano de contratación, en el DOUE o en el perfil de contratante alojado en la Plataforma de Contratación (**DA 36.ª**).",
+   "No. La elección es del órgano de contratación, no del contratista."
+  ],
+  "truco": [
+   "Cuando una opción empieza por «en todo caso» o «únicamente», sospecha. Aquí hay dos sitios posibles y elige el órgano de contratación, nunca el contratista."
+  ],
+  "precepto": "DA 36.ª de la LCSP"
+ },
+ "au-14-002": {
+  "justificaciones": [
+   "No. El consentimiento es la regla civil, y la LCSP fija otra para los poderes adjudicadores (**art. 36.1**).",
+   "No. La elevación a público es potestativa, a petición del contratista (**art. 153.3**).",
+   "Es esta. Los contratos de los poderes adjudicadores se perfeccionan con su formalización, salvo los menores y los basados o específicos (**art. 36.1**).",
+   "No. Esos son requisitos de validez, no el momento de perfección (**art. 36.1**)."
+  ],
+  "en_clase": [
+   "Regla general (apuntes): el contrato se perfecciona con su formalización, la firma del documento por ambas partes. Antes de perfeccionarse no se puede empezar a construir, suministrar ni prestar el servicio.",
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente)."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación.",
+   "Trampa habitual: «publicación», «aprobación del expediente», «escritura pública» o «inicio de la ejecución» como momento de perfección. Ninguna perfecciona el contrato."
+  ]
+ },
+ "au-29-001": {
+  "justificaciones": [
+   "Es esta. La declaración de nulidad o anulación lleva consigo la obligación de devolver las cantidades percibidas (**art. 36.4 LGS**).",
+   "No. La ley no impone volver a publicar la convocatoria (**art. 36.4 LGS**).",
+   "No. No obliga a aprobar una nueva convocatoria (**art. 36.4 LGS**).",
+   "No. La renuncia formal no es la consecuencia que prevé la ley (**art. 36.4 LGS**)."
+  ],
+  "truco": [
+   "Nulidad en una línea: solo dos causas de nulidad de la resolución de concesión, las del art. 47 de la Ley 39/2015 (antes art. 62.1 de la Ley 30/1992) y la falta o insuficiencia de crédito. Todo lo demás, anulabilidad. Incumplir justificación, actividad o difusión no anula: es causa de reintegro (art. 37)."
+  ],
+  "precepto": "Art. 36.4 de la Ley 38/2003"
+ },
+ "au-29-012": {
+  "justificaciones": [
+   "No. No justificar fondos anteriores es causa de prohibición de ser beneficiario (**art. 13 LGS**), no de nulidad.",
+   "Es esta. La carencia o insuficiencia de crédito es causa de nulidad de la resolución de concesión (**art. 36.1.b LGS**).",
+   "No. Ser constitutiva de infracción administrativa no la anula: la causa de nulidad es un acto constitutivo de infracción penal o dictado como consecuencia de ella (**art. 36.1.a LGS**).",
+   "No. Un defecto de forma es, como mucho, causa de anulabilidad (**art. 36.2 LGS**)."
+  ],
+  "truco": [
+   "Nulidad en una línea: solo dos causas de nulidad de la resolución de concesión, las del art. 47 de la Ley 39/2015 (antes art. 62.1 de la Ley 30/1992) y la falta o insuficiencia de crédito. Todo lo demás, anulabilidad. Incumplir justificación, actividad o difusión no anula: es causa de reintegro (art. 37)."
+  ],
+  "precepto": "Art. 36.1.b de la Ley 38/2003"
+ },
+ "of-02-008": {
+  "justificaciones": [
+   "Es esta. Los contratos de los poderes adjudicadores se perfeccionan con su formalización (**art. 36.1**).",
+   "No. La adjudicación perfecciona los contratos basados en un acuerdo marco y los específicos de un sistema dinámico (**art. 36.3**), que esta pregunta excluye.",
+   "No. La aprobación del expediente es un trámite de preparación (**art. 117**).",
+   "No. La publicación del anuncio de formalización es posterior y no perfecciona el contrato (**art. 154**)."
+  ],
+  "en_clase": [
+   "Regla general (apuntes): el contrato se perfecciona con su formalización, la firma del documento por ambas partes. Antes de perfeccionarse no se puede empezar a construir, suministrar ni prestar el servicio.",
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente)."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación.",
+   "Trampa habitual: «publicación», «aprobación del expediente», «escritura pública» o «inicio de la ejecución» como momento de perfección. Ninguna perfecciona el contrato."
+  ]
+ },
+ "of-02-015": {
+  "justificaciones": [
+   "No. Un contrato basado en un acuerdo marco no se perfecciona por la firma del contratista (**art. 36.3**).",
+   "No. La entrega o el cumplimiento son ejecución, no perfección (**art. 36.3**).",
+   "Es esta. Los contratos basados en un acuerdo marco se perfeccionan con su adjudicación (**art. 36.3**).",
+   "No. La formalización perfecciona el resto de contratos, no los basados (**art. 36.1**)."
+  ],
+  "en_clase": [
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente).",
+   "Por qué existen (apuntes): el acuerdo marco y el sistema dinámico sirven para agilizar adjudicaciones urgentes (como la bolsa de interinos, pero de contratistas). Exigir formalizar cada vez rompería esa celeridad, así que la perfección se adelanta a la adjudicación."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación."
+  ]
+ },
+ "of-11-011": {
+  "justificaciones": [
+   "No. No justificar es causa de reintegro (**art. 37.1.c**), no de nulidad.",
+   "Es esta. La carencia o insuficiencia de crédito es causa de nulidad de la concesión (**art. 36.1.b LGS**).",
+   "No. No adoptar el comportamiento que fundamenta la concesión es causa de reintegro (**art. 37.1.b**), no de nulidad.",
+   "No. Obtener la subvención falseando las condiciones requeridas es causa de reintegro (**art. 37.1.a**), no de nulidad."
+  ],
+  "truco": [
+   "Nulidad en una línea: solo dos causas de nulidad de la resolución de concesión, las del art. 47 de la Ley 39/2015 (antes art. 62.1 de la Ley 30/1992) y la falta o insuficiencia de crédito. Todo lo demás, anulabilidad. Incumplir justificación, actividad o difusión no anula: es causa de reintegro (art. 37)."
+  ],
+  "precepto": "Art. 36.1.b de la Ley 38/2003"
+ },
+ "vo-02-001": {
+  "justificaciones": [
+   "No. La adjudicación perfecciona los contratos basados y específicos, que esta pregunta exceptúa (**art. 36.3**).",
+   "No. La publicación en el perfil del contratante no perfecciona el contrato (**art. 36**).",
+   "Es esta. Se perfeccionan con su formalización (**art. 36.1**).",
+   "No. La ejecución no perfecciona el contrato: es posterior (**art. 36**)."
+  ],
+  "en_clase": [
+   "Regla general (apuntes): el contrato se perfecciona con su formalización, la firma del documento por ambas partes. Antes de perfeccionarse no se puede empezar a construir, suministrar ni prestar el servicio."
+  ],
+  "truco": [
+   "Trampa habitual: «publicación», «aprobación del expediente», «escritura pública» o «inicio de la ejecución» como momento de perfección. Ninguna perfecciona el contrato."
+  ]
+ },
+ "vo-02-002": {
+  "justificaciones": [
+   "Es esta. Los contratos basados en un acuerdo marco se perfeccionan con la adjudicación (**art. 36.3**).",
+   "No. La formalización perfecciona el resto de contratos (**art. 36.1**).",
+   "No. La aprobación del expediente es un trámite previo (**art. 117**).",
+   "No. La publicación del anuncio de formalización no perfecciona el contrato (**art. 154**)."
+  ],
+  "en_clase": [
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente).",
+   "Por qué existen (apuntes): el acuerdo marco y el sistema dinámico sirven para agilizar adjudicaciones urgentes (como la bolsa de interinos, pero de contratistas). Exigir formalizar cada vez rompería esa celeridad, así que la perfección se adelanta a la adjudicación."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación."
+  ]
+ },
+ "vo-02-004": {
+  "justificaciones": [
+   "No. Sí cabe otra cosa en el clausulado, y «en todo caso» lo niega (**art. 36.4**).",
+   "No. La sede social del contratista no decide el lugar de celebración, y además dice «en todo caso» (**art. 36.4**).",
+   "Es esta. Salvo que el clausulado diga otra cosa, donde esté la sede del órgano de contratación (**art. 36.4**).",
+   "No. La sede del contratista no es el lugar de celebración, aunque la excepción del clausulado sí exista (**art. 36.4**)."
+  ],
+  "en_clase": [
+   "Lugar de celebración (apuntes): salvo que se indique otra cosa, donde esté la sede del órgano de contratación (por ejemplo, Madrid si lo adjudica un ministerio de la AGE)."
+  ],
+  "truco": [
+   "Las opciones combinan dos variables: «en todo caso» o «salvo clausulado», y sede del órgano o sede del contratista. Solo vale la combinación «salvo clausulado» más «sede del órgano»."
+  ]
+ },
+ "vo-09-001": {
+  "justificaciones": [
+   "No. Se perfeccionan con la formalización, no con la adjudicación (**art. 36.1**).",
+   "Es esta. Los contratos de poderes adjudicadores se perfeccionan con su formalización (**art. 36.1**).",
+   "No. La ley fija la regla y no se remite a otra legislación (**art. 36.1**).",
+   "No. La ley fija la regla, no depende de lo que digan los propios contratos (**art. 36.1**)."
+  ],
+  "en_clase": [
+   "Regla general (apuntes): el contrato se perfecciona con su formalización, la firma del documento por ambas partes. Antes de perfeccionarse no se puede empezar a construir, suministrar ni prestar el servicio."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación."
+  ]
+ },
+ "pr-14-008": {
+  "justificaciones": [
+   "No. Se perfecciona con la adjudicación, no con la formalización, por ser un contrato basado en un acuerdo marco (**art. 36.3**).",
+   "No. La aprobación del expediente no perfecciona el contrato (**art. 117**).",
+   "Es esta. Los contratos basados en un acuerdo marco se perfeccionan con su adjudicación (**art. 36.3**).",
+   "No. La escritura pública no es necesaria para perfeccionar el contrato (**art. 153.3**)."
+  ],
+  "ojo": "Regla general del art. 36.1: se perfeccionan con la formalización. Aquí es excepción porque el contrato está basado en un acuerdo marco.",
+  "en_clase": [
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente)."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación."
+  ]
+ },
+ "pr-22-016": {
+  "justificaciones": [
+   "No. La adjudicación perfecciona solo los contratos menores y los basados o específicos, y este no lo es (**art. 36.3**).",
+   "Es esta. Los contratos de poderes adjudicadores se perfeccionan con su formalización en documento administrativo (**art. 36.1**).",
+   "No. El documento privado no es la forma de formalizar en el sector público (**art. 153**).",
+   "No. La escritura pública es optativa y no perfecciona el contrato (**art. 153.3**)."
+  ],
+  "en_clase": [
+   "Regla general (apuntes): el contrato se perfecciona con su formalización, la firma del documento por ambas partes. Antes de perfeccionarse no se puede empezar a construir, suministrar ni prestar el servicio."
+  ],
+  "truco": [
+   "Trampa habitual: «publicación», «aprobación del expediente», «escritura pública» o «inicio de la ejecución» como momento de perfección. Ninguna perfecciona el contrato."
+  ]
+ },
+ "pr-24-015": {
+  "justificaciones": [
+   "No. Los contratos basados en acuerdo marco no se perfeccionan con formalización, sino con adjudicación (**art. 36.3**).",
+   "No. La publicación en el DOUE no perfecciona el contrato (**art. 36**).",
+   "Es esta. Se perfeccionan con su adjudicación (**art. 36.3**).",
+   "No. No se remite a otra legislación: es el **art. 36.3** de la LCSP el que lo fija."
+  ],
+  "en_clase": [
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente).",
+   "Por qué existen (apuntes): el acuerdo marco y el sistema dinámico sirven para agilizar adjudicaciones urgentes (como la bolsa de interinos, pero de contratistas). Exigir formalizar cada vez rompería esa celeridad, así que la perfección se adelanta a la adjudicación."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación."
+  ]
+ },
+ "pr-25-012": {
+  "justificaciones": [
+   "No. El inicio de ejecución no perfecciona el contrato (**art. 36**).",
+   "Es esta. Los contratos basados en un acuerdo marco se perfeccionan con su adjudicación (**art. 36.3**).",
+   "No. La licitación no perfecciona el contrato: es una fase previa (**art. 36**).",
+   "No. La formalización es la regla general, pero no para los contratos basados en acuerdo marco (**art. 36.1 y 36.3**)."
+  ],
+  "en_clase": [
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente)."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación.",
+   "Trampa habitual: «publicación», «aprobación del expediente», «escritura pública» o «inicio de la ejecución» como momento de perfección. Ninguna perfecciona el contrato."
+  ]
+ },
+ "pr-27-018": {
+  "justificaciones": [
+   "Es esta. Los contratos basados en un acuerdo marco y los específicos de un sistema dinámico se perfeccionan con su adjudicación (**art. 36.3**).",
+   "No. Los contratos ordinarios se perfeccionan con la formalización, pero los basados y los específicos no (**art. 36.1 y 36.3**).",
+   "No. La publicación no perfecciona el contrato (**art. 36**).",
+   "No. La firma del documento es la formalización, que no es el momento de perfección de estos contratos (**art. 36.3**)."
+  ],
+  "en_clase": [
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente).",
+   "Por qué existen (apuntes): el acuerdo marco y el sistema dinámico sirven para agilizar adjudicaciones urgentes (como la bolsa de interinos, pero de contratistas). Exigir formalizar cada vez rompería esa celeridad, así que la perfección se adelanta a la adjudicación."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación."
+  ]
+ },
+ "pr-60-018": {
+  "justificaciones": [
+   "No. Incumplir la justificación es causa de reintegro, no de nulidad (**art. 37.1.c LGS**).",
+   "Es esta. La carencia o insuficiencia de crédito es causa de nulidad de la resolución (**art. 36.1.b LGS**).",
+   "No. Incumplir la actividad subvencionada es causa de reintegro (**art. 37.1.b LGS**).",
+   "No. No adoptar las medidas de difusión del carácter público de la financiación es causa de reintegro (**art. 37.1.d LGS**)."
+  ],
+  "truco": [
+   "Nulidad en una línea: solo dos causas de nulidad de la resolución de concesión, las del art. 47 de la Ley 39/2015 (antes art. 62.1 de la Ley 30/1992) y la falta o insuficiencia de crédito. Todo lo demás, anulabilidad. Incumplir justificación, actividad o difusión no anula: es causa de reintegro (art. 37)."
+  ],
+  "precepto": "Art. 36.1.b de la Ley 38/2003"
+ },
+ "pr-60-019": {
+  "justificaciones": [
+   "No. La nulidad no se corrige revocando, sino mediante revisión de oficio, con dictamen del Consejo de Estado (**art. 36.3 LGS**).",
+   "Es esta. Debe declarar la nulidad por revisión de oficio, con dictamen favorable del Consejo de Estado (**art. 36.3 LGS**, que remite a la revisión de oficio de la Ley 39/2015).",
+   "No. La declaración de lesividad es para los actos anulables, no para los nulos (**art. 36.3 LGS**).",
+   "No. Rectificar o convalidar no vale para un acto nulo (**art. 36.3 LGS**)."
+  ],
+  "ojo": "Las referencias a los arts. 102 y 103 de la Ley 30/1992 del texto de la LGS equivalen hoy a los arts. 106 y 107 de la Ley 39/2015.",
+  "truco": [
+   "Nulo: revisión de oficio, con dictamen favorable del Consejo de Estado. Anulable: declaración de lesividad e impugnación ante el contencioso. No se mezclan."
+  ],
+  "precepto": "Art. 36.3 de la Ley 38/2003"
+ },
+ "pr-60-020": {
+  "justificaciones": [
+   "No. No procede la revisión de oficio cuando hay causa de reintegro (**art. 36.5 LGS**).",
+   "No. No se impugna el acto ni se exige un interés incrementado así (**art. 36.5 LGS**).",
+   "Es esta. Obtener la subvención falseando las condiciones es causa de reintegro, y puede además haber expediente sancionador (**arts. 36.5 y 37.1.a LGS**).",
+   "No. El falseamiento para obtenerla es infracción muy grave, no grave (**art. 58.a LGS**), y además hay reintegro."
+  ],
+  "truco": [
+   "Si hay causa de reintegro (art. 37), no se hace revisión de oficio: se reintegra, y además puede haber sanción (art. 36.5)."
+  ],
+  "precepto": "Arts. 36.5 y 37.1.a de la Ley 38/2003"
+ },
+ "pr-61-027": {
+  "justificaciones": [
+   "Es esta. El suministro se adjudica como contrato específico dentro de un sistema dinámico de adquisición, y esos se perfeccionan con la adjudicación (**art. 36.3**).",
+   "No. La formalización es la regla general (**art. 36.1**), pero los contratos específicos de un sistema dinámico quedan exceptuados.",
+   "No. El inicio de la ejecución no es lo que perfecciona el contrato (**art. 36**).",
+   "No. El cumplimiento a satisfacción es el fin del contrato, no su perfeccionamiento (**art. 36**)."
+  ],
+  "ojo": "Trampa: la regla general (formalización) no se aplica a los contratos basados en acuerdo marco ni a los específicos de un sistema dinámico.",
+  "en_clase": [
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente).",
+   "Por qué existen (apuntes): el acuerdo marco y el sistema dinámico sirven para agilizar adjudicaciones urgentes (como la bolsa de interinos, pero de contratistas). Exigir formalizar cada vez rompería esa celeridad, así que la perfección se adelanta a la adjudicación."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación."
+  ]
+ },
+ "pr-66-063": {
+  "justificaciones": [
+   "Es esta. Los contratos basados en un acuerdo marco y los específicos de un sistema dinámico se perfeccionan con su adjudicación (**art. 36.3**).",
+   "No. La formalización perfecciona los demás contratos de las Administraciones (**art. 36.1**).",
+   "No. La publicación no perfecciona ningún contrato (**art. 36**).",
+   "No. La firma del documento es la formalización, que no perfecciona estos contratos (**art. 36.3**)."
+  ],
+  "en_clase": [
+   "Excepciones (apuntes): se perfeccionan con la adjudicación los contratos basados en un acuerdo marco, los contratos específicos de un sistema dinámico de adquisición y los contratos menores (estos no se formalizan, aunque la ley no lo dice expresamente).",
+   "Por qué existen (apuntes): el acuerdo marco y el sistema dinámico sirven para agilizar adjudicaciones urgentes (como la bolsa de interinos, pero de contratistas). Exigir formalizar cada vez rompería esa celeridad, así que la perfección se adelanta a la adjudicación."
+  ],
+  "truco": [
+   "Frase para recordarlo: la regla es la firma (formalización) y las excepciones son los contratos rápidos (basado, específico y menor), que nacen con la adjudicación."
+  ]
+ }
+}

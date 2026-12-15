@@ -1,0 +1,948 @@
+{
+ "pr-61-024": {
+  "justificaciones": [
+   "Es esta. Dos meses de preaviso, salvo que el pliego fije uno mayor (**art. 29.2**).",
+   "No. El pliego puede fijar un preaviso mayor, no menor. Dos meses es el mínimo legal (**art. 29.2**).",
+   "No. El preaviso mínimo es de dos meses, no de tres, y el pliego solo puede subirlo, no bajarlo (**art. 29.2**).",
+   "No. La prórroga es obligatoria para el empresario si hay preaviso en plazo: no necesita su consentimiento expreso (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la prórroga la acuerda el órgano de contratación y es obligatoria para el contratista si se le preavisa con al menos 2 meses de antelación (o más, si lo fija el pliego). Sin preaviso no es obligatoria. No hace falta preaviso en contratos de duración inferior a 2 meses."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "pr-12-020": {
+  "justificaciones": [
+   "Es esta. Hace falta preaviso de al menos dos meses, y uno no basta: sin preaviso en plazo la prórroga no es obligatoria (**art. 29.2**).",
+   "No. Con una demora de cuatro meses no se libera al contratista: hace falta más de seis (**art. 29.2**, **art. 198.6**).",
+   "No. Tener otro contrato que dificulte la ejecución no libera de la prórroga: no es causa legal (**art. 29.2**).",
+   "No. La prórroga sí es obligatoria si se cumplen los requisitos, así que no requiere aceptación expresa (**art. 29.2**)."
+  ],
+  "ojo": "La pregunta pide el caso en que NO es obligatoria. Solo hay dos: preaviso insuficiente o impago de más de seis meses.",
+  "en_clase": [
+   "Para el test: la prórroga la acuerda el órgano de contratación y es obligatoria para el contratista si se le preavisa con al menos 2 meses de antelación (o más, si lo fija el pliego). Sin preaviso no es obligatoria. No hace falta preaviso en contratos de duración inferior a 2 meses.",
+   "Para el test: aunque haya preaviso en plazo, la prórroga no es obligatoria para el contratista si la Administración se ha demorado más de 6 meses en pagar (causa de resolución del art. 198.6)."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "pr-12-021": {
+  "justificaciones": [
+   "No. Cabría más: con dos prórrogas de un año caben tres años iniciales dentro de los cinco máximos (**art. 29.4**).",
+   "Es esta. Cinco años como máximo, con dos prórrogas de un año: la duración inicial es de tres (**art. 29.4**).",
+   "No. Cuatro más dos prórrogas de un año serían seis años, y se pasa del límite (**art. 29.4**).",
+   "No. Cinco más dos prórrogas serían siete años: las prórrogas no se suman a los cinco (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ],
+  "razona": [
+   "Máximo legal de un suministro: 5 años, prórrogas incluidas.",
+   "Prórrogas previstas: 2 × 1 año = 2 años.",
+   "Duración inicial máxima: 5 menos 2 = 3 años."
+  ]
+ },
+ "pr-12-022": {
+  "justificaciones": [
+   "Es esta. La prórroga excepcional de nueve meses exige que el anuncio del nuevo contrato se haya publicado al menos tres meses antes del vencimiento, y no es el caso (**art. 29.4**).",
+   "No. La antelación exigida es de tres meses, no de seis (**art. 29.4**).",
+   "No. No cabe, porque falta la antelación, y además el máximo de la prórroga es de nueve meses, no seis (**art. 29.4**).",
+   "No. Los nueve meses serían el máximo, pero no cabe la prórroga porque falta la antelación de tres meses (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "Para el test: si vence el contrato y, por incidencias imprevisibles en la adjudicación del nuevo, aún no hay adjudicatario, se puede prorrogar el contrato hasta 9 meses (aunque no tuviera prórroga prevista). Condición de diligencia: el anuncio del nuevo contrato debe haberse publicado al menos 3 meses antes de que acabe el contrato anterior (15 días antes de la invitación, si es un contrato basado en acuerdo marco o específico de un SDA)."
+  ],
+  "truco": [
+   "Con fechas, resta tres meses al vencimiento: el contrato termina el 1 de septiembre, así que el anuncio debía estar publicado a más tardar el 1 de junio. El 15 de junio es tarde."
+  ],
+  "razona": [
+   "El contrato vence el 1 de septiembre de 2026.",
+   "Tres meses antes: 1 de junio de 2026.",
+   "El anuncio se publicó el 15 de junio, 15 días después de ese límite.",
+   "No se cumple la condición de diligencia: no cabe la prórroga excepcional."
+  ]
+ },
+ "pr-12-023": {
+  "justificaciones": [
+   "No. Cinco años no es el plazo de la concesión de servicios no sanitaria: son veinticinco (**art. 29.6.b**).",
+   "No. Diez años es para servicios sanitarios sin obras (**art. 29.6.c**).",
+   "Es esta. Una cafetería es un servicio no sanitario sin obra: veinticinco años como máximo, prórrogas incluidas (**art. 29.6.b**).",
+   "No. Cuarenta años es para obras y para servicios que incluyan obras (**art. 29.6.a**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "pr-12-024": {
+  "justificaciones": [
+   "No. Cinco años es el de suministros y servicios. Esta concesión incluye obras y llega a cuarenta (**art. 29.6.a**).",
+   "No. Diez años es para servicios sanitarios sin obras, y aquí hay obras (**art. 29.6.c**).",
+   "No. Veinticinco años es para servicios sin obras (**art. 29.6.b**).",
+   "Es esta. Cuarenta años, porque la concesión incluye ejecución de obras y explotación del servicio (**art. 29.6.a**), aunque sea sanitario."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "pr-12-025": {
+  "justificaciones": [
+   "No. Los contratos menores no pueden prorrogarse, y el límite no es de seis meses sino de un año (**art. 29.8**).",
+   "No. No cabe prórroga alguna, aunque el contrato dure menos de un año (**art. 29.8**).",
+   "No. No cabe prórroga, y el límite de duración es de un año, no de dos (**art. 29.8**).",
+   "Es esta. Ninguno: los contratos menores no admiten prórroga y duran como máximo un año (**art. 29.8**)."
+  ],
+  "en_clase": [
+   "Para el test: los contratos menores no pueden durar más de 1 año ni prorrogarse, sea cual sea su duración pactada. Excepción de 2022: un servicio complementario de un contrato menor de obras (ejemplo: la dirección facultativa de una obra menor) puede ser menor aunque pase del año, hasta 30 meses, si el exceso se debe al plazo de garantía y a la liquidación."
+  ],
+  "truco": [
+   "Menor = un año, sin prórroga. Si una opción da un plazo de prórroga a un contrato menor, está mal sea cual sea la cifra. La única excepción es el servicio complementario de una obra menor, hasta 30 meses."
+  ]
+ },
+ "pr-12-026": {
+  "justificaciones": [
+   "Es esta. Un servicio complementario de un contrato menor de obras puede tramitarse como menor aunque pase del año, hasta 30 meses, si el exceso se debe al plazo de garantía y a la liquidación (**art. 29.7**, último párrafo).",
+   "No. No es el máximo: el tope es de 30 meses, no de 24 (**art. 29.7**).",
+   "No. Es menos de lo que permite la excepción: 30 meses (**art. 29.7**).",
+   "No. Doce meses es el límite general de un contrato menor (**art. 29.8**), pero aquí se aplica la excepción de los servicios complementarios, que llega a treinta."
+  ],
+  "ojo": "El art. 29.7 permite hasta 30 meses a los servicios complementarios de un contrato menor de obras, con dos condiciones: que cumpla el art. 118 y que el exceso sobre el año se deba solo al plazo de garantía y a la liquidación. Aquí se dan las dos.",
+  "en_clase": [
+   "Para el test: los contratos menores no pueden durar más de 1 año ni prorrogarse, sea cual sea su duración pactada. Excepción de 2022: un servicio complementario de un contrato menor de obras (ejemplo: la dirección facultativa de una obra menor) puede ser menor aunque pase del año, hasta 30 meses, si el exceso se debe al plazo de garantía y a la liquidación."
+  ],
+  "truco": [
+   "Menor = un año, sin prórroga. Si una opción da un plazo de prórroga a un contrato menor, está mal sea cual sea la cifra. La única excepción es el servicio complementario de una obra menor, hasta 30 meses."
+  ],
+  "revisar": "La respuesta guardada era 12 meses (d), pero el art. 29.7 permite 30 meses a este tipo de servicio complementario. Se ha cambiado a 30 meses (a). Si tu plantilla oficial dice 12, revísalo.",
+  "correcta": 0
+ },
+ "of-01-009": {
+  "justificaciones": [
+   "No. El máximo no es de cuatro años, sino de cinco (**art. 29.4**).",
+   "Es esta. Cinco años como máximo, incluidas las prórrogas (**art. 29.4**).",
+   "No. Seis años no es el máximo general (**art. 29.4**).",
+   "No. Las prórrogas están incluidas en los cinco años, no se suman a ellos (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5).",
+   "Pueden pasar de 5 años, excepcionalmente: cuando lo exija la amortización de inversiones del contrato; el mantenimiento vinculado a la compra de un bien que solo puede prestar el fabricante (ejemplo de clase: una impresora); los servicios a las personas, si cambiar de prestador perjudica el trato al usuario (ejemplo: asistencia psicológica); y los servicios complementarios de obras o suministros (ejemplo: la dirección facultativa), que duran lo que el contrato principal más los trabajos de liquidación."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "of-01-010": {
+  "justificaciones": [
+   "No. Treinta años queda por debajo del límite legal, que es de cuarenta (**art. 29.6.a**).",
+   "No. Cincuenta años supera el límite legal de cuarenta (**art. 29.6.a**).",
+   "Es esta. Las concesiones de obras no pueden exceder de cuarenta años, prórrogas incluidas (**art. 29.6.a**).",
+   "No. Sesenta años supera el límite legal de cuarenta (**art. 29.6.a**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "of-01-011": {
+  "justificaciones": [
+   "Es esta. En ningún caso puede producirse la prórroga por consentimiento tácito de las partes (**art. 29.2**).",
+   "No. Es justo lo contrario de lo que dice la ley (**art. 29.2**).",
+   "No. Ni siquiera los pliegos pueden admitir la prórroga tácita: la prohibición es absoluta (**art. 29.2**).",
+   "No. La duración del contrato no cambia la regla: nunca cabe prórroga tácita (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: solo se puede prorrogar si el pliego lo prevé. No hay límite al número de prórrogas ni a la duración de cada una: el único límite es que duración inicial más prórrogas no pase del máximo legal. Durante la prórroga el contrato no cambia, y la prórroga siempre es expresa, nunca tácita."
+  ],
+  "truco": [
+   "La prórroga tácita está prohibida en todos los casos, ni siquiera si lo prevé el pliego. Las opciones con «salvo que...» son falsas."
+  ]
+ },
+ "of-01-014": {
+  "justificaciones": [
+   "Es esta. Cinco años como máximo, prórrogas incluidas (**art. 29.4**).",
+   "No. Las prórrogas no se suman a los cinco años (**art. 29.4**).",
+   "No. Cuatro años más dos no es la regla legal (**art. 29.4**).",
+   "No. Seis años no es el máximo general (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "of-01-021": {
+  "justificaciones": [
+   "No. Un servicio de prestación sucesiva dura como máximo cinco años con prórrogas: tres más tres son seis (**art. 29.4**).",
+   "No. El preaviso mínimo es de dos meses, no de tres (**art. 29.2**).",
+   "No. Nunca cabe prórroga por consentimiento tácito (**art. 29.2**).",
+   "Es esta. La prórroga no obliga al contratista si la Administración se ha demorado más de seis meses en el pago (**art. 29.2**, **art. 198.6**)."
+  ],
+  "en_clase": [
+   "Para el test: aunque haya preaviso en plazo, la prórroga no es obligatoria para el contratista si la Administración se ha demorado más de 6 meses en pagar (causa de resolución del art. 198.6).",
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor.",
+   "La prórroga tácita está prohibida en todos los casos, ni siquiera si lo prevé el pliego. Las opciones con «salvo que...» son falsas."
+  ]
+ },
+ "of-01-022": {
+  "justificaciones": [
+   "No. Un mes no es el preaviso legal (**art. 29.2**).",
+   "Es esta. El preaviso debe ser de al menos dos meses, salvo que el pliego fije uno mayor (**art. 29.2**).",
+   "No. Tres meses no es el mínimo legal: el pliego podría fijarlo, pero la ley exige dos (**art. 29.2**).",
+   "No. Quince días hábiles no es el preaviso legal, y además el plazo se cuenta en meses (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la prórroga la acuerda el órgano de contratación y es obligatoria para el contratista si se le preavisa con al menos 2 meses de antelación (o más, si lo fija el pliego). Sin preaviso no es obligatoria. No hace falta preaviso en contratos de duración inferior a 2 meses."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "of-01-027": {
+  "justificaciones": [
+   "No. Diez años es el máximo de los servicios sanitarios sin obras, no de esta concesión (**art. 29.6.c**).",
+   "No. Veinte años no es ningún tope legal (**art. 29.6**).",
+   "No. Treinta años no es ningún tope legal (**art. 29.6**).",
+   "Es esta. Cuarenta años como máximo, prórrogas incluidas, si comprenden obras y explotación del servicio (**art. 29.6.a**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "pr-25-010": {
+  "justificaciones": [
+   "Es esta. La prórroga en ningún caso puede producirse por consentimiento tácito (**art. 29.2**).",
+   "No. El preaviso es de al menos dos meses, no de tres (**art. 29.2**).",
+   "No. La prórroga la acuerda el órgano de contratación y es obligatoria para el empresario si hay preaviso en plazo (**art. 29.2**).",
+   "No. La tramitación anticipada no impide prever prórrogas (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: solo se puede prorrogar si el pliego lo prevé. No hay límite al número de prórrogas ni a la duración de cada una: el único límite es que duración inicial más prórrogas no pase del máximo legal. Durante la prórroga el contrato no cambia, y la prórroga siempre es expresa, nunca tácita.",
+   "Para el test: la prórroga la acuerda el órgano de contratación y es obligatoria para el contratista si se le preavisa con al menos 2 meses de antelación (o más, si lo fija el pliego). Sin preaviso no es obligatoria. No hace falta preaviso en contratos de duración inferior a 2 meses."
+  ],
+  "truco": [
+   "La prórroga tácita está prohibida en todos los casos, ni siquiera si lo prevé el pliego. Las opciones con «salvo que...» son falsas."
+  ]
+ },
+ "vo-01-032": {
+  "justificaciones": [
+   "No. El máximo es de cinco años, no de cuatro (**art. 29.5**).",
+   "No. El máximo es de cinco años, no de dos (**art. 29.5**).",
+   "Es esta. El arrendamiento de bienes muebles no puede exceder de cinco años, prórrogas incluidas (**art. 29.5**).",
+   "No. El máximo es de cinco años, no de diez (**art. 29.5**). Diez años es la concesión de servicios sanitarios sin obras."
+  ],
+  "ojo": "Esta pregunta pide lo que NO puede excederse. El máximo del arrendamiento coincide con el de suministros: cinco años.",
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "vo-01-033": {
+  "justificaciones": [
+   "No. Un servicio dura como máximo cinco años con prórrogas, y tres más tres son seis (**art. 29.4**).",
+   "No. El preaviso es de dos meses, no de uno (**art. 29.2**).",
+   "No. Nunca cabe prórroga por consentimiento tácito (**art. 29.2**).",
+   "Es esta. No es obligatoria para el contratista si la Administración se ha demorado más de seis meses en el pago (**art. 29.2**, **art. 198.6**)."
+  ],
+  "en_clase": [
+   "Para el test: aunque haya preaviso en plazo, la prórroga no es obligatoria para el contratista si la Administración se ha demorado más de 6 meses en pagar (causa de resolución del art. 198.6).",
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "vo-01-034": {
+  "justificaciones": [
+   "No. El máximo es de nueve meses, no de doce (**art. 29.4**).",
+   "No. El máximo es de nueve meses y exige que el anuncio del nuevo contrato se haya publicado con tres meses de antelación (**art. 29.4**).",
+   "Es esta. Hasta nueve meses, si el anuncio del nuevo contrato se publicó con una antelación mínima de tres meses (**art. 29.4**).",
+   "No. La antelación mínima es de tres meses, no de seis (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "Para el test: si vence el contrato y, por incidencias imprevisibles en la adjudicación del nuevo, aún no hay adjudicatario, se puede prorrogar el contrato hasta 9 meses (aunque no tuviera prórroga prevista). Condición de diligencia: el anuncio del nuevo contrato debe haberse publicado al menos 3 meses antes de que acabe el contrato anterior (15 días antes de la invitación, si es un contrato basado en acuerdo marco o específico de un SDA)."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "vo-01-035": {
+  "justificaciones": [
+   "No. Treinta años no es el tope (**art. 29.6.a**).",
+   "No. Cincuenta años supera el tope (**art. 29.6.a**).",
+   "Es esta. Cuarenta años, prórrogas incluidas (**art. 29.6.a**).",
+   "No. Sesenta años supera el tope (**art. 29.6.a**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "vo-01-036": {
+  "justificaciones": [
+   "No. Diez años es el máximo de las concesiones de servicios sanitarios, no de esta (**art. 29.6.c**).",
+   "No. Quince años no es ningún límite de este artículo (**art. 29.6**).",
+   "Es esta. Veinticinco años para concesiones de servicios no relacionados con la prestación de servicios sanitarios (**art. 29.6.b**).",
+   "No. Treinta y cinco años no es un límite de la ley (**art. 29.6**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "pr-27-014": {
+  "justificaciones": [
+   "No. Veinticinco años es el máximo de la concesión de servicios que no es sanitaria (**art. 29.6.b**).",
+   "No. Cuarenta años es el máximo de las concesiones de obras y de las de servicios que incluyan obras (**art. 29.6.a**).",
+   "Es esta. Las concesiones de servicios sanitarios (sin obra previa) no pueden pasar de diez años, prórrogas incluidas (**art. 29.6.c**).",
+   "No. Ninguna concesión de la LCSP tiene sesenta años de plazo máximo (**art. 29.6**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ],
+  "revisar": ""
+ },
+ "pr-27-023": {
+  "justificaciones": [
+   "No. El valor estimado de las obras no determina la exención del preaviso (**art. 29.2**).",
+   "Es esta. Los contratos de duración inferior a dos meses quedan exentos del preaviso de dos meses (**art. 29.2**).",
+   "No. Una prórroga previa no elimina el preaviso (**art. 29.2**).",
+   "No. Que la prórroga esté prevista en el pliego no exime del preaviso de al menos dos meses (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la prórroga la acuerda el órgano de contratación y es obligatoria para el contratista si se le preavisa con al menos 2 meses de antelación (o más, si lo fija el pliego). Sin preaviso no es obligatoria. No hace falta preaviso en contratos de duración inferior a 2 meses."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "pr-38-020": {
+  "justificaciones": [
+   "No. Aunque el valor es de 12.000 €, la prórroga lo impide: los menores no pueden prorrogarse (**art. 29.8**).",
+   "No. No puede tramitarse como menor por la prórroga, y el simplificado ordinario no es la solución para un servicio de ese importe (**art. 29.8**).",
+   "No. El contrato no cumple los requisitos del menor, por la prórroga (**art. 29.8**).",
+   "Es esta. El valor estimado es inferior a 15.000 €, pero el contrato tiene prórroga y los menores no la admiten (**arts. 29.8 y 118.1**)."
+  ],
+  "en_clase": [
+   "Para el test: los contratos menores no pueden durar más de 1 año ni prorrogarse, sea cual sea su duración pactada. Excepción de 2022: un servicio complementario de un contrato menor de obras (ejemplo: la dirección facultativa de una obra menor) puede ser menor aunque pase del año, hasta 30 meses, si el exceso se debe al plazo de garantía y a la liquidación."
+  ],
+  "truco": [
+   "Menor = un año, sin prórroga. Si una opción da un plazo de prórroga a un contrato menor, está mal sea cual sea la cifra. La única excepción es el servicio complementario de una obra menor, hasta 30 meses."
+  ]
+ },
+ "pr-22-017": {
+  "justificaciones": [
+   "No. El anuncio se publicó el 15 de enero de 2026, más de tres meses antes del 1 de mayo, así que sí se cumple la antelación (**art. 29.4**).",
+   "No. No hace falta que el contrato previera prórrogas: esta prórroga excepcional vale aunque el contrato no las contemple (**art. 29.4**).",
+   "Es esta. Se prorroga hasta que comience la ejecución del nuevo contrato y, en todo caso, un máximo de nueve meses (**art. 29.4**).",
+   "No. El máximo es de nueve meses, no de tres (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "Para el test: si vence el contrato y, por incidencias imprevisibles en la adjudicación del nuevo, aún no hay adjudicatario, se puede prorrogar el contrato hasta 9 meses (aunque no tuviera prórroga prevista). Condición de diligencia: el anuncio del nuevo contrato debe haberse publicado al menos 3 meses antes de que acabe el contrato anterior (15 días antes de la invitación, si es un contrato basado en acuerdo marco o específico de un SDA)."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ],
+  "razona": [
+   "Vencimiento: 1 de mayo de 2026. Tres meses antes: 1 de febrero de 2026.",
+   "El anuncio se publicó el 15 de enero, antes de ese límite: cumple la diligencia.",
+   "Por tanto, cabe la prórroga excepcional, hasta nueve meses."
+  ]
+ },
+ "pr-22-022": {
+  "justificaciones": [
+   "No. El tope de cinco años incluye las prórrogas, no se suman a ellos (**art. 29.5**).",
+   "No. El límite no es de cuatro años, es de cinco (**art. 29.5**).",
+   "Es esta. El arrendamiento de bienes muebles no puede exceder de cinco años, incluidas las prórrogas (**art. 29.5**).",
+   "No. Cuatro años no es el límite legal: es de cinco (**art. 29.5**)."
+  ],
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "pr-22-030": {
+  "justificaciones": [
+   "Es esta. La concesión de servicios sanitarios sin obras tiene un máximo de diez años (**art. 29.6.c**).",
+   "No. Quince años no es un límite legal (**art. 29.6**).",
+   "No. Veinticinco años es el máximo de las concesiones de servicios no sanitarias (**art. 29.6.b**).",
+   "No. Cuarenta años es el máximo de las concesiones de obras (**art. 29.6.a**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ],
+  "revisar": ""
+ },
+ "pr-59-009": {
+  "justificaciones": [
+   "No. El 20 % no es el tope supletorio: es el umbral a partir del cual la subcontratación exige contrato escrito y autorización (**art. 29.2 y 29.3 LGS**).",
+   "Es esta. Si la normativa permite subcontratar sin indicar porcentaje, no puede pasar del 50 % del importe de la actividad subvencionada (**art. 29.2 LGS**).",
+   "No. La normativa no tiene que indicarlo obligatoriamente: si no lo hace, rige el 50 % supletorio (**art. 29.2 LGS**).",
+   "No. El 70 % no aparece en la ley: el tope supletorio es del 50 % (**art. 29.2 LGS**)."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.2 de la Ley 38/2003",
+  "revisar": ""
+ },
+ "pr-59-010": {
+  "justificaciones": [
+   "No. El importe de la subvención debe superar 60.000 €, no 40.000 € (**art. 29.3 LGS**).",
+   "Es esta. Hace falta contrato escrito y autorización previa cuando lo concertado exceda del 20 % del importe de la subvención y esta pase de 60.000 € (**art. 29.3 LGS**).",
+   "No. El porcentaje es del 20 %, no del 50 %, y los 20.000 € tampoco son la cifra (**art. 29.3 LGS**).",
+   "No. Los 60.000 € sí son correctos, pero el porcentaje es del 20 %, no del 50 % (**art. 29.3 LGS**)."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.3 de la Ley 38/2003"
+ },
+ "pr-60-014": {
+  "justificaciones": [
+   "No. No siempre se puede subcontratar: solo si la normativa reguladora lo prevé (**art. 29.2 LGS**).",
+   "No. Sí se puede subcontratar, si la normativa reguladora lo prevé (**art. 29.2 LGS**).",
+   "Es esta. Únicamente cuando la normativa reguladora de la subvención así lo prevea (**art. 29.2 LGS**).",
+   "No. No basta la autorización expresa del órgano concedente si la normativa no lo prevé (**art. 29.2 LGS**). La autorización previa del 29.3 es un requisito añadido, no sustituye a la previsión."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.2 de la Ley 38/2003"
+ },
+ "pr-66-064": {
+  "justificaciones": [
+   "No. Veinticinco años es para concesiones de servicios no sanitarias que no incluyen obras (**art. 29.6.b**).",
+   "No. Diez años es para servicios sanitarios sin ejecución de obras (**art. 29.6.c**), y aquí hay obras.",
+   "Es esta. Si la concesión comprende ejecución de obras y explotación del servicio, el máximo es de cuarenta años, aunque el servicio sea sanitario (**art. 29.6.a**).",
+   "No. Quince años no es un plazo legal en este artículo (**art. 29.6**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "of-10-025": {
+  "justificaciones": [
+   "No. Ni el 25 % ni los 100.000 € son los umbrales: son el 20 % y los 60.000 € (**art. 29.3 LGS**).",
+   "Es esta. Cuando lo concertado exceda del 20 % del importe de la subvención y ese importe sea superior a 60.000 € (**art. 29.3 LGS**).",
+   "No. El importe de la subvención debe superar 60.000 €, no 18.000 €. Esa es la cifra del contrato menor, que no se aplica aquí (**art. 29.3 LGS**).",
+   "No. La ley fija sus propios umbrales y no remite al contrato menor de la LCSP (**art. 29.3 LGS**)."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.3 de la Ley 38/2003"
+ },
+ "au-28-003": {
+  "justificaciones": [
+   "Es esta. Puede subcontratar, total o parcialmente, cuando la normativa reguladora de la subvención lo prevea (**art. 29.2 LGS**).",
+   "No. No se limita a lo parcial: la ley dice «total o parcialmente» (**art. 29.2 LGS**).",
+   "No. Sí es posible subcontratar si la normativa lo prevé (**art. 29.2 LGS**).",
+   "No. No se limita a lo total: la ley dice «total o parcialmente» (**art. 29.2 LGS**)."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.2 de la Ley 38/2003",
+  "revisar": ""
+ },
+ "of-10-001": {
+  "justificaciones": [
+   "No. El tope supletorio es del 50 %, no del 20 % (**art. 29.2 LGS**).",
+   "No. El tope supletorio es del 50 %, no del 30 % (**art. 29.2 LGS**).",
+   "No. El tope supletorio es del 50 %, no del 40 % (**art. 29.2 LGS**).",
+   "Es esta. Sin límite en las bases, no puede superar el 50 % del importe de la actividad subvencionada (**art. 29.2 LGS**)."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.2 de la Ley 38/2003"
+ },
+ "pr-24-006": {
+  "justificaciones": [
+   "Es esta. Si la concesión de servicios lleva aparejada la ejecución de obras, el máximo es de cuarenta años, aunque el servicio sea sanitario (**art. 29.6.a**).",
+   "No. Veinticinco años es el máximo de la concesión de servicios genérica, sin obras (**art. 29.6.b**).",
+   "No. Cinco años no es el límite de las concesiones (**art. 29.6**).",
+   "No. Diez años es el máximo de los servicios sanitarios sin obras, y aquí hay obras (**art. 29.6.c**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "pr-24-007": {
+  "justificaciones": [
+   "No. Seis años excede el límite legal de cinco (**art. 29.4**).",
+   "Es esta. Cinco años como máximo, incluyendo las posibles prórrogas (**art. 29.4**).",
+   "No. Un año es el límite de los contratos menores, no de estos (**art. 29.8**).",
+   "No. Las prórrogas computan dentro del límite, no se excluyen (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "pr-24-019": {
+  "justificaciones": [
+   "No. Veinticinco años es el tope de la concesión de servicios genérica, no el de obras (**art. 29.6.b**).",
+   "Es esta. Las concesiones de obras tienen un máximo de cuarenta años, prórrogas incluidas (**art. 29.6.a**).",
+   "No. Cincuenta años excede el límite (**art. 29.6.a**).",
+   "No. Sesenta años excede el límite (**art. 29.6.a**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "au-04-001": {
+  "justificaciones": [
+   "No. Diez años es el máximo de la concesión de servicios sanitarios (**art. 29.6.c**), no de un suministro.",
+   "No. Cuatro años no es el plazo del **art. 29.4**: es de cinco.",
+   "Es esta. Los contratos de suministro y de servicios de prestación sucesiva tienen un plazo máximo de cinco años, prórrogas incluidas (**art. 29.4**).",
+   "No. Tres años no es el plazo del **art. 29.4**: es de cinco."
+  ],
+  "ojo": "Cinco años es el máximo general, pero el propio artículo permite superarlo en casos justificados, por ejemplo para recuperar inversiones.",
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5).",
+   "Pueden pasar de 5 años, excepcionalmente: cuando lo exija la amortización de inversiones del contrato; el mantenimiento vinculado a la compra de un bien que solo puede prestar el fabricante (ejemplo de clase: una impresora); los servicios a las personas, si cambiar de prestador perjudica el trato al usuario (ejemplo: asistencia psicológica); y los servicios complementarios de obras o suministros (ejemplo: la dirección facultativa), que duran lo que el contrato principal más los trabajos de liquidación."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "au-04-003": {
+  "justificaciones": [
+   "No. Son un año, no seis meses, y no se pueden prorrogar (**art. 29.8**).",
+   "No. Acierta con el año, pero los menores no admiten prórroga (**art. 29.8**).",
+   "No. Se prohíbe la prórroga, pero el límite es un año, no seis meses (**art. 29.8**).",
+   "Es esta. El **art. 29.8** dice que los contratos menores no podrán tener una duración superior a un año ni ser objeto de prórroga."
+  ],
+  "en_clase": [
+   "Para el test: los contratos menores no pueden durar más de 1 año ni prorrogarse, sea cual sea su duración pactada. Excepción de 2022: un servicio complementario de un contrato menor de obras (ejemplo: la dirección facultativa de una obra menor) puede ser menor aunque pase del año, hasta 30 meses, si el exceso se debe al plazo de garantía y a la liquidación."
+  ],
+  "truco": [
+   "Menor = un año, sin prórroga. Si una opción da un plazo de prórroga a un contrato menor, está mal sea cual sea la cifra. La única excepción es el servicio complementario de una obra menor, hasta 30 meses."
+  ]
+ },
+ "au-04-004": {
+  "justificaciones": [
+   "Es esta. El **art. 29.6.c** fija un máximo de diez años, incluidas las prórrogas, para las concesiones de servicios sanitarios sin obras.",
+   "No. Treinta años no es ninguno de los plazos del **art. 29.6**.",
+   "No. Cinco años es el plazo de suministros y servicios (**art. 29.4**), no el de las concesiones.",
+   "No. Veinte años no es ninguno de los plazos: el de servicios no sanitarios es veinticinco (**art. 29.6.b**)."
+  ],
+  "ojo": "Tres plazos máximos en concesiones: 40 años (obras o servicios con obras), 25 años (servicios no sanitarios) y 10 años (servicios sanitarios).",
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "au-04-005": {
+  "justificaciones": [
+   "No. El pliego no puede permitirlo: el **art. 29.2** lo prohíbe de forma absoluta.",
+   "No. No hay ninguna excepción por informe del responsable del contrato (**art. 29.2**).",
+   "Es esta. El **art. 29.2** dice: «en ningún caso podrá producirse la prórroga por el consentimiento tácito de las partes».",
+   "No. El art. 45 de la LCSP no dice eso: es el del recurso especial. La prohibición de prórroga tácita está en el **art. 29.2**."
+  ],
+  "en_clase": [
+   "Para el test: solo se puede prorrogar si el pliego lo prevé. No hay límite al número de prórrogas ni a la duración de cada una: el único límite es que duración inicial más prórrogas no pase del máximo legal. Durante la prórroga el contrato no cambia, y la prórroga siempre es expresa, nunca tácita."
+  ],
+  "truco": [
+   "La prórroga tácita está prohibida en todos los casos, ni siquiera si lo prevé el pliego. Las opciones con «salvo que...» son falsas."
+  ]
+ },
+ "au-04-006": {
+  "justificaciones": [
+   "Es esta. El **art. 29.8** dice que los contratos menores no pueden durar más de un año ni ser objeto de prórroga.",
+   "No. Los menores no admiten prórroga, sea cual sea su duración inicial (**art. 29.8**).",
+   "No. El límite es de un año, no más (**art. 29.8**).",
+   "No. Acierta con el año, pero no admiten ninguna prórroga, ni siquiera una (**art. 29.8**)."
+  ],
+  "en_clase": [
+   "Para el test: los contratos menores no pueden durar más de 1 año ni prorrogarse, sea cual sea su duración pactada. Excepción de 2022: un servicio complementario de un contrato menor de obras (ejemplo: la dirección facultativa de una obra menor) puede ser menor aunque pase del año, hasta 30 meses, si el exceso se debe al plazo de garantía y a la liquidación."
+  ],
+  "truco": [
+   "Menor = un año, sin prórroga. Si una opción da un plazo de prórroga a un contrato menor, está mal sea cual sea la cifra. La única excepción es el servicio complementario de una obra menor, hasta 30 meses."
+  ]
+ },
+ "au-04-007": {
+  "justificaciones": [
+   "No. Tres años no es el plazo del **art. 29.4**: es de cinco.",
+   "No. Cuatro años tampoco: el máximo general son cinco (**art. 29.4**).",
+   "Es esta. Los contratos de suministros y servicios de prestación sucesiva tienen un máximo de cinco años, prórrogas incluidas (**art. 29.4**).",
+   "No. Seis años tampoco: el máximo general son cinco (**art. 29.4**)."
+  ],
+  "ojo": "En el art. 29.4 hay excepciones justificadas (recuperación de inversiones, servicios a las personas, mantenimiento por exclusividad). Pero la regla general es cinco años.",
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5).",
+   "Pueden pasar de 5 años, excepcionalmente: cuando lo exija la amortización de inversiones del contrato; el mantenimiento vinculado a la compra de un bien que solo puede prestar el fabricante (ejemplo de clase: una impresora); los servicios a las personas, si cambiar de prestador perjudica el trato al usuario (ejemplo: asistencia psicológica); y los servicios complementarios de obras o suministros (ejemplo: la dirección facultativa), que duran lo que el contrato principal más los trabajos de liquidación."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "au-04-008": {
+  "justificaciones": [
+   "No. El arrendamiento de bienes muebles tiene un límite de cinco años, incluidas las prórrogas (**art. 29.5**).",
+   "No. Los menores duran como máximo un año (**art. 29.8**).",
+   "No. Con carácter general, suministros y servicios de prestación sucesiva duran como máximo cinco años (**art. 29.4**).",
+   "Es esta. Las concesiones de servicios y de obras pueden durar mucho más de cinco años, hasta cuarenta (**art. 29.6**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra.",
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "au-04-010": {
+  "justificaciones": [
+   "No. Cuarenta años es para las concesiones de obras y de servicios que incluyan obras (**art. 29.6.a**).",
+   "Es esta. El **art. 29.6.b** fija veinticinco años, incluidas las prórrogas, para las concesiones de servicios no sanitarios.",
+   "No. Diez años es para las concesiones de servicios sanitarios (**art. 29.6.c**).",
+   "No. Cinco años es el límite de suministros y servicios (**art. 29.4**), no de las concesiones."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "au-28-014": {
+  "justificaciones": [
+   "No. Es al revés: solo se puede subcontratar cuando lo prevea la normativa reguladora, no «salvo que lo prohíba» (**art. 29.2 LGS**).",
+   "No. El 20 % no es el límite general: es el umbral a partir del cual se exigen requisitos (**art. 29.3 LGS**).",
+   "No. La ley no prohíbe siempre la subcontratación total: si las bases la prevén, puede ser total o parcial (**art. 29.2 LGS**).",
+   "Es esta. El beneficiario solo puede subcontratar, total o parcialmente, cuando la normativa reguladora así lo prevea (**art. 29.2 LGS**)."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.2 de la Ley 38/2003"
+ },
+ "au-28-015": {
+  "justificaciones": [
+   "No. El tope supletorio no es del 30 %, sino del 50 % (**art. 29.2 LGS**).",
+   "No. El 60 % no aparece en la ley: el tope supletorio es del 50 % (**art. 29.2 LGS**).",
+   "No. El 20 % es el umbral de la subcontratación sujeta a requisitos, no el tope supletorio (**art. 29.3 LGS**).",
+   "Es esta. Si las bases no fijan porcentaje, se puede subcontratar hasta el 50 % del importe de la actividad subvencionada (**art. 29.2 LGS**)."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.2 de la Ley 38/2003"
+ },
+ "au-28-024": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. Los contratistas quedan obligados solo ante el beneficiario, que es quien asume la total responsabilidad frente a la Administración (**art. 29.5 LGS**).",
+   "Es verdadera, así que no se marca. No se puede subcontratar con personas incursas en las prohibiciones del art. 13 (**art. 29.7.a LGS**).",
+   "Es verdadera, así que no se marca. No es subcontratación lo que el beneficiario necesita para hacer por sí mismo la actividad (**art. 29.1 LGS**).",
+   "Es verdadera, así que no se marca. No se puede fraccionar un contrato para eludir los requisitos (**art. 29.4 LGS**)."
+  ],
+  "ojo": "La trampa está en quién responde: los contratistas solo responden ante el beneficiario, y es el beneficiario el que asume la responsabilidad total.",
+  "truco": [
+   "Lista de prohibidos del art. 29.7 LGS (no se puede subcontratar con ellos): personas con prohibiciones del art. 13, quien cobró otra subvención por la misma actividad, intermediarios que cobran un porcentaje del coste, vinculados sin autorización y solicitantes no beneficiarios de la misma convocatoria."
+  ],
+  "precepto": "Art. 29.5 de la Ley 38/2003"
+ },
+ "au-28-025": {
+  "justificaciones": [
+   "No. La prohibición es con quien percibió otras subvenciones para esa misma actividad, no para otra distinta (**art. 29.7.b LGS**).",
+   "No. Solo está vetado quien pidió ayuda en la misma convocatoria y programa y no la obtuvo, no cualquier solicitante (**art. 29.7.e LGS**).",
+   "No. Con vinculadas sí se puede, si hay autorización expresa previa y el coste no supera el de la entidad vinculada (**art. 29.7.d LGS**).",
+   "Es esta. No se puede subcontratar con personas o entidades incursas en las prohibiciones del art. 13 (**art. 29.7.a LGS**)."
+  ],
+  "truco": [
+   "Lista de prohibidos del art. 29.7 LGS (no se puede subcontratar con ellos): personas con prohibiciones del art. 13, quien cobró otra subvención por la misma actividad, intermediarios que cobran un porcentaje del coste, vinculados sin autorización y solicitantes no beneficiarios de la misma convocatoria."
+  ],
+  "precepto": "Art. 29.7 de la Ley 38/2003"
+ },
+ "au-28-026": {
+  "justificaciones": [
+   "No. Se puede subcontratar con personas jurídicas siempre que no concurra una prohibición (**art. 29.7 LGS**).",
+   "No. Contratar con empresas del sector público no está prohibido por el art. 29 (**art. 29.7 LGS**).",
+   "Es esta. Está prohibido fraccionar un contrato para reducir su cuantía y eludir los requisitos (**art. 29.4 LGS**).",
+   "No. Los servicios de asesoría contable pueden subcontratarse, salvo los casos del **art. 29.7.c** (asesores pagados por porcentaje del coste)."
+  ],
+  "truco": [
+   "Lista de prohibidos del art. 29.7 LGS (no se puede subcontratar con ellos): personas con prohibiciones del art. 13, quien cobró otra subvención por la misma actividad, intermediarios que cobran un porcentaje del coste, vinculados sin autorización y solicitantes no beneficiarios de la misma convocatoria."
+  ],
+  "precepto": "Art. 29.4 de la Ley 38/2003"
+ },
+ "of-01-004": {
+  "justificaciones": [
+   "No. El plazo de cinco años incluye las prórrogas, no las excluye (**art. 29.4**).",
+   "Es esta. Los suministros y servicios de prestación sucesiva duran como máximo cinco años, incluyendo las prórrogas (**art. 29.4**).",
+   "No. Sí hay un plazo máximo de duración: cinco años (**art. 29.4**).",
+   "No. No son seis años. La excepción es el período de recuperación de inversiones, que no fija una cifra (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5).",
+   "Pueden pasar de 5 años, excepcionalmente: cuando lo exija la amortización de inversiones del contrato; el mantenimiento vinculado a la compra de un bien que solo puede prestar el fabricante (ejemplo de clase: una impresora); los servicios a las personas, si cambiar de prestador perjudica el trato al usuario (ejemplo: asistencia psicológica); y los servicios complementarios de obras o suministros (ejemplo: la dirección facultativa), que duran lo que el contrato principal más los trabajos de liquidación."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "pr-14-004": {
+  "justificaciones": [
+   "No. No excede: dos años más tres de prórroga suman cinco, que es el máximo del arrendamiento de bienes muebles (**art. 29.5**).",
+   "No. La LCSP no exige que la prórroga sea igual o menor que el plazo inicial (**art. 29.2**).",
+   "No. La opción de compra no es requisito para la duración (**art. 29.5**).",
+   "Es esta. Dos años más tres de prórroga son cinco, dentro del límite del arrendamiento (**art. 29.5**)."
+  ],
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ],
+  "razona": [
+   "Duración inicial: 2 años. Prórroga: 3 años.",
+   "Total: 2 + 3 = 5 años.",
+   "El arrendamiento de bienes muebles puede durar hasta 5 años con prórrogas: se cumple justo en el límite."
+  ]
+ },
+ "pr-14-005": {
+  "justificaciones": [
+   "No. No es obligatoria para la Administración: ella decide si prorroga (**art. 29.2**).",
+   "No. No es solo para la Administración: obliga al contratista (**art. 29.2**).",
+   "Es esta. La prórroga se acuerda por el órgano de contratación y es obligatoria para el empresario, si hay preaviso en plazo (**art. 29.2**).",
+   "No. No hace falta el consentimiento del contratista si se le preavisa a tiempo, y la prórroga tácita está prohibida (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la prórroga la acuerda el órgano de contratación y es obligatoria para el contratista si se le preavisa con al menos 2 meses de antelación (o más, si lo fija el pliego). Sin preaviso no es obligatoria. No hace falta preaviso en contratos de duración inferior a 2 meses."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "pr-14-006": {
+  "justificaciones": [
+   "Es esta. Preaviso de al menos dos meses, salvo que el pliego fije uno mayor (**art. 29.2**).",
+   "No. Son dos meses, no tres, salvo que el pliego diga otra cosa (**art. 29.2**).",
+   "No. Está prohibida la prórroga por consentimiento tácito (**art. 29.2**).",
+   "No. Sí hay preaviso, y la prórroga es obligatoria para el contratista sin necesidad de su consentimiento expreso (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la prórroga la acuerda el órgano de contratación y es obligatoria para el contratista si se le preavisa con al menos 2 meses de antelación (o más, si lo fija el pliego). Sin preaviso no es obligatoria. No hace falta preaviso en contratos de duración inferior a 2 meses."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "pr-14-015": {
+  "justificaciones": [
+   "No. No excede de lo permitido: hasta cinco años no necesita justificación, y por encima se admite si la inversión lo justifica (**art. 29.6**).",
+   "No. Cincuenta años no existe como tope: el máximo es de cuarenta, y solo con obras (**art. 29.6**).",
+   "No. Cuarenta años es el máximo de las concesiones de obras, y esta cafetería es un servicio sin obras, con tope de veinticinco (**art. 29.6.b**).",
+   "Es esta. En concesiones de más de cinco años, la duración no puede exceder de lo razonable para recuperar la inversión más un rendimiento (**art. 29.6**), con el tope de veinticinco años."
+  ],
+  "ojo": "La concesión de servicios sin obra tiene un máximo de 25 años. Por encima de cinco años, la duración hay que justificarla con la recuperación de la inversión.",
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ },
+ "pr-65-007": {
+  "justificaciones": [
+   "No. El máximo no es de cuatro años, es de cinco (**art. 29.4**).",
+   "Es esta. Los contratos de servicios de prestación sucesiva duran como máximo cinco años, incluyendo las prórrogas (**art. 29.4**).",
+   "No. No son cuatro años ni se excluyen las prórrogas (**art. 29.4**).",
+   "No. Los cinco años incluyen las prórrogas, no se suman a ellas (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "pr-65-011": {
+  "justificaciones": [
+   "No. La prórroga no puede producirse por consentimiento tácito (**art. 29.2**).",
+   "Es esta. La acuerda el órgano de contratación y es obligatoria para el empresario, si se le preavisa al menos con dos meses (**art. 29.2**).",
+   "No. Es obligatoria para el empresario si hay preaviso, no potestativa, y sí hace falta preaviso (**art. 29.2**).",
+   "No. No es potestativa para el empresario: es obligatoria con el preaviso en plazo (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la prórroga la acuerda el órgano de contratación y es obligatoria para el contratista si se le preavisa con al menos 2 meses de antelación (o más, si lo fija el pliego). Sin preaviso no es obligatoria. No hace falta preaviso en contratos de duración inferior a 2 meses."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "au-10-006": {
+  "justificaciones": [
+   "Es esta. Los contratos menores no pueden durar más de un año ni prorrogarse (**art. 29.8**).",
+   "No. El límite es un año, no cinco (**art. 29.8**).",
+   "No. El límite es un año, no dos (**art. 29.8**).",
+   "No. Un año sí, pero sin posibilidad de prórroga (**art. 29.8**)."
+  ],
+  "en_clase": [
+   "Para el test: los contratos menores no pueden durar más de 1 año ni prorrogarse, sea cual sea su duración pactada. Excepción de 2022: un servicio complementario de un contrato menor de obras (ejemplo: la dirección facultativa de una obra menor) puede ser menor aunque pase del año, hasta 30 meses, si el exceso se debe al plazo de garantía y a la liquidación."
+  ],
+  "truco": [
+   "Menor = un año, sin prórroga. Si una opción da un plazo de prórroga a un contrato menor, está mal sea cual sea la cifra. La única excepción es el servicio complementario de una obra menor, hasta 30 meses."
+  ]
+ },
+ "vo-15-010": {
+  "justificaciones": [
+   "No. El umbral es de 60.000 €, no de 50.000 € (**art. 29.3 LGS**).",
+   "No. El porcentaje es del 20 %, no del 30 % (**art. 29.3 LGS**).",
+   "No. El importe debe ser superior a 60.000 €, no igual o superior (**art. 29.3 LGS**).",
+   "Es esta. Más del 20 % del importe de la subvención y más de 60.000 € (**art. 29.3 LGS**)."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.3 de la Ley 38/2003"
+ },
+ "pr-57-015": {
+  "justificaciones": [
+   "No. Es justo lo contrario de lo que dice el **art. 29.2 LGS**: se puede subcontratar total o parcialmente cuando la normativa lo prevea.",
+   "Es esta. El beneficiario puede subcontratar total o parcialmente, y solo cuando la normativa reguladora lo prevea. La frase es falsa por decir «parcialmente» solo (**art. 29.2 LGS**)."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.2 de la Ley 38/2003"
+ },
+ "pr-57-016": {
+  "justificaciones": [
+   "Es esta. Los contratistas quedan obligados solo ante el beneficiario, que asume la total responsabilidad de la ejecución frente a la Administración (**art. 29.5 LGS**).",
+   "No. Esta frase es literal del **art. 29.5 LGS**, así que es verdadera."
+  ],
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.5 de la Ley 38/2003"
+ },
+ "pr-57-017": {
+  "justificaciones": [
+   "No. En ningún caso se puede subcontratar con personas incursas en las prohibiciones del art. 13, aunque las bases lo digan (**art. 29.7.a LGS**).",
+   "Es esta. La frase es falsa: las bases no pueden permitir subcontratar con personas incursas en las prohibiciones del art. 13 (**art. 29.7.a LGS**)."
+  ],
+  "truco": [
+   "Lista de prohibidos del art. 29.7 LGS (no se puede subcontratar con ellos): personas con prohibiciones del art. 13, quien cobró otra subvención por la misma actividad, intermediarios que cobran un porcentaje del coste, vinculados sin autorización y solicitantes no beneficiarios de la misma convocatoria."
+  ],
+  "precepto": "Art. 29.7 de la Ley 38/2003"
+ },
+ "pr-53-010": {
+  "justificaciones": [
+   "No. La excepción del preaviso es para contratos de menos de dos meses, y este dura seis (**art. 29.2**).",
+   "No. El preaviso mínimo no es de seis meses (**art. 29.2**).",
+   "No. Tampoco de tres meses: el mínimo legal es de dos (**art. 29.2**).",
+   "Es esta. El preaviso debe producirse al menos con dos meses de antelación al fin del contrato (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: la prórroga la acuerda el órgano de contratación y es obligatoria para el contratista si se le preavisa con al menos 2 meses de antelación (o más, si lo fija el pliego). Sin preaviso no es obligatoria. No hace falta preaviso en contratos de duración inferior a 2 meses."
+  ],
+  "truco": [
+   "Lo que más se confunde es el preaviso: son dos meses, no uno ni tres. El pliego solo puede poner un plazo mayor, nunca menor."
+  ]
+ },
+ "vo-07-015": {
+  "justificaciones": [
+   "No. El tope supletorio es del 50 %, no del 20 % (**art. 29.2 LGS**).",
+   "No. El tope supletorio es del 50 %, no del 30 % (**art. 29.2 LGS**).",
+   "No. El tope supletorio es del 50 %, no del 40 % (**art. 29.2 LGS**).",
+   "Es esta. Si las bases no fijan límite, hasta el 50 % del importe de la actividad subvencionada (**art. 29.2 LGS**)."
+  ],
+  "ojo": "El enunciado cita el Reglamento, pero ya lo dice la propia LGS (art. 29.2).",
+  "truco": [
+   "Subcontratación de subvenciones (Ley 38/2003, art. 29), cuatro cifras: 50 % si las bases no dicen nada, 20 % y 60.000 € para exigir contrato escrito y autorización previa. Las dos condiciones a la vez: el 20 % del importe de la subvención y que la subvención pase de 60.000 €."
+  ],
+  "precepto": "Art. 29.2 de la Ley 38/2003"
+ },
+ "vo-08-019": {
+  "justificaciones": [
+   "Es esta. Nunca cabe prórroga por consentimiento tácito de las partes (**art. 29.2**).",
+   "No. La prórroga puede acordarse por el órgano de contratación de forma expresa (**art. 29.2**).",
+   "No. La prórroga expresa sí cabe: es la única que cabe (**art. 29.2**).",
+   "No. La primera es correcta, así que no es ninguna de las anteriores (**art. 29.2**)."
+  ],
+  "en_clase": [
+   "Para el test: solo se puede prorrogar si el pliego lo prevé. No hay límite al número de prórrogas ni a la duración de cada una: el único límite es que duración inicial más prórrogas no pase del máximo legal. Durante la prórroga el contrato no cambia, y la prórroga siempre es expresa, nunca tácita."
+  ],
+  "truco": [
+   "La prórroga tácita está prohibida en todos los casos, ni siquiera si lo prevé el pliego. Las opciones con «salvo que...» son falsas."
+  ]
+ },
+ "vo-08-020": {
+  "justificaciones": [
+   "Es esta. Cinco años, incluidas las posibles prórrogas (**art. 29.4**).",
+   "No. Los cinco años incluyen las prórrogas, no las excluyen (**art. 29.4**).",
+   "No. El máximo es de cinco años, no cuatro (**art. 29.4**).",
+   "No. El máximo es de cinco años, con prórrogas incluidas (**art. 29.4**)."
+  ],
+  "en_clase": [
+   "La pregunta más repetida de toda la ley: suministros y servicios de prestación sucesiva, 5 años como máximo, prórrogas incluidas. Ejemplo de clase: 3 años prorrogables por otros 3 no vale (suman 6). 2 años prorrogables por 3 más sí (suman 5)."
+  ],
+  "truco": [
+   "Cinco años es el número que reaparece: suministros y servicios de prestación sucesiva, arrendamiento de bienes muebles y el umbral de la duración sin justificar de las concesiones. Pero solo en los dos primeros hay que contar «con prórrogas incluidas»: las prórrogas no se suman a los cinco."
+  ]
+ },
+ "vo-08-021": {
+  "justificaciones": [
+   "No. El máximo es de cuarenta años, no veinte (**art. 29.6.a**).",
+   "No. El máximo es de cuarenta años, no treinta (**art. 29.6.a**).",
+   "No. El máximo es de cuarenta años, no treinta y cinco (**art. 29.6.a**).",
+   "Es esta. Cuarenta años para la concesión de obras, prórrogas incluidas (**art. 29.6.a**)."
+  ],
+  "en_clase": [
+   "Tabla de clase, prórrogas incluidas: concesión de obras, 40 años. Concesión de servicios que exige ejecutar una obra previa, 40 años. Concesión de servicios genérica sin obra, 25 años. Concesión de servicios sanitarios sin obra, 10 años. El contrato de obras no tiene máximo legal: dura lo que dure la obra."
+  ],
+  "truco": [
+   "Para las concesiones, memoriza cuarenta, veinticinco y diez, y pregúntate dos cosas: ¿incluye obras?, ¿es sanitario? Obras o servicios con obras, cuarenta. Servicios sin obras, veinticinco, salvo sanitarios, diez."
+  ]
+ }
+}

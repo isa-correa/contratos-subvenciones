@@ -1,0 +1,222 @@
+{
+ "au-08-005": {
+  "justificaciones": [
+   "No es solo esta. Es cierta (**art. 102.4**), pero también lo son las otras dos y por eso la respuesta es la d.",
+   "No es solo esta. Es cierta (**art. 102.4**), pero también lo son las otras dos y por eso la respuesta es la d.",
+   "No es solo esta. Excepcionalmente cabe fijar precios provisionales (**art. 102.7**), pero también son ciertas las otras dos.",
+   "Es esta. El precio puede ser unitario, a tanto alzado o, excepcionalmente, provisional (**art. 102**), así que valen las tres anteriores."
+  ],
+  "en_clase": [
+   "Formas del precio (apuntes): puede formularse en precios unitarios (referidos a componentes o unidades de la prestación; habitual en suministro) o a tanto alzado (referido a la totalidad o a parte de las prestaciones; es la regla más general).",
+   "Precios provisionales (apuntes): excepcionalmente, cuando la ejecución deba empezar antes de poder fijar el precio con exactitud, se pueden establecer precios provisionales. En esos contratos no cabe la revisión de precios."
+  ],
+  "truco": [
+   "Truco: si ves 'precios unitarios', 'tanto alzado' y 'provisionales' en la misma pregunta y una opción dice 'todas son correctas', suele ser esa. Fíjate en que el provisional es excepcional."
+  ]
+ },
+ "au-08-009": {
+  "justificaciones": [
+   "No. El Impuesto de Transmisiones Patrimoniales no se incluye en el precio ni se indica como partida independiente (**art. 102.1**).",
+   "Es esta. En el precio se entiende incluido el IVA, que en todo caso se indica como partida independiente (**art. 102.1**).",
+   "No. El Impuesto de Sociedades grava los beneficios del contratista y no forma parte del precio (**art. 102.1**).",
+   "No. Las retenciones a cuenta del IRPF no forman parte del precio del contrato; solo el IVA se indica aparte (**art. 102.1**)."
+  ],
+  "en_clase": [
+   "Precio cierto (apuntes): los contratos tienen siempre un precio cierto (también llamado importe de adjudicación), que se abona al contratista conforme a lo pactado y en función de la prestación realmente ejecutada. El precio se entiende IVA incluido, indicado como partida independiente."
+  ],
+  "truco": [
+   "Truco: en el precio del contrato el IVA va siempre incluido y se indica como partida independiente. El presupuesto base de licitación y el valor estimado se calculan sin IVA, el precio se entiende con él."
+  ]
+ },
+ "au-08-013": {
+  "justificaciones": [
+   "No. El precio no se abona al inicio del contrato, sino según la prestación realmente ejecutada (**art. 102.1**).",
+   "No. No se paga solo al finalizar: los pagos pueden ser parciales conforme a lo pactado y a lo ejecutado (**art. 102.1**).",
+   "No. No se espera al fin del plazo de garantía para pagar, el precio se abona conforme a la ejecución (**art. 102.1**).",
+   "Es esta. El precio se abona en función de la prestación realmente ejecutada y de acuerdo con lo pactado (**art. 102.1**)."
+  ],
+  "en_clase": [
+   "Precio cierto (apuntes): los contratos tienen siempre un precio cierto (también llamado importe de adjudicación), que se abona al contratista conforme a lo pactado y en función de la prestación realmente ejecutada. El precio se entiende IVA incluido, indicado como partida independiente."
+  ],
+  "truco": [
+   "Truco: en el precio del contrato el IVA va siempre incluido y se indica como partida independiente. El presupuesto base de licitación y el valor estimado se calculan sin IVA, el precio se entiende con él."
+  ]
+ },
+ "au-08-014": {
+  "justificaciones": [
+   "No. Las infracciones y sanciones no son cláusulas de precio. Aquí se habla de que el precio varíe según plazos o rendimiento (**art. 102.6**).",
+   "No. La revisión de precios responde a variaciones de costes durante la ejecución, no al cumplimiento de plazos o rendimiento (**art. 102.5** y **art. 103**).",
+   "Es esta. Si la naturaleza y el objeto lo permiten, el contrato puede incluir cláusulas de variación de precios según objetivos de plazos o de rendimiento (**art. 102.6**).",
+   "No. La modificación del contrato tiene su propio régimen y no es una cláusula de precio (**art. 102.6**)."
+  ],
+  "en_clase": [
+   "Revisión frente a variación (apuntes): la revisión de precios (art. 103) ajusta el precio a las variaciones de costes del mercado, al alza o a la baja. Las cláusulas de variación de precios premian o penalizan el precio según se cumplan o no objetivos de plazos o de rendimiento. Ambas deben estar previstas en los pliegos."
+  ],
+  "truco": [
+   "Truco: si el precio varía por plazos o rendimiento, es variación de precios. Si varía por la subida de costes, es revisión de precios."
+  ]
+ },
+ "au-08-015": {
+  "justificaciones": [
+   "Es esta. En los contratos con precios provisionales no cabe la revisión de precios (**art. 102.7**).",
+   "No. El **art. 102.7** no dice nada sobre exonerar de garantías en los precios provisionales.",
+   "No. Sí hay límites: el precio se determina dentro de los límites fijados para el precio máximo (**art. 102.7**).",
+   "No. No se exige extraordinaria urgencia: se celebran tras un procedimiento negociado, un diálogo competitivo o una asociación para la innovación cuando no se puede fijar el precio de antemano (**art. 102.7**)."
+  ],
+  "en_clase": [
+   "Precios provisionales (apuntes): excepcionalmente, cuando la ejecución deba empezar antes de poder fijar el precio con exactitud, se pueden establecer precios provisionales. En esos contratos no cabe la revisión de precios."
+  ],
+  "truco": [
+   "Truco: precios provisionales igual a nunca revisión de precios, sin excepciones y sin importar el periodo de recuperación ni el 20 % de ejecución."
+  ]
+ },
+ "vo-03-016": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Precio cierto, abonado según la prestación realmente ejecutada (**art. 102.1**).",
+   "Es verdadera, así que no se marca. Puede formularse en precios unitarios o a tanto alzado (**art. 102.4**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Sí puede preverse que todo o parte del precio se pague en moneda distinta del euro (**art. 102.2**).",
+   "Es verdadera, así que no se marca. El IVA se entiende incluido y se indica como partida independiente (**art. 102.1**)."
+  ],
+  "en_clase": [
+   "Moneda (apuntes): en general el precio se expresa en euros, aunque el pago pueda hacerse con otras contraprestaciones y, excepcionalmente, puede preverse su pago en una divisa distinta (con una estimación en euros).",
+   "Precio cierto (apuntes): los contratos tienen siempre un precio cierto (también llamado importe de adjudicación), que se abona al contratista conforme a lo pactado y en función de la prestación realmente ejecutada. El precio se entiende IVA incluido, indicado como partida independiente."
+  ],
+  "truco": [
+   "Truco: en el precio del contrato el IVA va siempre incluido y se indica como partida independiente. El presupuesto base de licitación y el valor estimado se calculan sin IVA, el precio se entiende con él."
+  ]
+ },
+ "vo-10-011": {
+  "justificaciones": [
+   "No. Aunque en general el precio se expresa en euros, puede preverse que todo o parte se pague en otra moneda (**art. 102.2**).",
+   "Es esta. Se entiende incluido el IVA, que en todo caso se indica como partida independiente (**art. 102.1**).",
+   "No. La revisión es al alza o a la baja, no exclusivamente al alza (**art. 102.5**).",
+   "No. La ley dice 'a tanto alzado', no 'aplazado', y la opción reproduce mal el **art. 102.4**."
+  ],
+  "ojo": "La opción d dice 'tanto aplazado' en lugar de 'tanto alzado'. Es una errata o trampa de redacción.",
+  "en_clase": [
+   "Precio cierto (apuntes): los contratos tienen siempre un precio cierto (también llamado importe de adjudicación), que se abona al contratista conforme a lo pactado y en función de la prestación realmente ejecutada. El precio se entiende IVA incluido, indicado como partida independiente.",
+   "Moneda (apuntes): en general el precio se expresa en euros, aunque el pago pueda hacerse con otras contraprestaciones y, excepcionalmente, puede preverse su pago en una divisa distinta (con una estimación en euros).",
+   "Formas del precio (apuntes): puede formularse en precios unitarios (referidos a componentes o unidades de la prestación; habitual en suministro) o a tanto alzado (referido a la totalidad o a parte de las prestaciones; es la regla más general).",
+   "Revisión frente a variación (apuntes): la revisión de precios (art. 103) ajusta el precio a las variaciones de costes del mercado, al alza o a la baja. Las cláusulas de variación de precios premian o penalizan el precio según se cumplan o no objetivos de plazos o de rendimiento. Ambas deben estar previstas en los pliegos."
+  ],
+  "truco": [
+   "Truco: en el precio del contrato el IVA va siempre incluido y se indica como partida independiente. El presupuesto base de licitación y el valor estimado se calculan sin IVA, el precio se entiende con él.",
+   "Truco: la revisión de precios es al alza o a la baja. Si una opción dice 'exclusivamente al alza', es falsa.",
+   "Truco: cuidado con las erratas de adorno. 'Tanto alzado' es lo correcto; 'tanto aplazado' no existe y es una trampa de redacción."
+  ]
+ },
+ "pr-17-004": {
+  "justificaciones": [
+   "No. 80.000 € es el precio ofertado sin IVA. El precio del contrato incluye el IVA, indicado aparte (**art. 102.1**).",
+   "Es esta. La oferta de Segurplus es de 96.800 € con IVA (80.000 € más el 21 %) y el precio del contrato incluye el IVA (**art. 102.1**).",
+   "No. 100.000 € es el límite de gasto sin IVA (presupuesto base de licitación), no el precio ofertado.",
+   "No. 121.000 € es el presupuesto base de licitación con IVA, no la oferta de Segurplus."
+  ],
+  "en_clase": [
+   "Precio cierto (apuntes): los contratos tienen siempre un precio cierto (también llamado importe de adjudicación), que se abona al contratista conforme a lo pactado y en función de la prestación realmente ejecutada. El precio se entiende IVA incluido, indicado como partida independiente.",
+   "Ejemplo del colchón (apuntes): si el presupuesto base de licitación era 1.000 € y al final se compra uno de 975 €, el precio (importe de adjudicación) es 975 €. El precio puede ser igual o inferior al PBL, nunca superior."
+  ],
+  "truco": [
+   "Truco: en el precio del contrato el IVA va siempre incluido y se indica como partida independiente. El presupuesto base de licitación y el valor estimado se calculan sin IVA, el precio se entiende con él.",
+   "Truco de cálculo: precio con IVA igual a precio sin IVA por 1,21. Si el IVA es del 21 %, 80.000 por 1,21 da 96.800."
+  ],
+  "razona": [
+   "Paso 1: la oferta mejor valorada es de 96.800 € (80.000 € sin IVA).",
+   "Paso 2: el precio es el importe de adjudicación y se entiende con IVA incluido.",
+   "Paso 3: el precio del contrato es 96.800 €. El PBL (100.000 o 121.000) es otro concepto."
+  ]
+ },
+ "pr-18-005": {
+  "justificaciones": [
+   "No. 400.000 € es la oferta de Alvar sin IVA. El precio del contrato incluye el IVA (**art. 102.1**).",
+   "Es esta. La oferta de Alvar es de 484.000 € (400.000 € más el 21 % de IVA) y ese es el precio del contrato (**art. 102.1**).",
+   "No. 500.000 € es el presupuesto base de licitación sin IVA, no el precio ofertado.",
+   "No. 605.000 € es el presupuesto base de licitación con IVA, no la oferta de Alvar."
+  ],
+  "ojo": "El enunciado del caso mete primas y una modificación como ruido. El precio es solo la oferta con IVA.",
+  "en_clase": [
+   "Precio cierto (apuntes): los contratos tienen siempre un precio cierto (también llamado importe de adjudicación), que se abona al contratista conforme a lo pactado y en función de la prestación realmente ejecutada. El precio se entiende IVA incluido, indicado como partida independiente.",
+   "Ejemplo del colchón (apuntes): si el presupuesto base de licitación era 1.000 € y al final se compra uno de 975 €, el precio (importe de adjudicación) es 975 €. El precio puede ser igual o inferior al PBL, nunca superior."
+  ],
+  "truco": [
+   "Truco: en el precio del contrato el IVA va siempre incluido y se indica como partida independiente. El presupuesto base de licitación y el valor estimado se calculan sin IVA, el precio se entiende con él.",
+   "Truco de cálculo: precio con IVA igual a precio sin IVA por 1,21. Si el IVA es del 21 %, 80.000 por 1,21 da 96.800."
+  ],
+  "razona": [
+   "Paso 1: la oferta mejor valorada es de 484.000 € (400.000 € sin IVA).",
+   "Paso 2: el precio se entiende IVA incluido, así que es 484.000 €.",
+   "Paso 3: descarta las primas de 10.000 € y la modificación: no forman parte del precio de las obras ofertado."
+  ]
+ },
+ "pr-21-022": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El IVA se entiende incluido y se indica como partida independiente (**art. 102.1**).",
+   "Es verdadera, así que no se marca. El precio puede formularse en precios unitarios o a tanto alzado (**art. 102.4**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Cuando la ejecución debe empezar antes de poder fijar el precio, lo que cabe son precios provisionales (**art. 102.7**), no el pago aplazado, que está prohibido (**art. 102.8**).",
+   "Es verdadera, así que no se marca. Puede preverse que la totalidad o parte del precio se pague en moneda distinta del euro (**art. 102.2**)."
+  ],
+  "en_clase": [
+   "Precios provisionales (apuntes): excepcionalmente, cuando la ejecución deba empezar antes de poder fijar el precio con exactitud, se pueden establecer precios provisionales. En esos contratos no cabe la revisión de precios.",
+   "Pago aplazado (apuntes): salvo que una ley lo autorice expresamente, está prohibido en los contratos de las Administraciones Públicas. Excepción: cuando el pago se establece mediante arrendamiento financiero o arrendamiento con opción de compra."
+  ],
+  "truco": [
+   "Truco: pago aplazado prohibido, salvo arrendamiento financiero o con opción de compra (o si una ley lo autoriza). No lo confundas con precios provisionales, que es otra cosa."
+  ]
+ },
+ "pr-22-035": {
+  "justificaciones": [
+   "No. El INAEM es una Administración Pública y su contrato de obras es a tanto alzado: el pago aplazado está prohibido salvo arrendamiento financiero o con opción de compra (**art. 102.8**).",
+   "Es esta. El contrato de Loterías es un arrendamiento con opción de compra, una de las modalidades en las que se admite el pago aplazado (**art. 102.8**).",
+   "No. Es un servicio de vigilancia, sin arrendamiento financiero ni con opción de compra, así que el pago aplazado no cabe (**art. 102.8**).",
+   "No. La prohibición del pago aplazado tiene excepciones: arrendamiento financiero, con opción de compra y los casos que autorice una ley (**art. 102.8**)."
+  ],
+  "ojo": "La pregunta va de la modalidad contractual, no de la entidad. Loterías no es Administración Pública y la prohibición del art. 102.8 se refiere a las AAPP, pero lo que se pide es la modalidad que admite pago aplazado: el arrendamiento con opción de compra.",
+  "en_clase": [
+   "Pago aplazado (apuntes): salvo que una ley lo autorice expresamente, está prohibido en los contratos de las Administraciones Públicas. Excepción: cuando el pago se establece mediante arrendamiento financiero o arrendamiento con opción de compra."
+  ],
+  "truco": [
+   "Truco: pago aplazado prohibido, salvo arrendamiento financiero o con opción de compra (o si una ley lo autoriza). No lo confundas con precios provisionales, que es otra cosa."
+  ]
+ },
+ "pr-59-020": {
+  "justificaciones": [
+   "No. 12 meses es el plazo general de otros procedimientos, no el del procedimiento sancionador en subvenciones (**art. 102.1 del Reglamento**).",
+   "Es esta. El plazo máximo para resolver y notificar el procedimiento sancionador en subvenciones es de seis meses (**art. 102.1 del Reglamento**).",
+   "No. Tres meses es demasiado corto: el plazo es de seis meses (**art. 102.1 del Reglamento**).",
+   "No. Nueve meses no es el plazo del procedimiento sancionador; es de seis (**art. 102.1 del Reglamento**)."
+  ],
+  "ojo": "Este 'art. 102' no es de la LCSP. Es del Reglamento de la Ley General de Subvenciones (RD 887/2006), por eso no sale en los apuntes de contratos.",
+  "truco": [
+   "Truco: sancionador en subvenciones, seis meses para resolver y notificar. Si no se notifica a tiempo, caduca el procedimiento."
+  ],
+  "revisar": "La cifra viene del Reglamento (RD 887/2006), que no está en los textos del proyecto: cita de memoria, conviene contrastarla con el BOE."
+ },
+ "pr-68-009": {
+  "justificaciones": [
+   "No. Con precios provisionales no cabe revisión de precios, tampoco con recuperación de la inversión inferior a cinco años (**art. 102.7**).",
+   "No. Con precios provisionales no cabe revisión, aunque la inversión se recupere en cinco años o más (**art. 102.7**).",
+   "No. El 20 % ejecutado y el año desde la formalización son requisitos de la revisión ordinaria (**art. 103**), que aquí no cabe (**art. 102.7**).",
+   "Es esta. En los contratos con precios provisionales no cabrá la revisión de precios (**art. 102.7**)."
+  ],
+  "en_clase": [
+   "Precios provisionales (apuntes): excepcionalmente, cuando la ejecución deba empezar antes de poder fijar el precio con exactitud, se pueden establecer precios provisionales. En esos contratos no cabe la revisión de precios."
+  ],
+  "truco": [
+   "Truco: precios provisionales igual a nunca revisión de precios, sin excepciones y sin importar el periodo de recuperación ni el 20 % de ejecución."
+  ]
+ },
+ "pr-68-026": {
+  "justificaciones": [
+   "Es esta. En el precio se entiende incluido el IVA, que en todo caso se indica como partida independiente (**art. 102.1**).",
+   "No. Indicar el IVA como partida independiente es obligatorio ('en todo caso'), no una posibilidad (**art. 102.1**).",
+   "No. El IVA sí se entiende incluido en el precio (**art. 102.1**).",
+   "No. La regla no tiene la excepción de las concesiones de obras (**art. 102.1**)."
+  ],
+  "en_clase": [
+   "Precio cierto (apuntes): los contratos tienen siempre un precio cierto (también llamado importe de adjudicación), que se abona al contratista conforme a lo pactado y en función de la prestación realmente ejecutada. El precio se entiende IVA incluido, indicado como partida independiente."
+  ],
+  "truco": [
+   "Truco: en el precio del contrato el IVA va siempre incluido y se indica como partida independiente. El presupuesto base de licitación y el valor estimado se calculan sin IVA, el precio se entiende con él."
+  ]
+ }
+}

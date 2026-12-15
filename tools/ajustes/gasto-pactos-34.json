@@ -1,0 +1,271 @@
+{
+ "au-28-001": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. No se paga a quien no está al corriente con la Seguridad Social (**art. 34.5 LGS**).",
+   "Es verdadera, así que no se marca. La aprobación del gasto precede a la convocatoria (**art. 34.1 LGS**).",
+   "Es verdadera, así que no se marca. La resolución de concesión conlleva el compromiso del gasto (**art. 34.2 LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Pueden hacerse pagos anticipados cuando la normativa reguladora lo prevea (**art. 34.4 LGS**)."
+  ],
+  "truco": [
+   "Pagos (art. 34.3 y 34.4): el pago es previo justificación. Pueden hacerse pagos a cuenta (fraccionados, por lo justificado) y pagos anticipados (antes de justificar) si la normativa reguladora lo prevé con su régimen de garantías. «En ningún caso se podrán hacer anticipos» es falso.",
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "au-28-016": {
+  "justificaciones": [
+   "No. El compromiso del gasto lo conlleva la resolución de concesión, que es posterior (**art. 34.2 LGS**).",
+   "Es esta. Antes de la convocatoria o de la concesión directa debe efectuarse la aprobación del gasto (**art. 34.1 LGS**).",
+   "No. La justificación la presenta el beneficiario después de realizar la actividad (**art. 34.3 LGS**).",
+   "No. El reconocimiento de la obligación llega al final, cuando se justifica y se va a pagar (**art. 34.3 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa.",
+   "La ley dice «aprobación» del gasto, no «autorización» ni «compromiso» antes de la convocatoria. Y es siempre, no solo si lo prevé la normativa reguladora ni solo si hay cuantía adicional."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "of-02-027": {
+  "justificaciones": [
+   "Es esta. Los pactos no pueden ser contrarios al interés público, al ordenamiento jurídico ni a los principios de buena administración (**art. 34.1 LCSP**).",
+   "No. La ley no habla de orden público ni de buena fe en esa lista (**art. 34.1 LCSP**).",
+   "No. La moral y el orden público son la fórmula del Código Civil, no la de la LCSP (**art. 34.1 LCSP**).",
+   "No. Los principios generales del derecho no figuran en la lista (**art. 34.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Libertad de pactos (apuntes): en los contratos del sector público pueden incluirse cualesquiera pactos, cláusulas y condiciones que no sean contrarios al interés público, al ordenamiento jurídico ni a los principios de buena administración. Es la autonomía de la voluntad del art. 1255 del Código Civil trasladada a la contratación pública."
+  ],
+  "truco": [
+   "Tres límites, siempre los mismos: interés público, ordenamiento jurídico, principios de buena administración. Si ves moral, orden público o buena fe, es la fórmula civil y está mal."
+  ],
+  "precepto": "Art. 34.1 de la LCSP"
+ },
+ "of-10-016": {
+  "justificaciones": [
+   "No. El compromiso lo conlleva la resolución de concesión, que es posterior (**art. 34.2 LGS**).",
+   "No. La ley habla de aprobación del gasto, no de autorización (**art. 34.1 LGS**).",
+   "Es esta. Antes de la convocatoria o de la concesión directa debe efectuarse la aprobación del gasto (**art. 34.1 LGS**).",
+   "No. El compromiso llega con la concesión, no antes (**art. 34.2 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa.",
+   "La ley dice «aprobación» del gasto, no «autorización» ni «compromiso» antes de la convocatoria. Y es siempre, no solo si lo prevé la normativa reguladora ni solo si hay cuantía adicional."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "of-10-020": {
+  "justificaciones": [
+   "No. La convocatoria exige antes la aprobación del gasto, no el compromiso (**art. 34.1 LGS**).",
+   "Es esta. La resolución de concesión conlleva el compromiso del gasto (**art. 34.2 LGS**).",
+   "No. La justificación es posterior y condiciona el pago (**art. 34.3 LGS**).",
+   "No. El pago es posterior al compromiso (**art. 34.3 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "of-10-022": {
+  "justificaciones": [
+   "Es esta. La resolución de concesión conlleva el compromiso del gasto (**art. 34.2 LGS**).",
+   "No. El reconocimiento de la obligación llega al justificar y pagar (**art. 34.3 LGS**).",
+   "No. La propuesta de pago es posterior, tras la justificación (**art. 34.3 LGS**).",
+   "No. La aprobación del gasto es previa, antes de la convocatoria (**art. 34.1 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "of-10-027": {
+  "justificaciones": [
+   "No. El gasto se aprueba siempre, no solo si lo prevé la normativa reguladora (**art. 34.1 LGS**).",
+   "No. Se aprueba antes de la convocatoria, no solo antes de resolver (**art. 34.1 LGS**).",
+   "No. No es solo excepcional: siempre hay que aprobar el gasto (**art. 34.1 LGS**), y la cuantía adicional solo afecta a su importe.",
+   "Es esta. La aprobación del gasto es previa a la convocatoria (**art. 34.1 LGS**)."
+  ],
+  "truco": [
+   "La ley dice «aprobación» del gasto, no «autorización» ni «compromiso» antes de la convocatoria. Y es siempre, no solo si lo prevé la normativa reguladora ni solo si hay cuantía adicional.",
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "of-10-029": {
+  "justificaciones": [
+   "No. La comprobación de la justificación es posterior (**art. 34.3 LGS**).",
+   "Es esta. El compromiso del gasto se produce con la resolución de concesión (**art. 34.2 LGS**).",
+   "No. La convocatoria exige antes la aprobación del gasto, no el compromiso (**art. 34.1 LGS**).",
+   "No. La justificación del beneficiario es posterior (**art. 34.3 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "of-10-030": {
+  "justificaciones": [
+   "No. El reconocimiento de la obligación llega al final (**art. 34.3 LGS**).",
+   "Es esta. Antes de la convocatoria debe aprobarse el gasto (**art. 34.1 LGS**).",
+   "No. El reconocimiento de la obligación es posterior, y «propuesta de gasto» no es la fase que dice la ley (**art. 34.3 LGS**).",
+   "No. El compromiso lo conlleva la resolución de concesión, no la convocatoria (**art. 34.2 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa.",
+   "La ley dice «aprobación» del gasto, no «autorización» ni «compromiso» antes de la convocatoria. Y es siempre, no solo si lo prevé la normativa reguladora ni solo si hay cuantía adicional."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "vo-07-018": {
+  "justificaciones": [
+   "Es esta. La resolución de concesión conlleva el compromiso del gasto (**art. 34.2 LGS**).",
+   "No. La aprobación del gasto es previa a la convocatoria o concesión directa (**art. 34.1 LGS**).",
+   "No. El reconocimiento de la obligación llega con la justificación y el pago (**art. 34.3 LGS**).",
+   "No. La autorización del gasto no es la fase de la ley, y la aprobación se hace antes (**art. 34.1 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "vo-07-019": {
+  "justificaciones": [
+   "Es esta. Antes de la convocatoria o de la concesión directa se aprueba el gasto (**art. 34.1 LGS**).",
+   "No. El compromiso lo conlleva la resolución de concesión (**art. 34.2 LGS**).",
+   "No. Solo la aprobación va antes. El compromiso viene con la concesión (**art. 34.1 y 34.2 LGS**).",
+   "No. La ley habla de aprobación del gasto, no de autorización (**art. 34.1 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa.",
+   "La ley dice «aprobación» del gasto, no «autorización» ni «compromiso» antes de la convocatoria. Y es siempre, no solo si lo prevé la normativa reguladora ni solo si hay cuantía adicional."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "vo-07-020": {
+  "justificaciones": [
+   "No. El expediente de gasto es previo a la convocatoria en todo caso. La cuantía adicional solo afecta al importe (**art. 34.1 LGS**).",
+   "No. No depende de que lo diga la normativa reguladora, lo exige la ley (**art. 34.1 LGS**).",
+   "Es esta. Con carácter previo a la convocatoria de las subvenciones (**art. 34.1 LGS**).",
+   "No. Es previo a la convocatoria, no solo antes de la resolución (**art. 34.1 LGS**)."
+  ],
+  "truco": [
+   "La ley dice «aprobación» del gasto, no «autorización» ni «compromiso» antes de la convocatoria. Y es siempre, no solo si lo prevé la normativa reguladora ni solo si hay cuantía adicional.",
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "vo-15-013": {
+  "justificaciones": [
+   "No. Previa va la aprobación del gasto, no el compromiso (**art. 34.1 LGS**).",
+   "No. La convocatoria no conlleva el compromiso, lo hace la resolución de concesión (**art. 34.2 LGS**).",
+   "No. La aprobación va antes de la convocatoria, no después (**art. 34.1 LGS**).",
+   "Es esta. La resolución de concesión conlleva el compromiso del gasto (**art. 34.2 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "pr-13-001": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí es límite: no ser contrarios al interés público (**art. 34.1 LCSP**).",
+   "Es verdadera, así que no se marca. Sí es límite: no ser contrarios al ordenamiento jurídico (**art. 34.1 LCSP**).",
+   "Es verdadera, así que no se marca. Sí es límite: no ser contrarios a los principios de buena administración (**art. 34.1 LCSP**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La igualdad en la asunción de riesgos no figura en el **art. 34.1 LCSP**."
+  ],
+  "en_clase": [
+   "Libertad de pactos (apuntes): en los contratos del sector público pueden incluirse cualesquiera pactos, cláusulas y condiciones que no sean contrarios al interés público, al ordenamiento jurídico ni a los principios de buena administración. Es la autonomía de la voluntad del art. 1255 del Código Civil trasladada a la contratación pública."
+  ],
+  "truco": [
+   "Tres límites, siempre los mismos: interés público, ordenamiento jurídico y buena administración. Cualquier otro principio que aparezca como cuarto límite es el intruso."
+  ],
+  "precepto": "Art. 34.1 de la LCSP"
+ },
+ "pr-13-002": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Se da por hecho: el mixto reúne prestaciones de distinta clase (**art. 18.1 y 34.2 LCSP**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley no habla de que la diferencia de valores no exceda del 20 % (**art. 34.2 LCSP**).",
+   "Es verdadera, así que no se marca. Sí es exigible: complementariedad que exija tratarlas como una unidad funcional (**art. 34.2 LCSP**).",
+   "Es verdadera, así que no se marca. Sí es exigible: estar directamente vinculadas entre sí (**art. 34.2 LCSP**)."
+  ],
+  "en_clase": [
+   "Contratos mixtos (apuntes): solo caben cuando las prestaciones de distinta clase están directamente vinculadas entre sí, son complementarias y responden a una unidad funcional dirigida a satisfacer una necesidad concreta (comprar e instalar un aparato de aire acondicionado)."
+  ],
+  "truco": [
+   "Tres requisitos del mixto: vinculación directa, complementariedad y unidad funcional. Un porcentaje de diferencia de valores no está en la ley, es un número inventado."
+  ],
+  "precepto": "Art. 34.2 de la LCSP"
+ },
+ "pr-60-007": {
+  "justificaciones": [
+   "No. La aprobación del gasto no precede a las bases reguladoras, sino a la convocatoria (**art. 34.1 LGS**).",
+   "Es esta. Con carácter previo a la convocatoria o a la concesión directa (**art. 34.1 LGS**).",
+   "No. No puede ir al mismo tiempo que la convocatoria: tiene que ser previa (**art. 34.1 LGS**).",
+   "No. No basta con cualquier momento anterior a la concesión: tiene que ser previa a la convocatoria (**art. 34.1 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa.",
+   "La ley dice «aprobación» del gasto, no «autorización» ni «compromiso» antes de la convocatoria. Y es siempre, no solo si lo prevé la normativa reguladora ni solo si hay cuantía adicional."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "pr-60-017": {
+  "justificaciones": [
+   "No. La retención de crédito es anterior y no es la fase que corresponde a la resolución de concesión (**art. 34.2 LGS**).",
+   "No. El reconocimiento de la obligación viene después, con la justificación y el pago (**art. 34.3 LGS**).",
+   "Es esta. La resolución de concesión conlleva el compromiso del gasto (**art. 34.2 LGS**).",
+   "No. La aprobación del gasto va antes de la convocatoria (**art. 34.1 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "pr-66-025": {
+  "justificaciones": [
+   "No. La aprobación del gasto es previa a la convocatoria o a la concesión directa (**art. 34.1 LGS**).",
+   "Es esta. La resolución de concesión conlleva el compromiso del gasto correspondiente (**art. 34.2 LGS**).",
+   "No. El reconocimiento de la obligación llega después, con la justificación (**art. 34.3 LGS**).",
+   "No. La propuesta de pago llega después, con la justificación (**art. 34.3 LGS**)."
+  ],
+  "truco": [
+   "Orden de las fases del gasto en subvenciones: primero la aprobación del gasto (antes de la convocatoria o de la concesión directa, art. 34.1), después el compromiso (lo conlleva la resolución de concesión, art. 34.2) y al final el reconocimiento de la obligación y el pago, previa justificación (art. 34.3). Si una opción pone una fase en el sitio de otra, es falsa."
+  ],
+  "precepto": "Art. 34 de la Ley 38/2003"
+ },
+ "pr-67-026": {
+  "justificaciones": [
+   "No. La ley no cita las tablas de indemnizaciones por razón del servicio (**art. 34.2 Ley 40/2015**).",
+   "Es esta. Se puede tomar como referencia la valoración de los baremos de la normativa de seguros obligatorios y de la Seguridad Social (**art. 34.2 Ley 40/2015**).",
+   "No. La ley no cita los baremos de prevención de riesgos laborales (**art. 34.2 Ley 40/2015**).",
+   "No. La ley no cita tablas de la Ley de Presupuestos (**art. 34.2 Ley 40/2015**)."
+  ],
+  "truco": [
+   "Ley 40/2015, art. 34 (responsabilidad patrimonial): la cuantía se calcula con referencia al día en que la lesión efectivamente se produjo, y se actualiza al fin del procedimiento con el Índice de Garantía de la Competitividad más los intereses de demora. Para lesiones corporales vale como referencia el baremo de seguros obligatorios y de la Seguridad Social."
+  ],
+  "precepto": "Art. 34.2 de la Ley 40/2015"
+ },
+ "pr-67-027": {
+  "justificaciones": [
+   "Es esta. La cuantía se calcula con referencia al día en que la lesión efectivamente se produjo, sin perjuicio de actualizarla al fin del procedimiento (**art. 34.3 Ley 40/2015**).",
+   "No. La determinación de las secuelas fija el plazo para reclamar, no la fecha de cálculo (**art. 67 Ley 39/2015**).",
+   "No. La fecha de la reclamación no es la de referencia (**art. 34.3 Ley 40/2015**).",
+   "No. La resolución solo sirve para actualizar la cuantía (**art. 34.3 Ley 40/2015**)."
+  ],
+  "truco": [
+   "Ley 40/2015, art. 34 (responsabilidad patrimonial): la cuantía se calcula con referencia al día en que la lesión efectivamente se produjo, y se actualiza al fin del procedimiento con el Índice de Garantía de la Competitividad más los intereses de demora. Para lesiones corporales vale como referencia el baremo de seguros obligatorios y de la Seguridad Social."
+  ],
+  "precepto": "Art. 34.3 de la Ley 40/2015"
+ },
+ "pr-69-014": {
+  "justificaciones": [
+   "No. La cuantía se calcula con referencia al día de la lesión y se actualiza al final, no se calcula con referencia al fin del procedimiento (**art. 34.3 Ley 40/2015**).",
+   "No. La fecha indicada, 16 de julio de 2024, no es el día de la lesión, que fue el 15 (**art. 34.3 Ley 40/2015**).",
+   "Es esta. Se calcula con referencia al 15 de julio de 2024, día en que la lesión se produjo, y se actualiza al fin del procedimiento con el Índice de Garantía de la Competitividad (**art. 34.3 Ley 40/2015**).",
+   "No. La fecha de entrada de la reclamación no es la de referencia (**art. 34.3 Ley 40/2015**)."
+  ],
+  "truco": [
+   "Ley 40/2015, art. 34 (responsabilidad patrimonial): la cuantía se calcula con referencia al día en que la lesión efectivamente se produjo, y se actualiza al fin del procedimiento con el Índice de Garantía de la Competitividad más los intereses de demora. Para lesiones corporales vale como referencia el baremo de seguros obligatorios y de la Seguridad Social."
+  ],
+  "precepto": "Art. 34.3 de la Ley 40/2015"
+ }
+}

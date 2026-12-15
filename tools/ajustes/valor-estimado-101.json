@@ -1,0 +1,485 @@
+{
+ "au-08-002": {
+  "justificaciones": [
+   "No. Los costes de las normativas laborales vigentes se tienen en cuenta en todos los contratos, no solo en los de servicios (**art. 101.2**).",
+   "No. Hay que contar los gastos generales de estructura y también el beneficio industrial, que esta opción excluye (**art. 101.2**).",
+   "Es esta. Las opciones eventuales y las prórrogas se suman al valor estimado (**art. 101.2.a**).",
+   "No. Las multas no forman parte del valor estimado. Sí cuentan las primas o pagos a candidatos y licitadores (**art. 101.2.b**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Lista para memorizar. Dentro del valor estimado: opciones eventuales, prórrogas, primas a licitadores, modificaciones previstas, costes laborales, gastos de estructura y beneficio industrial. Fuera: IVA, garantías, multas, el precio final de adjudicación y el plazo de garantía."
+  ]
+ },
+ "au-08-003": {
+  "justificaciones": [
+   "No. El valor estimado se calcula sin IVA, no incluyéndolo (**art. 101.1.a**).",
+   "No. Se calcula según las estimaciones del órgano de contratación, no del contratista (**art. 101.1.a**).",
+   "Es esta. En obras, suministros y servicios se toma el importe total, sin IVA, pagadero según las estimaciones del órgano de contratación (**art. 101.1.a**).",
+   "No. Incluye el IVA, y además sería el presupuesto base de licitación, no el valor estimado (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "Cómo se calcula según tus apuntes: en obras, suministro y servicios, el importe total pagadero sin IVA. En concesión de obras y de servicios, el importe neto de la cifra de negocios que generará el concesionario, sin IVA (ejemplo de clase: en la autopista no es lo que cuesta construirla, sino lo que se ingresará por peajes)."
+  ],
+  "truco": [
+   "Si ves IVA en una opción de valor estimado, descártala. El IVA está en el PBL (art. 100) y en el precio de adjudicación (art. 102), nunca en el valor estimado."
+  ]
+ },
+ "au-08-004": {
+  "justificaciones": [
+   "No. El valor estimado se calcula sin IVA (**art. 101.1.a**).",
+   "No. Las eventuales prórrogas sí se tienen en cuenta (**art. 101.2.a**).",
+   "Es esta. Si el pliego prevé modificaciones, el valor estimado es el importe máximo que pueda alcanzar el contrato con todas ellas al alza (**art. 101.2.c**).",
+   "No. Las primas o pagos previstos a candidatos y licitadores sí se tienen en cuenta (**art. 101.2.b**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Lista para memorizar. Dentro del valor estimado: opciones eventuales, prórrogas, primas a licitadores, modificaciones previstas, costes laborales, gastos de estructura y beneficio industrial. Fuera: IVA, garantías, multas, el precio final de adjudicación y el plazo de garantía."
+  ]
+ },
+ "au-08-006": {
+  "justificaciones": [
+   "No. Las eventuales prórrogas sí se incluyen (**art. 101.2.a**).",
+   "No. Las modificaciones previstas en el pliego sí se incluyen (**art. 101.2.c**).",
+   "Es esta. El valor estimado se calcula sin incluir el IVA (**art. 101.1**).",
+   "No. Incluir el IVA es propio del presupuesto base de licitación (**art. 100.1**), no del valor estimado."
+  ],
+  "en_clase": [
+   "Definición de tus apuntes: el valor estimado es el importe total pagadero según las estimaciones del órgano de contratación, IVA excluido. No es un compromiso de gasto: es lo máximo que el contrato podría llegar a costar, contando hipótesis que quizá nunca se ejecuten."
+  ],
+  "truco": [
+   "Si ves IVA en una opción de valor estimado, descártala. El IVA está en el PBL (art. 100) y en el precio de adjudicación (art. 102), nunca en el valor estimado."
+  ]
+ },
+ "au-08-008": {
+  "justificaciones": [
+   "No. El importe de adjudicación sale de la oferta ganadora, no de la estimación del órgano de contratación (**art. 102.1**).",
+   "No. El presupuesto base de licitación incluye el IVA (**art. 100.1**).",
+   "No. El precio del contrato es el de la adjudicación y siempre lleva el IVA incluido (**art. 102.1**).",
+   "Es esta. Importe total, sin IVA, según las estimaciones del órgano de contratación: es el valor estimado (**art. 101.1.a**)."
+  ],
+  "en_clase": [
+   "Definición de tus apuntes: el valor estimado es el importe total pagadero según las estimaciones del órgano de contratación, IVA excluido. No es un compromiso de gasto: es lo máximo que el contrato podría llegar a costar, contando hipótesis que quizá nunca se ejecuten.",
+   "Cómo se calcula según tus apuntes: en obras, suministro y servicios, el importe total pagadero sin IVA. En concesión de obras y de servicios, el importe neto de la cifra de negocios que generará el concesionario, sin IVA (ejemplo de clase: en la autopista no es lo que cuesta construirla, sino lo que se ingresará por peajes)."
+  ],
+  "truco": [
+   "Si ves IVA en una opción de valor estimado, descártala. El IVA está en el PBL (art. 100) y en el precio de adjudicación (art. 102), nunca en el valor estimado."
+  ]
+ },
+ "of-03-008": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí se tienen en cuenta los gastos generales de estructura (**art. 101.2**).",
+   "Es verdadera, así que no se marca. Sí se tiene en cuenta el beneficio industrial (**art. 101.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El valor estimado no incluye el IVA (**art. 101.1.a**).",
+   "Es verdadera, así que no se marca. Sí se tienen en cuenta las eventuales prórrogas (**art. 101.2.a**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Lista para memorizar. Dentro del valor estimado: opciones eventuales, prórrogas, primas a licitadores, modificaciones previstas, costes laborales, gastos de estructura y beneficio industrial. Fuera: IVA, garantías, multas, el precio final de adjudicación y el plazo de garantía."
+  ]
+ },
+ "of-03-010": {
+  "justificaciones": [
+   "No. El importe de adjudicación se conoce después y no entra en el cálculo previo (**art. 101**).",
+   "No. Los impuestos no se incluyen, y menos todos (**art. 101.1.a**).",
+   "No. El IVA queda fuera (**art. 101.1.a**).",
+   "Es esta. Deben tenerse en cuenta las opciones eventuales y las prórrogas (**art. 101.2.a**)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase: alquilar un piso por 1.000 €/mes con un año de permanencia y posibilidad de prorrogar hasta cinco años. El compromiso inicial es de 12.000 €, pero el valor estimado es hasta 60.000 €, porque cuenta las prórrogas.",
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Lista para memorizar. Dentro del valor estimado: opciones eventuales, prórrogas, primas a licitadores, modificaciones previstas, costes laborales, gastos de estructura y beneficio industrial. Fuera: IVA, garantías, multas, el precio final de adjudicación y el plazo de garantía."
+  ]
+ },
+ "of-03-015": {
+  "justificaciones": [
+   "No. El IVA nunca se incluye (**art. 101.1.a**).",
+   "No. No hay excepción para obras de más de 120.000 € (**art. 101.1.a**).",
+   "No. El IVA no se incluye en ningún caso (**art. 101.1.a**).",
+   "Es esta. El valor estimado no incluye nunca el IVA (**art. 101.1.a**)."
+  ],
+  "en_clase": [
+   "Definición de tus apuntes: el valor estimado es el importe total pagadero según las estimaciones del órgano de contratación, IVA excluido. No es un compromiso de gasto: es lo máximo que el contrato podría llegar a costar, contando hipótesis que quizá nunca se ejecuten."
+  ],
+  "truco": [
+   "Si ves IVA en una opción de valor estimado, descártala. El IVA está en el PBL (art. 100) y en el precio de adjudicación (art. 102), nunca en el valor estimado."
+  ]
+ },
+ "vo-03-014": {
+  "justificaciones": [
+   "No. Los costes laborales se tienen en cuenta en todos los contratos, no solo en servicios (**art. 101.2**).",
+   "No. Se incluyen los gastos generales de estructura y también el beneficio industrial (**art. 101.2**).",
+   "Es esta. Se cuentan las opciones eventuales y las prórrogas (**art. 101.2.a**).",
+   "No. El valor estimado no incluye el IVA (**art. 101.1**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Lista para memorizar. Dentro del valor estimado: opciones eventuales, prórrogas, primas a licitadores, modificaciones previstas, costes laborales, gastos de estructura y beneficio industrial. Fuera: IVA, garantías, multas, el precio final de adjudicación y el plazo de garantía."
+  ]
+ },
+ "vo-03-015": {
+  "justificaciones": [
+   "No. El valor estimado nunca incluye el IVA, tampoco por debajo de 15.000 € (**art. 101.1**).",
+   "No. No existe esa excepción para obras de más de 120.000 € (**art. 101.1**).",
+   "No. El IVA se incluye en el presupuesto base de licitación, no en el valor estimado (**arts. 100.1 y 101.1**).",
+   "Es esta. El valor estimado se calcula sin IVA, en todos los casos (**art. 101.1**)."
+  ],
+  "en_clase": [
+   "Definición de tus apuntes: el valor estimado es el importe total pagadero según las estimaciones del órgano de contratación, IVA excluido. No es un compromiso de gasto: es lo máximo que el contrato podría llegar a costar, contando hipótesis que quizá nunca se ejecuten."
+  ],
+  "truco": [
+   "Si ves IVA en una opción de valor estimado, descártala. El IVA está en el PBL (art. 100) y en el precio de adjudicación (art. 102), nunca en el valor estimado."
+  ]
+ },
+ "vo-10-010": {
+  "justificaciones": [
+   "Es esta. El importe total sin IVA, pagadero según las estimaciones (**art. 101.1.a**).",
+   "No. El valor estimado se calcula sin IVA, no incluyéndolo (**art. 101.1.a**).",
+   "No. Esa fórmula es de las concesiones (**art. 101.1.b**).",
+   "No. Esa fórmula es de las concesiones, aunque ya sin IVA (**art. 101.1.b**)."
+  ],
+  "en_clase": [
+   "Cómo se calcula según tus apuntes: en obras, suministro y servicios, el importe total pagadero sin IVA. En concesión de obras y de servicios, el importe neto de la cifra de negocios que generará el concesionario, sin IVA (ejemplo de clase: en la autopista no es lo que cuesta construirla, sino lo que se ingresará por peajes)."
+  ],
+  "truco": [
+   "Si ves IVA en una opción de valor estimado, descártala. El IVA está en el PBL (art. 100) y en el precio de adjudicación (art. 102), nunca en el valor estimado."
+  ]
+ },
+ "pr-17-002": {
+  "justificaciones": [
+   "No. 200.000 € solo suma contrato y prórroga y deja fuera la modificación prevista y la opción de compra (**art. 101.2**).",
+   "No. 210.000 € suma contrato, prórroga y opción, pero omite las modificaciones previstas (**art. 101.2.c**).",
+   "Es esta. 100.000 + 100.000 (prórroga) + 20.000 + 20.000 (modificación mantenida en la prórroga) + 10.000 (opción) = 250.000 € (**art. 101.2**).",
+   "No. 302.500 € incluye el IVA, y el valor estimado se calcula siempre sin IVA (**art. 101.1.a**)."
+  ],
+  "ojo": "Se entiende que la modificación de 20.000 € se mantiene durante la prórroga y se computa dos veces, como indica el enunciado.",
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA.",
+   "Ejemplo de clase: limpieza con PBL de 100.000 € (sin IVA) para un año, prorrogable por otro y con una modificación posible de hasta el 20 %. El valor estimado suma la prórroga (otros 100.000 €) y la modificación (20 % de 200.000 € = 40.000 €): hasta 240.000 €."
+  ],
+  "truco": [
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "Contrato inicial: 100.000 €. Prórroga: 100.000 €.",
+   "Modificación prevista: 20.000 € en el periodo inicial y otros 20.000 € en la prórroga.",
+   "Opción: 10.000 €.",
+   "Total: 100.000 + 100.000 + 20.000 + 20.000 + 10.000 = 250.000 €, sin IVA."
+  ]
+ },
+ "pr-18-002": {
+  "justificaciones": [
+   "No. 689.700 € no resulta de ninguna suma legal: parece incluir IVA (**art. 101.1.a**).",
+   "Es esta. 500.000 + 50.000 (modificación prevista) + 20.000 (dos primas de 10.000) = 570.000 €, sin IVA (**art. 101.2**).",
+   "No. 560.000 € omite las primas del diálogo competitivo, que sí se computan (**art. 101.2.b**).",
+   "No. 500.000 € es solo el PBL sin IVA y no suma modificación ni primas (**art. 101.2**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "Obras: 500.000 €.",
+   "Modificación prevista: 50.000 €.",
+   "Primas de 10.000 € a cada uno de dos participantes: 20.000 €.",
+   "Total: 500.000 + 50.000 + 20.000 = 570.000 €."
+  ]
+ },
+ "pr-21-018": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Las prórrogas sí entran en el valor estimado (**art. 101.2.a**).",
+   "Es verdadera, así que no se marca. Las modificaciones previstas sí entran: se toma el importe máximo (**art. 101.2.c**).",
+   "Es verdadera, así que no se marca. Las opciones eventuales sí entran (**art. 101.2.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El valor estimado se calcula sin IVA (**art. 101.1.a**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Lista para memorizar. Dentro del valor estimado: opciones eventuales, prórrogas, primas a licitadores, modificaciones previstas, costes laborales, gastos de estructura y beneficio industrial. Fuera: IVA, garantías, multas, el precio final de adjudicación y el plazo de garantía."
+  ]
+ },
+ "pr-21-019": {
+  "justificaciones": [
+   "Es esta. Importe neto de la cifra de negocios que generará el concesionario, sin IVA (**art. 101.1.b**).",
+   "No. La cifra de negocios es sin IVA, nunca con IVA (**art. 101.1.b**).",
+   "No. Se toma la cifra de negocios del concesionario, no el total pagadero (**art. 101.1.b**).",
+   "No. Ni es el total pagadero ni incluye el IVA (**art. 101.1.b**)."
+  ],
+  "en_clase": [
+   "Cómo se calcula según tus apuntes: en obras, suministro y servicios, el importe total pagadero sin IVA. En concesión de obras y de servicios, el importe neto de la cifra de negocios que generará el concesionario, sin IVA (ejemplo de clase: en la autopista no es lo que cuesta construirla, sino lo que se ingresará por peajes)."
+  ],
+  "truco": [
+   "En una concesión no multipliques el coste de la obra: multiplica la cifra de negocios anual por los años de duración, y recuerda el tope de 40 años de las concesiones de obras (art. 29.6)."
+  ]
+ },
+ "pr-25-004": {
+  "justificaciones": [
+   "No. El valor estimado se calcula sin IVA (**art. 101.1.a**).",
+   "No. La garantía definitiva no entra en el valor estimado.",
+   "No. El valor estimado se fija antes de licitar. El precio de adjudicación es posterior y no lo integra (**art. 102**).",
+   "Es esta. Las eventuales prórrogas se computan en el valor estimado (**art. 101.2.a**)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase: alquilar un piso por 1.000 €/mes con un año de permanencia y posibilidad de prorrogar hasta cinco años. El compromiso inicial es de 12.000 €, pero el valor estimado es hasta 60.000 €, porque cuenta las prórrogas.",
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Lista para memorizar. Dentro del valor estimado: opciones eventuales, prórrogas, primas a licitadores, modificaciones previstas, costes laborales, gastos de estructura y beneficio industrial. Fuera: IVA, garantías, multas, el precio final de adjudicación y el plazo de garantía."
+  ]
+ },
+ "pr-28-004": {
+  "justificaciones": [
+   "No. El valor estimado se calcula sin IVA (**art. 101.1.a**).",
+   "Es esta. El valor estimado suma al presupuesto las modificaciones previstas, aquí 300.000 € sin IVA (**art. 101.2.c**).",
+   "No. La garantía no forma parte del valor estimado.",
+   "No. El valor estimado puede ser mayor que el presupuesto base de licitación sin IVA, y no hay error (**art. 101.2**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Lista para memorizar. Dentro del valor estimado: opciones eventuales, prórrogas, primas a licitadores, modificaciones previstas, costes laborales, gastos de estructura y beneficio industrial. Fuera: IVA, garantías, multas, el precio final de adjudicación y el plazo de garantía."
+  ],
+  "razona": [
+   "PBL sin IVA: 3.000.000 €.",
+   "Valor estimado: 3.300.000 €. Diferencia: 300.000 €.",
+   "Solo una modificación al alza prevista en el pliego explica la diferencia (el IVA no puede ser, porque ya estaba excluido)."
+  ]
+ },
+ "pr-39-002": {
+  "justificaciones": [
+   "Es esta. 16.457 € con IVA son unos 13.600 € sin IVA, y el valor estimado se calcula sin IVA. Es inferior a 15.000 €: cabe contrato menor (**arts. 101 y 118.1**).",
+   "No. Es posible, pero menos ágil que el menor.",
+   "No. Es posible, pero menos ágil que el menor.",
+   "No. El abierto ordinario es el menos ágil."
+  ],
+  "ojo": "Es la trampa del IVA: el límite de 15.000 € se compara con el valor estimado, que no incluye IVA.",
+  "en_clase": [
+   "Para qué sirve (apuntes): el valor estimado es la referencia para saber si un contrato es SARA, si admite recurso especial, si hace falta clasificación en obras, si puede ser menor y qué procedimiento de adjudicación se puede usar."
+  ],
+  "truco": [
+   "Si ves IVA en una opción de valor estimado, descártala. El IVA está en el PBL (art. 100) y en el precio de adjudicación (art. 102), nunca en el valor estimado."
+  ],
+  "razona": [
+   "PBL con IVA: 16.457 €.",
+   "Sin IVA (21 %): 16.457 / 1,21 = 13.600,83 €.",
+   "El umbral del contrato menor de suministro (15.000 €) se compara con el valor estimado sin IVA: 13.600,83 € es menos: menor."
+  ]
+ },
+ "pr-64-001": {
+  "justificaciones": [
+   "No. Hay que sumar la modificación al alza prevista en los pliegos (**art. 101.2.c**).",
+   "Es esta. 10.000 + 20 % de modificación prevista = 12.000 €. Los 24 meses sin prórroga no suman nada (**art. 101.2.c**).",
+   "No. 12.100 € sale de aplicar un 21 % de IVA sobre 10.000 €, y el IVA no entra en el valor estimado (**art. 101.1.a**).",
+   "No. 14.520 € mezcla modificación e IVA, y el IVA se excluye (**art. 101.1.a**)."
+  ],
+  "ojo": "La base imponible ya es sin IVA, así que solo se suma el 20 % de la modificación.",
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "Base: 10.000 €.",
+   "Modificación al alza: 20 % de 10.000 = 2.000 €.",
+   "Valor estimado: 12.000 €."
+  ]
+ },
+ "pr-64-002": {
+  "justificaciones": [
+   "No. 150.000 € sería repetir 50.000 € tres veces, pero ese presupuesto es del periodo inicial de dos años (**art. 101.2.a**).",
+   "No. 61.000 € no corresponde a ningún cálculo correcto.",
+   "No. 100.000 € solo cubre el periodo inicial más una prórroga.",
+   "Es esta. 50.000 € por dos años son 25.000 € al año, y con tres prórrogas son cinco años: 125.000 € (**art. 101.2.a**)."
+  ],
+  "ojo": "El presupuesto base de licitación de 50.000 € corresponde a los dos años iniciales, no a cada año.",
+  "en_clase": [
+   "Ejemplo de clase: alquilar un piso por 1.000 €/mes con un año de permanencia y posibilidad de prorrogar hasta cinco años. El compromiso inicial es de 12.000 €, pero el valor estimado es hasta 60.000 €, porque cuenta las prórrogas."
+  ],
+  "truco": [
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "PBL: 50.000 € para los 2 años iniciales: 25.000 € al año.",
+   "Prórrogas: 3 × 25.000 = 75.000 €.",
+   "Valor estimado: 50.000 + 75.000 = 125.000 €."
+  ]
+ },
+ "pr-64-003": {
+  "justificaciones": [
+   "No. 96.000 € no sale de ningún cálculo correcto.",
+   "Es esta. 80.000 € sin IVA más el 15 % de modificación prevista (12.000 €) son 92.000 € (**art. 101.2.c**).",
+   "No. 80.000 € no incluye la modificación al alza prevista en los pliegos (**art. 101.2.c**).",
+   "No. 111.320 € aplica la modificación sobre el precio con IVA (96.800 €), y el IVA no entra en el valor estimado (**art. 101.1.a**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "PBL con IVA: 96.800 €. Sin IVA: 80.000 €.",
+   "Modificación: 15 % de 80.000 = 12.000 €.",
+   "Valor estimado: 92.000 €."
+  ]
+ },
+ "pr-64-004": {
+  "justificaciones": [
+   "No. 72.600 € incluye el IVA y no suma la prórroga (**art. 101**).",
+   "No. 86.000 € no sale de ningún cálculo correcto.",
+   "Es esta. 60.000 € por 18 meses son 3.333,33 € al mes, y la prórroga de 6 meses suma 20.000 €: 80.000 € (**art. 101.2.a**).",
+   "No. 96.800 € incluye el IVA (**art. 101.1.a**)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase: alquilar un piso por 1.000 €/mes con un año de permanencia y posibilidad de prorrogar hasta cinco años. El compromiso inicial es de 12.000 €, pero el valor estimado es hasta 60.000 €, porque cuenta las prórrogas."
+  ],
+  "truco": [
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "PBL sin IVA: 60.000 € por 18 meses: 3.333,33 € al mes.",
+   "Prórroga de 6 meses: 6 × 3.333,33 = 20.000 €.",
+   "Valor estimado: 60.000 + 20.000 = 80.000 €."
+  ]
+ },
+ "pr-64-005": {
+  "justificaciones": [
+   "No. Hay que sumar la modificación al alza prevista (12 %) (**art. 101.2.c**).",
+   "No. 1.210.000 € aplica un 21 % que correspondería al IVA, y este no entra en el valor estimado (**art. 101.1.a**).",
+   "Es esta. 1.000.000 € más el 12 % de modificación prevista (120.000 €) son 1.120.000 € (**art. 101.2.c**).",
+   "No. 1.355.200 € suma modificación e IVA, y el IVA se excluye (**art. 101.1.a**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "PBL sin IVA: 1.000.000 €. Sin prórroga.",
+   "Modificación: 12 % de 1.000.000 = 120.000 €.",
+   "Valor estimado: 1.120.000 €."
+  ]
+ },
+ "pr-64-006": {
+  "justificaciones": [
+   "Es esta. 500.000 € más las primas de 20.000 € previstas para los licitadores del diálogo competitivo: 520.000 € (**art. 101.2.b**).",
+   "No. 625.000 € no sale de ningún cálculo correcto, ni siquiera con IVA.",
+   "No. 605.000 € es el presupuesto con IVA, y las primas no se han sumado (**art. 101.1.a**).",
+   "No. 500.000 € omite las primas, que deben sumarse al valor estimado (**art. 101.2.b**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "PBL sin IVA: 500.000 €. Sin prórroga (24 meses, sin posibilidad).",
+   "Primas previstas para licitadores: 20.000 €.",
+   "Valor estimado: 520.000 €."
+  ]
+ },
+ "pr-64-007": {
+  "justificaciones": [
+   "No. 160.000 € no incluye la opción de 40 ordenadores adicionales prevista en los pliegos (**art. 101.2.a**).",
+   "No. 176.000 € sumaría un 10 %, y la opción son 40 equipos sobre 200, que es un 20 %.",
+   "No. 177.600 € no corresponde a ningún cálculo correcto.",
+   "Es esta. 160.000 € por 200 equipos son 800 € cada uno, y los 40 adicionales suman 32.000 €: 192.000 € (**art. 101.2.a**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "Precio por unidad: 160.000 / 200 = 800 €.",
+   "Opción de 40 unidades: 40 × 800 = 32.000 €.",
+   "Valor estimado: 160.000 + 32.000 = 192.000 €."
+  ]
+ },
+ "pr-64-008": {
+  "justificaciones": [
+   "No. 100.000 € es el importe sin IVA del primer año, sin la prórroga (**art. 101.2.a**).",
+   "No. 121.000 € incluye el IVA y no suma la prórroga (**art. 101**).",
+   "Es esta. 121.000 € con IVA son 100.000 € sin IVA, y con la prórroga de otro año son 200.000 € (**art. 101.2.a**).",
+   "No. 242.000 € duplica el presupuesto pero con IVA incluido, y este no entra en el valor estimado (**art. 101.1.a**)."
+  ],
+  "ojo": "El enunciado da el presupuesto con IVA (121.000), hay que quitarlo antes de sumar la prórroga.",
+  "en_clase": [
+   "Ejemplo de clase: alquilar un piso por 1.000 €/mes con un año de permanencia y posibilidad de prorrogar hasta cinco años. El compromiso inicial es de 12.000 €, pero el valor estimado es hasta 60.000 €, porque cuenta las prórrogas."
+  ],
+  "truco": [
+   "Si ves IVA en una opción de valor estimado, descártala. El IVA está en el PBL (art. 100) y en el precio de adjudicación (art. 102), nunca en el valor estimado.",
+   "Método para los cálculos: 1) quita el IVA si te lo dan; 2) halla el importe por periodo; 3) suma los periodos de prórroga; 4) suma opciones y primas; 5) aplica el porcentaje de modificación sobre el total que corresponda. Y nunca añadas IVA al final."
+  ],
+  "razona": [
+   "PBL con IVA: 121.000 €. Sin IVA: 121.000 / 1,21 = 100.000 €.",
+   "Prórroga de otro año: 100.000 €.",
+   "Valor estimado: 200.000 €."
+  ]
+ },
+ "pr-64-009": {
+  "justificaciones": [
+   "Es esta. 10.000.000 €. El plazo de garantía no multiplica el importe: solo cuentan prórrogas, opciones, primas y modificaciones previstas (**art. 101.2**).",
+   "No. 12.100.000 € sumaría el 21 % de IVA, que se excluye (**art. 101.1.a**).",
+   "No. 20.000.000 € contaría los dos años de ejecución y los dos de garantía como si fueran prórrogas (**art. 101.2.a**).",
+   "No. 24.200.000 € mezcla duplicar el importe y sumar IVA (**art. 101**)."
+  ],
+  "en_clase": [
+   "Qué suma el valor estimado además de los costes del PBL (apuntes): opciones eventuales, prórrogas, primas a candidatos o licitadores y modificaciones previstas en el pliego. Es la diferencia clave con el PBL, que no los incluye, y que sí lleva IVA."
+  ],
+  "truco": [
+   "Lista para memorizar. Dentro del valor estimado: opciones eventuales, prórrogas, primas a licitadores, modificaciones previstas, costes laborales, gastos de estructura y beneficio industrial. Fuera: IVA, garantías, multas, el precio final de adjudicación y el plazo de garantía."
+  ]
+ },
+ "pr-64-010": {
+  "justificaciones": [
+   "No. 6.000.000 € equivale a 10 años, que es el máximo de las concesiones de servicios sanitarios (**art. 29.6.c**).",
+   "Es esta. En una concesión de obras el máximo es de 40 años, y 600.000 € anuales por 40 años son 24.000.000 € (**arts. 101.1.b y 29.6.a**).",
+   "No. 30.000.000 € equivale a 50 años, que supera el máximo legal (**art. 29.6.a**).",
+   "No. 600.000 € es solo la cifra de negocios de un año (**art. 101.1.b**)."
+  ],
+  "en_clase": [
+   "Cómo se calcula según tus apuntes: en obras, suministro y servicios, el importe total pagadero sin IVA. En concesión de obras y de servicios, el importe neto de la cifra de negocios que generará el concesionario, sin IVA (ejemplo de clase: en la autopista no es lo que cuesta construirla, sino lo que se ingresará por peajes)."
+  ],
+  "truco": [
+   "En una concesión no multipliques el coste de la obra: multiplica la cifra de negocios anual por los años de duración, y recuerda el tope de 40 años de las concesiones de obras (art. 29.6)."
+  ],
+  "razona": [
+   "Concesión de obras: duración máxima 40 años.",
+   "Cifra de negocios anual: 600.000 €.",
+   "Valor estimado: 600.000 × 40 = 24.000.000 €."
+  ]
+ },
+ "pr-65-005": {
+  "justificaciones": [
+   "No. El valor estimado incluye las prórrogas (**art. 101.2.a**).",
+   "No. El valor estimado no incluye el IVA (**art. 101.1.a**).",
+   "No. Ni incluye el IVA ni deja fuera las prórrogas (**art. 101**).",
+   "Es esta. El importe total sin IVA, incluidas las prórrogas, así que los 70.000 € cubren los dos años (**art. 101.2.a**)."
+  ],
+  "en_clase": [
+   "Ejemplo de clase: alquilar un piso por 1.000 €/mes con un año de permanencia y posibilidad de prorrogar hasta cinco años. El compromiso inicial es de 12.000 €, pero el valor estimado es hasta 60.000 €, porque cuenta las prórrogas."
+  ],
+  "truco": [
+   "Si ves IVA en una opción de valor estimado, descártala. El IVA está en el PBL (art. 100) y en el precio de adjudicación (art. 102), nunca en el valor estimado."
+  ]
+ }
+}

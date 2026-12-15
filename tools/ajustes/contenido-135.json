@@ -1,0 +1,279 @@
+{
+ "au-12-001": {
+  "justificaciones": [
+   "No. El perfil de contratante es la publicación de base: se usa siempre salvo en los negociados sin publicidad, así que sí es necesario (**art. 135.1**).",
+   "No. En un contrato de la AGE o de una entidad vinculada que es AP, el BOE se añade siempre. Aquí el enunciado habla justo de la AGE (**art. 135.1**).",
+   "Es esta. El DOUE solo se añade cuando el contrato es SARA. Con carácter general, o sea sin saber que es SARA, no es necesario (**art. 135.1**).",
+   "No. Dice que hay que publicar en todos los sitios a la vez, y eso solo pasa si además el contrato es SARA. Con carácter general no (**art. 135.1**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Atención (apuntes): si el enunciado no dice quién contrata ni si el contrato es SARA, la respuesta es la regla general: el perfil de contratante."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está."
+  ]
+ },
+ "au-12-005": {
+  "justificaciones": [
+   "No. En los contratos que no son SARA el DOUE es solo potestativo, lo decide el órgano de contratación (**art. 135.2**).",
+   "Es esta. Cuando el contrato está sujeto a regulación armonizada hay que publicar además en el DOUE (**art. 135.1**).",
+   "No. Ser poder adjudicador no obliga por sí solo a publicar en el DOUE. Lo que obliga es que el contrato sea SARA (**art. 135.1**).",
+   "No. En los negociados sin publicidad no hay anuncio de licitación, así que no hay nada que publicar en el DOUE (**art. 135.1**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA."
+  ],
+  "truco": [
+   "DOUE no SARA: potestativo (art. 135.2). DOUE SARA: obligatorio (art. 135.1)."
+  ]
+ },
+ "au-12-010": {
+  "justificaciones": [
+   "No. Falta el BOE, porque contrata un Ministerio (AGE), y falta el DOUE, porque 150.000 euros supera el umbral SARA de suministros de la AGE (**art. 135.1**).",
+   "No. Perfil y BOE son correctos por ser AGE, pero falta el DOUE: el suministro es SARA, ya que 150.000 euros es igual o superior a 140.000 (**art. 21.1.a**).",
+   "No. El DOUE no es potestativo aquí: lo es solo si el contrato no es SARA (**art. 135.2**). Este sí lo es, así que es obligatorio (**art. 135.1**).",
+   "Es esta. Ministerio, así que perfil y BOE. Suministro de 150.000 euros, igual o superior a 140.000, así que SARA y también DOUE (**arts. 135.1 y 21.1.a**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está.",
+   "Umbrales SARA actuales (texto legal vigente): suministros y servicios 140.000 euros si contrata la AGE, sus organismos autónomos o la Seguridad Social, y 216.000 si es cualquier otra entidad; obras y concesiones 5.404.000. Es SARA con IGUAL o superior."
+  ],
+  "razona": [
+   "Paso 1: contrata un Ministerio (AGE), luego perfil de contratante y BOE.",
+   "Paso 2: es un suministro de la AGE, umbral SARA de 140.000 euros. 150.000 es mayor, así que es SARA.",
+   "Paso 3: al ser SARA se añade el DOUE. Resultado: perfil, BOE y DOUE."
+  ]
+ },
+ "au-12-011": {
+  "justificaciones": [
+   "No. Falta el BOE: contrata un Ministerio, o sea la AGE, y la AGE publica además en el BOE (**art. 135.1**).",
+   "No. Sí es posible publicar en el DOUE aunque no sea obligatorio, cuando el órgano de contratación lo estime conveniente (**art. 135.2**).",
+   "Es esta. Ministerio, así que perfil y BOE. Una obra de 1.500.000 euros no llega a 5.404.000, no es SARA, y el DOUE queda como potestativo (**arts. 135.1 y 135.2**).",
+   "No. El DOUE solo es obligatorio si el contrato es SARA, y una obra de 1.500.000 euros no llega al umbral de 5.404.000 (**art. 135.1**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "DOUE no SARA: potestativo (art. 135.2). DOUE SARA: obligatorio (art. 135.1).",
+   "Umbrales SARA actuales (texto legal vigente): suministros y servicios 140.000 euros si contrata la AGE, sus organismos autónomos o la Seguridad Social, y 216.000 si es cualquier otra entidad; obras y concesiones 5.404.000. Es SARA con IGUAL o superior."
+  ],
+  "razona": [
+   "Paso 1: contrata un Ministerio (AGE), luego perfil y BOE.",
+   "Paso 2: obra de 1.500.000 euros frente a un umbral de 5.404.000. No es SARA.",
+   "Paso 3: sin SARA, el DOUE es potestativo (art. 135.2)."
+  ]
+ },
+ "au-12-012": {
+  "justificaciones": [
+   "Es esta. Para toda Administración Pública, sea cual sea, la publicación que vale en todo caso es la del perfil de contratante. El resto depende de quién contrata y de si es SARA (**art. 135.1**).",
+   "No. El BOE se añade solo si contrata la AGE o una entidad vinculada que es AP. Una comunidad autónoma o un ayuntamiento no lo necesitan (**art. 135.1**).",
+   "No. El BOE no es común a toda Administración Pública y el DOUE potestativo solo cabe en contratos no SARA (**arts. 135.1 y 135.2**). La palabra 'en todo caso' pide lo que se publica siempre.",
+   "No. Esa es la suma máxima (AGE y SARA). 'En todo caso' pide lo mínimo común a cualquier AP, y eso es solo el perfil (**art. 135.1**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Las palabras 'únicamente' y 'sin perjuicio' son trampas: comprueba que el perfil, el BOE y el DOUE estén o falten según los dos filtros."
+  ]
+ },
+ "vo-04-025": {
+  "justificaciones": [
+   "Es esta. Con carácter general, que es lo que pregunta el enunciado, se publica en el perfil de contratante (**art. 135.1**).",
+   "No. El BOE se añade solo en los contratos de la AGE y entidades vinculadas con naturaleza de Administración Pública, no con carácter general (**art. 135.1**).",
+   "No. El DOUE se añade solo en contratos SARA. Con carácter general no se publica ahí (**art. 135.1**).",
+   "No. Esa es la suma de los dos casos (AGE y SARA). Con carácter general no se exigen las tres publicaciones (**art. 135.1**)."
+  ],
+  "ojo": "La pregunta dice 'con carácter general'. Si el contrato es de la AGE se publica además en el BOE, y si es SARA, también en el DOUE.",
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Atención (apuntes): si el enunciado no dice quién contrata ni si el contrato es SARA, la respuesta es la regla general: el perfil de contratante."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está."
+  ]
+ },
+ "vo-11-015": {
+  "justificaciones": [
+   "No. Es verdadera a medias: se publica en el perfil, pero omite la excepción de los negociados sin publicidad, que no tienen anuncio (**art. 135.1**). La d la recoge entera.",
+   "No. El BOE se añade solo en contratos de la AGE y entidades vinculadas con naturaleza de AP. Una Comunidad Autónoma no publica en el BOE (**art. 135.1**).",
+   "No. Está al revés: el DOUE se añade cuando el contrato SÍ es SARA, no cuando no lo es (**art. 135.1**).",
+   "Es esta. Es la redacción completa del precepto: perfil de contratante, salvo en los negociados sin publicidad (**art. 135.1**)."
+  ],
+  "ojo": "Las opciones a y d son ciertas. Se elige la d por ser la completa, porque recoge la excepción de los negociados sin publicidad.",
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA."
+  ],
+  "truco": [
+   "Las palabras 'únicamente' y 'sin perjuicio' son trampas: comprueba que el perfil, el BOE y el DOUE estén o falten según los dos filtros."
+  ]
+ },
+ "pr-25-006": {
+  "justificaciones": [
+   "No. Falta el BOE: es un organismo autónomo, parte de la AGE, y la AGE y sus entidades vinculadas que son AP publican además en el BOE (**art. 135.1**).",
+   "No. El BOE solo no vale: el perfil de contratante se publica siempre, salvo en los negociados sin publicidad (**art. 135.1**).",
+   "Es esta. Organismo autónomo estatal y contrato no SARA: perfil de contratante y BOE, sin DOUE (**art. 135.1**).",
+   "No. El DOUE solo es obligatorio si el contrato es SARA, y este no lo es (**art. 135.1**). Esa opción suma los tres lugares."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está."
+  ]
+ },
+ "pr-25-015": {
+  "justificaciones": [
+   "No. Falta el DOUE: el contrato alcanza 140.000 euros, el umbral SARA de suministros para los organismos autónomos estatales (**art. 21.1.a**).",
+   "No. Faltan el perfil y el DOUE. El perfil siempre se publica (**art. 135.1**).",
+   "No. Faltan el BOE, porque es un organismo de la AGE, y el DOUE, porque es SARA (**art. 135.1**).",
+   "Es esta. Es SARA (140.000 euros alcanza el umbral del **art. 21.1.a**) y es de la AGE, así que perfil, BOE y DOUE (**art. 135.1**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está.",
+   "Umbrales SARA actuales (texto legal vigente): suministros y servicios 140.000 euros si contrata la AGE, sus organismos autónomos o la Seguridad Social, y 216.000 si es cualquier otra entidad; obras y concesiones 5.404.000. Es SARA con IGUAL o superior."
+  ],
+  "razona": [
+   "Paso 1: organismo autónomo estatal (AGE), luego perfil y BOE.",
+   "Paso 2: suministro de 140.000 euros, igual al umbral de 140.000. Es SARA, porque basta con igualar.",
+   "Paso 3: SARA, luego se añade el DOUE."
+  ],
+  "revisar": "Los umbrales SARA se actualizan cada dos años. El texto legal vigente da 140.000 euros para suministros de la AGE, y este contrato lo iguala justo: si el umbral cambiase, la respuesta cambiaría."
+ },
+ "pr-26-007": {
+  "justificaciones": [
+   "No. Falta el BOE: un Ministerio es AGE, y la AGE publica además en el BOE (**art. 135.1**).",
+   "Es esta. Ministerio (AGE) y suministro de 70.000 euros, que no llega a 140.000: no es SARA. Perfil de contratante y BOE (**art. 135.1**).",
+   "No. Falta el BOE y sobra el DOUE: el DOUE solo es obligatorio en contratos SARA (**art. 135.1**).",
+   "No. Sobra el DOUE: 70.000 euros no llega al umbral SARA de 140.000 para suministros de la AGE (**art. 21.1.a**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está.",
+   "Umbrales SARA actuales (texto legal vigente): suministros y servicios 140.000 euros si contrata la AGE, sus organismos autónomos o la Seguridad Social, y 216.000 si es cualquier otra entidad; obras y concesiones 5.404.000. Es SARA con IGUAL o superior."
+  ],
+  "razona": [
+   "Paso 1: Ministerio de Justicia, AGE, luego perfil y BOE.",
+   "Paso 2: suministro de 70.000 euros frente a 140.000. No es SARA.",
+   "Paso 3: sin SARA no hay DOUE obligatorio."
+  ]
+ },
+ "pr-26-008": {
+  "justificaciones": [
+   "Es esta. Comunidad de Madrid, no es AGE, así que sin BOE. Servicio de 170.000 euros, por debajo de 216.000: no es SARA, sin DOUE. Solo perfil (**art. 135.1**).",
+   "No. El BOE se exige solo a la AGE y a sus entidades vinculadas que son AP. Una comunidad autónoma no entra (**art. 135.1**).",
+   "No. No es SARA: 170.000 euros no llega a 216.000, el umbral de los servicios fuera de la AGE (**art. 22.1.b**).",
+   "No. Sobran el BOE, porque no es AGE, y el DOUE, porque no es SARA (**art. 135.1**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está.",
+   "Umbrales SARA actuales (texto legal vigente): suministros y servicios 140.000 euros si contrata la AGE, sus organismos autónomos o la Seguridad Social, y 216.000 si es cualquier otra entidad; obras y concesiones 5.404.000. Es SARA con IGUAL o superior."
+  ],
+  "razona": [
+   "Paso 1: Comunidad Autónoma, no AGE. Sin BOE.",
+   "Paso 2: servicio de 170.000 euros frente a 216.000. No es SARA. Sin DOUE.",
+   "Paso 3: queda solo el perfil de contratante."
+  ]
+ },
+ "pr-26-009": {
+  "justificaciones": [
+   "No. Faltan el BOE, porque INJUVE es un organismo autónomo de la AGE, y el DOUE, porque 140.000 euros alcanza el umbral SARA (**art. 135.1**).",
+   "No. Falta el DOUE: el servicio de 140.000 euros alcanza el umbral SARA de los organismos autónomos estatales (**art. 22.1.a**).",
+   "No. Falta el BOE: INJUVE es una AP vinculada a la AGE, y esas publican además en el BOE (**art. 135.1**).",
+   "Es esta. Es SARA (140.000 euros alcanza el umbral del **art. 22.1.a**) y es organismo autónomo estatal: perfil, BOE y DOUE (**art. 135.1**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está.",
+   "Umbrales SARA actuales (texto legal vigente): suministros y servicios 140.000 euros si contrata la AGE, sus organismos autónomos o la Seguridad Social, y 216.000 si es cualquier otra entidad; obras y concesiones 5.404.000. Es SARA con IGUAL o superior."
+  ],
+  "razona": [
+   "Paso 1: INJUVE O.A. es un organismo autónomo estatal. Perfil y BOE.",
+   "Paso 2: servicio de 140.000 euros frente a un umbral de 140.000. Es SARA, porque basta con igualar.",
+   "Paso 3: SARA, luego se añade el DOUE."
+  ],
+  "revisar": "Los umbrales SARA se actualizan cada dos años. El contrato iguala justo el umbral actual de 140.000 euros: si cambiase, la respuesta cambiaría."
+ },
+ "pr-26-010": {
+  "justificaciones": [
+   "No. Falta el DOUE: obras de 5.500.000 euros superan el umbral SARA de 5.404.000 (**art. 135.1**).",
+   "No. El BOE se exige solo a la AGE y a sus entidades vinculadas que son AP. Un ayuntamiento no publica en el BOE y además falta el DOUE (**art. 135.1**).",
+   "Es esta. Ayuntamiento, no es AGE, sin BOE. Obras de 5.500.000 euros, mayor que 5.404.000: es SARA y se añade el DOUE (**art. 135.1**).",
+   "No. Sobra el BOE: un ayuntamiento no es AGE, aunque el DOUE sí corresponde por ser SARA (**art. 135.1**)."
+  ],
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está.",
+   "Umbrales SARA actuales (texto legal vigente): suministros y servicios 140.000 euros si contrata la AGE, sus organismos autónomos o la Seguridad Social, y 216.000 si es cualquier otra entidad; obras y concesiones 5.404.000. Es SARA con IGUAL o superior."
+  ],
+  "razona": [
+   "Paso 1: Ayuntamiento, no AGE. Sin BOE.",
+   "Paso 2: obras de 5.500.000 euros frente a 5.404.000. Es SARA.",
+   "Paso 3: perfil de contratante y DOUE."
+  ]
+ },
+ "pr-28-010": {
+  "justificaciones": [
+   "Es esta. Un Ministerio es AGE y esta publica además en el BOE. Al no ser SARA, no hace falta el DOUE (**art. 135.1**).",
+   "No. El DOUE solo es obligatorio en los contratos SARA, y aquí no lo es. Además sigue faltando el BOE (**art. 135.1**).",
+   "No. Falta el BOE, pero el DOUE sobra: no se exige porque el contrato no es SARA (**art. 135.1**).",
+   "No. Dice que basta con el perfil, y en la AGE no basta: hay que publicar también en el BOE (**art. 135.1**)."
+  ],
+  "ojo": "Esta respuesta aplica a la AGE y a sus entidades que son AP. Una comunidad autónoma o un ayuntamiento no SARA publican solo en el perfil.",
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está."
+  ]
+ },
+ "pr-61-001": {
+  "justificaciones": [
+   "No. Sobra el DOUE: no es SARA, porque 2.144.784 euros no llega a 5.404.000 (**art. 135.1**).",
+   "No. Falta el BOE y sobra el DOUE. Contrata la AGE y no es SARA (**art. 135.1**).",
+   "Es esta. En la AGE el anuncio se publica en el perfil de contratante y además en el BOE. Al no ser SARA, sin DOUE (**art. 135.1**).",
+   "No. En la AGE no basta el perfil: hay que publicar también en el BOE (**art. 135.1**)."
+  ],
+  "ojo": "Valor estimado: 1.787.320 x 1,20 = 2.144.784 euros, porque cuenta la modificación prevista del 20 %.",
+  "en_clase": [
+   "Las reglas del art. 135 son acumulativas (apuntes): perfil de contratante como regla general, salvo en los negociados sin publicidad (que no tienen anuncio). Además BOE si contrata la AGE o una entidad vinculada con naturaleza de Administración Pública (por ejemplo, un organismo autónomo). Además DOUE si el contrato es SARA.",
+   "Tabla de la profe (apuntes): ayuntamiento no SARA, solo perfil. Comunidad autónoma SARA, perfil y DOUE. Ministerio no SARA, perfil y BOE. Ministerio SARA, perfil, BOE y DOUE. Negociado sin publicidad, no hay anuncio de licitación."
+  ],
+  "truco": [
+   "Truco: hazte dos preguntas. 1) ¿Contrata la AGE o una entidad vinculada que es AP? Si sí, suma BOE. 2) ¿Es SARA (valor estimado igual o superior al umbral)? Si sí, suma DOUE. El perfil siempre está.",
+   "Umbrales SARA actuales (texto legal vigente): suministros y servicios 140.000 euros si contrata la AGE, sus organismos autónomos o la Seguridad Social, y 216.000 si es cualquier otra entidad; obras y concesiones 5.404.000. Es SARA con IGUAL o superior."
+  ],
+  "razona": [
+   "Paso 1: contrata la AGE, luego perfil y BOE.",
+   "Paso 2: valor estimado 1.787.320 x 1,20 = 2.144.784 euros (incluye la modificación prevista del 20 %).",
+   "Paso 3: 2.144.784 es menor que 5.404.000. No es SARA, sin DOUE."
+  ]
+ }
+}

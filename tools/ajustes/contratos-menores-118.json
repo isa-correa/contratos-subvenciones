@@ -1,0 +1,383 @@
+{
+ "au-10-002": {
+  "justificaciones": [
+   "No. El umbral de obras es de 40.000 €, no de 50.000 € (**art. 118.1**).",
+   "Es esta. Son contratos menores los de valor estimado inferior a 40.000 € en obras, y a 15.000 € en suministros y servicios (**art. 118.1**).",
+   "No. Que sean obras de conservación no los hace menores. Lo que cuenta es el valor estimado (**art. 118.1**).",
+   "No. No depende de que se exija clasificación, sino del valor estimado (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Se mide por el valor estimado (sin IVA), no por el presupuesto base de licitación. Si la opción dice «presupuesto de licitación», está mal."
+  ]
+ },
+ "au-10-003": {
+  "justificaciones": [
+   "No. En obras el límite es inferior a 40.000 € y este contrato vale 60.000 € (**art. 118.1**).",
+   "Es esta. Es un contrato de obras de valor estimado inferior a 40.000 € (**art. 118.1**).",
+   "No. En suministros el límite es inferior a 15.000 € y este vale 18.000 € (**art. 118.1**).",
+   "No. En servicios hay que ser inferior a 15.000 €, y 15.000 € no es inferior (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "au-10-007": {
+  "justificaciones": [
+   "No. 15.000 € es el umbral de suministros y servicios, y el **art. 118.1** no incluye la concesión de obras.",
+   "No. 40.000 € es el umbral de los contratos de obras, no de los de concesión de obras (**art. 118.1**).",
+   "No. No existe ese umbral (**art. 118.1**).",
+   "Es esta. El **art. 118.1** solo define como menores los contratos de obras, suministro y servicios, no los de concesión de obras."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "of-04-003": {
+  "justificaciones": [
+   "No. Se cuenta el valor estimado, no el presupuesto de licitación, y el umbral es 40.000 € (**art. 118.1**).",
+   "No. En obras el umbral es 40.000 €, no 50.000 € (**art. 118.1**).",
+   "Es esta. En obras, valor estimado inferior a 40.000 € (**art. 118.1**).",
+   "No. Se usa el valor estimado y no el presupuesto de licitación (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Se mide por el valor estimado (sin IVA), no por el presupuesto base de licitación. Si la opción dice «presupuesto de licitación», está mal."
+  ]
+ },
+ "of-04-007": {
+  "justificaciones": [
+   "No. El umbral no es de 45.000 € (**art. 118.1**).",
+   "No. El umbral no es de 55.000 € (**art. 118.1**).",
+   "Es esta. Obras de valor estimado inferior a 40.000 € (**art. 118.1**).",
+   "No. 50.000 € no es el umbral (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "of-04-011": {
+  "justificaciones": [
+   "Es esta. En suministros el contrato menor es el de valor estimado inferior a 15.000 €, y 18.000 € lo supera (**art. 118.1**).",
+   "No. 35.000 € no es el umbral de suministros (**art. 118.1**).",
+   "No. 25.000 € no es el umbral de suministros (**art. 118.1**).",
+   "No. 40.000 € es el umbral de las obras, no el de suministros (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Qué es obra y qué es servicio: ejecutar o reparar el inmueble, obra (40.000); redactar el proyecto, dirigir la obra, vigilar o limpiar, servicio (15.000). Fíjate en el verbo del enunciado."
+  ]
+ },
+ "of-04-012": {
+  "justificaciones": [
+   "No. Eso solo vale si se califica como servicio, y el umbral es «inferior a» 15.000 € (**art. 118.1**).",
+   "No. 5.000 € es otra regla, la del anticipo de caja fija (**art. 118.5**).",
+   "Es esta. Arreglar una puerta es una obra de reparación, y el umbral de obras menores es inferior a 40.000 € (**art. 118.1**).",
+   "No. 60.000 € no es umbral de contrato menor (**art. 118.1**)."
+  ],
+  "ojo": "El enunciado no dice si es obra o servicio. Se resuelve como obra de reparación, con umbral de 40.000 €.",
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Qué es obra y qué es servicio: ejecutar o reparar el inmueble, obra (40.000); redactar el proyecto, dirigir la obra, vigilar o limpiar, servicio (15.000). Fíjate en el verbo del enunciado."
+  ],
+  "revisar": "Calificación del arreglo de una puerta como obra. Si se tratara como servicio, el umbral sería 15.000 €."
+ },
+ "of-04-013": {
+  "justificaciones": [
+   "Es esta. Los contratos de servicios menores son los de valor estimado inferior a 15.000 € (**art. 118.1**).",
+   "No. El umbral de obras es 40.000 €, no 50.000 € (**art. 118.1**).",
+   "No. En servicios el umbral es 15.000 €, no 20.000 € (**art. 118.1**).",
+   "No. En suministros el umbral es 15.000 €, no 20.000 € (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "of-04-017": {
+  "justificaciones": [
+   "No. El umbral de obras es 40.000 € y no pueden prorrogarse (**arts. 118.1 y 29.8**).",
+   "Es esta. Valor estimado inferior a 40.000 € y duración no superior a un año, sin prórroga (**arts. 118.1 y 29.8**).",
+   "No. Ni el umbral ni la duración son esos (**arts. 118.1 y 29.8**).",
+   "No. Los menores no pueden prorrogarse (**art. 29.8**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión.",
+   "Publicidad (apuntes): el menor se adjudica directamente, sin anuncio de licitación, pero se publica en el perfil de contratante al menos trimestralmente (objeto, duración, importe con IVA, adjudicatario, ordenados por adjudicatario). Duración: no más de un año ni prórroga (art. 29.8)."
+  ],
+  "truco": [
+   "Los contratos menores de obras tienen dos números: 40.000 € de valor estimado y 1 año máximo sin prórroga. Si una opción mezcla el 15.000 con las obras, es falsa."
+  ]
+ },
+ "of-04-019": {
+  "justificaciones": [
+   "No. En obras el umbral es 40.000 €, no 60.000 € (**art. 118.1**).",
+   "Es esta. En suministros y servicios, valor estimado inferior a 15.000 € (**art. 118.1**).",
+   "No. El umbral depende del tipo de contrato (**art. 118.1**).",
+   "No. No existe un umbral general de 60.000 € (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "vo-01-037": {
+  "justificaciones": [
+   "No. Los menores no pueden prorrogarse (**art. 29.8**).",
+   "No. No pueden prorrogarse (**art. 29.8**).",
+   "Es esta. No pueden durar más de un año ni prorrogarse (**art. 29.8**).",
+   "No. El límite es de un año sin prórroga, no seis meses más seis (**art. 29.8**)."
+  ],
+  "en_clase": [
+   "Publicidad (apuntes): el menor se adjudica directamente, sin anuncio de licitación, pero se publica en el perfil de contratante al menos trimestralmente (objeto, duración, importe con IVA, adjudicatario, ordenados por adjudicatario). Duración: no más de un año ni prórroga (art. 29.8)."
+  ],
+  "truco": [
+   "Menor = un año, sin prórroga. Si una opción da prórroga, está mal, sea cual sea la cifra."
+  ]
+ },
+ "vo-04-007": {
+  "justificaciones": [
+   "No. En obras el umbral es de 40.000 €, no de 50.000 € (**art. 118.1**).",
+   "No. En servicios es de 15.000 €, no de 20.000 € (**art. 118.1**).",
+   "No. En suministro es de 15.000 €, no de 20.000 € (**art. 118.1**).",
+   "Es esta. Servicios de valor estimado inferior a 15.000 € (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "vo-04-008": {
+  "justificaciones": [
+   "No. En obras el umbral es de 40.000 €, y no pueden durar más de un año ni prorrogarse (**arts. 118.1 y 29.8**).",
+   "No. Los menores no admiten prórroga (**art. 29.8**).",
+   "Es esta. Menos de 40.000 € y duración máxima de un año sin prórroga (**arts. 118.1 y 29.8**).",
+   "No. 15.000 € es el umbral de suministros y servicios, y no hay prórroga (**arts. 118.1 y 29.8**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Se mide por el valor estimado (sin IVA), no por el presupuesto base de licitación. Si la opción dice «presupuesto de licitación», está mal."
+  ]
+ },
+ "vo-04-009": {
+  "justificaciones": [
+   "Es esta. Hace falta informe del órgano de contratación que motive la necesidad y que no se altera el objeto para eludir los umbrales (**art. 118.2**).",
+   "No. En obras debe añadirse el presupuesto, y el proyecto cuando las disposiciones lo exijan (**art. 118.4**).",
+   "No. Se pide informe de las unidades de supervisión cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra (**art. 118.4**).",
+   "No. No hace falta declarar urgencia para el contrato menor (**art. 118**)."
+  ],
+  "en_clase": [
+   "Documentos exigidos en todo contrato menor (apuntes): informe del órgano de contratación que justifique la necesidad y que no se altera el objeto para evitar los umbrales (no fraccionamiento), aprobación del gasto y factura.",
+   "Además, en el menor de obras (apuntes): presupuesto de las obras, proyecto cuando normas específicas lo requieran, e informe de la oficina de supervisión cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra, sea cual sea la cuantía."
+  ],
+  "truco": [
+   "Para los documentos, piensa en tres siempre (informe, gasto, factura) y tres solo en obras (presupuesto, proyecto si se exige, supervisión si afecta a estabilidad, seguridad o estanqueidad)."
+  ]
+ },
+ "vo-11-004": {
+  "justificaciones": [
+   "No. Es «inferior a», no «igual o inferior a» (**art. 118.1**).",
+   "Es esta. Valor estimado inferior a 40.000 € en obras y a 15.000 € en suministros y servicios (**art. 118.1**).",
+   "No. Se mide por valor estimado, no por presupuesto base de licitación (**art. 118.1**).",
+   "No. Habla de contratos de obras, suministros y servicios, no de concesiones ni mixtos (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99.",
+   "Se mide por el valor estimado (sin IVA), no por el presupuesto base de licitación. Si la opción dice «presupuesto de licitación», está mal."
+  ]
+ },
+ "pr-23-007": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Es obra y 39.500 € es inferior a 40.000 €, así que sí puede ser menor (**art. 118.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La redacción de un proyecto es un servicio y 18.000 € supera el límite de 15.000 € (**art. 118.1**).",
+   "Es verdadera, así que no se marca. Es suministro y 14.500 € es inferior a 15.000 €, así que puede ser menor (**art. 118.1**).",
+   "Es verdadera, así que no se marca. Es un servicio y 14.900 € es inferior a 15.000 €, así que puede ser menor (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Qué es obra y qué es servicio: ejecutar o reparar el inmueble, obra (40.000); redactar el proyecto, dirigir la obra, vigilar o limpiar, servicio (15.000). Fíjate en el verbo del enunciado."
+  ]
+ },
+ "pr-23-008": {
+  "justificaciones": [
+   "Es esta. Es una obra y 18.000 € es inferior a 40.000 € (**art. 118.1**).",
+   "No. Obra de 40.000 €: no es inferior al límite, así que no es menor (**art. 118.1**).",
+   "No. Suministro de 15.000 €: no es inferior al límite, así que no es menor (**art. 118.1**).",
+   "No. Es un servicio (reparar un equipo, no una obra) de 18.000 €, que supera el límite de 15.000 € (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Qué es obra y qué es servicio: ejecutar o reparar el inmueble, obra (40.000); redactar el proyecto, dirigir la obra, vigilar o limpiar, servicio (15.000). Fíjate en el verbo del enunciado.",
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "pr-23-009": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí es necesario el informe del órgano de contratación sobre necesidad y no fraccionamiento (**art. 118.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El informe de la oficina de supervisión solo hace falta si la obra afecta a la estabilidad, seguridad o estanqueidad, y aquí no (**art. 118.4**).",
+   "Es verdadera, así que no se marca. Sí es necesaria la aprobación del gasto y la factura (**art. 118.3**).",
+   "Es verdadera, así que no se marca. Sí es necesario el presupuesto de las obras y el proyecto si la norma lo exige (**art. 118.4**)."
+  ],
+  "en_clase": [
+   "Documentos exigidos en todo contrato menor (apuntes): informe del órgano de contratación que justifique la necesidad y que no se altera el objeto para evitar los umbrales (no fraccionamiento), aprobación del gasto y factura.",
+   "Además, en el menor de obras (apuntes): presupuesto de las obras, proyecto cuando normas específicas lo requieran, e informe de la oficina de supervisión cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra, sea cual sea la cuantía."
+  ],
+  "truco": [
+   "Para los documentos, piensa en tres siempre (informe, gasto, factura) y tres solo en obras (presupuesto, proyecto si se exige, supervisión si afecta a estabilidad, seguridad o estanqueidad)."
+  ]
+ },
+ "pr-25-018": {
+  "justificaciones": [
+   "Es esta. En obras es menor el contrato de valor estimado inferior a 40.000 €, es decir, hasta 39.999,99 € (**art. 118.1**).",
+   "No. 40.000 € ya no es inferior al límite (**art. 118.1**).",
+   "No. 14.999,99 € es el límite de suministros y servicios, no de obras (**art. 118.1**).",
+   "No. 15.000 € es el límite de suministros y servicios y no es inferior (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "pr-27-028": {
+  "justificaciones": [
+   "No. En obras el contrato menor es el de valor estimado inferior a 40.000 €, no igual o inferior (**art. 118.1**).",
+   "No. En servicios es inferior a 15.000 €, no igual o inferior (**art. 118.1**).",
+   "No. La dirección facultativa es un servicio y su límite es de 15.000 €, no de 40.000 € (**art. 118.1**).",
+   "Es esta. Son menores los suministros de valor estimado inferior a 15.000 € (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Qué es obra y qué es servicio: ejecutar o reparar el inmueble, obra (40.000); redactar el proyecto, dirigir la obra, vigilar o limpiar, servicio (15.000). Fíjate en el verbo del enunciado.",
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "pr-40-001": {
+  "justificaciones": [
+   "Es esta. Obras de menos de 40.000 € y duración de dos meses: contrato menor (**art. 118.1**).",
+   "No. El contrato menor es más ágil que el abierto simplificado sumario.",
+   "No. El contrato menor es más ágil que el abierto simplificado.",
+   "No. El abierto ordinario es el menos ágil."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Cuando preguntan «procedimiento más ágil», si el valor entra en contrato menor la respuesta es siempre el menor, antes que cualquier abierto."
+  ],
+  "razona": [
+   "Obra con valor estimado de 35.500 €: inferior a 40.000 €.",
+   "Plazo de 2 meses: menos de un año.",
+   "Cumple los dos requisitos del menor: es el más ágil."
+  ]
+ },
+ "pr-42-001": {
+  "justificaciones": [
+   "Es esta. Servicio de 14.875 €, inferior a 15.000 €: contrato menor (**art. 118.1**).",
+   "No. El contrato menor es más ágil que el abierto simplificado sumario.",
+   "No. El contrato menor es más ágil que el abierto simplificado.",
+   "No. El abierto ordinario es el menos ágil."
+  ],
+  "ojo": "Se supone que el contrato no tiene prórroga y dura menos de un año.",
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Cuando preguntan «procedimiento más ágil», si el valor entra en contrato menor la respuesta es siempre el menor, antes que cualquier abierto."
+  ]
+ },
+ "pr-53-018": {
+  "justificaciones": [
+   "Es esta. Contrato menor de servicios, valor estimado inferior a 15.000 €, es decir, máximo 14.999,99 € (**art. 118.1**).",
+   "No. 15.000 € ya no es inferior al límite (**art. 118.1**).",
+   "No. 39.999,99 € es el límite del contrato menor de obras, y redactar un proyecto es un servicio (**art. 118.1**).",
+   "No. 40.000 € no es el límite de servicios (**art. 118.1**)."
+  ],
+  "ojo": "Redactar un proyecto es un contrato de servicios, por eso el límite es 15.000 y no 40.000.",
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Qué es obra y qué es servicio: ejecutar o reparar el inmueble, obra (40.000); redactar el proyecto, dirigir la obra, vigilar o limpiar, servicio (15.000). Fíjate en el verbo del enunciado."
+  ]
+ },
+ "pr-61-028": {
+  "justificaciones": [
+   "No. 18.000 € supera el límite de 15.000 € (**art. 118.1**).",
+   "No. 15.000 € ya no es inferior al límite (**art. 118.1**).",
+   "No. 40.000 € es el límite de obras, no de servicios (**art. 118.1**).",
+   "Es esta. El contrato menor de servicios es el de valor estimado inferior a 15.000 €, es decir, 14.999,99 € (**art. 118.1**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión."
+  ],
+  "truco": [
+   "Trampa de redacción: la ley dice «inferior a» 40.000 y 15.000. Cualquier opción con «igual o inferior» o con la cifra exacta (15.000 o 40.000) es falsa. El máximo posible es 14.999,99 o 39.999,99."
+  ]
+ },
+ "pr-65-013": {
+  "justificaciones": [
+   "No. Puede ser menor, pero los contratos menores no pueden durar más de un año ni prorrogarse (**art. 29.8**).",
+   "No. El umbral de 15.000 € es para suministros y servicios, en obras es de 40.000 € (**art. 118.1**).",
+   "No. Los contratos menores no requieren anuncio de licitación: se adjudican directamente (**art. 118**).",
+   "Es esta. 17.600 € es inferior a 40.000 € y es posible el menor, añadiendo el presupuesto de las obras (**art. 118.4**)."
+  ],
+  "en_clase": [
+   "Umbrales de tus apuntes (valor estimado, IVA excluido): obras, menos de 40.000 €; suministro o servicios, menos de 15.000 €; concesiones, no existe contrato menor de concesión.",
+   "Además, en el menor de obras (apuntes): presupuesto de las obras, proyecto cuando normas específicas lo requieran, e informe de la oficina de supervisión cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra, sea cual sea la cuantía."
+  ],
+  "truco": [
+   "Qué es obra y qué es servicio: ejecutar o reparar el inmueble, obra (40.000); redactar el proyecto, dirigir la obra, vigilar o limpiar, servicio (15.000). Fíjate en el verbo del enunciado."
+  ]
+ },
+ "pr-65-014": {
+  "justificaciones": [
+   "No. La declaración de ausencia de conflicto de interés y el análisis automatizado no son el trámite del contrato menor (**art. 118.2**).",
+   "Es esta. El informe del órgano de contratación que motive la necesidad y que no se altera el objeto para evitar los umbrales (**art. 118.2**).",
+   "No. El informe de supervisión solo es obligatorio si la obra afecta a la estabilidad, seguridad o estanqueidad (**art. 118.4**).",
+   "No. El replanteo es un trámite del proyecto de obras, previo a la aprobación del expediente, no del contrato menor."
+  ],
+  "en_clase": [
+   "Documentos exigidos en todo contrato menor (apuntes): informe del órgano de contratación que justifique la necesidad y que no se altera el objeto para evitar los umbrales (no fraccionamiento), aprobación del gasto y factura.",
+   "Además, en el menor de obras (apuntes): presupuesto de las obras, proyecto cuando normas específicas lo requieran, e informe de la oficina de supervisión cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra, sea cual sea la cuantía."
+  ],
+  "truco": [
+   "Para los documentos, piensa en tres siempre (informe, gasto, factura) y tres solo en obras (presupuesto, proyecto si se exige, supervisión si afecta a estabilidad, seguridad o estanqueidad)."
+  ]
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "au-08-010": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El objeto debe ser determinado (**art. 99.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El objeto puede definirse por necesidades o funcionalidades sin cerrarlo a una solución única (**art. 99.1**).",
+   "Es verdadera, así que no se marca. No se puede fraccionar para disminuir la cuantía y eludir publicidad o procedimiento (**art. 99.2**).",
+   "Es verdadera, así que no se marca. Es lo que dice el **art. 99.1**: se puede definir por necesidades o funcionalidades."
+  ],
+  "en_clase": [
+   "Objeto del contrato (apuntes, para el test): debe ser determinado, pero se puede definir sin cerrarlo a una solución única, en atención a las necesidades que se quieren satisfacer. Ejemplo de clase: la Administración sabe que quiere transmitir vídeo con la máxima calidad, pero no si con un programa, una plataforma o un tipo de cámara, y deja que propongan los licitadores.",
+   "Fraccionar (apuntes): prohibido si se hace para disminuir la cuantía y eludir publicidad o procedimiento. Ejemplo de clase: un suministro de mobiliario de 20.000 euros dividido artificialmente en dos de 10.000, ambos por debajo del umbral de contrato menor, para adjudicarlos directamente."
+  ],
+  "truco": [
+   "Objeto: «determinado» (no «definido», no «indeterminado») y NO tiene por qué cerrarse a una solución única. Una de esas dos mitades suele estar cambiada en las trampas."
+  ]
+ },
+ "au-08-011": {
+  "justificaciones": [
+   "No. Lo excepcional es no dividir en lotes, no dividir. La regla general es dividir (**art. 99.3**).",
+   "Es esta. Siempre que la naturaleza o el objeto del contrato lo permitan, debe preverse la realización independiente de cada una de sus partes mediante lotes (**art. 99.3**).",
+   "No. Está al revés: lo que exige motivos válidos es no dividir en lotes (**art. 99.3**).",
+   "No. Lo que hay que justificar en el expediente es la decisión de no dividir, no la de dividir (**art. 99.3**)."
+  ],
+  "en_clase": [
+   "División en lotes (apuntes): la regla general es dividir siempre que la naturaleza o el objeto lo permitan. Su objetivo no es eludir publicidad ni procedimiento, es facilitar el acceso de las pymes. Ejemplo de clase: suministro de vehículos con coches, motos y camiones en tres lotes, para que quien solo vende motos también pueda ofertar."
+  ],
+  "truco": [
+   "La regla es dividir en lotes, lo excepcional es NO dividir. Quien tiene que justificar es el que no divide. Si una opción dice que dividir es excepcional o que dividir hay que motivarlo, está al revés."
+  ]
+ },
+ "au-08-012": {
+  "justificaciones": [
+   "Es esta. Si se divide en lotes, el órgano de contratación puede limitar el número de lotes a los que un mismo licitador puede presentar oferta (**art. 99.4.a**).",
+   "No. No es obligatorio limitar: es una facultad, no un deber (**art. 99.4**).",
+   "No. Tampoco es obligatorio limitar los lotes adjudicables a cada licitador (**art. 99.4.b**).",
+   "No. Sí puede limitar los lotes que se adjudican a cada licitador, justificándolo en el expediente (**art. 99.4.b**)."
+  ],
+  "en_clase": [
+   "Reglas clave de los lotes (apuntes): el órgano PODRÁ (no deberá) limitar los lotes a los que se oferta y/o se adjudican por licitador. La oferta integradora solo cabe si se dividió en lotes y se permite adjudicar más de un lote al mismo licitador. Las normas de publicidad y procedimiento se miden por el valor acumulado del conjunto. Cada lote es un contrato, salvo con oferta integradora, que forma un único contrato."
+  ],
+  "truco": [
+   "Podrá, no deberá: limitar lotes (ofertados o adjudicados) es siempre una facultad. Las opciones con «deberá limitar», «no podrá limitar» o «en ningún caso» son trampa."
+  ]
+ },
+ "of-03-003": {
+  "justificaciones": [
+   "Es esta. Cada lote es un contrato, salvo que haya ofertas integradoras, en cuyo caso todas las ofertas constituyen un contrato (**art. 99.7**).",
+   "No. La regla general es que cada lote es un contrato, no que todos formen uno (**art. 99.7**).",
+   "No. Con ofertas integradoras, todas las ofertas constituyen un único contrato (**art. 99.7**).",
+   "No. El número de lotes no cambia la regla: no hay tope de diez (**art. 99.7**)."
+  ],
+  "en_clase": [
+   "Reglas clave de los lotes (apuntes): el órgano PODRÁ (no deberá) limitar los lotes a los que se oferta y/o se adjudican por licitador. La oferta integradora solo cabe si se dividió en lotes y se permite adjudicar más de un lote al mismo licitador. Las normas de publicidad y procedimiento se miden por el valor acumulado del conjunto. Cada lote es un contrato, salvo con oferta integradora, que forma un único contrato."
+  ],
+  "truco": [
+   "Para publicidad y procedimiento se suma todo el conjunto (art. 99.6). Para la garantía definitiva, la solvencia y la ejecución, cada lote es un contrato aparte (art. 99.7).",
+   "Con el número de lotes no pasa nada: no hay tope de diez ni de ningún otro número. Las opciones que lo meten son inventadas."
+  ]
+ },
+ "of-03-009": {
+  "justificaciones": [
+   "No. La solvencia técnica se justifica en el expediente, pero no es lo que el art. 99 manda motivar sobre el objeto (**art. 116.4.c**).",
+   "No. La elección del procedimiento se justifica en el expediente, pero no es una cuestión del objeto (**art. 116.4**).",
+   "No. El presupuesto no es lo que se motiva en relación con el objeto: se desglosa en el pliego (**art. 100.2**).",
+   "Es esta. Si no se divide el objeto en lotes, hay que motivarlo en el expediente (**art. 99.3 y 116.4.g**)."
+  ],
+  "en_clase": [
+   "División en lotes (apuntes): la regla general es dividir siempre que la naturaleza o el objeto lo permitan. Su objetivo no es eludir publicidad ni procedimiento, es facilitar el acceso de las pymes. Ejemplo de clase: suministro de vehículos con coches, motos y camiones en tres lotes, para que quien solo vende motos también pueda ofertar.",
+   "Motivos válidos para no dividir (apuntes), solo dos: a) riesgo de restringir injustificadamente la competencia (hay que pedir informe previo a la autoridad de defensa de la competencia); b) dificultar la correcta ejecución, por la necesidad de coordinar a varios contratistas. Ejemplos de clase: bolígrafo en lote de capuchones y lote de cuerpo (a), y limpiar un edificio con un lote por planta (b)."
+  ],
+  "truco": [
+   "La regla es dividir en lotes, lo excepcional es NO dividir. Quien tiene que justificar es el que no divide. Si una opción dice que dividir es excepcional o que dividir hay que motivarlo, está al revés.",
+   "Los dos motivos de no dividir son competencia y ejecución técnica. Los ahorros, la economía de escala o la comodidad no están entre ellos."
+  ]
+ },
+ "of-03-014": {
+  "justificaciones": [
+   "No. Este artículo no exige que el objeto sea oneroso, aunque la onerosidad sea característica del contrato en general (**art. 99.1**).",
+   "No. La palabra de la ley es «determinado», no «definido» (**art. 99.1**).",
+   "Es esta. El objeto de los contratos del sector público debe ser determinado (**art. 99.1**).",
+   "No. Este artículo no exige que el objeto sea de interés público (**art. 99.1**)."
+  ],
+  "en_clase": [
+   "Objeto del contrato (apuntes, para el test): debe ser determinado, pero se puede definir sin cerrarlo a una solución única, en atención a las necesidades que se quieren satisfacer. Ejemplo de clase: la Administración sabe que quiere transmitir vídeo con la máxima calidad, pero no si con un programa, una plataforma o un tipo de cámara, y deja que propongan los licitadores."
+  ],
+  "truco": [
+   "Objeto: «determinado» (no «definido», no «indeterminado») y NO tiene por qué cerrarse a una solución única. Una de esas dos mitades suele estar cambiada en las trampas."
+  ]
+ },
+ "vo-03-010": {
+  "justificaciones": [
+   "No. Está prohibido fraccionar el contrato para bajar su cuantía y eludir la publicidad o el procedimiento (**art. 99.2**).",
+   "No. Al contrario: si la naturaleza lo permite, debe preverse la división en lotes (**art. 99.3**).",
+   "No. Se puede definir por necesidades o funcionalidades, sin cerrarlo a una solución única (**art. 99.1**).",
+   "Es esta. El objeto de los contratos del sector público debe ser determinado (**art. 99.1**)."
+  ],
+  "en_clase": [
+   "Objeto del contrato (apuntes, para el test): debe ser determinado, pero se puede definir sin cerrarlo a una solución única, en atención a las necesidades que se quieren satisfacer. Ejemplo de clase: la Administración sabe que quiere transmitir vídeo con la máxima calidad, pero no si con un programa, una plataforma o un tipo de cámara, y deja que propongan los licitadores.",
+   "Fraccionar (apuntes): prohibido si se hace para disminuir la cuantía y eludir publicidad o procedimiento. Ejemplo de clase: un suministro de mobiliario de 20.000 euros dividido artificialmente en dos de 10.000, ambos por debajo del umbral de contrato menor, para adjudicarlos directamente."
+  ],
+  "truco": [
+   "Objeto: «determinado» (no «definido», no «indeterminado») y NO tiene por qué cerrarse a una solución única. Una de esas dos mitades suele estar cambiada en las trampas."
+  ]
+ },
+ "vo-03-011": {
+  "justificaciones": [
+   "No. La elección del procedimiento también se justifica en el expediente (**art. 116.4**), pero no es lo que pide el art. 99.",
+   "No. Los criterios de solvencia se justifican en el expediente (**art. 116.4.c**), pero no es lo que pide el art. 99.",
+   "Es esta. El órgano puede no dividir en lotes si hay motivos válidos, que debe justificar en el expediente (**art. 99.3**).",
+   "No. El presupuesto base de licitación se desglosa en el pliego, no es algo que haya que motivar (**art. 100.2**)."
+  ],
+  "ojo": "El art. 116.4 enumera varias cosas que se justifican en el expediente. Aquí la pregunta se centra en el objeto del contrato, o sea, el art. 99.3.",
+  "en_clase": [
+   "División en lotes (apuntes): la regla general es dividir siempre que la naturaleza o el objeto lo permitan. Su objetivo no es eludir publicidad ni procedimiento, es facilitar el acceso de las pymes. Ejemplo de clase: suministro de vehículos con coches, motos y camiones en tres lotes, para que quien solo vende motos también pueda ofertar.",
+   "Motivos válidos para no dividir (apuntes), solo dos: a) riesgo de restringir injustificadamente la competencia (hay que pedir informe previo a la autoridad de defensa de la competencia); b) dificultar la correcta ejecución, por la necesidad de coordinar a varios contratistas. Ejemplos de clase: bolígrafo en lote de capuchones y lote de cuerpo (a), y limpiar un edificio con un lote por planta (b)."
+  ],
+  "truco": [
+   "La regla es dividir en lotes, lo excepcional es NO dividir. Quien tiene que justificar es el que no divide. Si una opción dice que dividir es excepcional o que dividir hay que motivarlo, está al revés.",
+   "Los dos motivos de no dividir son competencia y ejecución técnica. Los ahorros, la economía de escala o la comodidad no están entre ellos."
+  ]
+ },
+ "vo-03-012": {
+  "justificaciones": [
+   "Es esta. Cada lote es un contrato, salvo que haya ofertas integradoras, en cuyo caso todas las ofertas forman un único contrato (**art. 99.7**).",
+   "No. La regla general es que cada lote sea un contrato (**art. 99.7**).",
+   "No. Las ofertas integradoras sí forman un único contrato (**art. 99.7**).",
+   "No. La ley no fija un tope de diez lotes (**art. 99.7**)."
+  ],
+  "en_clase": [
+   "Reglas clave de los lotes (apuntes): el órgano PODRÁ (no deberá) limitar los lotes a los que se oferta y/o se adjudican por licitador. La oferta integradora solo cabe si se dividió en lotes y se permite adjudicar más de un lote al mismo licitador. Las normas de publicidad y procedimiento se miden por el valor acumulado del conjunto. Cada lote es un contrato, salvo con oferta integradora, que forma un único contrato."
+  ],
+  "truco": [
+   "Para publicidad y procedimiento se suma todo el conjunto (art. 99.6). Para la garantía definitiva, la solvencia y la ejecución, cada lote es un contrato aparte (art. 99.7).",
+   "Con el número de lotes no pasa nada: no hay tope de diez ni de ningún otro número. Las opciones que lo meten son inventadas."
+  ]
+ },
+ "vo-10-007": {
+  "justificaciones": [
+   "No. En obras sí puede justificarse no dividir en lotes (**art. 99.3**).",
+   "No. La excepción es solo para la concesión de obras, no para la concesión de servicios, así que la opción es incompleta (**art. 99.3**).",
+   "Es esta. En la concesión de obras no cabe no dividir en lotes por la vía de los motivos válidos (**art. 99.3**).",
+   "No. En la concesión de servicios sí cabe no dividir con motivos válidos (**art. 99.3**)."
+  ],
+  "en_clase": [
+   "División en lotes (apuntes): la regla general es dividir siempre que la naturaleza o el objeto lo permitan. Su objetivo no es eludir publicidad ni procedimiento, es facilitar el acceso de las pymes. Ejemplo de clase: suministro de vehículos con coches, motos y camiones en tres lotes, para que quien solo vende motos también pueda ofertar."
+  ],
+  "truco": [
+   "Concesión de obras: la excepción del art. 99.3 es la que cambia. Para obras, servicios o suministros puedes no dividir con motivos válidos; para la concesión de obras no se puede acudir a esa vía. Si el enunciado dice «salvo en…», la respuesta es concesión de obras."
+  ],
+  "revisar": "Tus apuntes del art. 99 dicen que en la concesión de obras no hace falta justificar la no división, pero el art. 99.3 dice que la facultad de no dividir NO se aplica a ese contrato. La respuesta se mantiene (concesión de obras), que es lo que dice la ley."
+ },
+ "vo-10-008": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El objeto debe ser determinado (**art. 99.1**).",
+   "Es verdadera, así que no se marca. Si la naturaleza o el objeto lo permiten, se divide en lotes (**art. 99.3**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Sí se puede limitar el número de lotes que se adjudican a cada licitador (**art. 99.4.b**).",
+   "Es verdadera, así que no se marca. No se puede fraccionar para eludir publicidad o procedimiento (**art. 99.2**)."
+  ],
+  "en_clase": [
+   "Reglas clave de los lotes (apuntes): el órgano PODRÁ (no deberá) limitar los lotes a los que se oferta y/o se adjudican por licitador. La oferta integradora solo cabe si se dividió en lotes y se permite adjudicar más de un lote al mismo licitador. Las normas de publicidad y procedimiento se miden por el valor acumulado del conjunto. Cada lote es un contrato, salvo con oferta integradora, que forma un único contrato."
+  ],
+  "truco": [
+   "Podrá, no deberá: limitar lotes (ofertados o adjudicados) es siempre una facultad. Las opciones con «deberá limitar», «no podrá limitar» o «en ningún caso» son trampa."
+  ]
+ },
+ "pr-21-011": {
+  "justificaciones": [
+   "Es esta. El objeto debe ser determinado y puede definirse sin cerrarlo a una solución única (**art. 99.1**).",
+   "No. El objeto no puede ser indeterminado, aunque sí pueda definirse sin una solución única (**art. 99.1**).",
+   "No. Es verdad que debe ser determinado, pero no tiene que cerrarse a una solución única (**art. 99.1**).",
+   "No. Falla en las dos mitades: ni puede ser indeterminado ni debe cerrarse a una solución única (**art. 99.1**)."
+  ],
+  "en_clase": [
+   "Objeto del contrato (apuntes, para el test): debe ser determinado, pero se puede definir sin cerrarlo a una solución única, en atención a las necesidades que se quieren satisfacer. Ejemplo de clase: la Administración sabe que quiere transmitir vídeo con la máxima calidad, pero no si con un programa, una plataforma o un tipo de cámara, y deja que propongan los licitadores."
+  ],
+  "truco": [
+   "Objeto: «determinado» (no «definido», no «indeterminado») y NO tiene por qué cerrarse a una solución única. Una de esas dos mitades suele estar cambiada en las trampas."
+  ]
+ },
+ "pr-21-012": {
+  "justificaciones": [
+   "No. Facilitar la participación de pymes es una finalidad legítima de la división en lotes (**art. 99.3**), no la prohibida.",
+   "No. Permitir la realización independiente de partes es precisamente la razón de los lotes (**art. 99.3**).",
+   "No. Favorecer la especialización es una finalidad legítima de dividir (**art. 99.3**).",
+   "Es esta. No puede fraccionarse para bajar la cuantía y eludir los requisitos de publicidad o de procedimiento (**art. 99.2**)."
+  ],
+  "en_clase": [
+   "Fraccionar (apuntes): prohibido si se hace para disminuir la cuantía y eludir publicidad o procedimiento. Ejemplo de clase: un suministro de mobiliario de 20.000 euros dividido artificialmente en dos de 10.000, ambos por debajo del umbral de contrato menor, para adjudicarlos directamente.",
+   "División en lotes (apuntes): la regla general es dividir siempre que la naturaleza o el objeto lo permitan. Su objetivo no es eludir publicidad ni procedimiento, es facilitar el acceso de las pymes. Ejemplo de clase: suministro de vehículos con coches, motos y camiones en tres lotes, para que quien solo vende motos también pueda ofertar."
+  ],
+  "truco": [
+   "La regla es dividir en lotes, lo excepcional es NO dividir. Quien tiene que justificar es el que no divide. Si una opción dice que dividir es excepcional o que dividir hay que motivarlo, está al revés."
+  ]
+ },
+ "pr-21-013": {
+  "justificaciones": [
+   "No. Las normas de procedimiento y publicidad se determinan por el valor acumulado de todos los lotes, no solo del que ofertas (**art. 99.6**).",
+   "Es esta. Las normas procedimentales y de publicidad se aplican según el valor acumulado del conjunto, 300.000 euros, aunque solo se oferte al lote 1 (**art. 99.6**).",
+   "No. La solvencia se exige por los lotes a los que se licita, no por el conjunto, que solo se pide en las ofertas integradoras (**art. 99.5.d**).",
+   "No. Cada lote es un contrato (**art. 99.7**), así que la garantía definitiva se calcula por el lote 1, no por 300.000 euros."
+  ],
+  "en_clase": [
+   "Reglas clave de los lotes (apuntes): el órgano PODRÁ (no deberá) limitar los lotes a los que se oferta y/o se adjudican por licitador. La oferta integradora solo cabe si se dividió en lotes y se permite adjudicar más de un lote al mismo licitador. Las normas de publicidad y procedimiento se miden por el valor acumulado del conjunto. Cada lote es un contrato, salvo con oferta integradora, que forma un único contrato.",
+   "Ejemplo de clase del valor acumulado: limpieza de cuatro centros médicos con 400.000 euros de valor estimado, en lotes de 190.000, 100.000, 100.000 y 10.000. Aunque el lote de 10.000 sería un contrato menor por sí solo, se le aplican publicidad y procedimiento de los 400.000 del conjunto."
+  ],
+  "truco": [
+   "Para publicidad y procedimiento se suma todo el conjunto (art. 99.6). Para la garantía definitiva, la solvencia y la ejecución, cada lote es un contrato aparte (art. 99.7)."
+  ],
+  "razona": [
+   "Paso 1: sumar los lotes: 100.000 más 200.000 son 300.000 euros, el valor acumulado.",
+   "Paso 2: publicidad y procedimiento se miden con ese 300.000 (art. 99.6), aunque Brillante solo oferte al lote 1.",
+   "Paso 3: la garantía definitiva y la solvencia se miden por el lote al que se licita, porque cada lote es un contrato (art. 99.7)."
+  ]
+ },
+ "pr-21-014": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El órgano puede limitar el número de lotes a los que se oferta (**art. 99.4.a**).",
+   "Es verdadera, así que no se marca. Sin oferta integradora, cada lote es un contrato (**art. 99.7**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Puede limitarse también el número de lotes que se adjudican a cada licitador (**art. 99.4.b**).",
+   "Es verdadera, así que no se marca. Puede permitirse ofertar a los tres lotes: limitar es una facultad, no un deber (**art. 99.4**)."
+  ],
+  "en_clase": [
+   "Reglas clave de los lotes (apuntes): el órgano PODRÁ (no deberá) limitar los lotes a los que se oferta y/o se adjudican por licitador. La oferta integradora solo cabe si se dividió en lotes y se permite adjudicar más de un lote al mismo licitador. Las normas de publicidad y procedimiento se miden por el valor acumulado del conjunto. Cada lote es un contrato, salvo con oferta integradora, que forma un único contrato."
+  ],
+  "truco": [
+   "Podrá, no deberá: limitar lotes (ofertados o adjudicados) es siempre una facultad. Las opciones con «deberá limitar», «no podrá limitar» o «en ningún caso» son trampa."
+  ]
+ },
+ "pr-21-015": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí justifica: si la naturaleza o el objeto no permiten dividir, no hay que dividir (**art. 99.3**).",
+   "Es verdadera, así que no se marca. Sí justifica: el riesgo de restringir la competencia es el primer motivo válido (**art. 99.3.a**).",
+   "Es verdadera, así que no se marca. Sí justifica: la dificultad técnica de ejecutar por separado es el segundo motivo (**art. 99.3.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. No justifica: las economías de escala no figuran entre los motivos válidos del art. 99.3."
+  ],
+  "en_clase": [
+   "Motivos válidos para no dividir (apuntes), solo dos: a) riesgo de restringir injustificadamente la competencia (hay que pedir informe previo a la autoridad de defensa de la competencia); b) dificultar la correcta ejecución, por la necesidad de coordinar a varios contratistas. Ejemplos de clase: bolígrafo en lote de capuchones y lote de cuerpo (a), y limpiar un edificio con un lote por planta (b)."
+  ],
+  "truco": [
+   "Los dos motivos de no dividir son competencia y ejecución técnica. Los ahorros, la economía de escala o la comodidad no están entre ellos."
+  ]
+ },
+ "pr-21-016": {
+  "justificaciones": [
+   "No. En obras sí se puede no dividir si hay motivos válidos (**art. 99.3**).",
+   "Es esta. La excepción es la concesión de obras (**art. 99.3**).",
+   "No. En la concesión de servicios sí se puede no dividir (**art. 99.3**).",
+   "No. Solo la concesión de obras es excepción, no la de servicios, así que la opción sobra (**art. 99.3**)."
+  ],
+  "en_clase": [
+   "División en lotes (apuntes): la regla general es dividir siempre que la naturaleza o el objeto lo permitan. Su objetivo no es eludir publicidad ni procedimiento, es facilitar el acceso de las pymes. Ejemplo de clase: suministro de vehículos con coches, motos y camiones en tres lotes, para que quien solo vende motos también pueda ofertar."
+  ],
+  "truco": [
+   "Concesión de obras: la excepción del art. 99.3 es la que cambia. Para obras, servicios o suministros puedes no dividir con motivos válidos; para la concesión de obras no se puede acudir a esa vía. Si el enunciado dice «salvo en…», la respuesta es concesión de obras."
+  ],
+  "revisar": "Tus apuntes del art. 99 dicen que en la concesión de obras no hace falta justificar la no división, pero el art. 99.3 dice que la facultad de no dividir NO se aplica a ese contrato. La respuesta se mantiene (concesión de obras), que es lo que dice la ley."
+ },
+ "pr-22-027": {
+  "justificaciones": [
+   "No. No es obligatoria siempre: se puede no dividir con motivos válidos (**art. 99.3**).",
+   "No. Los motivos no tienen que ser excepcionales: bastan motivos válidos justificados en el expediente (**art. 99.3**).",
+   "Es esta. Debe preverse la división en lotes salvo que existan motivos válidos, debidamente justificados en el expediente (**art. 99.3**).",
+   "No. La división en lotes está permitida en cualquier tipo de contrato, incluidos los sanitarios (**art. 99.3**)."
+  ],
+  "en_clase": [
+   "División en lotes (apuntes): la regla general es dividir siempre que la naturaleza o el objeto lo permitan. Su objetivo no es eludir publicidad ni procedimiento, es facilitar el acceso de las pymes. Ejemplo de clase: suministro de vehículos con coches, motos y camiones en tres lotes, para que quien solo vende motos también pueda ofertar.",
+   "Motivos válidos para no dividir (apuntes), solo dos: a) riesgo de restringir injustificadamente la competencia (hay que pedir informe previo a la autoridad de defensa de la competencia); b) dificultar la correcta ejecución, por la necesidad de coordinar a varios contratistas. Ejemplos de clase: bolígrafo en lote de capuchones y lote de cuerpo (a), y limpiar un edificio con un lote por planta (b)."
+  ],
+  "truco": [
+   "La regla es dividir en lotes, lo excepcional es NO dividir. Quien tiene que justificar es el que no divide. Si una opción dice que dividir es excepcional o que dividir hay que motivarlo, está al revés."
+  ]
+ },
+ "pr-68-027": {
+  "justificaciones": [
+   "No. El órgano puede limitar el número de lotes a los que cada licitador presenta oferta (**art. 99.4.a**).",
+   "No. El objeto debe ser determinado, no indeterminado (**art. 99.1**).",
+   "No. Está prohibido fraccionar un contrato para eludir publicidad o procedimiento (**art. 99.2**).",
+   "Es esta. Se pueden reservar lotes a Centros Especiales de Empleo o empresas de inserción (**art. 99.4 y DA 4ª**)."
+  ],
+  "en_clase": [
+   "División en lotes (apuntes): la regla general es dividir siempre que la naturaleza o el objeto lo permitan. Su objetivo no es eludir publicidad ni procedimiento, es facilitar el acceso de las pymes. Ejemplo de clase: suministro de vehículos con coches, motos y camiones en tres lotes, para que quien solo vende motos también pueda ofertar.",
+   "Reglas clave de los lotes (apuntes): el órgano PODRÁ (no deberá) limitar los lotes a los que se oferta y/o se adjudican por licitador. La oferta integradora solo cabe si se dividió en lotes y se permite adjudicar más de un lote al mismo licitador. Las normas de publicidad y procedimiento se miden por el valor acumulado del conjunto. Cada lote es un contrato, salvo con oferta integradora, que forma un único contrato."
+  ],
+  "truco": [
+   "Podrá, no deberá: limitar lotes (ofertados o adjudicados) es siempre una facultad. Las opciones con «deberá limitar», «no podrá limitar» o «en ningún caso» son trampa."
+  ]
+ }
+}

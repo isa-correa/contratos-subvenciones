@@ -1,0 +1,302 @@
+{
+ "au-18-021": {
+  "justificaciones": [
+   "Es esta. En las prestaciones adicionales la alteración de la cuantía no puede exceder del 50 % del precio inicial, IVA excluido, aislada o conjuntamente con otras (**art. 205.2.a**).",
+   "No. El 30 % no es el límite de ningún supuesto del art. 205: los topes son 50 %, 15 % y 10 % (**art. 205.2**).",
+   "No. El 20 % es el tope de las modificaciones previstas en el PCAP (**art. 204.1**) y el umbral de obligatoriedad para el contratista (**art. 206.1**), no el de las adicionales.",
+   "No. El 10 % es el tope de las modificaciones no sustanciales en contratos que no son de obras, no el de las prestaciones adicionales (**art. 205.2.c**)."
+  ],
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido.",
+   "Paradoja de examen (apuntes): las previstas en el PCAP solo llegan al 20 %, y las no previstas de los supuestos 1 y 2 pueden llegar al 50 %, porque hay una causa excepcional que las justifica. En el supuesto 3 el tope es menor: 15 % en obras y 10 % en el resto."
+  ],
+  "truco": [
+   "Cuatro cifras, cuatro usos: 20 % (previstas y obligatoriedad), 50 % (no previstas de los supuestos 1 y 2), 15 % (no sustanciales en obras), 10 % (no sustanciales en los demás contratos). Las trampas mezclan estos números entre sí.",
+   "Prestaciones adicionales (supuesto 1): lleva siempre la condición de que el cambio de contratista no sea posible por razones técnicas o económicas. Si no lo dice, no es el supuesto 1."
+  ]
+ },
+ "of-06-005": {
+  "justificaciones": [
+   "No. Lo que el órgano establece en el pliego es una modificación prevista (**art. 204**), no una por circunstancias sobrevenidas del art. 205.",
+   "Es esta. La necesidad debe derivar de circunstancias sobrevenidas que una Administración diligente no hubiera podido prever (**art. 205.2.b**).",
+   "No. Lo regulado en el documento de formalización no es una causa del art. 205. Las modificaciones no previstas se justifican por un supuesto del art. 205.2, no por lo que diga la formalización (**art. 205**).",
+   "No. La escasa duración no es un criterio del art. 205 para justificar una modificación: lo que cuenta es que fuera imprevisible para una Administración diligente (**art. 205.2.b**)."
+  ],
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido.",
+   "Ejemplos de clase (apuntes): supuesto 1, una página web a la que hay que añadir mucha información y cambiar de empresa es técnicamente imposible. Supuesto 2, una ruina romana desconocida en una carretera de 10 km que obliga a un tramo más largo. Supuesto 3, 100 sillas estándar a las que hacen falta 10 más: otra empresa las podría suministrar y no es imprevisible, pero como es un cambio pequeño y no sustancial, se puede si se justifica por qué no se previó."
+  ],
+  "truco": [
+   "Truco del 50 %: las dos cosas que lo permiten empiezan por «lo que no estaba»: algo ADICIONAL (cambiar de contratista no es posible) o algo IMPREVISIBLE (una Administración diligente no lo habría previsto). Si una opción dice «mutuo acuerdo», «escasa duración» o «oposición del contratista», es de relleno."
+  ]
+ },
+ "of-06-014": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La modificación se limita a las variaciones estrictamente indispensables para responder a la causa que la hace necesaria (**art. 205.1.b**).",
+   "Es verdadera, así que no se marca. La modificación por circunstancias imprevisibles no puede alterar la naturaleza global del contrato (**art. 205.2.b.2.º**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley exige lo contrario: que la necesidad derive de circunstancias que una Administración diligente NO hubiera podido prever (**art. 205.2.b.1.º**).",
+   "Es verdadera, así que no se marca. La alteración de la cuantía no puede exceder, aislada o conjuntamente, del 50 % del precio inicial, IVA excluido (**art. 205.2.b.3.º**)."
+  ],
+  "en_clase": [
+   "Requisitos de toda modificación no prevista (apuntes): (1) limitarse a las variaciones estrictamente indispensables para responder a la causa objetiva que la hace necesaria y (2) encajar en uno de los tres supuestos del art. 205.2.",
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido."
+  ],
+  "truco": [
+   "Truco del 50 %: las dos cosas que lo permiten empiezan por «lo que no estaba»: algo ADICIONAL (cambiar de contratista no es posible) o algo IMPREVISIBLE (una Administración diligente no lo habría previsto). Si una opción dice «mutuo acuerdo», «escasa duración» o «oposición del contratista», es de relleno.",
+   "Mismo contrato, no otro: si una opción dice que la modificación cambia la naturaleza global del contrato, es sustancial y no vale. Eso nunca se puede en ningún supuesto."
+  ]
+ },
+ "vo-06-019": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La modificación se limita a las variaciones estrictamente indispensables para responder a la causa que la hace necesaria (**art. 205.1.b**).",
+   "Es verdadera, así que no se marca. No puede alterar la naturaleza global del contrato (**art. 205.2.b.2.º**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley exige lo contrario: que la necesidad derive de circunstancias que una Administración diligente NO hubiera podido prever (**art. 205.2.b.1.º**).",
+   "Es verdadera, así que no se marca. La alteración de la cuantía no puede exceder del 50 % del precio inicial, IVA excluido (**art. 205.2.b.3.º**)."
+  ],
+  "en_clase": [
+   "Requisitos de toda modificación no prevista (apuntes): (1) limitarse a las variaciones estrictamente indispensables para responder a la causa objetiva que la hace necesaria y (2) encajar en uno de los tres supuestos del art. 205.2.",
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido."
+  ],
+  "truco": [
+   "Truco del 50 %: las dos cosas que lo permiten empiezan por «lo que no estaba»: algo ADICIONAL (cambiar de contratista no es posible) o algo IMPREVISIBLE (una Administración diligente no lo habría previsto). Si una opción dice «mutuo acuerdo», «escasa duración» o «oposición del contratista», es de relleno.",
+   "Mismo contrato, no otro: si una opción dice que la modificación cambia la naturaleza global del contrato, es sustancial y no vale. Eso nunca se puede en ningún supuesto."
+  ]
+ },
+ "vo-06-020": {
+  "justificaciones": [
+   "No. No existe un umbral del 5 % para considerar sustancial una modificación. Los umbrales del art. 205.2.c son el 15 % en obras y el 10 % en los demás contratos, IVA excluido.",
+   "Es esta. Una modificación es sustancial cuando tiene como resultado un contrato de naturaleza materialmente diferente al celebrado en un principio (**art. 205.2.c**).",
+   "No. La oposición del contratista no convierte en sustancial una modificación: lo que cuenta es el cambio de naturaleza del contrato o los umbrales de la ley (**art. 205.2.c**).",
+   "No. Que no estuviera prevista en el PCAP no la hace sustancial: precisamente el art. 205 regula las no previstas, que pueden ser no sustanciales (**art. 205.2**)."
+  ],
+  "en_clase": [
+   "Modificación sustancial (apuntes): es la que da como resultado un contrato de naturaleza materialmente diferente del celebrado al principio. En ningún supuesto se puede alterar la naturaleza global del contrato.",
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido."
+  ],
+  "truco": [
+   "Cuatro cifras, cuatro usos: 20 % (previstas y obligatoriedad), 50 % (no previstas de los supuestos 1 y 2), 15 % (no sustanciales en obras), 10 % (no sustanciales en los demás contratos). Las trampas mezclan estos números entre sí.",
+   "Mismo contrato, no otro: si una opción dice que la modificación cambia la naturaleza global del contrato, es sustancial y no vale. Eso nunca se puede en ningún supuesto."
+  ]
+ },
+ "vo-13-011": {
+  "justificaciones": [
+   "No. En suministros el umbral es del 10 %, no del 5 % (**art. 205.2.c**).",
+   "No. El 10 % es correcto para suministros, pero la base es el precio inicial IVA excluido, no incluido (**art. 205.2.c**).",
+   "Es esta. En los contratos de obras la modificación se considera sustancial si excede, aislada o conjuntamente, del 15 % del precio inicial, IVA excluido (**art. 205.2.c**).",
+   "No. El 15 % es el umbral de las obras, pero se calcula sin IVA, no con él (**art. 205.2.c**)."
+  ],
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido.",
+   "Atención (apuntes): los porcentajes se calculan sobre el precio inicial (el importe de adjudicación), IVA excluido, no sobre el valor estimado ni sobre el presupuesto base de licitación."
+  ],
+  "truco": [
+   "Cuatro cifras, cuatro usos: 20 % (previstas y obligatoriedad), 50 % (no previstas de los supuestos 1 y 2), 15 % (no sustanciales en obras), 10 % (no sustanciales en los demás contratos). Las trampas mezclan estos números entre sí.",
+   "En todo el art. 205 y 206 el IVA se EXCLUYE y se cuenta sobre el precio INICIAL (adjudicación). Una opción con «IVA incluido» o calculada sobre el valor estimado es trampa."
+  ]
+ },
+ "pr-44-003": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Añadir obras, suministros o servicios adicionales justifica una modificación no prevista (**art. 205.2.a**).",
+   "Es verdadera, así que no se marca. Las circunstancias sobrevenidas e imprevisibles justifican una modificación no prevista (**art. 205.2.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El mutuo acuerdo entre la Administración y el contratista no es un supuesto del art. 205.2: los tres son prestaciones adicionales, circunstancias imprevisibles y no sustanciales.",
+   "Es verdadera, así que no se marca. Las modificaciones no sustanciales justifican una modificación no prevista (**art. 205.2.c**)."
+  ],
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido."
+  ],
+  "truco": [
+   "Truco del 50 %: las dos cosas que lo permiten empiezan por «lo que no estaba»: algo ADICIONAL (cambiar de contratista no es posible) o algo IMPREVISIBLE (una Administración diligente no lo habría previsto). Si una opción dice «mutuo acuerdo», «escasa duración» o «oposición del contratista», es de relleno."
+  ]
+ },
+ "pr-44-004": {
+  "justificaciones": [
+   "No. Pueden hacerse modificaciones no previstas en el PCAP: precisamente el art. 205 las regula para las prestaciones adicionales cuando el cambio de contratista no es posible (**art. 205.2.a**).",
+   "No. No hace falta que el contratista fuera el único licitador. La condición es que el cambio de contratista no sea posible por razones económicas o técnicas (**art. 205.2.a.1.º**).",
+   "No. El 20 % es el tope de las modificaciones previstas en el PCAP (**art. 204.1**). Las prestaciones adicionales llegan al 50 % (**art. 205.2.a.2.º**).",
+   "Es esta. Son suministros adicionales y por razones técnicas no se puede cambiar de contratista sin graves problemas, así que cabe la modificación, aunque no esté prevista, hasta el 50 % del precio inicial, IVA excluido (**art. 205.2.a**)."
+  ],
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido.",
+   "Ejemplos de clase (apuntes): supuesto 1, una página web a la que hay que añadir mucha información y cambiar de empresa es técnicamente imposible. Supuesto 2, una ruina romana desconocida en una carretera de 10 km que obliga a un tramo más largo. Supuesto 3, 100 sillas estándar a las que hacen falta 10 más: otra empresa las podría suministrar y no es imprevisible, pero como es un cambio pequeño y no sustancial, se puede si se justifica por qué no se previó.",
+   "Paradoja de examen (apuntes): las previstas en el PCAP solo llegan al 20 %, y las no previstas de los supuestos 1 y 2 pueden llegar al 50 %, porque hay una causa excepcional que las justifica. En el supuesto 3 el tope es menor: 15 % en obras y 10 % en el resto."
+  ],
+  "truco": [
+   "Prestaciones adicionales (supuesto 1): lleva siempre la condición de que el cambio de contratista no sea posible por razones técnicas o económicas. Si no lo dice, no es el supuesto 1.",
+   "Cuatro cifras, cuatro usos: 20 % (previstas y obligatoriedad), 50 % (no previstas de los supuestos 1 y 2), 15 % (no sustanciales en obras), 10 % (no sustanciales en los demás contratos). Las trampas mezclan estos números entre sí."
+  ]
+ },
+ "pr-44-005": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Es un requisito. Que una Administración diligente no pudiera prever los restos arqueológicos es la primera condición del supuesto de circunstancias imprevisibles (**art. 205.2.b.1.º**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Que el cambio de contratista no sea posible es una condición del supuesto de prestaciones adicionales (**art. 205.2.a.1.º**), no del de circunstancias imprevisibles (**art. 205.2.b**).",
+   "Es verdadera, así que no se marca. Es un requisito. La modificación no puede alterar la naturaleza global del contrato (**art. 205.2.b.2.º**).",
+   "Es verdadera, así que no se marca. Es un requisito. La alteración de la cuantía no puede exceder, aislada o conjuntamente, del 50 % del precio inicial, IVA excluido (**art. 205.2.b.3.º**)."
+  ],
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido.",
+   "Ejemplos de clase (apuntes): supuesto 1, una página web a la que hay que añadir mucha información y cambiar de empresa es técnicamente imposible. Supuesto 2, una ruina romana desconocida en una carretera de 10 km que obliga a un tramo más largo. Supuesto 3, 100 sillas estándar a las que hacen falta 10 más: otra empresa las podría suministrar y no es imprevisible, pero como es un cambio pequeño y no sustancial, se puede si se justifica por qué no se previó."
+  ],
+  "truco": [
+   "Truco del 50 %: las dos cosas que lo permiten empiezan por «lo que no estaba»: algo ADICIONAL (cambiar de contratista no es posible) o algo IMPREVISIBLE (una Administración diligente no lo habría previsto). Si una opción dice «mutuo acuerdo», «escasa duración» o «oposición del contratista», es de relleno.",
+   "Prestaciones adicionales (supuesto 1): lleva siempre la condición de que el cambio de contratista no sea posible por razones técnicas o económicas. Si no lo dice, no es el supuesto 1."
+  ]
+ },
+ "pr-44-006": {
+  "justificaciones": [
+   "No. El 10 % es el límite de las no sustanciales en contratos que no son de obras. Esto es una reforma de comisaría, una obra (**art. 205.2.c**).",
+   "Es esta. Con la necesidad previsible y el cambio de contratista posible, solo cabe el supuesto de modificación no sustancial. En obras el límite es el 15 % del precio inicial, IVA excluido (**art. 205.2.c**).",
+   "No. El 20 % es el límite de las modificaciones previstas en el PCAP (**art. 204.1**), no el de las no sustanciales.",
+   "No. Sí cabe: una modificación no sustancial no necesita estar prevista en el PCAP, basta que respete el 15 % y se justifique por qué no se previó (**art. 205.2.c**)."
+  ],
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido.",
+   "Ejemplos de clase (apuntes): supuesto 1, una página web a la que hay que añadir mucha información y cambiar de empresa es técnicamente imposible. Supuesto 2, una ruina romana desconocida en una carretera de 10 km que obliga a un tramo más largo. Supuesto 3, 100 sillas estándar a las que hacen falta 10 más: otra empresa las podría suministrar y no es imprevisible, pero como es un cambio pequeño y no sustancial, se puede si se justifica por qué no se previó."
+  ],
+  "truco": [
+   "Si el enunciado dice que la necesidad era previsible y el cambio de contratista posible, descarta los supuestos 1 y 2: solo cabe el 3 (no sustancial), con 15 % en obras o 10 % en los demás.",
+   "Cuatro cifras, cuatro usos: 20 % (previstas y obligatoriedad), 50 % (no previstas de los supuestos 1 y 2), 15 % (no sustanciales en obras), 10 % (no sustanciales en los demás contratos). Las trampas mezclan estos números entre sí."
+  ]
+ },
+ "pr-44-007": {
+  "justificaciones": [
+   "Es esta. Con la necesidad previsible y el cambio de contratista posible, solo cabe el supuesto no sustancial. En un contrato de servicios, que no es de obras, el límite es el 10 % del precio inicial, IVA excluido (**art. 205.2.c**).",
+   "No. El 15 % es el límite de las obras, y un servicio de limpieza no es una obra (**art. 205.2.c**).",
+   "No. El 20 % es el límite de las modificaciones previstas en el PCAP (**art. 204.1**), no el de las no sustanciales.",
+   "No. Sí cabe: una modificación no sustancial no necesita estar prevista en el PCAP, basta que respete el 10 % y se justifique por qué no se previó (**art. 205.2.c**)."
+  ],
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido.",
+   "Ejemplos de clase (apuntes): supuesto 1, una página web a la que hay que añadir mucha información y cambiar de empresa es técnicamente imposible. Supuesto 2, una ruina romana desconocida en una carretera de 10 km que obliga a un tramo más largo. Supuesto 3, 100 sillas estándar a las que hacen falta 10 más: otra empresa las podría suministrar y no es imprevisible, pero como es un cambio pequeño y no sustancial, se puede si se justifica por qué no se previó."
+  ],
+  "truco": [
+   "Si el enunciado dice que la necesidad era previsible y el cambio de contratista posible, descarta los supuestos 1 y 2: solo cabe el 3 (no sustancial), con 15 % en obras o 10 % en los demás.",
+   "Cuatro cifras, cuatro usos: 20 % (previstas y obligatoriedad), 50 % (no previstas de los supuestos 1 y 2), 15 % (no sustanciales en obras), 10 % (no sustanciales en los demás contratos). Las trampas mezclan estos números entre sí."
+  ]
+ },
+ "pr-44-008": {
+  "justificaciones": [
+   "No. 200.000 euros son el 20 % de 1.000.000, muy por debajo del límite del 50 % de las prestaciones adicionales (**art. 205.2.a.2.º**).",
+   "No. No necesita conformidad del contratista porque la alteración no excede del 20 % del precio inicial: exactamente 20 %, no más (**art. 206.1**).",
+   "Es esta. Se puede modificar hasta el 50 % por prestaciones adicionales, y es obligatoria para el contratista porque no excede del 20 % del precio inicial: 200.000 sobre 1.000.000 es justo el 20 % (**art. 205.2.a** y **art. 206.1**).",
+   "No. No solo se admiten las modificaciones previstas en el PCAP: las prestaciones adicionales del art. 205.2.a se pueden hacer aunque no estén previstas."
+  ],
+  "en_clase": [
+   "Obligatoriedad (apuntes, art. 206): la no prevista es obligatoria para el contratista si no excede del 20 % del precio inicial. Entre el 20 % y el 50 %, solo con su conformidad previa por escrito, y si no la da, se resuelve el contrato (art. 211.1.g). Ejemplo de clase: carretera de 10 km; hasta 12 km (+20 %) obliga, 14 km (+40 %) solo con su conformidad, 20 km (+100 %) supera el 50 % y no cabe ni con su conformidad.",
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido."
+  ],
+  "truco": [
+   "Para calcular: precio de adjudicación sin IVA x porcentaje. Primero mira si supera el 50 % (no cabe), luego si supera el 20 % (cabe, pero solo con conformidad escrita) y si no, es obligatoria para el contratista."
+  ],
+  "razona": [
+   "Paso 1: el precio inicial es 1.000.000 euros, IVA excluido.",
+   "Paso 2: 200.000 / 1.000.000 = 20 %, que no excede del 50 %, así que cabe.",
+   "Paso 3: 20 % no excede del 20 %, así que es obligatoria para el contratista."
+  ]
+ },
+ "pr-44-009": {
+  "justificaciones": [
+   "Es esta. 60.000 euros son el 60 % de 100.000, y el límite de la modificación por circunstancias imprevisibles es el 50 % del precio inicial, IVA excluido (**art. 205.2.b.3.º**).",
+   "No. Ni siquiera se llega a plantear la conformidad del contratista, porque la cuantía excede del límite del 50 % (**art. 205.2.b.3.º**).",
+   "No. No es posible: la modificación supera el 50 % y no cabe ni con conformidad (**art. 205.2.b.3.º**). Obligatoria solo sería hasta el 20 % (**art. 206.1**).",
+   "No. No solo se admiten las previstas en el PCAP: las circunstancias imprevisibles se pueden hacer aunque no estén previstas, pero esta supera el 50 % (**art. 205.2.b**)."
+  ],
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido.",
+   "Obligatoriedad (apuntes, art. 206): la no prevista es obligatoria para el contratista si no excede del 20 % del precio inicial. Entre el 20 % y el 50 %, solo con su conformidad previa por escrito, y si no la da, se resuelve el contrato (art. 211.1.g). Ejemplo de clase: carretera de 10 km; hasta 12 km (+20 %) obliga, 14 km (+40 %) solo con su conformidad, 20 km (+100 %) supera el 50 % y no cabe ni con su conformidad."
+  ],
+  "truco": [
+   "Para calcular: precio de adjudicación sin IVA x porcentaje. Primero mira si supera el 50 % (no cabe), luego si supera el 20 % (cabe, pero solo con conformidad escrita) y si no, es obligatoria para el contratista."
+  ],
+  "razona": [
+   "Paso 1: el precio inicial es 100.000 euros, IVA excluido.",
+   "Paso 2: 60.000 / 100.000 = 60 %.",
+   "Paso 3: 60 % supera el 50 %, así que no cabe la modificación."
+  ]
+ },
+ "pr-44-010": {
+  "justificaciones": [
+   "No. La suma de las dos modificaciones es 50.000 + 30.000 = 80.000 euros, el 40 % de 200.000, por debajo del 50 % (**art. 205.2.b.3.º**).",
+   "Es esta. Es posible porque la suma, el 40 %, no pasa del 50 %. Pero supera el 20 %, así que solo se acuerda con la conformidad previa por escrito del contratista (**art. 206.2**).",
+   "No. Para ser obligatoria, la suma de las modificaciones no debería exceder del 20 % (**art. 206.1**), y aquí es el 40 %.",
+   "No. No solo se admiten las previstas en el PCAP: las del art. 205 se pueden hacer aunque no estén previstas si se cumplen sus requisitos."
+  ],
+  "en_clase": [
+   "Obligatoriedad (apuntes, art. 206): la no prevista es obligatoria para el contratista si no excede del 20 % del precio inicial. Entre el 20 % y el 50 %, solo con su conformidad previa por escrito, y si no la da, se resuelve el contrato (art. 211.1.g). Ejemplo de clase: carretera de 10 km; hasta 12 km (+20 %) obliga, 14 km (+40 %) solo con su conformidad, 20 km (+100 %) supera el 50 % y no cabe ni con su conformidad.",
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido."
+  ],
+  "truco": [
+   "Para calcular: precio de adjudicación sin IVA x porcentaje. Primero mira si supera el 50 % (no cabe), luego si supera el 20 % (cabe, pero solo con conformidad escrita) y si no, es obligatoria para el contratista."
+  ],
+  "razona": [
+   "Paso 1: el precio inicial es 200.000 euros, IVA excluido.",
+   "Paso 2: la suma de modificaciones, aislada o conjunta, es 50.000 + 30.000 = 80.000 euros, el 40 %.",
+   "Paso 3: 40 % no excede del 50 %, así que cabe. Pero supera el 20 %, así que no es obligatoria: hace falta la conformidad escrita del contratista."
+  ]
+ },
+ "pr-53-025": {
+  "justificaciones": [
+   "No. Las no previstas se pueden hacer si cumplen el art. 205. Aquí hay una circunstancia imprevisible (las conducciones ocultas) (**art. 205.2.b**).",
+   "No. El 20 % no es el tope de la modificación, sino el límite de la obligatoriedad para el contratista. El tope por circunstancias imprevisibles es el 50 % (**art. 205.2.b.3.º**).",
+   "No. No es obligatoria: 120.000 sobre 400.000 es el 30 %, por encima del 20 % (**art. 206.1**). El 50 % es el tope de la modificación, no de la obligatoriedad.",
+   "Es esta. Cabe porque no pasa del 50 %, pero 120.000 sobre 400.000 es el 30 %, por encima del 20 %, así que solo se acuerda con la conformidad previa por escrito del contratista (**art. 206.2**)."
+  ],
+  "ojo": "Una modificación por circunstancias imprevisibles puede llegar al 50 % (art. 205.2.b), pero la obligatoriedad para el contratista solo alcanza el 20 %. El precio de partida es el de adjudicación (400.000), no el presupuesto base de licitación.",
+  "en_clase": [
+   "Obligatoriedad (apuntes, art. 206): la no prevista es obligatoria para el contratista si no excede del 20 % del precio inicial. Entre el 20 % y el 50 %, solo con su conformidad previa por escrito, y si no la da, se resuelve el contrato (art. 211.1.g). Ejemplo de clase: carretera de 10 km; hasta 12 km (+20 %) obliga, 14 km (+40 %) solo con su conformidad, 20 km (+100 %) supera el 50 % y no cabe ni con su conformidad.",
+   "Atención (apuntes): los porcentajes se calculan sobre el precio inicial (el importe de adjudicación), IVA excluido, no sobre el valor estimado ni sobre el presupuesto base de licitación."
+  ],
+  "truco": [
+   "Para calcular: precio de adjudicación sin IVA x porcentaje. Primero mira si supera el 50 % (no cabe), luego si supera el 20 % (cabe, pero solo con conformidad escrita) y si no, es obligatoria para el contratista.",
+   "En todo el art. 205 y 206 el IVA se EXCLUYE y se cuenta sobre el precio INICIAL (adjudicación). Una opción con «IVA incluido» o calculada sobre el valor estimado es trampa."
+  ],
+  "razona": [
+   "Paso 1: el precio inicial es el de adjudicación, 400.000 euros, IVA excluido.",
+   "Paso 2: 120.000 / 400.000 = 30 %, que no excede del 50 %, así que cabe.",
+   "Paso 3: 30 % excede del 20 %, así que solo con la conformidad escrita del contratista."
+  ]
+ },
+ "pr-63-002": {
+  "justificaciones": [
+   "No. 4.000.000 euros es el 50 % del precio de adjudicación: es el tope de la modificación posible, no el de la obligatoria para el contratista (**art. 205.2.a**).",
+   "No. 2.000.000 es el 20 % del valor estimado (10.000.000), pero la base es el precio de adjudicación (8.000.000), no el valor estimado (**art. 206.1**).",
+   "Es esta. Es obligatoria para el contratista hasta el 20 % del precio inicial: 8.000.000 x 0,20 = 1.600.000 euros (**art. 206.1**).",
+   "No. 5.000.000 supera incluso el 50 % del precio, que son 4.000.000 euros (**art. 205.2.a.2.º**)."
+  ],
+  "ojo": "Hay que partir del precio de adjudicación (8.000.000), no del valor estimado (10.000.000). Con el valor estimado saldrían 2.000.000, que es la trampa.",
+  "en_clase": [
+   "Obligatoriedad (apuntes, art. 206): la no prevista es obligatoria para el contratista si no excede del 20 % del precio inicial. Entre el 20 % y el 50 %, solo con su conformidad previa por escrito, y si no la da, se resuelve el contrato (art. 211.1.g). Ejemplo de clase: carretera de 10 km; hasta 12 km (+20 %) obliga, 14 km (+40 %) solo con su conformidad, 20 km (+100 %) supera el 50 % y no cabe ni con su conformidad.",
+   "Atención (apuntes): los porcentajes se calculan sobre el precio inicial (el importe de adjudicación), IVA excluido, no sobre el valor estimado ni sobre el presupuesto base de licitación."
+  ],
+  "truco": [
+   "Para calcular: precio de adjudicación sin IVA x porcentaje. Primero mira si supera el 50 % (no cabe), luego si supera el 20 % (cabe, pero solo con conformidad escrita) y si no, es obligatoria para el contratista.",
+   "En todo el art. 205 y 206 el IVA se EXCLUYE y se cuenta sobre el precio INICIAL (adjudicación). Una opción con «IVA incluido» o calculada sobre el valor estimado es trampa."
+  ],
+  "razona": [
+   "Paso 1: el precio inicial es el de adjudicación, 8.000.000 euros, IVA excluido (no el valor estimado).",
+   "Paso 2: es el supuesto 1 (equipos adicionales, cambio de contratista imposible): tope 50 %, es decir, 4.000.000.",
+   "Paso 3: obligatoria solo hasta el 20 %: 8.000.000 x 0,20 = 1.600.000 euros."
+  ]
+ },
+ "pr-67-016": {
+  "justificaciones": [
+   "No. 6.000 euros es el 10 %, que es el porcentaje de los demás contratos, y este es un contrato de obras (**art. 205.2.c**).",
+   "Es esta. En obras la modificación no es sustancial si no excede del 15 % del precio inicial, IVA excluido: el contrato se adjudicó por 60.000 euros, así que 9.000 euros (**art. 205.2.c**).",
+   "No. 10.500 euros es el 15 % de 70.000, el valor estimado, y la base es el precio de adjudicación (60.000 euros) (**art. 205.2.c**).",
+   "No. 12.000 euros es el 20 %, que es el límite de las modificaciones previstas (**art. 204.1**) y de la obligatoriedad (**art. 206.1**), no el de las no sustanciales."
+  ],
+  "ojo": "Se aplica sobre el precio de adjudicación, 60.000 euros, y no sobre el valor estimado.",
+  "en_clase": [
+   "Los tres supuestos del art. 205 (apuntes): 1º prestaciones adicionales (el cambio de contratista no es posible por razones económicas o técnicas), tope del 50 %. 2º circunstancias sobrevenidas e imprevisibles (una Administración diligente no las habría podido prever y no se altera la naturaleza global), tope del 50 %. 3º modificaciones no sustanciales, tope del 15 % en obras y del 10 % en el resto. Todo sobre el precio inicial, IVA excluido.",
+   "Atención (apuntes): los porcentajes se calculan sobre el precio inicial (el importe de adjudicación), IVA excluido, no sobre el valor estimado ni sobre el presupuesto base de licitación."
+  ],
+  "truco": [
+   "Para calcular: precio de adjudicación sin IVA x porcentaje. Primero mira si supera el 50 % (no cabe), luego si supera el 20 % (cabe, pero solo con conformidad escrita) y si no, es obligatoria para el contratista.",
+   "Cuatro cifras, cuatro usos: 20 % (previstas y obligatoriedad), 50 % (no previstas de los supuestos 1 y 2), 15 % (no sustanciales en obras), 10 % (no sustanciales en los demás contratos). Las trampas mezclan estos números entre sí."
+  ],
+  "razona": [
+   "Paso 1: es un contrato de obras, así que el tope de la no sustancial es el 15 %.",
+   "Paso 2: el precio inicial es el de adjudicación, 60.000 euros, IVA excluido (no el valor estimado de 70.000).",
+   "Paso 3: 60.000 x 0,15 = 9.000 euros."
+  ]
+ }
+}

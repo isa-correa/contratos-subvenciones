@@ -1,0 +1,288 @@
+{
+ "au-27-001": {
+  "justificaciones": [
+   "No. Los Subsecretarios y Secretarios Generales no son los órganos competentes que cita la ley (**art. 10.1 LGS**).",
+   "No. Los Subsecretarios no figuran en el **art. 10.1 LGS**, aunque los Secretarios de Estado sí.",
+   "Es esta. En la AGE conceden los Ministros y los Secretarios de Estado (**art. 10.1 LGS**).",
+   "No. El Presidente del Gobierno no concede subvenciones (**art. 10.1 LGS**)."
+  ],
+  "truco": [
+   "Quién concede en la AGE (art. 10.1): Ministros, Secretarios de Estado y presidentes o directores de organismos y entidades públicas dependientes. No conceden: Subsecretarios, Secretarios Generales, Directores Generales, Subdirectores, el Consejo de Ministros ni su Comisión Delegada."
+  ],
+  "precepto": "Art. 10 de la Ley 38/2003"
+ },
+ "au-27-010": {
+  "justificaciones": [
+   "No. La desconcentración no se hace por real decreto de la Presidencia del Gobierno (**art. 10.3 LGS**).",
+   "Es esta. Mediante real decreto acordado en Consejo de Ministros (**art. 10.3 LGS**).",
+   "No. Una orden ministerial no basta para desconcentrar esta facultad (**art. 10.3 LGS**).",
+   "No. No se hace por orden del Presidente del Gobierno (**art. 10.3 LGS**)."
+  ],
+  "truco": [
+   "Desconcentración: por real decreto acordado en Consejo de Ministros (art. 10.3). Ni por orden ministerial ni por real decreto de la Presidencia. En las corporaciones locales rige su legislación de régimen local (art. 10.4)."
+  ],
+  "precepto": "Art. 10.3 de la Ley 38/2003"
+ },
+ "au-27-014": {
+  "justificaciones": [
+   "Es esta. La autorización previa del Consejo de Ministros no implica la aprobación del gasto, que corresponde al órgano competente (**art. 10.2 LGS**).",
+   "No. Sí pueden desconcentrarse, mediante real decreto acordado en Consejo de Ministros (**art. 10.3 LGS**).",
+   "No. El umbral es de 12 millones, no de 10 (**art. 10.2 LGS**).",
+   "No. En el SEPE concede su presidente o director, no la Ministra (**art. 10.1 LGS**)."
+  ],
+  "truco": [
+   "La autorización del Consejo de Ministros no implica aprobación del gasto: esa corresponde siempre al órgano competente (art. 10.2, último párrafo).",
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización."
+  ],
+  "precepto": "Art. 10 de la Ley 38/2003"
+ },
+ "of-09-002": {
+  "justificaciones": [
+   "No. También conceden los Secretarios de Estado y los presidentes o directores de organismos (**art. 10.1 LGS**).",
+   "Es esta. Conceden los Ministros, los Secretarios de Estado y los presidentes o directores de organismos y entidades públicas (**art. 10.1 LGS**).",
+   "No. El umbral de autorización del Consejo de Ministros es de 12 millones, no de 6, y además autoriza, no concede (**art. 10.2 LGS**).",
+   "No. La ley sí regula la competencia, y la LCSP no es supletoria (**art. 10 LGS**)."
+  ],
+  "truco": [
+   "Quién concede en la AGE (art. 10.1): Ministros, Secretarios de Estado y presidentes o directores de organismos y entidades públicas dependientes. No conceden: Subsecretarios, Secretarios Generales, Directores Generales, Subdirectores, el Consejo de Ministros ni su Comisión Delegada.",
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización."
+  ],
+  "precepto": "Art. 10.1 de la Ley 38/2003"
+ },
+ "of-09-005": {
+  "justificaciones": [
+   "No. Los subdirectores generales no son órgano competente (**art. 10.1 LGS**).",
+   "Es esta. Son competentes los Ministros, los Secretarios de Estado y los presidentes o directores de los organismos públicos (**art. 10.1 LGS**).",
+   "No. Subsecretarios y directores generales no tienen esta competencia (**art. 10.1 LGS**).",
+   "No. El Consejo de Ministros solo autoriza las de cuantía superior a 12 millones (**art. 10.2 LGS**)."
+  ],
+  "truco": [
+   "Quién concede en la AGE (art. 10.1): Ministros, Secretarios de Estado y presidentes o directores de organismos y entidades públicas dependientes. No conceden: Subsecretarios, Secretarios Generales, Directores Generales, Subdirectores, el Consejo de Ministros ni su Comisión Delegada."
+  ],
+  "precepto": "Art. 10.1 de la Ley 38/2003"
+ },
+ "of-09-008": {
+  "justificaciones": [
+   "No. Esa comisión no concede, solo puede autorizar cuando lo establezca la normativa de la subvención (**art. 10.2 LGS**).",
+   "No. El Consejo de Ministros no concede, autoriza las de más de 12 millones (**art. 10.2 LGS**).",
+   "Es esta. Conceden los Ministros y los Secretarios de Estado (**art. 10.1 LGS**).",
+   "No. Los directores generales no figuran en el **art. 10.1 LGS**."
+  ],
+  "truco": [
+   "Quién concede en la AGE (art. 10.1): Ministros, Secretarios de Estado y presidentes o directores de organismos y entidades públicas dependientes. No conceden: Subsecretarios, Secretarios Generales, Directores Generales, Subdirectores, el Consejo de Ministros ni su Comisión Delegada."
+  ],
+  "precepto": "Art. 10.1 de la Ley 38/2003"
+ },
+ "of-09-009": {
+  "justificaciones": [
+   "No. En el organismo concede su presidente o director, no el titular del Departamento (**art. 10.1 LGS**).",
+   "No. La autorización necesaria es la del Consejo de Ministros, no la del titular del Departamento (**art. 10.2 LGS**).",
+   "No. El Consejo de Ministros autoriza, pero no concede (**art. 10.2 LGS**).",
+   "Es esta. Concede el presidente o director del organismo autónomo, con autorización previa del Consejo de Ministros (**art. 10.1 y 10.2 LGS**)."
+  ],
+  "truco": [
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización."
+  ],
+  "precepto": "Art. 10.2 de la Ley 38/2003"
+ },
+ "of-09-011": {
+  "justificaciones": [
+   "No. Los Ministros sí tienen competencia para conceder (**art. 10.1 LGS**), así que no es la respuesta.",
+   "No. Los presidentes o directores de los organismos sí tienen competencia (**art. 10.1 LGS**), así que no es la respuesta.",
+   "Es esta. Los Subsecretarios no tienen atribuida la competencia (**art. 10.1 LGS**).",
+   "No. Los Secretarios de Estado sí tienen competencia (**art. 10.1 LGS**), así que no es la respuesta."
+  ],
+  "truco": [
+   "Quién concede en la AGE (art. 10.1): Ministros, Secretarios de Estado y presidentes o directores de organismos y entidades públicas dependientes. No conceden: Subsecretarios, Secretarios Generales, Directores Generales, Subdirectores, el Consejo de Ministros ni su Comisión Delegada."
+  ],
+  "precepto": "Art. 10.1 de la Ley 38/2003"
+ },
+ "of-09-012": {
+  "justificaciones": [
+   "No. Los secretarios generales técnicos no figuran en el **art. 10.1 LGS**.",
+   "No. El Consejo de Ministros no concede: autoriza las de más de 12 millones (**art. 10.2 LGS**).",
+   "No. Los directores generales no figuran en el **art. 10.1 LGS**.",
+   "Es esta. Los Ministros y los Secretarios de Estado (**art. 10.1 LGS**)."
+  ],
+  "truco": [
+   "Quién concede en la AGE (art. 10.1): Ministros, Secretarios de Estado y presidentes o directores de organismos y entidades públicas dependientes. No conceden: Subsecretarios, Secretarios Generales, Directores Generales, Subdirectores, el Consejo de Ministros ni su Comisión Delegada."
+  ],
+  "precepto": "Art. 10.1 de la Ley 38/2003"
+ },
+ "of-09-013": {
+  "justificaciones": [
+   "No. El umbral no es de quince millones (**art. 10.2 LGS**).",
+   "Es esta. Por encima de doce millones hace falta autorización previa del Consejo de Ministros o, si así lo establece la normativa reguladora, de la Comisión Delegada (**art. 10.2 LGS**).",
+   "No. Diez millones es una cifra equivocada, no el umbral vigente (**art. 10.2 LGS**).",
+   "No. El umbral no es de veinte millones (**art. 10.2 LGS**)."
+  ],
+  "truco": [
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización.",
+   "Consejo de Ministros o, si lo establece la normativa reguladora de la subvención, la Comisión Delegada del Gobierno para Asuntos Económicos: son alternativas, no acumulativas."
+  ],
+  "precepto": "Art. 10.2 de la Ley 38/2003",
+  "revisar": "Importe de 12 millones de euros del art. 10.2 LGS. Comprobar que sigue vigente."
+ },
+ "of-09-014": {
+  "justificaciones": [
+   "No. La regla es el Consejo de Ministros, y la Comisión Delegada solo si lo establece la norma reguladora de la subvención (**art. 10.2 LGS**).",
+   "No. Son alternativas, no acumulativas (**art. 10.2 LGS**).",
+   "Es esta. Consejo de Ministros o, si la normativa reguladora lo establece, la Comisión Delegada del Gobierno para Asuntos Económicos (**art. 10.2 LGS**).",
+   "No. El Consejo de Ministros es la regla general, no depende de lo que diga la norma (**art. 10.2 LGS**)."
+  ],
+  "truco": [
+   "Consejo de Ministros o, si lo establece la normativa reguladora de la subvención, la Comisión Delegada del Gobierno para Asuntos Económicos: son alternativas, no acumulativas.",
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización."
+  ],
+  "precepto": "Art. 10.2 de la Ley 38/2003"
+ },
+ "of-09-015": {
+  "justificaciones": [
+   "No. Los subdirectores generales no son órgano competente (**art. 10.1 LGS**).",
+   "No. La Comisión Delegada puede autorizar, pero no concede (**art. 10.2 LGS**).",
+   "Es esta. Los Secretarios de Estado son órgano competente (**art. 10.1 LGS**).",
+   "No. Esa Comisión no concede subvenciones (**art. 10.1 LGS**)."
+  ],
+  "truco": [
+   "Quién concede en la AGE (art. 10.1): Ministros, Secretarios de Estado y presidentes o directores de organismos y entidades públicas dependientes. No conceden: Subsecretarios, Secretarios Generales, Directores Generales, Subdirectores, el Consejo de Ministros ni su Comisión Delegada."
+  ],
+  "precepto": "Art. 10.1 de la Ley 38/2003"
+ },
+ "of-09-021": {
+  "justificaciones": [
+   "No. Sí puede desconcentrarse (**art. 10.3 LGS**).",
+   "No. Diez millones no supera el umbral de 12, así que no hace falta autorización, y además la competencia sí puede desconcentrarse (**art. 10.2 y 10.3 LGS**).",
+   "Es esta. Concede su presidente o director, sin autorización por no superar 12 millones, y la competencia puede desconcentrarse (**art. 10 LGS**).",
+   "No. No hace falta autorización con diez millones (**art. 10.2 LGS**)."
+  ],
+  "truco": [
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización.",
+   "Desconcentración: por real decreto acordado en Consejo de Ministros (art. 10.3). Ni por orden ministerial ni por real decreto de la Presidencia. En las corporaciones locales rige su legislación de régimen local (art. 10.4)."
+  ],
+  "razona": [
+   "Organismo autónomo: concede su presidente o director.",
+   "10 millones no supera 12: no hace falta autorización del Consejo de Ministros.",
+   "Desconcentración posible por real decreto."
+  ],
+  "precepto": "Art. 10 de la Ley 38/2003"
+ },
+ "of-09-023": {
+  "justificaciones": [
+   "Es esta. Las facultades para conceder subvenciones pueden desconcentrarse por real decreto acordado en Consejo de Ministros (**art. 10.3 LGS**).",
+   "No. La ley no prevé desconcentrar la autorización del Consejo de Ministros (**art. 10.3 LGS**).",
+   "No. La aprobación del gasto no es una facultad que prevea el **art. 10.3 LGS**.",
+   "No. En las corporaciones locales rige su legislación de régimen local (**art. 10.4 LGS**)."
+  ],
+  "truco": [
+   "Desconcentración: por real decreto acordado en Consejo de Ministros (art. 10.3). Ni por orden ministerial ni por real decreto de la Presidencia. En las corporaciones locales rige su legislación de régimen local (art. 10.4)."
+  ],
+  "precepto": "Art. 10.3 de la Ley 38/2003"
+ },
+ "of-11-012": {
+  "justificaciones": [
+   "No. El plazo es de 12 meses, no de 6 (**art. 42.4 LGS**).",
+   "Es esta. Los Secretarios de Estado son competentes para conceder subvenciones (**art. 10.1 LGS**).",
+   "No. La BDNS la administra la Intervención General, no el Tribunal de Cuentas (**art. 20.3 LGS**).",
+   "No. Obtener la subvención falseando las condiciones es infracción muy grave (**art. 58.a LGS**)."
+  ],
+  "truco": [
+   "Quién concede en la AGE (art. 10.1): Ministros, Secretarios de Estado y presidentes o directores de organismos y entidades públicas dependientes. No conceden: Subsecretarios, Secretarios Generales, Directores Generales, Subdirectores, el Consejo de Ministros ni su Comisión Delegada."
+  ],
+  "precepto": "Art. 10.1 de la Ley 38/2003"
+ },
+ "vo-07-007": {
+  "justificaciones": [
+   "No. Concede el presidente o director del organismo, el Consejo de Ministros solo autoriza (**art. 10.2 LGS**).",
+   "Es esta. Concede el presidente o director del organismo, con autorización previa del Consejo de Ministros (**arts. 10.1 y 10.2 LGS**).",
+   "No. El titular del Departamento no sustituye al presidente o director del organismo (**art. 10.1 LGS**).",
+   "No. La autorización la da el Consejo de Ministros, no el Departamento (**art. 10.2 LGS**)."
+  ],
+  "truco": [
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización."
+  ],
+  "precepto": "Art. 10 de la Ley 38/2003"
+ },
+ "vo-15-005": {
+  "justificaciones": [
+   "No. La autorización no la da el Consejo de Estado, sino el Consejo de Ministros (**art. 10.2 LGS**).",
+   "No. La autorización no la da el Ministro, sino el Consejo de Ministros (**art. 10.2 LGS**).",
+   "No. El Consejo de Ministros autoriza, no concede (**art. 10.2 LGS**).",
+   "Es esta. Concede el Ministro, con autorización previa del Consejo de Ministros (**art. 10.1 y 10.2 LGS**)."
+  ],
+  "truco": [
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización."
+  ],
+  "precepto": "Art. 10 de la Ley 38/2003"
+ },
+ "pr-56-007": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Los presidentes o directores de organismos y entidades públicas dependientes de la AGE son competentes para conceder (**art. 10.1 LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La concesión de más de 12 millones requiere la previa autorización del Consejo de Ministros, pero no es competencia suya (**art. 10.2 LGS**)."
+  ],
+  "truco": [
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización."
+  ],
+  "precepto": "Art. 10 de la Ley 38/2003"
+ },
+ "pr-56-008": {
+  "justificaciones": [
+   "No. Es falsa: la competencia para conceder no lleva aparejada la de aprobar el gasto, que es un requisito distinto (**arts. 9.4.e y 10.2 LGS**).",
+   "Es esta. Las facultades de conceder pueden desconcentrarse por real decreto acordado en Consejo de Ministros (**art. 10.3 LGS**)."
+  ],
+  "truco": [
+   "Desconcentración: por real decreto acordado en Consejo de Ministros (art. 10.3). Ni por orden ministerial ni por real decreto de la Presidencia. En las corporaciones locales rige su legislación de régimen local (art. 10.4).",
+   "La autorización del Consejo de Ministros no implica aprobación del gasto: esa corresponde siempre al órgano competente (art. 10.2, último párrafo)."
+  ],
+  "precepto": "Art. 10.3 de la Ley 38/2003"
+ },
+ "pr-59-003": {
+  "justificaciones": [
+   "No. «Igual o superior a 12 millones» no es lo que dice el **art. 10.2**: la ley dice «superior».",
+   "No. «Superior a 10 millones» no es el umbral: son 12 millones (**art. 10.2 LGS**).",
+   "No. «Igual o superior a 10 millones» no es el umbral: son 12 y «superior» (**art. 10.2 LGS**).",
+   "Es esta. La concesión de subvenciones de cuantía superior a 12 millones requiere autorización del Consejo de Ministros (**art. 10.2 LGS**)."
+  ],
+  "ojo": "Con exactamente 12.000.000 no hace falta autorización: la ley dice «superior».",
+  "truco": [
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización."
+  ],
+  "precepto": "Art. 10.2 de la Ley 38/2003"
+ },
+ "pr-60-005": {
+  "justificaciones": [
+   "No. El Consejo de Ministros no concede, solo autoriza las de más de 12 millones (**art. 10.2 LGS**).",
+   "Es esta. Son órganos concedentes los Ministros y los Secretarios de Estado (**art. 10.1 LGS**).",
+   "No. El Consejo de Ministros no figura como órgano concedente (**art. 10 LGS**).",
+   "No. No son solo los Ministros, también los Secretarios de Estado (**art. 10.1 LGS**)."
+  ],
+  "truco": [
+   "Quién concede en la AGE (art. 10.1): Ministros, Secretarios de Estado y presidentes o directores de organismos y entidades públicas dependientes. No conceden: Subsecretarios, Secretarios Generales, Directores Generales, Subdirectores, el Consejo de Ministros ni su Comisión Delegada."
+  ],
+  "precepto": "Art. 10.1 de la Ley 38/2003"
+ },
+ "pr-60-006": {
+  "justificaciones": [
+   "Es esta. La autorización se exige para subvenciones de cuantía superior a 12 millones, y la convocatoria es de 12.000.000, que no la supera (**art. 10.2 LGS**).",
+   "No. No es necesaria, y aunque lo fuera, la autorización no implicaría la aprobación del gasto (**art. 10.2 LGS**).",
+   "No. No es necesaria porque la cuantía no supera 12 millones (**art. 10.2 LGS**).",
+   "No. No es necesaria; la Comisión Delegada solo sustituye al Consejo de Ministros cuando sí hace falta (**art. 10.2 LGS**)."
+  ],
+  "truco": [
+   "Más de 12 millones: el Consejo de Ministros autoriza, no concede. Concede quien sea competente (Ministro, o presidente o director del organismo). Es «superior a» 12 millones: con 12.000.000 exactos no hace falta autorización.",
+   "La autorización del Consejo de Ministros no implica aprobación del gasto: esa corresponde siempre al órgano competente (art. 10.2, último párrafo)."
+  ],
+  "precepto": "Art. 10.2 de la Ley 38/2003"
+ },
+ "pr-66-021": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El gasto se aprueba con carácter previo a la convocatoria o a la concesión directa (**art. 34.1 LGS**).",
+   "Es verdadera, así que no se marca. Las bases se publican en el diario oficial (**art. 17.1 LGS**).",
+   "Es verdadera, así que no se marca. Las bases reguladoras deben aprobarse antes de otorgar las subvenciones (**art. 17 LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La autorización del Consejo de Ministros no implica la aprobación del gasto, que corresponde en todo caso al órgano competente (**art. 10.2 LGS**)."
+  ],
+  "truco": [
+   "La autorización del Consejo de Ministros no implica aprobación del gasto: esa corresponde siempre al órgano competente (art. 10.2, último párrafo)."
+  ],
+  "precepto": "Arts. 10.2, 17 y 34 de la Ley 38/2003"
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "au-14-004": {
+  "justificaciones": [
+   "Es esta. Los contratos basados en un acuerdo marco y los específicos de un sistema dinámico de adquisición no necesitan formalización: se perfeccionan con la adjudicación (**art. 153.1**).",
+   "No. Dice «en todo caso», y la ley hace justo la excepción para estos contratos: no se formalizan (**art. 153.1**). La palabra «todo» suele ser la trampa.",
+   "No. Para estos contratos no hay umbral que valga. El umbral del contrato menor (**art. 118**) es otro asunto, y los menores tampoco se formalizan, se acreditan con los documentos del art. 118 (**art. 153.2**).",
+   "No. No es una facultad del adjudicatario: la ley directamente no exige formalizar estos contratos. «Potestativo» sugiere que podría hacerse si él quiere, y no es así (**art. 153.1**)."
+  ],
+  "en_clase": [
+   "Sin formalización (apuntes): no la necesitan, y se perfeccionan con la adjudicación, los contratos basados en un acuerdo marco, los específicos de un sistema dinámico de adquisición y los contratos menores, que se acreditan con los documentos del art. 118."
+  ],
+  "truco": [
+   "En las preguntas de «no resultará necesaria la formalización», piensa en la racionalización técnica (acuerdo marco y sistema dinámico), no en el tipo de procedimiento: abierto simplificado, negociado o no armonizado sí formalizan."
+  ]
+ },
+ "au-14-006": {
+  "justificaciones": [
+   "No. «En todo caso» es falso: el plazo de quince días hábiles como tope solo vale cuando el contrato NO admite recurso especial. Si lo admite, es una espera mínima y luego hay un requerimiento con cinco días (**art. 153.3**).",
+   "No. Es justo al revés: en ningún caso pueden incluirse en el documento cláusulas que alteren los términos de la adjudicación (**art. 153.1**). El documento debe ajustarse con exactitud a la licitación.",
+   "No. La urgencia no exime de formalizar. La ejecución antes de formalizar solo se admite en emergencia (y en menores y basados en acuerdo marco o sistema dinámico, por su régimen propio) (**art. 153.6**).",
+   "Es esta. En los contratos basados en un acuerdo marco no hace falta formalizar: se perfeccionan con la adjudicación (**art. 153.1**)."
+  ],
+  "en_clase": [
+   "Sin formalización (apuntes): no la necesitan, y se perfeccionan con la adjudicación, los contratos basados en un acuerdo marco, los específicos de un sistema dinámico de adquisición y los contratos menores, que se acreditan con los documentos del art. 118.",
+   "Inicio de la ejecución (apuntes): no puede ejecutarse el contrato antes de formalizarlo, salvo en la tramitación de emergencia. En urgencia sí se formaliza, y la ejecución empieza en 1 mes desde la formalización."
+  ],
+  "truco": [
+   "Dos excepciones que se confunden: la formalización no es necesaria en acuerdo marco (contratos basados) y sistema dinámico (contratos específicos), y la ejecución previa a formalizar solo se admite en emergencia (más los menores y basados). La urgencia no exime de formalizar.",
+   "Truco de los dos «15 días hábiles»: pregunta primero si el contrato admite recurso especial. Con recurso especial, «NO ANTES de» 15 días hábiles (es una espera). Sin recurso especial, «NO MÁS TARDE de» 15 días hábiles (es un tope). Es la misma cifra con la palabra cambiada."
+  ]
+ },
+ "au-14-008": {
+  "justificaciones": [
+   "No. El abierto simplificado es un procedimiento de adjudicación, no una excepción: el contrato resultante se formaliza (**art. 153.1**).",
+   "No. Los procedimientos negociados tampoco se libran: se formaliza el contrato. Las excepciones no dependen del procedimiento sino de que el contrato derive de un acuerdo marco o un sistema dinámico (**art. 153.1**).",
+   "No. Que no sea de regulación armonizada no lo exime. Solo los contratos menores se acreditan sin formalizar, y no es esa la opción (**art. 153.1 y 153.2**).",
+   "Es esta. En los contratos específicos dentro de un sistema dinámico de adquisición no resulta necesaria la formalización (**art. 153.1**)."
+  ],
+  "en_clase": [
+   "Sin formalización (apuntes): no la necesitan, y se perfeccionan con la adjudicación, los contratos basados en un acuerdo marco, los específicos de un sistema dinámico de adquisición y los contratos menores, que se acreditan con los documentos del art. 118."
+  ],
+  "truco": [
+   "En las preguntas de «no resultará necesaria la formalización», piensa en la racionalización técnica (acuerdo marco y sistema dinámico), no en el tipo de procedimiento: abierto simplificado, negociado o no armonizado sí formalizan."
+  ]
+ },
+ "au-14-011": {
+  "justificaciones": [
+   "Es esta. Si el contrato admite recurso especial, la formalización no puede hacerse antes de que pasen quince días hábiles desde que se remite la notificación de la adjudicación (**art. 153.3**). Es el margen para recurrir.",
+   "No. Cinco días hábiles no es la espera. Los cinco días son del requerimiento al adjudicatario para formalizar, que viene después y es otra cosa (**art. 153.3**).",
+   "No. Falta la palabra clave: son quince días HÁBILES. «Quince días» a secas se leería como naturales y no es el plazo (**art. 153.3**).",
+   "No. «No más tarde de» es el tope de los contratos que no admiten recurso especial. Aquí hay un mínimo de espera, «no antes de» (**art. 153.3**)."
+  ],
+  "en_clase": [
+   "Esquema del plazo (apuntes): si cabe recurso especial, plazo de espera de 15 días HÁBILES, luego requerimiento al adjudicatario y 5 días (naturales) para formalizar. Si no cabe recurso especial, formalizar no más tarde de 15 días hábiles desde la notificación. Formalización = perfección del contrato.",
+   "Por qué se espera (apuntes): los 15 días hábiles son el margen para que un licitador interponga el recurso especial, que suspende automáticamente la formalización. Fíjate en que los dos «15 días» del esquema son hábiles, pero los 5 días tras el requerimiento son naturales."
+  ],
+  "truco": [
+   "Truco de los dos «15 días hábiles»: pregunta primero si el contrato admite recurso especial. Con recurso especial, «NO ANTES de» 15 días hábiles (es una espera). Sin recurso especial, «NO MÁS TARDE de» 15 días hábiles (es un tope). Es la misma cifra con la palabra cambiada.",
+   "Los 15 días de espera son siempre hábiles. Si una opción dice «15 días» a secas o «naturales», es trampa. Solo son naturales los 5 días del requerimiento posterior."
+  ]
+ },
+ "au-14-018": {
+  "justificaciones": [
+   "Es esta. Si el contrato no admite recurso especial, se formaliza a más tardar a los quince días hábiles desde la notificación de la adjudicación (**art. 153.3**, último párrafo). Es un tope.",
+   "No. El tope es de quince días hábiles, no de diez. Diez días no es plazo de este artículo (**art. 153.3**).",
+   "No. «No antes de» es la regla del contrato con recurso especial (una espera mínima). Aquí no cabe recurso, así que no hay nada que esperar: hay un tope, «no más tarde de» (**art. 153.3**).",
+   "No. Falla por doble motivo: son quince días y no diez, y es un tope («no más tarde de») y no un mínimo de espera (**art. 153.3**)."
+  ],
+  "en_clase": [
+   "Esquema del plazo (apuntes): si cabe recurso especial, plazo de espera de 15 días HÁBILES, luego requerimiento al adjudicatario y 5 días (naturales) para formalizar. Si no cabe recurso especial, formalizar no más tarde de 15 días hábiles desde la notificación. Formalización = perfección del contrato."
+  ],
+  "truco": [
+   "Truco de los dos «15 días hábiles»: pregunta primero si el contrato admite recurso especial. Con recurso especial, «NO ANTES de» 15 días hábiles (es una espera). Sin recurso especial, «NO MÁS TARDE de» 15 días hábiles (es un tope). Es la misma cifra con la palabra cambiada."
+  ]
+ },
+ "au-14-019": {
+  "justificaciones": [
+   "Es esta. La penalidad es del 3 por ciento del presupuesto base de licitación, IVA excluido, y se cobra primero de la garantía definitiva si se constituyó (**art. 153.4**).",
+   "No. El 5 por ciento no existe aquí: es el 3 por ciento (**art. 153.4**). Cuidado, el 5 % de la garantía definitiva es otra cifra, la del art. 107.",
+   "No. Cambian dos cosas: ni es el 5 por ciento ni la base es el importe de adjudicación. Es el 3 por ciento del presupuesto base de licitación (**art. 153.4**).",
+   "No. El 3 por ciento es correcto, pero la base no es el importe de adjudicación sino el presupuesto base de licitación, IVA excluido (**art. 153.4**)."
+  ],
+  "en_clase": [
+   "Si no se formaliza por culpa del adjudicatario (apuntes): penalidad del 3 % del presupuesto base de licitación, IVA excluido, cobrada primero de la garantía definitiva; el contrato se adjudica al siguiente licitador por orden de clasificación; y además es causa de prohibición de contratar. Si la culpa es de la Administración, indemniza al contratista."
+  ],
+  "truco": [
+   "El 3 % siempre del presupuesto base de licitación y sin IVA. Las trampas cambian el 3 por 5, la base por «precio» o «importe de adjudicación», o el «IVA excluido» por «IVA incluido»."
+  ]
+ },
+ "of-05-018": {
+  "justificaciones": [
+   "No. Ni cinco ni naturales: la espera es de quince días hábiles (**art. 153.3**). Los cinco días son del requerimiento posterior, y son naturales.",
+   "No. Son quince días hábiles, no diez (**art. 153.3**).",
+   "Es esta. Con recurso especial, hay que esperar quince días hábiles desde que se remite la notificación de la adjudicación (**art. 153.3**). Ese margen sirve para que un licitador pueda interponer recurso.",
+   "No. La cifra es buena pero los días son hábiles, no naturales (**art. 153.3**)."
+  ],
+  "en_clase": [
+   "Esquema del plazo (apuntes): si cabe recurso especial, plazo de espera de 15 días HÁBILES, luego requerimiento al adjudicatario y 5 días (naturales) para formalizar. Si no cabe recurso especial, formalizar no más tarde de 15 días hábiles desde la notificación. Formalización = perfección del contrato.",
+   "Por qué se espera (apuntes): los 15 días hábiles son el margen para que un licitador interponga el recurso especial, que suspende automáticamente la formalización. Fíjate en que los dos «15 días» del esquema son hábiles, pero los 5 días tras el requerimiento son naturales."
+  ],
+  "truco": [
+   "Los 15 días de espera son siempre hábiles. Si una opción dice «15 días» a secas o «naturales», es trampa. Solo son naturales los 5 días del requerimiento posterior."
+  ]
+ },
+ "vo-05-004": {
+  "justificaciones": [
+   "No. No hay obligación de escritura pública: basta documento administrativo, que ya es título suficiente para cualquier registro (**art. 153.1**).",
+   "No. Es el contratista quien puede pedir que se eleve a escritura pública, y paga los gastos. La Administración no puede exigirla (**art. 153.1**).",
+   "Es esta. Se formalizan en documento administrativo que se ajusta con exactitud a las condiciones de la licitación (**art. 153.1**).",
+   "No. Está al revés: la regla general es formalizar, y la excepción es el contrato basado en un acuerdo marco (más el sistema dinámico, y los menores se acreditan con documentos) (**art. 153.1 y 153.2**)."
+  ],
+  "en_clase": [
+   "Forma de formalizar (apuntes, art. 153): los contratos de las Administraciones Públicas se formalizan en documento administrativo ajustado a las condiciones de la licitación, que vale como título para cualquier registro público. El contratista puede pedir escritura pública, pero a su costa.",
+   "Sin formalización (apuntes): no la necesitan, y se perfeccionan con la adjudicación, los contratos basados en un acuerdo marco, los específicos de un sistema dinámico de adquisición y los contratos menores, que se acreditan con los documentos del art. 118."
+  ],
+  "truco": [
+   "En las preguntas de «no resultará necesaria la formalización», piensa en la racionalización técnica (acuerdo marco y sistema dinámico), no en el tipo de procedimiento: abierto simplificado, negociado o no armonizado sí formalizan."
+  ]
+ },
+ "vo-05-005": {
+  "justificaciones": [
+   "No. Es un mínimo de espera, no un máximo, y son quince días hábiles, no diez (**art. 153.3**).",
+   "No. Falta «hábiles»: la espera es de quince días hábiles, no de quince días naturales (**art. 153.3**).",
+   "Es esta. Con recurso especial, no puede formalizarse antes de quince días hábiles desde que se remite la notificación de la adjudicación (**art. 153.3**).",
+   "No. «No más tarde de» es el tope de los contratos sin recurso especial. Con recurso especial es al revés: no antes de quince días hábiles (**art. 153.3**)."
+  ],
+  "en_clase": [
+   "Esquema del plazo (apuntes): si cabe recurso especial, plazo de espera de 15 días HÁBILES, luego requerimiento al adjudicatario y 5 días (naturales) para formalizar. Si no cabe recurso especial, formalizar no más tarde de 15 días hábiles desde la notificación. Formalización = perfección del contrato.",
+   "Por qué se espera (apuntes): los 15 días hábiles son el margen para que un licitador interponga el recurso especial, que suspende automáticamente la formalización. Fíjate en que los dos «15 días» del esquema son hábiles, pero los 5 días tras el requerimiento son naturales."
+  ],
+  "truco": [
+   "Truco de los dos «15 días hábiles»: pregunta primero si el contrato admite recurso especial. Con recurso especial, «NO ANTES de» 15 días hábiles (es una espera). Sin recurso especial, «NO MÁS TARDE de» 15 días hábiles (es un tope). Es la misma cifra con la palabra cambiada.",
+   "Los 15 días de espera son siempre hábiles. Si una opción dice «15 días» a secas o «naturales», es trampa. Solo son naturales los 5 días del requerimiento posterior."
+  ]
+ },
+ "vo-05-006": {
+  "justificaciones": [
+   "No. La base de la penalidad es el presupuesto base de licitación, no el «precio» (que sugiere el importe de adjudicación) (**art. 153.4**).",
+   "No. Falla la base (no es el precio) y falla el IVA: la penalidad se calcula sin IVA (**art. 153.4**).",
+   "Es esta. El 3 por ciento del presupuesto base de licitación, IVA excluido, se exige al adjudicatario que no formaliza por causa imputable a él (**art. 153.4**).",
+   "No. El 3 por ciento y la base son correctos, pero el IVA va excluido, no incluido (**art. 153.4**)."
+  ],
+  "en_clase": [
+   "Si no se formaliza por culpa del adjudicatario (apuntes): penalidad del 3 % del presupuesto base de licitación, IVA excluido, cobrada primero de la garantía definitiva; el contrato se adjudica al siguiente licitador por orden de clasificación; y además es causa de prohibición de contratar. Si la culpa es de la Administración, indemniza al contratista."
+  ],
+  "truco": [
+   "El 3 % siempre del presupuesto base de licitación y sin IVA. Las trampas cambian el 3 por 5, la base por «precio» o «importe de adjudicación», o el «IVA excluido» por «IVA incluido»."
+  ]
+ },
+ "vo-12-006": {
+  "justificaciones": [
+   "Es esta. No antes de quince días hábiles desde que se remite la notificación de la adjudicación, porque el contrato admite recurso especial (**art. 153.3**).",
+   "No. Los quince días son hábiles. Con naturales se acortaría el plazo de recurso (**art. 153.3**).",
+   "No. «Dentro de los 15 días» marca un tope, y con recurso especial hay una espera mínima: «no antes de» (**art. 153.3**). El tope es para contratos sin recurso especial.",
+   "No. Falla por dos motivos: son días hábiles y es un mínimo de espera, no un tope (**art. 153.3**)."
+  ],
+  "en_clase": [
+   "Esquema del plazo (apuntes): si cabe recurso especial, plazo de espera de 15 días HÁBILES, luego requerimiento al adjudicatario y 5 días (naturales) para formalizar. Si no cabe recurso especial, formalizar no más tarde de 15 días hábiles desde la notificación. Formalización = perfección del contrato.",
+   "Por qué se espera (apuntes): los 15 días hábiles son el margen para que un licitador interponga el recurso especial, que suspende automáticamente la formalización. Fíjate en que los dos «15 días» del esquema son hábiles, pero los 5 días tras el requerimiento son naturales."
+  ],
+  "truco": [
+   "Truco de los dos «15 días hábiles»: pregunta primero si el contrato admite recurso especial. Con recurso especial, «NO ANTES de» 15 días hábiles (es una espera). Sin recurso especial, «NO MÁS TARDE de» 15 días hábiles (es un tope). Es la misma cifra con la palabra cambiada.",
+   "Los 15 días de espera son siempre hábiles. Si una opción dice «15 días» a secas o «naturales», es trampa. Solo son naturales los 5 días del requerimiento posterior."
+  ]
+ },
+ "pr-29-009": {
+  "justificaciones": [
+   "No. La consecuencia es una penalidad, no una incautación de la garantía provisional. Y la penalidad se cobra primero de la garantía definitiva, si la hay (**art. 153.4**). La provisional corresponde al fallo del requerimiento del art. 150.",
+   "Es esta. Se exige una penalidad del 3 % del presupuesto base de licitación, IVA excluido, que se cobra primero de la garantía definitiva si se constituyó (**art. 153.4**).",
+   "No. El 3 % es correcto, pero la base es el presupuesto base de licitación, no el precio de adjudicación (**art. 153.4**).",
+   "No. La garantía definitiva no se incauta entera: responde de la penalidad del 3 %, no de más (**art. 153.4**). Tampoco hay resolución, porque el contrato aún no está formalizado."
+  ],
+  "en_clase": [
+   "Si no se formaliza por culpa del adjudicatario (apuntes): penalidad del 3 % del presupuesto base de licitación, IVA excluido, cobrada primero de la garantía definitiva; el contrato se adjudica al siguiente licitador por orden de clasificación; y además es causa de prohibición de contratar. Si la culpa es de la Administración, indemniza al contratista.",
+   "No confundir los dos 3 % (apuntes): es la misma penalidad (3 % del PBL sin IVA), pero si falla el requerimiento de documentación (art. 150) se cobra de la garantía provisional, y si falla la formalización (art. 153) se cobra de la definitiva, que ya está constituida."
+  ],
+  "truco": [
+   "El 3 % siempre del presupuesto base de licitación y sin IVA. Las trampas cambian el 3 por 5, la base por «precio» o «importe de adjudicación», o el «IVA excluido» por «IVA incluido».",
+   "Es una penalidad, no una resolución del contrato ni una incautación de garantía: el contrato todavía no existe como tal porque no está formalizado. Si una opción habla de resolver el contrato, descártala."
+  ]
+ },
+ "pr-29-011": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El documento administrativo de formalización es título suficiente para acceder a cualquier registro público (**art. 153.1**).",
+   "Es verdadera, así que no se marca. El contratista puede pedir que se eleve a escritura pública y corre con los gastos (**art. 153.1**).",
+   "Es verdadera, así que no se marca. Los contratos basados en un acuerdo marco no necesitan formalización (**art. 153.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Sin formalizar solo puede ejecutarse el contrato en la tramitación de emergencia (más los menores y los basados en acuerdo marco o sistema dinámico por su régimen propio). La urgencia no es excepción (**art. 153.6**)."
+  ],
+  "en_clase": [
+   "Forma de formalizar (apuntes, art. 153): los contratos de las Administraciones Públicas se formalizan en documento administrativo ajustado a las condiciones de la licitación, que vale como título para cualquier registro público. El contratista puede pedir escritura pública, pero a su costa.",
+   "Inicio de la ejecución (apuntes): no puede ejecutarse el contrato antes de formalizarlo, salvo en la tramitación de emergencia. En urgencia sí se formaliza, y la ejecución empieza en 1 mes desde la formalización."
+  ],
+  "truco": [
+   "Dos excepciones que se confunden: la formalización no es necesaria en acuerdo marco (contratos basados) y sistema dinámico (contratos específicos), y la ejecución previa a formalizar solo se admite en emergencia (más los menores y basados). La urgencia no exime de formalizar."
+  ]
+ },
+ "pr-38-012": {
+  "justificaciones": [
+   "No. Diez días no es plazo del art. 153.3: la espera es de quince días hábiles (**art. 153.3**).",
+   "No. Falta «hábiles»: son quince días hábiles, no naturales (**art. 153.3**).",
+   "Es esta. Se pregunta cuándo «podría procederse a la formalización», y la respuesta es «no antes de»: el contrato admite recurso especial, así que espera quince días hábiles desde la remisión de la notificación (**art. 153.3**).",
+   "No. «No más tarde de quince días hábiles» es el tope de los contratos que no admiten recurso especial (**art. 153.3**). La pregunta no habla de ese caso."
+  ],
+  "en_clase": [
+   "Esquema del plazo (apuntes): si cabe recurso especial, plazo de espera de 15 días HÁBILES, luego requerimiento al adjudicatario y 5 días (naturales) para formalizar. Si no cabe recurso especial, formalizar no más tarde de 15 días hábiles desde la notificación. Formalización = perfección del contrato.",
+   "Por qué se espera (apuntes): los 15 días hábiles son el margen para que un licitador interponga el recurso especial, que suspende automáticamente la formalización. Fíjate en que los dos «15 días» del esquema son hábiles, pero los 5 días tras el requerimiento son naturales."
+  ],
+  "truco": [
+   "Truco de los dos «15 días hábiles»: pregunta primero si el contrato admite recurso especial. Con recurso especial, «NO ANTES de» 15 días hábiles (es una espera). Sin recurso especial, «NO MÁS TARDE de» 15 días hábiles (es un tope). Es la misma cifra con la palabra cambiada.",
+   "Los 15 días de espera son siempre hábiles. Si una opción dice «15 días» a secas o «naturales», es trampa. Solo son naturales los 5 días del requerimiento posterior."
+  ]
+ },
+ "pr-38-013": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Si el adjudicatario no formaliza por su culpa, el contrato se adjudica al siguiente licitador por orden de clasificación, previa documentación del art. 150.2 (**art. 153.4**).",
+   "Es verdadera, así que no se marca. La penalidad es del 3 por ciento del presupuesto base de licitación, IVA excluido (**art. 153.4**).",
+   "Es verdadera, así que no se marca. El art. 153.4 remite a la letra b) del art. 71.2, por lo que además incurre en prohibición de contratar (**arts. 153.4 y 71.2.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. No hay resolución ni incautación de la garantía constituida: el contrato todavía no está formalizado. Lo que ocurre es una penalidad, no una resolución (**art. 153.4**)."
+  ],
+  "en_clase": [
+   "Si no se formaliza por culpa del adjudicatario (apuntes): penalidad del 3 % del presupuesto base de licitación, IVA excluido, cobrada primero de la garantía definitiva; el contrato se adjudica al siguiente licitador por orden de clasificación; y además es causa de prohibición de contratar. Si la culpa es de la Administración, indemniza al contratista."
+  ],
+  "truco": [
+   "Es una penalidad, no una resolución del contrato ni una incautación de garantía: el contrato todavía no existe como tal porque no está formalizado. Si una opción habla de resolver el contrato, descártala."
+  ]
+ },
+ "pr-61-012": {
+  "justificaciones": [
+   "No. Diez días no aparece en el art. 153.3. Es el truco del número cambiado: los plazos son de quince días hábiles (**art. 153.3**).",
+   "No. Falta «hábiles» y es otra regla: «no antes de» es la espera del contrato con recurso especial (**art. 153.3**).",
+   "No. «No antes de quince días hábiles» solo rige si el contrato admite recurso especial. Unas obras de este caso no lo admiten porque el recurso especial en obras exige un valor estimado superior a 3.000.000 de euros (**art. 44.1.a**).",
+   "Es esta. Al no ser susceptible de recurso especial, se formaliza no más tarde de los quince días hábiles siguientes a la notificación de la adjudicación (**art. 153.3**, último párrafo)."
+  ],
+  "en_clase": [
+   "Esquema del plazo (apuntes): si cabe recurso especial, plazo de espera de 15 días HÁBILES, luego requerimiento al adjudicatario y 5 días (naturales) para formalizar. Si no cabe recurso especial, formalizar no más tarde de 15 días hábiles desde la notificación. Formalización = perfección del contrato."
+  ],
+  "truco": [
+   "Truco de los dos «15 días hábiles»: pregunta primero si el contrato admite recurso especial. Con recurso especial, «NO ANTES de» 15 días hábiles (es una espera). Sin recurso especial, «NO MÁS TARDE de» 15 días hábiles (es un tope). Es la misma cifra con la palabra cambiada."
+  ]
+ },
+ "pr-61-013": {
+  "justificaciones": [
+   "No. Hay dos errores: no se resuelve el contrato (todavía no existe formalizado) y no se incauta la garantía provisional. Lo que se hace efectivo es una penalidad contra la definitiva (**art. 153.4**).",
+   "No. Tampoco se resuelve el contrato ni se incauta la garantía definitiva: se exige una penalidad que se cobra primero contra ella (**art. 153.4**). Cobrar una penalidad no es incautar la garantía.",
+   "Es esta. Se exige al adjudicatario el 3 % del presupuesto base de licitación, IVA excluido, en concepto de penalidad (**art. 153.4**). Y el contrato pasa al siguiente licitador.",
+   "No. El 3 % es correcto, pero la base es el presupuesto base de licitación, no el precio de adjudicación (**art. 153.4**)."
+  ],
+  "en_clase": [
+   "Si no se formaliza por culpa del adjudicatario (apuntes): penalidad del 3 % del presupuesto base de licitación, IVA excluido, cobrada primero de la garantía definitiva; el contrato se adjudica al siguiente licitador por orden de clasificación; y además es causa de prohibición de contratar. Si la culpa es de la Administración, indemniza al contratista."
+  ],
+  "truco": [
+   "El 3 % siempre del presupuesto base de licitación y sin IVA. Las trampas cambian el 3 por 5, la base por «precio» o «importe de adjudicación», o el «IVA excluido» por «IVA incluido».",
+   "Es una penalidad, no una resolución del contrato ni una incautación de garantía: el contrato todavía no existe como tal porque no está formalizado. Si una opción habla de resolver el contrato, descártala."
+  ]
+ },
+ "pr-65-010": {
+  "justificaciones": [
+   "No. Falla el porcentaje (es el 3 %, no el 5 %) y falla la garantía: se cobra primero contra la definitiva, no contra la provisional (**art. 153.4**).",
+   "No. El 3 % es correcto, pero la garantía contra la que se cobra primero es la definitiva, no la provisional (**art. 153.4**). La provisional es la del fallo del art. 150.",
+   "No. La garantía es la correcta (la definitiva), pero el porcentaje es el 3 %, no el 5 % (**art. 153.4**).",
+   "Es esta. Para ASCENSORES SEGUROS S.L. la penalidad es del 3 % del presupuesto base de licitación, IVA excluido, y se cobra primero contra la garantía definitiva, si se constituyó (**art. 153.4**)."
+  ],
+  "en_clase": [
+   "Si no se formaliza por culpa del adjudicatario (apuntes): penalidad del 3 % del presupuesto base de licitación, IVA excluido, cobrada primero de la garantía definitiva; el contrato se adjudica al siguiente licitador por orden de clasificación; y además es causa de prohibición de contratar. Si la culpa es de la Administración, indemniza al contratista.",
+   "No confundir los dos 3 % (apuntes): es la misma penalidad (3 % del PBL sin IVA), pero si falla el requerimiento de documentación (art. 150) se cobra de la garantía provisional, y si falla la formalización (art. 153) se cobra de la definitiva, que ya está constituida."
+  ],
+  "truco": [
+   "El 3 % siempre del presupuesto base de licitación y sin IVA. Las trampas cambian el 3 por 5, la base por «precio» o «importe de adjudicación», o el «IVA excluido» por «IVA incluido»."
+  ]
+ }
+}

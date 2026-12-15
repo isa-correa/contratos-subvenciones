@@ -1,0 +1,290 @@
+{
+ "au-26-008": {
+  "justificaciones": [
+   "No. Ni las contributivas ni las no contributivas son subvenciones: el **art. 2.4.a** las excluye a las dos.",
+   "No. Tampoco solo las no contributivas: el **art. 2.4.a** habla de ambas.",
+   "Es esta. El **art. 2.4.a** dice que las prestaciones contributivas y no contributivas del Sistema de la Seguridad Social no tienen carácter de subvenciones.",
+   "No. Es justo lo contrario de lo que dice el **art. 2.4.a**."
+  ],
+  "truco": [
+   "Seguridad Social: las prestaciones contributivas y las no contributivas no son subvenciones (art. 2.4.a). No hay opción «solo las contributivas» ni «solo las no contributivas».",
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.4.a de la Ley 38/2003"
+ },
+ "au-26-015": {
+  "justificaciones": [
+   "No. Solo quedan fuera las aportaciones que financian globalmente la actividad de otra Administración, no todas las subvenciones entre Administraciones (**art. 2.2**).",
+   "No. Las subvenciones de los Presupuestos Generales sí están dentro de la ley (**art. 3**).",
+   "No. Solo están excluidos los premios sin solicitud, no los que se otorgan a solicitud (**art. 4.a**).",
+   "Es esta. Las aportaciones entre agentes de una misma Administración sin convocatoria pública no están comprendidas en la ley (**art. 2.2**)."
+  ],
+  "truco": [
+   "Aportación entre Administraciones para financiar globalmente la actividad de la receptora, sin convocatoria pública: no está comprendida en la ley (art. 2.2). Si es una subvención concreta con objetivo, sí entra.",
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.2 de la Ley 38/2003"
+ },
+ "au-26-019": {
+  "justificaciones": [
+   "No. La subvención se entrega sin contraprestación directa del beneficiario (**art. 2.1.a**).",
+   "Es esta. Sin contraprestación directa y sujeta a un objetivo, proyecto, actividad, comportamiento o situación (**art. 2.1.a y b**).",
+   "No. Pueden ser personas públicas o privadas, y para actividades ya realizadas o por desarrollar (**art. 2.1**).",
+   "No. No exige prestación de servicios a la Administración, que sería contraprestación (**art. 2.1.a**)."
+  ],
+  "truco": [
+   "Tres requisitos de subvención (art. 2.1 LGS), en una frase: dinero sin contraprestación directa (a), a cambio de un objetivo o actividad que el beneficiario debe cumplir (b), para algo de utilidad pública o interés social (c). Faltando uno, no es subvención."
+  ],
+  "precepto": "Art. 2.1 de la Ley 38/2003"
+ },
+ "au-26-020": {
+  "justificaciones": [
+   "No. Una subvención a una empresa privada para un proyecto de interés social está dentro de la ley (**art. 2.1**).",
+   "Es esta. Las aportaciones entre Administraciones para financiar globalmente la actividad de la receptora no están comprendidas (**art. 2.2**).",
+   "No. La subvención de una entidad local a una asociación está dentro de la ley (**art. 3.1.b**).",
+   "No. Una ayuda condicionada a una actividad de utilidad pública cumple el concepto de subvención (**art. 2.1**)."
+  ],
+  "truco": [
+   "Aportación entre Administraciones para financiar globalmente la actividad de la receptora, sin convocatoria pública: no está comprendida en la ley (art. 2.2). Si es una subvención concreta con objetivo, sí entra.",
+   "Tres requisitos de subvención (art. 2.1 LGS), en una frase: dinero sin contraprestación directa (a), a cambio de un objetivo o actividad que el beneficiario debe cumplir (b), para algo de utilidad pública o interés social (c). Faltando uno, no es subvención."
+  ],
+  "precepto": "Art. 2.2 de la Ley 38/2003"
+ },
+ "of-08-006": {
+  "justificaciones": [
+   "No. El objetivo puede estar ya realizado o por desarrollar (**art. 2.1.b**).",
+   "No. Las prestaciones contributivas y no contributivas de la Seguridad Social no son subvenciones (**art. 2.4.a**).",
+   "No. Lo que está excluido son los premios sin solicitud, no los que se otorgan a solicitud (**art. 4.a**).",
+   "Es esta. Las prestaciones del Fondo de Garantía Salarial no son subvenciones (**art. 2.4.f**)."
+  ],
+  "truco": [
+   "Fondo de Garantía Salarial: no es subvención (art. 2.4.f). Cuidado con «Fondo de Garantía Social», que no existe.",
+   "Premio: si hay solicitud previa o el participante se presenta voluntariamente, sí es subvención y se aplica la ley. Solo está excluido el premio otorgado sin solicitud previa (art. 4.a)."
+  ],
+  "precepto": "Arts. 2 y 4 de la Ley 38/2003"
+ },
+ "of-08-010": {
+  "justificaciones": [
+   "No. Las ayudas de la PAC se financian con fondos de la Unión y se rigen por su normativa y, en lo demás, por esta ley (**art. 6**), pero no figuran entre las excepciones del **art. 2.4**.",
+   "No. Financiar proyectos de ciencia y tecnología es un fin que puede subvencionarse (**art. 2.1.c**).",
+   "Es esta. Los beneficios fiscales y los beneficios en la cotización a la Seguridad Social no son subvenciones (**art. 2.4.g**).",
+   "No. Fomentar actividades de interés social es el objeto típico de una subvención (**art. 2.1.c**)."
+  ],
+  "truco": [
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.4.g de la Ley 38/2003"
+ },
+ "vo-07-004": {
+  "justificaciones": [
+   "No. La entrega debe estar sujeta a un objetivo, que puede estar ya realizado o ser por desarrollar, no solo ya realizado (**art. 2.1.b**).",
+   "No. Las prestaciones de la Seguridad Social no son subvención (**art. 2.4.a**).",
+   "No. Se excluyen los premios sin solicitud previa. Los que se otorgan a solicitud sí entran (**art. 4.a**).",
+   "Es esta. Las prestaciones del Fondo de Garantía Salarial no son subvención (**art. 2.4.f**)."
+  ],
+  "truco": [
+   "Fondo de Garantía Salarial: no es subvención (art. 2.4.f). Cuidado con «Fondo de Garantía Social», que no existe.",
+   "Premio: si hay solicitud previa o el participante se presenta voluntariamente, sí es subvención y se aplica la ley. Solo está excluido el premio otorgado sin solicitud previa (art. 4.a)."
+  ],
+  "precepto": "Arts. 2 y 4 de la Ley 38/2003"
+ },
+ "vo-08-004": {
+  "justificaciones": [
+   "Es esta. Hay onerosidad cuando el contratista obtiene algún tipo de beneficio económico, directo o indirecto (**art. 2.1 LCSP**).",
+   "No. El beneficio es económico, no financiero (**art. 2.1 LCSP**).",
+   "No. No es solo el cobro de un precio: basta cualquier beneficio económico (**art. 2.1 LCSP**).",
+   "No. El beneficio es económico, no fiscal (**art. 2.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Regla general (apuntes, LCSP art. 2): quedan sujetos a la ley los contratos onerosos celebrados por entidades del sector público (art. 3). Oneroso significa que el contratista recibe una contraprestación económica. Si no lo celebra un ente del sector público, se rige por el Derecho privado."
+  ],
+  "truco": [
+   "Oneroso no es solo «pagar un precio»: una concesión, donde el contratista cobra de los usuarios, también es onerosa. Busca la palabra económico, directo o indirecto."
+  ]
+ },
+ "vo-15-001": {
+  "justificaciones": [
+   "No. El objetivo es determinado, no indeterminado (**art. 2.1.b**).",
+   "No. La entrega es sin contraprestación directa de los beneficiarios (**art. 2.1.a**).",
+   "Es esta. El proyecto, acción, conducta o situación financiada tiene por objeto el fomento de una actividad de utilidad pública o interés social o de promoción de una finalidad pública (**art. 2.1.c**).",
+   "No. Solo la tercera es correcta (**art. 2.1**)."
+  ],
+  "truco": [
+   "Tres requisitos de subvención (art. 2.1 LGS), en una frase: dinero sin contraprestación directa (a), a cambio de un objetivo o actividad que el beneficiario debe cumplir (b), para algo de utilidad pública o interés social (c). Faltando uno, no es subvención."
+  ],
+  "precepto": "Art. 2.1 de la Ley 38/2003"
+ },
+ "vo-15-002": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Las prestaciones de la Seguridad Social no son subvención (**art. 2.4.a**).",
+   "Es verdadera, así que no se marca. Los beneficios fiscales y en la cotización no son subvención (**art. 2.4.g**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Es el Fondo de Garantía Salarial, no «Social» (**art. 2.4.f**).",
+   "Es verdadera, así que no se marca. Las ayudas de emergencia o urgencia social de los servicios sociales no son subvención (**art. 2.4.j**)."
+  ],
+  "truco": [
+   "Fondo de Garantía Salarial: no es subvención (art. 2.4.f). Cuidado con «Fondo de Garantía Social», que no existe.",
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.4 de la Ley 38/2003"
+ },
+ "pr-12-004": {
+  "justificaciones": [
+   "No. «Lucrativo» no es el término de la ley (**art. 2.1 LCSP**).",
+   "Es esta. Se someten a la ley los contratos onerosos celebrados por las entidades del art. 3, cualquiera que sea su naturaleza jurídica (**art. 2.1 LCSP**).",
+   "No. Los contratos gratuitos no quedan sometidos a la ley (**art. 2.1 LCSP**).",
+   "No. «No lucrativo» no es el término de la ley (**art. 2.1 LCSP**)."
+  ],
+  "en_clase": [
+   "Regla general (apuntes, LCSP art. 2): quedan sujetos a la ley los contratos onerosos celebrados por entidades del sector público (art. 3). Oneroso significa que el contratista recibe una contraprestación económica. Si no lo celebra un ente del sector público, se rige por el Derecho privado.",
+   "Excepción (apuntes): los contratos subvencionados por poderes adjudicadores y sujetos a regulación armonizada (art. 23) también quedan sujetos a determinadas reglas de la LCSP aunque los celebre un particular."
+  ],
+  "truco": [
+   "Contratos gratuitos, fuera de la LCSP. Contratos onerosos del sector público, dentro, sean administrativos o privados."
+  ]
+ },
+ "pr-55-001": {
+  "justificaciones": [
+   "Es esta. La ayuda a un estudiante, sin contraprestación y condicionada a requisitos, es una subvención de la Ley 38/2003 (**art. 2.1**).",
+   "No. Aquí sí se reúnen los tres requisitos del **art. 2.1**, así que sí entra en la ley.",
+   "No. Sí tiene carácter de subvención: cumple los tres requisitos del **art. 2.1**.",
+   "No. No está entre las exclusiones del **art. 4**."
+  ],
+  "truco": [
+   "Tres requisitos de subvención (art. 2.1 LGS), en una frase: dinero sin contraprestación directa (a), a cambio de un objetivo o actividad que el beneficiario debe cumplir (b), para algo de utilidad pública o interés social (c). Faltando uno, no es subvención.",
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "razona": [
+   "Sin contraprestación directa: el estudiante no da nada a cambio.",
+   "Condicionada a requisitos: previa solicitud y cumplimiento.",
+   "Fin de interés social: financiar estudios.",
+   "Sí es subvención: se aplica la ley."
+  ],
+  "precepto": "Art. 2.1 de la Ley 38/2003"
+ },
+ "pr-55-002": {
+  "justificaciones": [
+   "No. Las prestaciones de la Seguridad Social no son subvenciones, así que la ley no se aplica (**art. 2.4.a**).",
+   "No. La fórmula del **art. 2.4** es «no tienen carácter de subvenciones», no «no están comprendidas».",
+   "Es esta. Las prestaciones contributivas de la Seguridad Social no tienen carácter de subvención (**art. 2.4.a**).",
+   "No. Las exclusiones del **art. 4** son otras: premios sin solicitud, leyes electorales y partidos."
+  ],
+  "truco": [
+   "Seguridad Social: las prestaciones contributivas y las no contributivas no son subvenciones (art. 2.4.a). No hay opción «solo las contributivas» ni «solo las no contributivas».",
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.4.a de la Ley 38/2003"
+ },
+ "pr-55-003": {
+  "justificaciones": [
+   "No. Las aportaciones para financiar globalmente la actividad de otra Administración quedan fuera de la ley (**art. 2.2**).",
+   "Es esta. No están comprendidas en el ámbito de aplicación las aportaciones entre Administraciones para financiar globalmente la actividad de la receptora (**art. 2.2**).",
+   "No. La fórmula del **art. 2.2** es «no están comprendidas», no «no tienen carácter de subvención».",
+   "No. Las exclusiones del **art. 4** son otras."
+  ],
+  "truco": [
+   "Aportación entre Administraciones para financiar globalmente la actividad de la receptora, sin convocatoria pública: no está comprendida en la ley (art. 2.2). Si es una subvención concreta con objetivo, sí entra.",
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.2 de la Ley 38/2003"
+ },
+ "pr-55-005": {
+  "justificaciones": [
+   "No. Un beneficio fiscal no es una subvención (**art. 2.4.g**).",
+   "No. La fórmula del **art. 2.4** es «no tienen carácter de subvenciones», no «no están comprendidas».",
+   "Es esta. Los beneficios fiscales no tienen carácter de subvención (**art. 2.4.g**).",
+   "No. No figura en las exclusiones del **art. 4**."
+  ],
+  "truco": [
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.4.g de la Ley 38/2003"
+ },
+ "pr-55-006": {
+  "justificaciones": [
+   "Es esta. La ayuda condicionada al mantenimiento del empleo es una subvención, y la ley se aplica a la actividad subvencionadora de las comunidades autónomas (**arts. 2.1 y 3.1.c**).",
+   "No. No hay ninguna exclusión aplicable (**art. 2.2 a 4**).",
+   "No. Sí tiene carácter de subvención: cumple los tres requisitos del **art. 2.1**.",
+   "No. No figura entre las exclusiones del **art. 4** (premios sin solicitud, leyes electorales, partidos)."
+  ],
+  "truco": [
+   "Tres requisitos de subvención (art. 2.1 LGS), en una frase: dinero sin contraprestación directa (a), a cambio de un objetivo o actividad que el beneficiario debe cumplir (b), para algo de utilidad pública o interés social (c). Faltando uno, no es subvención."
+  ],
+  "precepto": "Arts. 2.1 y 3 de la Ley 38/2003"
+ },
+ "pr-55-008": {
+  "justificaciones": [
+   "No. Las ayudas de emergencia social no son subvenciones (**art. 2.4.j**).",
+   "No. La fórmula del **art. 2.4** es «no tienen carácter de subvenciones», no «no están comprendidas».",
+   "Es esta. Las ayudas de emergencia o urgencia social gestionadas por servicios sociales no tienen carácter de subvención (**art. 2.4.j**).",
+   "No. No figura en las exclusiones del **art. 4**."
+  ],
+  "ojo": "La letra j) se añadió al art. 2.4 por la Ley 4/2026, de 1 de octubre, en vigor desde el 23 de octubre de 2026.",
+  "truco": [
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.4.j de la Ley 38/2003"
+ },
+ "pr-55-009": {
+  "justificaciones": [
+   "Es esta. El premio se otorga a quien se presenta voluntariamente, es decir, con solicitud previa, así que no está excluido y se aplica la ley (**arts. 2.1 y 4.a**).",
+   "No. El único premio excluido es el otorgado sin solicitud previa (**art. 4.a**).",
+   "No. Sí tiene carácter de subvención: cumple los requisitos del **art. 2.1**.",
+   "No. No encaja en el **art. 4.a**, porque hay solicitud."
+  ],
+  "truco": [
+   "Premio: si hay solicitud previa o el participante se presenta voluntariamente, sí es subvención y se aplica la ley. Solo está excluido el premio otorgado sin solicitud previa (art. 4.a).",
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Arts. 2.1 y 4.a de la Ley 38/2003"
+ },
+ "pr-55-010": {
+  "justificaciones": [
+   "No. Es la aportación global entre Administraciones, que la ley deja fuera (**art. 2.2**).",
+   "Es esta. Las aportaciones entre Administraciones para financiar globalmente una actividad no están comprendidas (**art. 2.2**).",
+   "No. La fórmula del **art. 2.2** es «no están comprendidas» y no «no tienen carácter de subvenciones».",
+   "No. El **art. 4** no recoge este supuesto."
+  ],
+  "truco": [
+   "Aportación entre Administraciones para financiar globalmente la actividad de la receptora, sin convocatoria pública: no está comprendida en la ley (art. 2.2). Si es una subvención concreta con objetivo, sí entra.",
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.2 de la Ley 38/2003"
+ },
+ "pr-66-024": {
+  "justificaciones": [
+   "No. La entrega se realiza sin contraprestación directa, no con ella (**art. 2.1.a**).",
+   "No. Al beneficiario se le exige cumplir obligaciones materiales y formales (**art. 2.1.b**).",
+   "Es esta. La entrega se realiza sin contraprestación directa de los beneficiarios (**art. 2.1.a**).",
+   "No. El fin es una actividad de utilidad pública o interés social, no de utilidad privada (**art. 2.1.c**)."
+  ],
+  "truco": [
+   "Tres requisitos de subvención (art. 2.1 LGS), en una frase: dinero sin contraprestación directa (a), a cambio de un objetivo o actividad que el beneficiario debe cumplir (b), para algo de utilidad pública o interés social (c). Faltando uno, no es subvención."
+  ],
+  "precepto": "Art. 2.1 de la Ley 38/2003"
+ },
+ "pr-66-028": {
+  "justificaciones": [
+   "No. Los premios sin solicitud previa quedan excluidos del ámbito de la ley (**art. 4.a**).",
+   "No. Las prestaciones de la Seguridad Social no tienen carácter de subvención (**art. 2.4.a**).",
+   "Es esta. Una ayuda social municipal para atención especializada cumple el concepto del **art. 2.1** y no está en las excepciones.",
+   "No. Los beneficios fiscales y en la cotización no tienen carácter de subvención (**art. 2.4.g**)."
+  ],
+  "truco": [
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas.",
+   "Tres requisitos de subvención (art. 2.1 LGS), en una frase: dinero sin contraprestación directa (a), a cambio de un objetivo o actividad que el beneficiario debe cumplir (b), para algo de utilidad pública o interés social (c). Faltando uno, no es subvención."
+  ],
+  "precepto": "Arts. 2 y 4 de la Ley 38/2003"
+ },
+ "pr-68-010": {
+  "justificaciones": [
+   "No. La ley no excluye las ayudas de la PAC en el **art. 2.4**: se rigen por su normativa comunitaria (**art. 6**).",
+   "No. Financiar ciencia y tecnología puede ser subvención (**art. 2.1.c**).",
+   "Es esta. Los beneficios fiscales y en la cotización a la Seguridad Social no tienen carácter de subvención (**art. 2.4.g**).",
+   "No. Fomentar actividades de interés social es el fin típico de una subvención (**art. 2.1.c**)."
+  ],
+  "truco": [
+   "Tres fórmulas que no se intercambian: «no están comprendidas en el ámbito» (art. 2.2 y 2.3: aportaciones entre Administraciones), «no tienen carácter de subvenciones» (art. 2.4: prestaciones de la Seguridad Social, FOGASA, beneficios fiscales, crédito oficial, ayudas de emergencia social...) y «quedan excluidos del ámbito» (art. 4: premios sin solicitud, leyes electorales, partidos, grupos parlamentarios). Identifica la fórmula y aciertas."
+  ],
+  "precepto": "Art. 2.4.g de la Ley 38/2003"
+ }
+}

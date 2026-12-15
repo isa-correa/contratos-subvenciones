@@ -1,0 +1,170 @@
+{
+ "au-28-008": {
+  "justificaciones": [
+   "No. El fin del período de ejecución no es el límite: el pago debe hacerse antes de que acabe el período de justificación (**art. 31.2 LGS**).",
+   "No. El año natural de la solicitud no cuenta. El referente es el período de justificación (**art. 31.2 LGS**).",
+   "No. Estar dentro del período de ejecución no es el criterio del pago. Se mira cuándo acaba el período de justificación (**art. 31.2 LGS**).",
+   "Es esta. Salvo que las bases digan otra cosa, es gasto realizado el efectivamente pagado antes de que finalice el período de justificación (**art. 31.2 LGS**)."
+  ],
+  "truco": [
+   "Gasto realizado = gasto pagado efectivamente (no basta con facturarlo) antes del fin del período de justificación."
+  ]
+ },
+ "au-28-017": {
+  "justificaciones": [
+   "Es esta. Los gastos financieros solo son subvencionables si están directamente relacionados con la actividad, son indispensables y las bases lo prevén. Sin esa previsión no lo son (**art. 31.7 LGS**).",
+   "No. Los materiales relacionados con la actividad responden a su naturaleza y son subvencionables en general (**art. 31.1 LGS**).",
+   "No. Los costes de personal de la actividad, si son necesarios para ella, son subvencionables en general (**art. 31.1 LGS**).",
+   "No. El alquiler del local para la actividad, si es estrictamente necesario, es subvencionable en general (**art. 31.1 LGS**)."
+  ],
+  "ojo": "Enunciado mal planteado: dice 'no se considera subvencionable salvo que las bases digan lo contrario'. Encaja con los gastos financieros del art. 31.7, que solo valen si las bases lo prevén. Los otros tres no necesitan esa previsión expresa.",
+  "truco": [
+   "Art. 31.7: financieros, asesoría, notariales, registrales, periciales y administración específica SÍ, si lo prevén las bases y son indispensables. Garantía bancaria, solo excepcionalmente. Nunca: intereses deudores, intereses, recargos y sanciones, procedimientos judiciales."
+  ]
+ },
+ "au-28-019": {
+  "justificaciones": [
+   "Es esta. Si el gasto supera la cuantía del contrato menor, el beneficiario debe pedir como mínimo tres ofertas de proveedores distintos antes de contraer el compromiso (**art. 31.3 LGS**).",
+   "No. La ley no exige comunicar el gasto al órgano concedente antes de hacerlo. Lo que exige son las tres ofertas (**art. 31.3 LGS**).",
+   "No. No hace falta autorización previa del órgano concedente, solo las tres ofertas (**art. 31.3 LGS**).",
+   "No. El gasto sí puede realizarse, con la condición de haber pedido las tres ofertas antes (**art. 31.3 LGS**)."
+  ],
+  "truco": [
+   "Contrato menor (umbral de la LCSP) más 3 ofertas: si el gasto lo supera, pide 3 ofertas antes de comprometerlo. Nada de autorización previa ni comunicación."
+  ]
+ },
+ "au-28-020": {
+  "justificaciones": [
+   "Es esta. En ningún caso son gasto subvencionable los impuestos indirectos susceptibles de recuperación o compensación (**art. 31.8 LGS**).",
+   "No. La asesoría jurídica o financiera sí es subvencionable si es indispensable y las bases lo prevén (**art. 31.7 LGS**).",
+   "No. Los gastos periciales para el proyecto sí son subvencionables en las mismas condiciones (**art. 31.7 LGS**).",
+   "No. Los gastos de administración específicos sí son subvencionables si las bases lo prevén y son indispensables (**art. 31.7 LGS**)."
+  ],
+  "truco": [
+   "Los tres 'nunca' del art. 31.7: intereses deudores de cuentas, intereses/recargos/sanciones, y gastos de procedimientos judiciales. En el 31.8 añade: impuestos indirectos recuperables e impuestos personales sobre la renta."
+  ]
+ },
+ "of-10-011": {
+  "justificaciones": [
+   "No. Esos gastos solo son subvencionables si las bases lo prevén y son indispensables, no 'en todo caso' (**art. 31.7 LGS**).",
+   "No. Los impuestos indirectos susceptibles de recuperación o compensación nunca son subvencionables (**art. 31.8 LGS**).",
+   "No. Los impuestos personales sobre la renta nunca son subvencionables (**art. 31.8 LGS**).",
+   "Es esta. Con carácter excepcional, los gastos de garantía bancaria pueden subvencionarse cuando lo prevea la normativa reguladora (**art. 31.7 LGS**)."
+  ],
+  "truco": [
+   "Garantía bancaria: palabra clave 'excepcional' y 'si lo prevé la normativa reguladora'. Es lo único 'raro' que sí se puede subvencionar.",
+   "Art. 31.7: financieros, asesoría, notariales, registrales, periciales y administración específica SÍ, si lo prevén las bases y son indispensables. Garantía bancaria, solo excepcionalmente. Nunca: intereses deudores, intereses, recargos y sanciones, procedimientos judiciales."
+  ]
+ },
+ "of-10-014": {
+  "justificaciones": [
+   "No. Los gastos financieros sí son subvencionables si las bases lo prevén y son indispensables (**art. 31.7 LGS**).",
+   "No. La asesoría jurídica o financiera sí es subvencionable en las mismas condiciones (**art. 31.7 LGS**).",
+   "No. Los gastos notariales y registrales sí son subvencionables en las mismas condiciones (**art. 31.7 LGS**).",
+   "Es esta. Los gastos de procedimientos judiciales no son subvencionables en ningún caso (**art. 31.7.c LGS**)."
+  ],
+  "truco": [
+   "Los tres 'nunca' del art. 31.7: intereses deudores de cuentas, intereses/recargos/sanciones, y gastos de procedimientos judiciales. En el 31.8 añade: impuestos indirectos recuperables e impuestos personales sobre la renta."
+  ]
+ },
+ "of-10-019": {
+  "justificaciones": [
+   "No. Los gastos notariales y registrales sí son subvencionables si las bases lo prevén y son indispensables (**art. 31.7 LGS**).",
+   "Es esta. Los gastos de procedimientos judiciales no son subvencionables en ningún caso (**art. 31.7.c LGS**).",
+   "No. La asesoría jurídica o financiera sí es subvencionable si las bases lo prevén (**art. 31.7 LGS**).",
+   "No. Los gastos periciales para el proyecto sí son subvencionables si las bases lo prevén (**art. 31.7 LGS**)."
+  ],
+  "truco": [
+   "Los tres 'nunca' del art. 31.7: intereses deudores de cuentas, intereses/recargos/sanciones, y gastos de procedimientos judiciales. En el 31.8 añade: impuestos indirectos recuperables e impuestos personales sobre la renta."
+  ]
+ },
+ "of-10-023": {
+  "justificaciones": [
+   "No. Los intereses deudores de cuentas bancarias nunca se subvencionan, ni siquiera de forma excepcional (**art. 31.7.a LGS**).",
+   "No. Los intereses, recargos y sanciones administrativas y penales nunca se subvencionan (**art. 31.7.b LGS**).",
+   "No. Los gastos de procedimientos judiciales nunca se subvencionan (**art. 31.7.c LGS**).",
+   "Es esta. Los gastos de garantía bancaria pueden subvencionarse con carácter excepcional si lo prevé la normativa reguladora (**art. 31.7 LGS**)."
+  ],
+  "truco": [
+   "Garantía bancaria: palabra clave 'excepcional' y 'si lo prevé la normativa reguladora'. Es lo único 'raro' que sí se puede subvencionar.",
+   "Los tres 'nunca' del art. 31.7: intereses deudores de cuentas, intereses/recargos/sanciones, y gastos de procedimientos judiciales. En el 31.8 añade: impuestos indirectos recuperables e impuestos personales sobre la renta."
+  ]
+ },
+ "of-10-026": {
+  "justificaciones": [
+   "No. Los intereses deudores de cuentas bancarias no se subvencionan nunca, ni aunque las bases no digan nada en contra (**art. 31.7.a LGS**).",
+   "No. Esa es la regla general de gasto subvencionable (art. 31.1), pero los intereses deudores quedan excluidos expresamente (**art. 31.1 y 31.7.a LGS**).",
+   "No. Eso se refiere a los tributos y a los impuestos indirectos, no a los intereses deudores (**art. 31.8 LGS**).",
+   "Es esta. Los intereses deudores de las cuentas bancarias no son subvencionables en ningún caso (**art. 31.7.a LGS**)."
+  ],
+  "truco": [
+   "Los tres 'nunca' del art. 31.7: intereses deudores de cuentas, intereses/recargos/sanciones, y gastos de procedimientos judiciales. En el 31.8 añade: impuestos indirectos recuperables e impuestos personales sobre la renta."
+  ]
+ },
+ "of-10-028": {
+  "justificaciones": [
+   "No. Es al revés: la amortización solo es subvencionable si la subvención no ha contribuido a la compra de los bienes (**art. 31.6.a LGS**).",
+   "Es esta. Si las bases no fijan plazo concreto, los gastos deben realizarse antes de que acabe el año natural en que se concedió la subvención (**art. 31.1 LGS**).",
+   "No. La garantía bancaria solo se subvenciona con carácter excepcional y si lo prevé la normativa reguladora, nunca como regla general (**art. 31.7 LGS**).",
+   "No. Los tributos son subvencionables cuando el beneficiario los abona efectivamente (**art. 31.8 LGS**)."
+  ],
+  "truco": [
+   "Tributos: sí si el beneficiario los paga efectivamente. No los impuestos indirectos recuperables (IVA deducible) ni los impuestos personales sobre la renta.",
+   "Garantía bancaria: palabra clave 'excepcional' y 'si lo prevé la normativa reguladora'. Es lo único 'raro' que sí se puede subvencionar."
+  ]
+ },
+ "vo-07-017": {
+  "justificaciones": [
+   "No. Los intereses deudores de cuentas bancarias nunca son subvencionables (**art. 31.7.a LGS**).",
+   "No. Los intereses, recargos y sanciones administrativas y penales nunca son subvencionables (**art. 31.7.b LGS**).",
+   "No. Los gastos de procedimientos judiciales nunca son subvencionables (**art. 31.7.c LGS**).",
+   "Es esta. Los gastos de garantía bancaria pueden subvencionarse excepcionalmente cuando lo prevea la normativa reguladora (**art. 31.7 LGS**)."
+  ],
+  "truco": [
+   "Garantía bancaria: palabra clave 'excepcional' y 'si lo prevé la normativa reguladora'. Es lo único 'raro' que sí se puede subvencionar.",
+   "Los tres 'nunca' del art. 31.7: intereses deudores de cuentas, intereses/recargos/sanciones, y gastos de procedimientos judiciales. En el 31.8 añade: impuestos indirectos recuperables e impuestos personales sobre la renta."
+  ]
+ },
+ "vo-15-012": {
+  "justificaciones": [
+   "No. Los tributos que el beneficiario abona efectivamente sí son subvencionables (**art. 31.8 LGS**).",
+   "No. Los gastos de asesoría jurídica sí son subvencionables si las bases lo prevén y son indispensables (**art. 31.7 LGS**).",
+   "Es esta. Los impuestos indirectos susceptibles de recuperación o compensación no son subvencionables en ningún caso (**art. 31.8 LGS**).",
+   "No. Los gastos financieros sí son subvencionables si las bases lo prevén y son indispensables (**art. 31.7 LGS**)."
+  ],
+  "truco": [
+   "Tributos: sí si el beneficiario los paga efectivamente. No los impuestos indirectos recuperables (IVA deducible) ni los impuestos personales sobre la renta.",
+   "Los tres 'nunca' del art. 31.7: intereses deudores de cuentas, intereses/recargos/sanciones, y gastos de procedimientos judiciales. En el 31.8 añade: impuestos indirectos recuperables e impuestos personales sobre la renta."
+  ]
+ },
+ "pr-57-019": {
+  "justificaciones": [
+   "No. Decir 'verdadero' es falso: los tributos abonados efectivamente por el beneficiario sí son subvencionables (**art. 31.8 LGS**).",
+   "Es esta. La afirmación es falsa: los tributos sí son gasto subvencionable cuando el beneficiario los abona efectivamente. No lo son los impuestos indirectos recuperables ni los personales sobre la renta (**art. 31.8 LGS**)."
+  ],
+  "truco": [
+   "Tributos: sí si el beneficiario los paga efectivamente. No los impuestos indirectos recuperables (IVA deducible) ni los impuestos personales sobre la renta."
+  ]
+ },
+ "pr-57-020": {
+  "justificaciones": [
+   "Es esta. Si el gasto supera la cuantía del contrato menor, el beneficiario debe solicitar como mínimo tres ofertas de diferentes proveedores antes de contraer el compromiso (**art. 31.3 LGS**).",
+   "No. Decir que es falso contradice el art. 31.3 LGS, que sí exige las tres ofertas previas (**art. 31.3 LGS**)."
+  ],
+  "truco": [
+   "Contrato menor (umbral de la LCSP) más 3 ofertas: si el gasto lo supera, pide 3 ofertas antes de comprometerlo. Nada de autorización previa ni comunicación."
+  ]
+ },
+ "pr-60-015": {
+  "justificaciones": [
+   "No. Los intereses deudores de cuentas bancarias nunca son subvencionables, ni de forma excepcional (**art. 31.7.a LGS**).",
+   "No. Los impuestos personales sobre la renta nunca son subvencionables (**art. 31.8 LGS**).",
+   "No. Los gastos de procedimientos judiciales nunca son subvencionables, ni de forma excepcional (**art. 31.7.c LGS**).",
+   "Es esta. Los gastos de garantía bancaria pueden subvencionarse con carácter excepcional si lo prevé la normativa reguladora (**art. 31.7 LGS**)."
+  ],
+  "truco": [
+   "Garantía bancaria: palabra clave 'excepcional' y 'si lo prevé la normativa reguladora'. Es lo único 'raro' que sí se puede subvencionar.",
+   "Los tres 'nunca' del art. 31.7: intereses deudores de cuentas, intereses/recargos/sanciones, y gastos de procedimientos judiciales. En el 31.8 añade: impuestos indirectos recuperables e impuestos personales sobre la renta."
+  ]
+ }
+}

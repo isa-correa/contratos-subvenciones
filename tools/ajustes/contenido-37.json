@@ -1,0 +1,208 @@
+{
+ "au-05-002": {
+  "justificaciones": [
+   "No. Es justo al revés: la regla general es la prohibición de contratar verbalmente, no la obligación (**art. 37.1**).",
+   "No. \"En todos los supuestos\" es falso: la prohibición tiene una excepción, la emergencia (**art. 37.1**).",
+   "No. El criterio no es el tipo de contrato (suministro, servicios, obras), sino que sea de emergencia (**art. 37.1**).",
+   "Es esta. Las entidades del sector público no pueden contratar verbalmente, salvo que el contrato sea de emergencia, conforme al **art. 120.1** (**art. 37.1**)."
+  ],
+  "en_clase": [
+   "La contratación pública es esencialmente formal: como regla general no cabe la contratación verbal, y la única excepción es la emergencia (arts. 119-120), es decir, catástrofe, calamidad pública o peligro para la defensa nacional (apuntes)."
+  ],
+  "truco": [
+   "Verbal = emergencia. Si ves \"verbal\" y la opción dice urgencia, suministro, contrato menor o acuerdo marco, es trampa."
+  ]
+ },
+ "au-05-010": {
+  "justificaciones": [
+   "No. La contratación verbal no es obligatoria: es la excepción, y la regla general es la prohibición (**art. 37.1**).",
+   "No. \"En todo caso\" es falso: hay una excepción, la emergencia (**art. 37.1**).",
+   "No. Confunde urgencia con emergencia: la urgencia solo acelera el procedimiento y no permite contratar verbalmente (**arts. 119 y 37.1**).",
+   "Es esta. Solo se permite contratar verbalmente cuando el contrato tiene carácter de emergencia (**art. 37.1**, que remite al **art. 120.1**)."
+  ],
+  "en_clase": [
+   "La contratación pública es esencialmente formal: como regla general no cabe la contratación verbal, y la única excepción es la emergencia (arts. 119-120), es decir, catástrofe, calamidad pública o peligro para la defensa nacional (apuntes).",
+   "No confundir emergencia con urgencia (apuntes): la urgencia solo acelera un procedimiento que sigue existiendo; la emergencia prescinde del procedimiento. Solo la emergencia permite contratar verbalmente y ejecutar sin formalizar."
+  ],
+  "truco": [
+   "Urgencia no es emergencia. Pregunta con \"verbal\": busca la palabra emergencia."
+  ]
+ },
+ "au-29-006": {
+  "justificaciones": [
+   "No. El interés corre desde el pago, pero termina cuando se acuerda la procedencia del reintegro, no cuando se inicia el procedimiento (**art. 37.1 LGS**).",
+   "No. Falla en el principio y en el final: no cuenta desde la concesión sino desde el pago, y acaba al acordarse el reintegro, no al iniciarse el procedimiento (**art. 37.1 LGS**).",
+   "No. Acierta en el final (el acuerdo de reintegro), pero el origen es el pago, no la concesión (**art. 37.1 LGS**).",
+   "Es esta. Desde el pago de la subvención hasta que se acuerda la procedencia del reintegro, o hasta que el deudor ingrese si es anterior (**art. 37.1 LGS**)."
+  ],
+  "truco": [
+   "Interés de demora LGS: empieza en el PAGO (nunca en la concesión, el gasto o la justificación) y acaba cuando se ACUERDA el reintegro (no cuando se inicia ni cuando se notifica), o antes si el deudor ingresa.",
+   "Dos palabras clave en estas preguntas: DESDE (pago) y HASTA (acuerdo). Tacha cada opción que falle en una de las dos."
+  ],
+  "razona": [
+   "Paso 1: ¿desde cuándo? Desde el pago de la subvención (no desde la concesión).",
+   "Paso 2: ¿hasta cuándo? Hasta que se acuerda la procedencia del reintegro (no hasta que se inicia el procedimiento).",
+   "Paso 3: la única opción con pago + acuerdo es la d."
+  ]
+ },
+ "au-29-014": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. La carencia o insuficiencia de crédito no es causa de reintegro: es causa de nulidad de la resolución de concesión (**art. 36.1.b LGS**).",
+   "Es verdadera, así que no se marca. Obtener la subvención falseando u ocultando condiciones es causa de reintegro (**art. 37.1.a LGS**).",
+   "Es verdadera, así que no se marca. No justificar o justificar de forma insuficiente es causa de reintegro (**art. 37.1.c LGS**).",
+   "Es verdadera, así que no se marca. No adoptar las medidas de difusión del art. 18.4 es causa de reintegro (**art. 37.1.d LGS**)."
+  ],
+  "truco": [
+   "Causas de reintegro (art. 37.1 LGS): falsear condiciones, incumplir el objetivo, no justificar, no dar difusión, resistirse al control, incumplir obligaciones. La falta de crédito NO es causa de reintegro: es causa de nulidad de la concesión (art. 36.1.b)."
+  ]
+ },
+ "au-29-015": {
+  "justificaciones": [
+   "Es esta. Si la subvención, sola o con otras, supera el coste de la actividad, se reintegra el exceso y se exige interés de demora (**art. 37.3 LGS**, que remite al **art. 19.3**).",
+   "No. Falla en el interés: el reintegro del exceso sí lleva interés de demora (**art. 37.3 LGS**).",
+   "No. Se reintegra solo el exceso sobre el coste de la actividad, no la subvención entera (**art. 37.3 LGS**).",
+   "No. Cuando hay causa de reintegro no procede la revisión de oficio de la concesión (**art. 36.5 LGS**), y lo que se devuelve es el exceso."
+  ],
+  "truco": [
+   "Reintegro del exceso = solo el exceso, y siempre con interés de demora. No confundas \"exceso\" con \"total\"."
+  ]
+ },
+ "of-02-002": {
+  "justificaciones": [
+   "No. \"En todo caso\" es falso: la prohibición de contratar verbalmente tiene una excepción, la emergencia (**art. 37.1**).",
+   "Es esta. Solo se puede contratar verbalmente cuando el contrato tiene carácter de emergencia (**art. 37.1**, en relación con el **art. 120.1**).",
+   "No. El tipo de contrato (suministro, servicios, obras) no es el criterio: lo es la emergencia (**art. 37.1**).",
+   "No. Es al revés: la regla general es la forma escrita y la contratación verbal es la excepción (**art. 37.1**)."
+  ],
+  "en_clase": [
+   "La contratación pública es esencialmente formal: como regla general no cabe la contratación verbal, y la única excepción es la emergencia (arts. 119-120), es decir, catástrofe, calamidad pública o peligro para la defensa nacional (apuntes)."
+  ],
+  "truco": [
+   "Verbal = emergencia. Si ves \"verbal\" y la opción dice urgencia, suministro, contrato menor o acuerdo marco, es trampa."
+  ]
+ },
+ "vo-02-003": {
+  "justificaciones": [
+   "No. \"En todo caso\" es falso: hay una excepción, la emergencia (**art. 37.1**).",
+   "Es esta. Solo se permite contratar verbalmente cuando el contrato tiene carácter de emergencia (**art. 37.1**).",
+   "No. Es al revés: la contratación verbal no es obligatoria, es la excepción (**art. 37.1**).",
+   "No. El tipo de contrato no es el criterio: lo es la emergencia (**art. 37.1**)."
+  ],
+  "en_clase": [
+   "La contratación pública es esencialmente formal: como regla general no cabe la contratación verbal, y la única excepción es la emergencia (arts. 119-120), es decir, catástrofe, calamidad pública o peligro para la defensa nacional (apuntes)."
+  ],
+  "truco": [
+   "Verbal = emergencia. Si ves \"verbal\" y la opción dice urgencia, suministro, contrato menor o acuerdo marco, es trampa."
+  ]
+ },
+ "vo-07-023": {
+  "justificaciones": [
+   "No. Falla en el origen (el interés corre desde el pago, no desde la concesión) y en el final (acaba al acordarse el reintegro, no cuando el interesado paga) (**art. 37.1 LGS**).",
+   "Es esta. Desde el pago de la subvención hasta la fecha en que se acuerde el reintegro (o hasta que el deudor ingrese, si es anterior) (**art. 37.1 LGS**).",
+   "No. Falla en el origen (concesión en vez de pago) y en el final (inicio del procedimiento en vez de acuerdo de reintegro) (**art. 37.1 LGS**).",
+   "No. Acierta en el origen (el pago), pero el interés no se corta al iniciarse el procedimiento, sino al acordarse el reintegro (**art. 37.1 LGS**)."
+  ],
+  "ojo": "El art. 37.1 LGS añade que, si el deudor ingresa antes del acuerdo, el interés llega hasta la fecha del ingreso.",
+  "truco": [
+   "Interés de demora LGS: empieza en el PAGO (nunca en la concesión, el gasto o la justificación) y acaba cuando se ACUERDA el reintegro (no cuando se inicia ni cuando se notifica), o antes si el deudor ingresa.",
+   "Dos palabras clave en estas preguntas: DESDE (pago) y HASTA (acuerdo). Tacha cada opción que falle en una de las dos."
+  ],
+  "razona": [
+   "Paso 1: origen = pago (descarta a y c, que dicen concesión).",
+   "Paso 2: final = acuerdo de reintegro (descarta d, que dice inicio del procedimiento).",
+   "Paso 3: queda la b."
+  ]
+ },
+ "vo-15-014": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Falsear las condiciones para obtener la subvención es causa de reintegro (**art. 37.1.a LGS**).",
+   "Es verdadera, así que no se marca. Incumplir la obligación de justificación o justificar de forma insuficiente es causa de reintegro (**art. 37.1.c LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La carencia o insuficiencia de crédito no es causa de reintegro: lo es de nulidad de la concesión (**art. 36.1.b LGS**).",
+   "Es verdadera, así que no se marca. La resistencia, excusa, obstrucción o negativa a las actuaciones de comprobación y control es causa de reintegro (**art. 37.1.e LGS**)."
+  ],
+  "truco": [
+   "Causas de reintegro (art. 37.1 LGS): falsear condiciones, incumplir el objetivo, no justificar, no dar difusión, resistirse al control, incumplir obligaciones. La falta de crédito NO es causa de reintegro: es causa de nulidad de la concesión (art. 36.1.b)."
+  ]
+ },
+ "vo-15-015": {
+  "justificaciones": [
+   "No. El interés no corre desde el gasto: se cuenta desde el pago de la subvención (**art. 37.1 LGS**).",
+   "No. El origen es correcto (el pago), pero el interés llega hasta que se acuerda el reintegro, no hasta que se notifica (**art. 37.1 LGS**).",
+   "No. El interés no corre desde la justificación, sino desde el pago, y \"valorar\" la procedencia no es lo que fija el final (**art. 37.1 LGS**).",
+   "Es esta. Desde el pago de la subvención hasta la fecha en que se acuerde la procedencia del reintegro (**art. 37.1 LGS**)."
+  ],
+  "truco": [
+   "Interés de demora LGS: empieza en el PAGO (nunca en la concesión, el gasto o la justificación) y acaba cuando se ACUERDA el reintegro (no cuando se inicia ni cuando se notifica), o antes si el deudor ingresa.",
+   "Dos palabras clave en estas preguntas: DESDE (pago) y HASTA (acuerdo). Tacha cada opción que falle en una de las dos."
+  ],
+  "razona": [
+   "Paso 1: origen = pago (descarta a, gasto, y c, justificación).",
+   "Paso 2: final = acuerdo de la procedencia del reintegro (descarta b, notificación).",
+   "Paso 3: queda la d."
+  ]
+ },
+ "pr-13-004": {
+  "justificaciones": [
+   "Es esta. En emergencia se puede contratar verbalmente (**art. 37.1**, que remite al **art. 120.1**).",
+   "No. Los poderes adjudicadores que no son Administración Pública sí deben formalizar cuando el contrato admite recurso especial, en los plazos del art. 153 (**art. 37.3**).",
+   "No. El lugar de celebración es la sede del órgano de contratación solo si el clausulado no dice otra cosa, así que \"en todo caso\" es falso (**art. 36.4**).",
+   "No. Los contratos de poderes adjudicadores se perfeccionan con la formalización, no con la adjudicación (**art. 36.1**). Con la adjudicación solo se perfeccionan los basados y los específicos (**art. 36.3**)."
+  ],
+  "en_clase": [
+   "La contratación pública es esencialmente formal: como regla general no cabe la contratación verbal, y la única excepción es la emergencia (arts. 119-120), es decir, catástrofe, calamidad pública o peligro para la defensa nacional (apuntes).",
+   "Perfección (apuntes y art. 36): los contratos de poderes adjudicadores se perfeccionan con la formalización; los basados en acuerdo marco y los específicos de un SDA, con la adjudicación."
+  ],
+  "truco": [
+   "Verbal = emergencia. Si ves \"verbal\" y la opción dice urgencia, suministro, contrato menor o acuerdo marco, es trampa."
+  ]
+ },
+ "pr-25-011": {
+  "justificaciones": [
+   "No. Es demasiado absoluta: sí se permite contratar verbalmente cuando el contrato es de emergencia (**art. 37.1**).",
+   "No. Que sea un contrato basado en un acuerdo marco no autoriza la forma verbal: solo cambia el momento de perfección, que es la adjudicación (**art. 36.3**). La forma verbal exige emergencia (**art. 37.1**).",
+   "No. Que el valor estimado sea inferior a 15.000 euros (contrato menor) solo exime de formalizar, pero no autoriza a contratar verbalmente (**arts. 37.2 y 37.1**).",
+   "Es esta. Salvo que el contrato tenga carácter de emergencia, no cabe contratar verbalmente (**art. 37.1**)."
+  ],
+  "en_clase": [
+   "La contratación pública es esencialmente formal: como regla general no cabe la contratación verbal, y la única excepción es la emergencia (arts. 119-120), es decir, catástrofe, calamidad pública o peligro para la defensa nacional (apuntes).",
+   "Quién formaliza qué (apuntes): la Administración Pública formaliza en documento administrativo (art. 153); un poder adjudicador que no es Administración se formaliza, pero no en documento administrativo; el contrato menor no se formaliza. Si cabe recurso especial, hay una espera de 15 días hábiles entre adjudicación y formalización."
+  ],
+  "truco": [
+   "Verbal = emergencia. Si ves \"verbal\" y la opción dice urgencia, suministro, contrato menor o acuerdo marco, es trampa."
+  ]
+ },
+ "pr-65-017": {
+  "justificaciones": [
+   "Es esta. En la tramitación de emergencia se puede contratar verbalmente y sin sujetarse a los requisitos formales de la ley, incluso sin crédito suficiente, que se dota después (**arts. 37.1 y 120.1.a**).",
+   "No. En emergencia no se exige crédito previo: si no hay, se dota una vez adoptado el acuerdo (**art. 120.1.a**).",
+   "No. En emergencia no hay formalización escrita previa y preceptiva: se puede ordenar la ejecución o contratar sin los requisitos formales de la ley (**arts. 37.1 y 120.1.a**).",
+   "No. Al contratar sin sujetarse a los requisitos formales de la ley, no se exige al empresario la clasificación previa (**art. 120.1.a**)."
+  ],
+  "en_clase": [
+   "En la tramitación de emergencia se actúa primero y se regulariza después: no hay expediente previo, no se exige crédito (se dota después), la ejecución debe empezar en 1 mes desde el acuerdo y, si se pasa de ese plazo, hace falta procedimiento ordinario (apuntes).",
+   "No confundir emergencia con urgencia (apuntes): la urgencia solo acelera un procedimiento que sigue existiendo; la emergencia prescinde del procedimiento. Solo la emergencia permite contratar verbalmente y ejecutar sin formalizar."
+  ],
+  "truco": [
+   "Verbal = emergencia. Si ves \"verbal\" y la opción dice urgencia, suministro, contrato menor o acuerdo marco, es trampa."
+  ],
+  "revisar": "La opción d se descarta porque la emergencia exime de los requisitos formales de la ley, pero el art. 120.1.a no menciona la clasificación por su nombre. Esa conclusión viene del razonamiento general de la clave, no de un texto expreso."
+ },
+ "pr-66-027": {
+  "justificaciones": [
+   "No. El interés no cuenta desde la concesión sino desde el pago de la subvención (**art. 37.1 LGS**).",
+   "No. Falla en el origen: cuenta desde el pago, no desde la concesión. El final (el ingreso del deudor) solo vale si es anterior al acuerdo (**art. 37.1 LGS**).",
+   "Es esta. Desde el pago de la subvención hasta la fecha en que se acuerde la procedencia del reintegro (**art. 37.1 LGS**).",
+   "No. El origen es correcto (el pago), pero el interés no se corta al iniciarse el procedimiento, sino al acordarse el reintegro (**art. 37.1 LGS**)."
+  ],
+  "ojo": "La ley añade: o hasta la fecha en que el deudor ingrese el reintegro, si es anterior al acuerdo.",
+  "truco": [
+   "Interés de demora LGS: empieza en el PAGO (nunca en la concesión, el gasto o la justificación) y acaba cuando se ACUERDA el reintegro (no cuando se inicia ni cuando se notifica), o antes si el deudor ingresa.",
+   "Dos palabras clave en estas preguntas: DESDE (pago) y HASTA (acuerdo). Tacha cada opción que falle en una de las dos."
+  ],
+  "razona": [
+   "Paso 1: origen = pago (descarta a y b, concesión).",
+   "Paso 2: final = acuerdo de reintegro (descarta d, inicio del procedimiento).",
+   "Paso 3: queda la c."
+  ]
+ }
+}

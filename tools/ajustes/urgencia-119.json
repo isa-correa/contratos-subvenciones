@@ -1,0 +1,304 @@
+{
+ "au-10-012": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Los acontecimientos catastróficos justifican la emergencia (**art. 120.1**).",
+   "Es verdadera, así que no se marca. Las situaciones de grave peligro justifican la emergencia (**art. 120.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La necesidad inaplazable es causa de tramitación urgente, no de emergencia (**art. 119.1**).",
+   "Es verdadera, así que no se marca. Las necesidades que afectan a la defensa nacional justifican la emergencia (**art. 120.1**)."
+  ],
+  "en_clase": [
+   "Emergencia (apuntes, art. 120): se actúa de manera inmediata por acontecimientos catastróficos, situaciones de grave peligro o necesidades de defensa nacional. Se puede ejecutar o contratar libremente, sin expediente y sin sujetarse a requisitos formales, incluido el crédito suficiente. Ejemplo de clase: un edificio a punto de derrumbarse que hay que apuntalar ya.",
+   "Cómo distinguirlas (apuntes): primero pregunta si hay catástrofe, grave peligro o defensa nacional. Si sí, emergencia. Si no, y hay necesidad inaplazable o hay que acelerar por interés público, urgente. Si no, ordinaria."
+  ],
+  "truco": [
+   "Truco de las tres causas de emergencia: catástrofe, grave peligro, defensa nacional. Cuando una pregunta de urgencia las pone como opciones, son todas trampas. La causa de la urgencia es «inaplazable» o «acelerar por interés público»."
+  ]
+ },
+ "au-10-013": {
+  "justificaciones": [
+   "Es esta. Cinco días para informes, prorrogables hasta diez si se comunica al órgano de contratación y hay causa justificada (**art. 119.2.a**).",
+   "No. El plazo sí admite prórroga hasta diez días si hay complejidad o causa justificada (**art. 119.2.a**).",
+   "No. El plazo ordinario en la urgencia es de cinco días, no de diez (**art. 119.2.a**).",
+   "No. Ni son diez días, ni queda sin prórroga (**art. 119.2.a**)."
+  ],
+  "en_clase": [
+   "Las especialidades de la urgencia (apuntes): en preparación, 5 días para informes y trámites, prorrogables hasta 10 si hay complejidad; en adjudicación, se reducen a la mitad los plazos de licitación, adjudicación y formalización. El expediente goza de preferencia para su despacho."
+  ],
+  "truco": [
+   "5 días y prórroga hasta 10: nunca «10 y 20» ni «improrrogable». El primer número de la urgencia es siempre 5."
+  ]
+ },
+ "au-10-015": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Son cinco días para informes y trámites (**art. 119.2.a**).",
+   "Es verdadera, así que no se marca. Se prorroga hasta diez días si hay complejidad o causa justificada (**art. 119.2.a**).",
+   "Es verdadera, así que no se marca. Los plazos de licitación, adjudicación y formalización se reducen a la mitad, con las excepciones de la ley (**art. 119.2.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El mes se cuenta desde la formalización del contrato, no desde el acuerdo de urgencia (**art. 119.2.c**)."
+  ],
+  "en_clase": [
+   "Las especialidades de la urgencia (apuntes): en preparación, 5 días para informes y trámites, prorrogables hasta 10 si hay complejidad; en adjudicación, se reducen a la mitad los plazos de licitación, adjudicación y formalización. El expediente goza de preferencia para su despacho.",
+   "Inicio de la ejecución (apuntes, para el test): en la urgencia no puede exceder de 1 mes desde la formalización. En la emergencia es 1 mes desde la adopción del acuerdo de emergencia, y si se excede hay que tramitar un procedimiento ordinario."
+  ],
+  "truco": [
+   "Un mes desde la formalización (urgente) frente a un mes desde el acuerdo (emergencia). Es la trampa que más se repite: mismo mes, distinto punto de partida. Y «treinta días» no es lo mismo que «un mes» para el examen aunque lo parezca."
+  ]
+ },
+ "au-10-019": {
+  "justificaciones": [
+   "Es esta. La tramitación urgente procede ante una necesidad inaplazable o cuando sea preciso acelerar la adjudicación por razones de interés público (**art. 119.1**).",
+   "No. Los acontecimientos catastróficos son causa de emergencia (**art. 120.1**).",
+   "No. El grave peligro es causa de emergencia (**art. 120.1**).",
+   "No. La defensa nacional es causa de emergencia (**art. 120.1**)."
+  ],
+  "en_clase": [
+   "Cuándo cabe la urgencia (apuntes): necesidad inaplazable, o adjudicación que es preciso acelerar por razones de interés público. Hace falta declaración de urgencia del órgano de contratación, motivada. Ejemplos de clase: adaptar un edificio a una directiva europea de accesibilidad antes de una fecha límite, o sustituir un contrato de vigilancia a punto de acabar sin que haya otro adjudicado.",
+   "Cómo distinguirlas (apuntes): primero pregunta si hay catástrofe, grave peligro o defensa nacional. Si sí, emergencia. Si no, y hay necesidad inaplazable o hay que acelerar por interés público, urgente. Si no, ordinaria."
+  ],
+  "truco": [
+   "Truco de las tres causas de emergencia: catástrofe, grave peligro, defensa nacional. Cuando una pregunta de urgencia las pone como opciones, son todas trampas. La causa de la urgencia es «inaplazable» o «acelerar por interés público»."
+  ]
+ },
+ "au-10-020": {
+  "justificaciones": [
+   "No. No se fija un plazo concreto de diez días: se reduce a la mitad el que corresponda (**art. 119.2.b**).",
+   "No. No se fija un plazo concreto de quince días. Los quince días hábiles de espera antes de formalizar son justo una de las excepciones que no se reducen (**art. 119.2.b.1.º**).",
+   "Es esta. Los plazos de licitación, adjudicación y formalización se reducen a la mitad, con las excepciones que fija la ley (**art. 119.2.b**).",
+   "No. La reducción es a la mitad, no a la tercera parte (**art. 119.2.b**)."
+  ],
+  "en_clase": [
+   "Las especialidades de la urgencia (apuntes): en preparación, 5 días para informes y trámites, prorrogables hasta 10 si hay complejidad; en adjudicación, se reducen a la mitad los plazos de licitación, adjudicación y formalización. El expediente goza de preferencia para su despacho.",
+   "Excepciones a la mitad (apuntes): no se reducen el plazo de espera de 15 días hábiles antes de formalizar si cabe recurso especial, los plazos de presentación de solicitudes y proposiciones en contratos SARA (se rigen por el art. 156.3.b) y los plazos del procedimiento abierto simplificado (art. 159)."
+  ],
+  "truco": [
+   "La mitad, no la tercera parte ni un número fijo. Y recuerda las excepciones: los 15 días hábiles de espera antes de formalizar no se reducen."
+  ]
+ },
+ "au-10-021": {
+  "justificaciones": [
+   "No. El plazo es de un mes, no de diez días (**art. 119.2.c**).",
+   "No. El plazo es de un mes, no de quince días (**art. 119.2.c**).",
+   "Es esta. El inicio de la ejecución no puede exceder de un mes desde la formalización (**art. 119.2.c**).",
+   "No. La ley dice un mes, no treinta días (**art. 119.2.c**)."
+  ],
+  "en_clase": [
+   "Inicio de la ejecución (apuntes, para el test): en la urgencia no puede exceder de 1 mes desde la formalización. En la emergencia es 1 mes desde la adopción del acuerdo de emergencia, y si se excede hay que tramitar un procedimiento ordinario."
+  ],
+  "truco": [
+   "Un mes desde la formalización (urgente) frente a un mes desde el acuerdo (emergencia). Es la trampa que más se repite: mismo mes, distinto punto de partida. Y «treinta días» no es lo mismo que «un mes» para el examen aunque lo parezca."
+  ]
+ },
+ "of-04-005": {
+  "justificaciones": [
+   "No. En emergencia el mes se cuenta desde el acuerdo de emergencia, no desde la formalización (**art. 120.1.c**).",
+   "No. Los cinco días para informes son una especialidad de los expedientes urgentes, no de los de emergencia (**art. 119.2.a**).",
+   "Es esta. En la tramitación urgente el plazo de inicio de la ejecución no puede exceder de un mes desde la formalización (**art. 119.2.c**).",
+   "No. No son dos meses, sino uno (**art. 119.2.c**)."
+  ],
+  "en_clase": [
+   "Inicio de la ejecución (apuntes, para el test): en la urgencia no puede exceder de 1 mes desde la formalización. En la emergencia es 1 mes desde la adopción del acuerdo de emergencia, y si se excede hay que tramitar un procedimiento ordinario.",
+   "Emergencia (apuntes, art. 120): se actúa de manera inmediata por acontecimientos catastróficos, situaciones de grave peligro o necesidades de defensa nacional. Se puede ejecutar o contratar libremente, sin expediente y sin sujetarse a requisitos formales, incluido el crédito suficiente. Ejemplo de clase: un edificio a punto de derrumbarse que hay que apuntalar ya."
+  ],
+  "truco": [
+   "Un mes desde la formalización (urgente) frente a un mes desde el acuerdo (emergencia). Es la trampa que más se repite: mismo mes, distinto punto de partida. Y «treinta días» no es lo mismo que «un mes» para el examen aunque lo parezca."
+  ]
+ },
+ "vo-04-010": {
+  "justificaciones": [
+   "No. Los acontecimientos catastróficos son supuesto de emergencia (**art. 120.1**).",
+   "No. El grave peligro es supuesto de emergencia (**art. 120.1**).",
+   "Es esta. Necesidad inaplazable o adjudicación que hay que acelerar por interés público (**art. 119.1**).",
+   "No. La defensa nacional es supuesto de emergencia (**art. 120.1**)."
+  ],
+  "en_clase": [
+   "Cuándo cabe la urgencia (apuntes): necesidad inaplazable, o adjudicación que es preciso acelerar por razones de interés público. Hace falta declaración de urgencia del órgano de contratación, motivada. Ejemplos de clase: adaptar un edificio a una directiva europea de accesibilidad antes de una fecha límite, o sustituir un contrato de vigilancia a punto de acabar sin que haya otro adjudicado.",
+   "Cómo distinguirlas (apuntes): primero pregunta si hay catástrofe, grave peligro o defensa nacional. Si sí, emergencia. Si no, y hay necesidad inaplazable o hay que acelerar por interés público, urgente. Si no, ordinaria."
+  ],
+  "truco": [
+   "Truco de las tres causas de emergencia: catástrofe, grave peligro, defensa nacional. Cuando una pregunta de urgencia las pone como opciones, son todas trampas. La causa de la urgencia es «inaplazable» o «acelerar por interés público»."
+  ]
+ },
+ "vo-04-011": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Es característica: cinco días para informes o trámites (**art. 119.2.a**).",
+   "Es verdadera, así que no se marca. Es característica: prórroga hasta diez días por complejidad (**art. 119.2.a**).",
+   "Es verdadera, así que no se marca. Es característica: los plazos de licitación, adjudicación y formalización se reducen a la mitad (**art. 119.2.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley dice «un mes» desde la formalización, y la opción pone 30 días (**art. 119.2.c**)."
+  ],
+  "ojo": "Las cuatro opciones son casi literales de la ley. Solo cambia la unidad: un mes frente a treinta días. Pregunta mal formulada, pero es la única que no copia el texto.",
+  "en_clase": [
+   "Inicio de la ejecución (apuntes, para el test): en la urgencia no puede exceder de 1 mes desde la formalización. En la emergencia es 1 mes desde la adopción del acuerdo de emergencia, y si se excede hay que tramitar un procedimiento ordinario."
+  ],
+  "truco": [
+   "Un mes desde la formalización (urgente) frente a un mes desde el acuerdo (emergencia). Es la trampa que más se repite: mismo mes, distinto punto de partida. Y «treinta días» no es lo mismo que «un mes» para el examen aunque lo parezca."
+  ]
+ },
+ "vo-11-005": {
+  "justificaciones": [
+   "No. Algunos plazos no se reducen a la mitad: los 15 días hábiles de espera antes de formalizar, los de proposiciones en SARA y los del abierto simplificado (**art. 119.2.b**).",
+   "No. La urgencia responde a una necesidad inaplazable, no aplazable (**art. 119.1**).",
+   "No. El plazo es de un mes, no de veinte días (**art. 119.2.c**).",
+   "Es esta. El inicio de la ejecución no puede exceder de un mes desde la formalización (**art. 119.2.c**)."
+  ],
+  "en_clase": [
+   "Excepciones a la mitad (apuntes): no se reducen el plazo de espera de 15 días hábiles antes de formalizar si cabe recurso especial, los plazos de presentación de solicitudes y proposiciones en contratos SARA (se rigen por el art. 156.3.b) y los plazos del procedimiento abierto simplificado (art. 159).",
+   "Inicio de la ejecución (apuntes, para el test): en la urgencia no puede exceder de 1 mes desde la formalización. En la emergencia es 1 mes desde la adopción del acuerdo de emergencia, y si se excede hay que tramitar un procedimiento ordinario."
+  ],
+  "truco": [
+   "La mitad, no la tercera parte ni un número fijo. Y recuerda las excepciones: los 15 días hábiles de espera antes de formalizar no se reducen.",
+   "Un mes desde la formalización (urgente) frente a un mes desde el acuerdo (emergencia). Es la trampa que más se repite: mismo mes, distinto punto de partida. Y «treinta días» no es lo mismo que «un mes» para el examen aunque lo parezca."
+  ]
+ },
+ "pr-23-010": {
+  "justificaciones": [
+   "No. La «tramitación excepcional» no existe en la LCSP.",
+   "No. La emergencia exige acontecimientos catastróficos, grave peligro o defensa nacional. Acelerar la adjudicación por interés público no basta (**art. 120.1**).",
+   "Es esta. La tramitación urgente es la modalidad para acelerar la adjudicación por razones de interés público (**art. 119.1**).",
+   "No. La tramitación anticipada se refiere a ejercicios presupuestarios (**art. 117.2**), no a acelerar la adjudicación."
+  ],
+  "en_clase": [
+   "Cuándo cabe la urgencia (apuntes): necesidad inaplazable, o adjudicación que es preciso acelerar por razones de interés público. Hace falta declaración de urgencia del órgano de contratación, motivada. Ejemplos de clase: adaptar un edificio a una directiva europea de accesibilidad antes de una fecha límite, o sustituir un contrato de vigilancia a punto de acabar sin que haya otro adjudicado.",
+   "Cómo distinguirlas (apuntes): primero pregunta si hay catástrofe, grave peligro o defensa nacional. Si sí, emergencia. Si no, y hay necesidad inaplazable o hay que acelerar por interés público, urgente. Si no, ordinaria."
+  ],
+  "truco": [
+   "Truco de las tres causas de emergencia: catástrofe, grave peligro, defensa nacional. Cuando una pregunta de urgencia las pone como opciones, son todas trampas. La causa de la urgencia es «inaplazable» o «acelerar por interés público»."
+  ]
+ },
+ "pr-23-011": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Sí es especialidad: el expediente goza de preferencia para su despacho (**art. 119.2.a**).",
+   "Es verdadera, así que no se marca. Sí es especialidad: cinco días para informes, prorrogables hasta diez (**art. 119.2.a**).",
+   "Es verdadera, así que no se marca. Sí es especialidad: el inicio de ejecución no puede pasar de un mes desde la formalización (**art. 119.2.c**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Los quince días hábiles de espera antes de formalizar están expresamente fuera de la reducción a la mitad (**art. 119.2.b.1.º**)."
+  ],
+  "en_clase": [
+   "Las especialidades de la urgencia (apuntes): en preparación, 5 días para informes y trámites, prorrogables hasta 10 si hay complejidad; en adjudicación, se reducen a la mitad los plazos de licitación, adjudicación y formalización. El expediente goza de preferencia para su despacho.",
+   "Excepciones a la mitad (apuntes): no se reducen el plazo de espera de 15 días hábiles antes de formalizar si cabe recurso especial, los plazos de presentación de solicitudes y proposiciones en contratos SARA (se rigen por el art. 156.3.b) y los plazos del procedimiento abierto simplificado (art. 159)."
+  ],
+  "truco": [
+   "La mitad, no la tercera parte ni un número fijo. Y recuerda las excepciones: los 15 días hábiles de espera antes de formalizar no se reducen."
+  ]
+ },
+ "pr-25-016": {
+  "justificaciones": [
+   "No. El plazo de inicio de ejecución es de un mes desde la formalización, no de 30 días (**art. 119.2.c**).",
+   "Es esta. Los órganos que intervengan en la tramitación disponen de cinco días para emitir informes (**art. 119.2.a**).",
+   "No. La urgencia no elimina la formalización: lo que hace es reducir sus plazos (**art. 119.2.b**).",
+   "No. Eso es la emergencia, que permite contratar sin requisitos formales, incluido el crédito (**art. 120.1**)."
+  ],
+  "ojo": "La opción a habla de 30 días y la ley dice un mes (art. 119.2.c). Se elige la b, que es literal.",
+  "en_clase": [
+   "Las especialidades de la urgencia (apuntes): en preparación, 5 días para informes y trámites, prorrogables hasta 10 si hay complejidad; en adjudicación, se reducen a la mitad los plazos de licitación, adjudicación y formalización. El expediente goza de preferencia para su despacho.",
+   "Emergencia (apuntes, art. 120): se actúa de manera inmediata por acontecimientos catastróficos, situaciones de grave peligro o necesidades de defensa nacional. Se puede ejecutar o contratar libremente, sin expediente y sin sujetarse a requisitos formales, incluido el crédito suficiente. Ejemplo de clase: un edificio a punto de derrumbarse que hay que apuntalar ya."
+  ],
+  "truco": [
+   "5 días y prórroga hasta 10: nunca «10 y 20» ni «improrrogable». El primer número de la urgencia es siempre 5.",
+   "Un mes desde la formalización (urgente) frente a un mes desde el acuerdo (emergencia). Es la trampa que más se repite: mismo mes, distinto punto de partida. Y «treinta días» no es lo mismo que «un mes» para el examen aunque lo parezca."
+  ]
+ },
+ "pr-28-005": {
+  "justificaciones": [
+   "Es esta. La tramitación urgente responde a una necesidad inaplazable o a la necesidad de acelerar la adjudicación por interés público (**art. 119.1**).",
+   "No. El acontecimiento catastrófico es presupuesto de la emergencia (**art. 120.1**).",
+   "No. El grave peligro es presupuesto de la emergencia (**art. 120.1**).",
+   "No. La defensa nacional es presupuesto de la emergencia (**art. 120.1**)."
+  ],
+  "en_clase": [
+   "Cuándo cabe la urgencia (apuntes): necesidad inaplazable, o adjudicación que es preciso acelerar por razones de interés público. Hace falta declaración de urgencia del órgano de contratación, motivada. Ejemplos de clase: adaptar un edificio a una directiva europea de accesibilidad antes de una fecha límite, o sustituir un contrato de vigilancia a punto de acabar sin que haya otro adjudicado.",
+   "Cómo distinguirlas (apuntes): primero pregunta si hay catástrofe, grave peligro o defensa nacional. Si sí, emergencia. Si no, y hay necesidad inaplazable o hay que acelerar por interés público, urgente. Si no, ordinaria."
+  ],
+  "truco": [
+   "Truco de las tres causas de emergencia: catástrofe, grave peligro, defensa nacional. Cuando una pregunta de urgencia las pone como opciones, son todas trampas. La causa de la urgencia es «inaplazable» o «acelerar por interés público»."
+  ]
+ },
+ "pr-28-006": {
+  "justificaciones": [
+   "No. El plazo de cinco días puede prorrogarse hasta diez si hay causa justificada (**art. 119.2.a**).",
+   "No. En la tramitación urgente el plazo base es de cinco días, no de diez (**art. 119.2.a**).",
+   "Es esta. Los órganos disponen de cinco días, prorrogables hasta diez por causa justificada comunicada al órgano de contratación (**art. 119.2.a**).",
+   "No. Diez días prorrogables a quince no es el plazo de la urgencia, que es cinco prorrogable a diez (**art. 119.2.a**)."
+  ],
+  "en_clase": [
+   "Las especialidades de la urgencia (apuntes): en preparación, 5 días para informes y trámites, prorrogables hasta 10 si hay complejidad; en adjudicación, se reducen a la mitad los plazos de licitación, adjudicación y formalización. El expediente goza de preferencia para su despacho."
+  ],
+  "truco": [
+   "5 días y prórroga hasta 10: nunca «10 y 20» ni «improrrogable». El primer número de la urgencia es siempre 5."
+  ]
+ },
+ "pr-28-025": {
+  "justificaciones": [
+   "Es esta. El contrato es de tramitación urgente y la ejecución no puede empezar más tarde de un mes desde la formalización: el 21 de octubre de 2026 (**art. 119.2.c**).",
+   "No. El 21 de noviembre sería dos meses después de la formalización, y el plazo es de un mes (**art. 119.2.c**).",
+   "No. El 21 de diciembre sería tres meses después de la formalización (**art. 119.2.c**).",
+   "No. El 21 de marzo de 2027 no corresponde a ningún plazo legal aquí (**art. 119.2.c**)."
+  ],
+  "en_clase": [
+   "Inicio de la ejecución (apuntes, para el test): en la urgencia no puede exceder de 1 mes desde la formalización. En la emergencia es 1 mes desde la adopción del acuerdo de emergencia, y si se excede hay que tramitar un procedimiento ordinario."
+  ],
+  "truco": [
+   "Un mes desde la formalización (urgente) frente a un mes desde el acuerdo (emergencia). Es la trampa que más se repite: mismo mes, distinto punto de partida. Y «treinta días» no es lo mismo que «un mes» para el examen aunque lo parezca."
+  ],
+  "razona": [
+   "Paso 1: la modalidad es urgente, así que el inicio de la ejecución no puede exceder de un mes desde la formalización (art. 119.2.c).",
+   "Paso 2: se formalizó el 21 de septiembre de 2026, luego un mes después es el 21 de octubre de 2026.",
+   "Paso 3: las otras fechas (21 de noviembre y 21 de diciembre) suman dos y tres meses."
+  ]
+ },
+ "pr-30-008": {
+  "justificaciones": [
+   "No. Treinta y cinco días es para los armonizados, y una obra de 1.200.000 euros no lo es (**art. 156.3.a**).",
+   "No. Veintiséis días es el plazo ordinario de las obras no armonizadas, y la urgencia lo reduce a la mitad (**art. 156.6**).",
+   "No. Quince días es el mínimo de los armonizados en urgencia (**art. 156.3.b**), y esta obra no es armonizada.",
+   "Es esta. Con urgencia, los plazos del procedimiento se reducen a la mitad (**art. 119.2.b**): 26 entre 2 son trece días."
+  ],
+  "en_clase": [
+   "Las especialidades de la urgencia (apuntes): en preparación, 5 días para informes y trámites, prorrogables hasta 10 si hay complejidad; en adjudicación, se reducen a la mitad los plazos de licitación, adjudicación y formalización. El expediente goza de preferencia para su despacho.",
+   "Excepciones a la mitad (apuntes): no se reducen el plazo de espera de 15 días hábiles antes de formalizar si cabe recurso especial, los plazos de presentación de solicitudes y proposiciones en contratos SARA (se rigen por el art. 156.3.b) y los plazos del procedimiento abierto simplificado (art. 159)."
+  ],
+  "truco": [
+   "Cuentas de la urgencia: primero calcula el plazo ordinario (15 días para no armonizados no obras, 26 para obras y concesiones no armonizadas), después divide entre dos. Si el resultado tiene decimales, se redondea hacia arriba (7,5 pasa a 8)."
+  ],
+  "razona": [
+   "Paso 1: ¿armonizada? Obras: umbral 5.404.000. 1.200.000 es menor, luego no armonizada.",
+   "Paso 2: plazo ordinario de obras no armonizadas: 26 días (art. 156.6).",
+   "Paso 3: urgencia, la mitad: 26 entre 2 son 13 días (art. 119.2.b)."
+  ]
+ },
+ "pr-31-001": {
+  "justificaciones": [
+   "No. Treinta y cinco días es para los armonizados, y 120.000 euros no llega al umbral de servicios de 140.000 o 216.000 (**art. 156.3.a**).",
+   "No. Quince días es el plazo ordinario no armonizado, y la urgencia lo reduce (**art. 156.6**).",
+   "No. Trece días es la mitad de veintiséis, el plazo de las obras, no el de servicios (**art. 156.6**).",
+   "Es esta. No es armonizado, el plazo ordinario es de quince días y la urgencia lo reduce a la mitad: ocho (**art. 119.2.b**)."
+  ],
+  "en_clase": [
+   "Las especialidades de la urgencia (apuntes): en preparación, 5 días para informes y trámites, prorrogables hasta 10 si hay complejidad; en adjudicación, se reducen a la mitad los plazos de licitación, adjudicación y formalización. El expediente goza de preferencia para su despacho."
+  ],
+  "truco": [
+   "Cuentas de la urgencia: primero calcula el plazo ordinario (15 días para no armonizados no obras, 26 para obras y concesiones no armonizadas), después divide entre dos. Si el resultado tiene decimales, se redondea hacia arriba (7,5 pasa a 8)."
+  ],
+  "razona": [
+   "Paso 1: ¿armonizada? Servicios de un O.A. del Estado: umbral 140.000. 120.000 es menor, luego no armonizada.",
+   "Paso 2: plazo ordinario de servicios no armonizados: 15 días (art. 156.6).",
+   "Paso 3: urgencia, la mitad: 15 entre 2 son 7,5, que se redondea a 8 (art. 119.2.b)."
+  ],
+  "revisar": "Los umbrales de regulación armonizada se actualizan cada dos años (en 2026: 140.000, 216.000 y 5.404.000 euros)."
+ },
+ "pr-31-008": {
+  "justificaciones": [
+   "No. Treinta días es de concesiones armonizadas, y 2.000.000 de euros no lo es.",
+   "No. Veintiséis días es el ordinario de las concesiones no armonizadas, y la urgencia lo reduce (**art. 156.6**).",
+   "No. Quince días es el mínimo general de los no armonizados, pero en concesiones es de veintiséis (**art. 156.6**).",
+   "Es esta. Veintiséis días entre dos son trece, por la urgencia (**art. 119.2.b**)."
+  ],
+  "en_clase": [
+   "Las especialidades de la urgencia (apuntes): en preparación, 5 días para informes y trámites, prorrogables hasta 10 si hay complejidad; en adjudicación, se reducen a la mitad los plazos de licitación, adjudicación y formalización. El expediente goza de preferencia para su despacho."
+  ],
+  "truco": [
+   "Cuentas de la urgencia: primero calcula el plazo ordinario (15 días para no armonizados no obras, 26 para obras y concesiones no armonizadas), después divide entre dos. Si el resultado tiene decimales, se redondea hacia arriba (7,5 pasa a 8)."
+  ],
+  "razona": [
+   "Paso 1: concesión de servicios no armonizada: plazo ordinario de 26 días (art. 156.6, que incluye obras, concesión de obras y concesión de servicios).",
+   "Paso 2: urgencia, la mitad: 26 entre 2 son 13 días (art. 119.2.b)."
+  ]
+ }
+}

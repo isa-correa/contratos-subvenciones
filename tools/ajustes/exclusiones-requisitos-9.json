@@ -1,0 +1,232 @@
+{
+ "au-01-010": {
+  "justificaciones": [
+   "No. No son contratos administrativos: la ley los excluye de su ámbito y les da carácter privado (**art. 9.2 LCSP**).",
+   "No. No son suministros. Solo serían suministro o servicios si recayeran sobre programas de ordenador (**art. 9.2 LCSP**).",
+   "No. Tampoco son servicios, por la misma razón que el suministro (**art. 9.2 LCSP**).",
+   "Es esta. El **art. 9.2** dice que estos negocios quedan excluidos y que «tendrán siempre el carácter de contratos privados». Se rigen por la legislación patrimonial."
+  ],
+  "en_clase": [
+   "Art. 9 LCSP (apuntes): junto con el art. 3 es el artículo de exclusiones que más cae en el examen. Quedan excluidas la compraventa, donación, permuta o arrendamiento de bienes inmuebles, valores negociables y propiedades incorporales (derechos de autor, patentes). Tienen siempre carácter de contratos privados y se rigen por la legislación patrimonial.",
+   "Excepción dentro de la excepción (apuntes): los programas de ordenador son propiedad incorporal, pero la ley los saca de la exclusión. SÍ están incluidos en la LCSP, normalmente como suministro (estándar) o servicios (a medida)."
+  ],
+  "truco": [
+   "Excluido de la LCSP NO significa «sin carácter»: el art. 9.2 le da carácter privado y lo rige la legislación patrimonial. Descarta «administrativo» y «administrativo especial»."
+  ]
+ },
+ "au-01-014": {
+  "justificaciones": [
+   "Es verdadera, pero no es la única. El **art. 9.1** excluye las autorizaciones y concesiones sobre bienes de dominio público.",
+   "Es verdadera, pero no es la única. El **art. 11.1** excluye la relación de servicio de los funcionarios y los contratos laborales.",
+   "Es verdadera, pero no es la única. El **art. 11.3** excluye los contratos de arbitraje y conciliación.",
+   "Es esta. Las tres exclusiones son verdaderas, así que «todos los anteriores» es la respuesta (**arts. 9.1, 11.1 y 11.3 LCSP**)."
+  ],
+  "en_clase": [
+   "Dominio público (apuntes): las autorizaciones y concesiones sobre bienes de dominio público, como el chiringuito en una playa, se rigen por la legislación patrimonial y no por la LCSP.",
+   "Art. 11 LCSP (apuntes): también excluidos la relación de servicio de funcionarios y personal laboral, las prestaciones sujetas a tasa, tarifa o precio público, el arbitraje y la conciliación cuando los presta la propia Administración (si contrata a un despacho, sí entra) y los servicios de campañas políticas contratados por un partido."
+  ],
+  "truco": [
+   "En «todos los anteriores», si cada opción por separado es verdadera, la respuesta es la de cierre. Comprueba que ninguna tenga una trampa."
+  ]
+ },
+ "au-27-009": {
+  "justificaciones": [
+   "No. Sí es requisito tramitar el procedimiento según las normas aplicables (**art. 9.4.c LGS**).",
+   "Es esta. La ley no exige que el beneficiario tenga nacionalidad española entre los requisitos de otorgamiento (**art. 9.4 LGS**).",
+   "No. Sí es requisito que exista crédito adecuado y suficiente (**art. 9.4.b LGS**).",
+   "No. Sí es requisito la competencia del órgano concedente (**art. 9.4.a LGS**)."
+  ],
+  "truco": [
+   "Requisitos del art. 9.4 LGS, los cinco: competencia del órgano, crédito adecuado y suficiente, procedimiento de concesión, fiscalización previa y aprobación del gasto. Regla: lo que no sea una de esas cinco (audiencia pública, nacionalidad, comunicación al Tribunal de Cuentas) es el intruso."
+  ]
+ },
+ "of-09-004": {
+  "justificaciones": [
+   "Es esta. Antes de otorgar la subvención deben aprobarse las bases reguladoras (**art. 9.2 LGS**).",
+   "No. La existencia de crédito es un requisito, pero no se publica en el BOE (**art. 9.4.b LGS**).",
+   "No. Las bases se aprueban antes, no cuando se fiscalizan los actos (**art. 9.2 LGS**).",
+   "No. Las bases se aprueban antes de conceder, no después de tramitar el procedimiento (**art. 9.2 LGS**)."
+  ],
+  "truco": [
+   "Art. 9.2 y 9.3 LGS: las bases se aprueban ANTES de conceder y se publican en el BOE o diario oficial. Lo que se publica de la convocatoria es un extracto (art. 23.2), el texto íntegro va a la BDNS."
+  ]
+ },
+ "of-09-016": {
+  "justificaciones": [
+   "Es esta. La comunicación posterior al Tribunal de Cuentas no es requisito del art. 9. Lo que se comunica, antes, es a la Comisión Europea cuando procede (**art. 9.1 LGS**).",
+   "Es verdadera, así que no se marca. La fiscalización previa de los actos de contenido económico es requisito (**art. 9.4.d LGS**).",
+   "Es verdadera, así que no se marca. La aprobación del gasto por el órgano competente es requisito (**art. 9.4.e LGS**).",
+   "Es verdadera, así que no se marca. La existencia de crédito adecuado y suficiente es requisito (**art. 9.4.b LGS**)."
+  ],
+  "truco": [
+   "Requisitos del art. 9.4 LGS, los cinco: competencia del órgano, crédito adecuado y suficiente, procedimiento de concesión, fiscalización previa y aprobación del gasto. Regla: lo que no sea una de esas cinco (audiencia pública, nacionalidad, comunicación al Tribunal de Cuentas) es el intruso."
+  ]
+ },
+ "of-09-017": {
+  "justificaciones": [
+   "Es esta. La audiencia pública no es requisito del otorgamiento (**art. 9.4 LGS**).",
+   "Es verdadera, así que no se marca. La tramitación del procedimiento según las normas aplicables es requisito (**art. 9.4.c LGS**).",
+   "Es verdadera, así que no se marca. La competencia del órgano concedente es requisito (**art. 9.4.a LGS**).",
+   "Es verdadera, así que no se marca. El crédito adecuado y suficiente es requisito (**art. 9.4.b LGS**)."
+  ],
+  "truco": [
+   "Requisitos del art. 9.4 LGS, los cinco: competencia del órgano, crédito adecuado y suficiente, procedimiento de concesión, fiscalización previa y aprobación del gasto. Regla: lo que no sea una de esas cinco (audiencia pública, nacionalidad, comunicación al Tribunal de Cuentas) es el intruso."
+  ]
+ },
+ "vo-07-008": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La competencia del órgano concedente es requisito (**art. 9.4.a LGS**).",
+   "Es verdadera, así que no se marca. El crédito adecuado y suficiente es requisito (**art. 9.4.b LGS**).",
+   "Es verdadera, así que no se marca. La tramitación del procedimiento conforme a las normas aplicables es requisito (**art. 9.4.c LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La audiencia pública no aparece entre los requisitos del **art. 9.4 LGS**."
+  ],
+  "truco": [
+   "Requisitos del art. 9.4 LGS, los cinco: competencia del órgano, crédito adecuado y suficiente, procedimiento de concesión, fiscalización previa y aprobación del gasto. Regla: lo que no sea una de esas cinco (audiencia pública, nacionalidad, comunicación al Tribunal de Cuentas) es el intruso."
+  ]
+ },
+ "vo-08-006": {
+  "justificaciones": [
+   "No. No son administrativos especiales: la ley los declara privados (**art. 9.2 LCSP**).",
+   "No. No son administrativos ni se rigen por la LCSP: están excluidos (**art. 9.2 LCSP**).",
+   "Es esta. Son siempre contratos privados y se rigen por la legislación patrimonial (**art. 9.2 LCSP**).",
+   "No. Se rigen por la legislación patrimonial, pero son privados, no administrativos (**art. 9.2 LCSP**)."
+  ],
+  "en_clase": [
+   "Art. 9 LCSP (apuntes): junto con el art. 3 es el artículo de exclusiones que más cae en el examen. Quedan excluidas la compraventa, donación, permuta o arrendamiento de bienes inmuebles, valores negociables y propiedades incorporales (derechos de autor, patentes). Tienen siempre carácter de contratos privados y se rigen por la legislación patrimonial.",
+   "Excepción dentro de la excepción (apuntes): los programas de ordenador son propiedad incorporal, pero la ley los saca de la exclusión. SÍ están incluidos en la LCSP, normalmente como suministro (estándar) o servicios (a medida)."
+  ],
+  "truco": [
+   "Excluido de la LCSP NO significa «sin carácter»: el art. 9.2 le da carácter privado y lo rige la legislación patrimonial. Descarta «administrativo» y «administrativo especial»."
+  ]
+ },
+ "vo-15-004": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La competencia del órgano concedente es requisito (**art. 9.4.a LGS**).",
+   "Es verdadera, así que no se marca. El crédito adecuado y suficiente es requisito (**art. 9.4.b LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La fiscalización previa se exige respecto de los actos de contenido económico en general, no solo de las subvenciones nominativas (**art. 9.4.d LGS**).",
+   "Es verdadera, así que no se marca. La aprobación del gasto por el órgano competente es requisito (**art. 9.4.e LGS**)."
+  ],
+  "truco": [
+   "Requisitos del art. 9.4 LGS, los cinco: competencia del órgano, crédito adecuado y suficiente, procedimiento de concesión, fiscalización previa y aprobación del gasto. Regla: lo que no sea una de esas cinco (audiencia pública, nacionalidad, comunicación al Tribunal de Cuentas) es el intruso."
+  ]
+ },
+ "pr-02-004": {
+  "justificaciones": [
+   "No. No es obra: es un contrato excluido de la LCSP (**art. 9.2**).",
+   "No. No es suministro: arrendar un inmueble queda excluido (**art. 9.2**). El suministro es de bienes muebles (**art. 16**).",
+   "No. No es servicios: es un contrato excluido (**art. 9.2**).",
+   "Es esta. El arrendamiento de un inmueble queda excluido de la LCSP (**art. 9.2**)."
+  ],
+  "en_clase": [
+   "Art. 9 LCSP (apuntes): junto con el art. 3 es el artículo de exclusiones que más cae en el examen. Quedan excluidas la compraventa, donación, permuta o arrendamiento de bienes inmuebles, valores negociables y propiedades incorporales (derechos de autor, patentes). Tienen siempre carácter de contratos privados y se rigen por la legislación patrimonial.",
+   "La pregunta estrella del art. 9 (apuntes): comprar o alquilar un edificio ya construido es un contrato excluido de la LCSP (legislación patrimonial, aunque formalmente privado). Contratar a una empresa para que lo construya es un contrato de obras, incluido. La clave: ¿el bien ya existe (excluido) o hay que construirlo o producirlo (incluido)?"
+  ],
+  "truco": [
+   "Truco del arrendamiento: pregunta si el bien ya existe. Edificio, terreno o finca que se alquila o se compra: excluido. Construirlo: obras. Alquilar mobiliario o vehículos (bienes muebles): suministro, incluido."
+  ]
+ },
+ "pr-04-006": {
+  "justificaciones": [
+   "No. No es administrativo: es un contrato excluido de la LCSP (**art. 9.2**).",
+   "No. Es verdad que es privado, pero no está incluido en la LCSP: está excluido (**art. 9.2**).",
+   "Es esta. El arrendamiento de un edificio queda excluido de la LCSP (**art. 9.2**)."
+  ],
+  "en_clase": [
+   "Art. 9 LCSP (apuntes): junto con el art. 3 es el artículo de exclusiones que más cae en el examen. Quedan excluidas la compraventa, donación, permuta o arrendamiento de bienes inmuebles, valores negociables y propiedades incorporales (derechos de autor, patentes). Tienen siempre carácter de contratos privados y se rigen por la legislación patrimonial.",
+   "La pregunta estrella del art. 9 (apuntes): comprar o alquilar un edificio ya construido es un contrato excluido de la LCSP (legislación patrimonial, aunque formalmente privado). Contratar a una empresa para que lo construya es un contrato de obras, incluido. La clave: ¿el bien ya existe (excluido) o hay que construirlo o producirlo (incluido)?"
+  ],
+  "truco": [
+   "Truco del arrendamiento: pregunta si el bien ya existe. Edificio, terreno o finca que se alquila o se compra: excluido. Construirlo: obras. Alquilar mobiliario o vehículos (bienes muebles): suministro, incluido.",
+   "Excluido de la LCSP NO significa «sin carácter»: el art. 9.2 le da carácter privado y lo rige la legislación patrimonial. Descarta «administrativo» y «administrativo especial»."
+  ]
+ },
+ "pr-12-005": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Está excluido: Servicios relacionados con campañas políticas adjudicados por un partido (**art. 11.5 LCSP**).",
+   "Es verdadera, así que no se marca. Está excluido: Servicios de arbitraje y conciliación (**art. 11.3 LCSP**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La creación e interpretación artística y literaria no está excluida: se somete a la ley como contrato privado (**art. 25.1.a.1.º LCSP**).",
+   "Es verdadera, así que no se marca. Está excluida: La relación de servicio de los funcionarios públicos (**art. 9.3 LCSP**)."
+  ],
+  "en_clase": [
+   "Art. 11 LCSP (apuntes): también excluidos la relación de servicio de funcionarios y personal laboral, las prestaciones sujetas a tasa, tarifa o precio público, el arbitraje y la conciliación cuando los presta la propia Administración (si contrata a un despacho, sí entra) y los servicios de campañas políticas contratados por un partido."
+  ]
+ },
+ "pr-12-006": {
+  "justificaciones": [
+   "No. Una compraventa de bienes muebles es suministro, que está incluido (**art. 16 LCSP**).",
+   "No. Un programa a medida es contrato de servicios (**art. 17 LCSP**), precisamente la excepción de la exclusión.",
+   "No. Construir un inmueble es obra, y está incluida (**art. 13 LCSP**).",
+   "Es esta. La donación de valores negociables está excluida, es privada y se rige por la legislación patrimonial (**art. 9.2 LCSP**)."
+  ],
+  "en_clase": [
+   "Art. 9 LCSP (apuntes): junto con el art. 3 es el artículo de exclusiones que más cae en el examen. Quedan excluidas la compraventa, donación, permuta o arrendamiento de bienes inmuebles, valores negociables y propiedades incorporales (derechos de autor, patentes). Tienen siempre carácter de contratos privados y se rigen por la legislación patrimonial.",
+   "Excepción dentro de la excepción (apuntes): los programas de ordenador son propiedad incorporal, pero la ley los saca de la exclusión. SÍ están incluidos en la LCSP, normalmente como suministro (estándar) o servicios (a medida)."
+  ],
+  "truco": [
+   "Excluido de la LCSP NO significa «sin carácter»: el art. 9.2 le da carácter privado y lo rige la legislación patrimonial. Descarta «administrativo» y «administrativo especial»."
+  ]
+ },
+ "pr-14-002": {
+  "justificaciones": [
+   "Es esta. El arrendamiento de bienes inmuebles queda excluido de la LCSP (**art. 9.2**).",
+   "No. El arrendamiento de mobiliario es un contrato de suministro, incluido en la LCSP (**art. 16.1**).",
+   "No. Explotar la cafetería asumiendo riesgo operacional es una concesión de servicios, incluida en la LCSP (**art. 15**).",
+   "No. Es falso que todos queden incluidos: el arrendamiento del inmueble sí está excluido (**art. 9.2**)."
+  ],
+  "en_clase": [
+   "La pregunta estrella del art. 9 (apuntes): comprar o alquilar un edificio ya construido es un contrato excluido de la LCSP (legislación patrimonial, aunque formalmente privado). Contratar a una empresa para que lo construya es un contrato de obras, incluido. La clave: ¿el bien ya existe (excluido) o hay que construirlo o producirlo (incluido)?"
+  ],
+  "truco": [
+   "Truco del arrendamiento: pregunta si el bien ya existe. Edificio, terreno o finca que se alquila o se compra: excluido. Construirlo: obras. Alquilar mobiliario o vehículos (bienes muebles): suministro, incluido."
+  ]
+ },
+ "pr-25-017": {
+  "justificaciones": [
+   "Es esta. El arrendamiento de inmuebles está excluido de la LCSP y se rige por la legislación patrimonial (**art. 9.2**).",
+   "No. No es un contrato administrativo: está excluido de la LCSP (**art. 9.2**).",
+   "No. Es privado, pero no está incluido en el ámbito de la LCSP (**art. 9.2**).",
+   "No. No es administrativo especial: está excluido (**art. 9.2**)."
+  ],
+  "en_clase": [
+   "Art. 9 LCSP (apuntes): junto con el art. 3 es el artículo de exclusiones que más cae en el examen. Quedan excluidas la compraventa, donación, permuta o arrendamiento de bienes inmuebles, valores negociables y propiedades incorporales (derechos de autor, patentes). Tienen siempre carácter de contratos privados y se rigen por la legislación patrimonial.",
+   "La pregunta estrella del art. 9 (apuntes): comprar o alquilar un edificio ya construido es un contrato excluido de la LCSP (legislación patrimonial, aunque formalmente privado). Contratar a una empresa para que lo construya es un contrato de obras, incluido. La clave: ¿el bien ya existe (excluido) o hay que construirlo o producirlo (incluido)?"
+  ],
+  "truco": [
+   "Excluido de la LCSP NO significa «sin carácter»: el art. 9.2 le da carácter privado y lo rige la legislación patrimonial. Descarta «administrativo» y «administrativo especial»."
+  ]
+ },
+ "pr-56-006": {
+  "justificaciones": [
+   "No. Lo que se publica en el BOE son las propias bases reguladoras (**art. 9.3**), y el extracto lo es de la convocatoria (**art. 23.2**).",
+   "Es esta. La aprobación del gasto por el órgano competente es uno de los requisitos para otorgar la subvención (**art. 9.4.e**)."
+  ],
+  "truco": [
+   "Art. 9.2 y 9.3 LGS: las bases se aprueban ANTES de conceder y se publican en el BOE o diario oficial. Lo que se publica de la convocatoria es un extracto (art. 23.2), el texto íntegro va a la BDNS.",
+   "Requisitos del art. 9.4 LGS, los cinco: competencia del órgano, crédito adecuado y suficiente, procedimiento de concesión, fiscalización previa y aprobación del gasto. Regla: lo que no sea una de esas cinco (audiencia pública, nacionalidad, comunicación al Tribunal de Cuentas) es el intruso."
+  ]
+ },
+ "pr-60-004": {
+  "justificaciones": [
+   "No. También se publica en el BOE el extracto de la convocatoria (**art. 23.2 LGS**).",
+   "No. Las bases reguladoras también se publican en el BOE (**art. 9.3 LGS**).",
+   "No. Lo que se publica en el BOE es un extracto de la convocatoria. El texto completo va a la BDNS (**art. 23.2 LGS**).",
+   "Es esta. Las bases se publican en el BOE (**art. 9.3**) y de la convocatoria se publica el extracto (**art. 23.2**)."
+  ],
+  "truco": [
+   "Art. 9.2 y 9.3 LGS: las bases se aprueban ANTES de conceder y se publican en el BOE o diario oficial. Lo que se publica de la convocatoria es un extracto (art. 23.2), el texto íntegro va a la BDNS."
+  ]
+ },
+ "pr-67-028": {
+  "justificaciones": [
+   "No. Los Juzgados Centrales conocen de reclamaciones contra Ministros que no excedan de 30.050 euros (**art. 9.1.d LJCA**), y aquí son 35.000.",
+   "No. El Tribunal Superior de Justicia de Madrid no conoce de actos de Ministros.",
+   "Es esta. Contra resoluciones de Ministros, por encima de 30.050 euros, conoce en única instancia la Sala de lo Contencioso-Administrativo de la Audiencia Nacional (**art. 11.1.a LJCA**).",
+   "No. La resolución del Ministro agota la vía administrativa, así que no hace falta recurso de reposición previo."
+  ],
+  "razona": [
+   "Paso 1: la resolución la dicta un Ministro, que agota la vía administrativa (por eso no hace falta reposición previa).",
+   "Paso 2: se reclaman 35.000 euros, que superan los 30.050 de los Juzgados Centrales (art. 9.1.d LJCA).",
+   "Paso 3: por encima de ese umbral, la Sala de lo Contencioso de la Audiencia Nacional (art. 11.1.a LJCA)."
+  ]
+ }
+}

@@ -6,10 +6,22 @@ Uso (desde la raíz del proyecto): python3 tools/construir.py"""
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from marcas import marca  # lo que el profesor marca como muy preguntado o poco preguntado
+from notas import estructurar, añadir  # la nota «Ojo» en apartados y viñetas, y lo que le añaden los ajustes
 D = json.load(open("tools/preguntas.json", encoding="utf8"))
 R = {}
 for f in sorted(glob.glob("tools/respuestas/*.json")):
     R.update(json.load(open(f, encoding="utf8")))
+# Ajustes: cambios sueltos sobre respuestas ya escritas, sin tocar su lote (tools/ajustes/*.json, por id).
+# Los campos «razona», «truco» y «en_clase» añaden pasos o viñetas a la nota «Ojo»; cualquier otro campo
+# (precepto, bloque, justificaciones, ojo...) sustituye al del lote.
+EXTRAS = ("razona", "truco", "en_clase")
+AJUSTES = {}
+for f in sorted(glob.glob("tools/ajustes/*.json")):
+    for k, v in json.load(open(f, encoding="utf8")).items():
+        if k not in R:
+            sys.exit(f"{f}: el id {k} no tiene respuesta (los ajustes van sobre el primer id de una pregunta repetida)")
+        AJUSTES.setdefault(k, {}).update(v)
+        R[k] = {**R[k], **{c: x for c, x in v.items() if c not in EXTRAS}}
 BLOQUES = [("lcsp-general", "Contratos: objeto, ámbito y tipos (LCSP, arts. 1 a 27)"),
            ("lcsp-disposiciones", "Contratos: disposiciones generales, invalidez y recurso especial (LCSP, arts. 28 a 60)"),
            ("lcsp-preparacion", "Contratos: partes, objeto, precio y garantías (LCSP, arts. 61 a 130)"),
@@ -57,6 +69,10 @@ for p in D["preguntas"]:
     if re.search("[—–]", json.dumps(r, ensure_ascii=False)):
         err.append(f"{p['id']}: lleva raya o semirraya")
     q = {**p, **r}
+    if q.get("ojo") or any(AJUSTES.get(p["id"], {}).get(c) for c in EXTRAS):
+        q["ojo"] = estructurar(q.get("ojo") or "")
+        if p["id"] in AJUSTES:
+            q["ojo"] = añadir(q["ojo"], AJUSTES[p["id"]])
     m = marca(q)
     if m:
         q["marca"] = m
