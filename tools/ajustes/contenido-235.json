@@ -1,0 +1,185 @@
+{
+ "au-20-011": {
+  "justificaciones": [
+   "No. El umbral es de 500.000 € y no de 200.000, y además el IVA se excluye (**art. 235**).",
+   "No. La cifra de 500.000 € es correcta, pero se calcula con el IVA excluido, no incluido (**art. 235**).",
+   "No. Acierta en IVA excluido, pero la cifra es de 500.000 €, no de 200.000 (**art. 235**).",
+   "Es esta. El informe de supervisión es preceptivo cuando el PBL es igual o superior a 500.000 €, IVA excluido (**art. 235**)."
+  ],
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección.",
+   "Atención (apuntes): aquí la ley no usa el valor estimado sino el presupuesto base de licitación, y sin IVA. La cifra de 500.000 € coincide con la de la clasificación obligatoria en obras (art. 77), aunque aquella se mide en valor estimado."
+  ],
+  "truco": [
+   "Truco: umbral de supervisión igual a PBL, sin IVA. Si la opción dice valor estimado o IVA incluido, es trampa.",
+   "Truco: 500.000 € igual o superior, y coincide con la cifra de clasificación en obras (art. 77), aunque aquella se mide en valor estimado."
+  ]
+ },
+ "of-07-005": {
+  "justificaciones": [
+   "No. Se solicita antes de aprobar el proyecto, no antes de adjudicar el contrato (**art. 235**).",
+   "No. El umbral se mide por el presupuesto base de licitación, IVA excluido, no por el valor estimado (**art. 235**).",
+   "Es esta. Aunque no llegue a 500.000 €, el informe es preceptivo cuando las obras afecten a la estabilidad, seguridad o estanqueidad (**art. 235**).",
+   "No. La disponibilidad de los terrenos se comprueba en el replanteo, que es otro trámite posterior, no en la supervisión (**art. 236.1**)."
+  ],
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección.",
+   "Orden del proyecto de obras (apuntes): 1) elaboración, 2) supervisión, 3) aprobación, 4) replanteo. La supervisión va antes de aprobar y el replanteo después de aprobar y antes de aprobar el expediente de contratación (art. 236)."
+  ],
+  "truco": [
+   "Truco: por debajo de 500.000 € el informe es facultativo, pero si afecta a estabilidad, seguridad o estanqueidad pasa a preceptivo. Si el enunciado habla de reforzar estructura o cubierta que afecta a estanqueidad, piensa en esa excepción.",
+   "Truco: supervisión antes de aprobar el proyecto. Replanteo después de aprobar el proyecto. No los cruces."
+  ]
+ },
+ "of-07-013": {
+  "justificaciones": [
+   "No. El informe se pide antes de aprobar el proyecto, no después (**art. 235**). Además el umbral es igual o superior, no superior.",
+   "Es esta. Antes de aprobar el proyecto, con PBL igual o superior a 500.000 €, IVA excluido (**art. 235**).",
+   "No. Ni es posterior a la aprobación ni el umbral es de 300.000 € (**art. 235**).",
+   "No. El momento es correcto (antes), pero el umbral es de 500.000 € y no de 300.000, y el IVA se excluye (**art. 235**)."
+  ],
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección.",
+   "Atención (apuntes): aquí la ley no usa el valor estimado sino el presupuesto base de licitación, y sin IVA. La cifra de 500.000 € coincide con la de la clasificación obligatoria en obras (art. 77), aunque aquella se mide en valor estimado."
+  ],
+  "truco": [
+   "Truco: umbral de supervisión igual a PBL, sin IVA. Si la opción dice valor estimado o IVA incluido, es trampa.",
+   "Truco: supervisión antes de aprobar el proyecto. Replanteo después de aprobar el proyecto. No los cruces."
+  ]
+ },
+ "vo-14-002": {
+  "justificaciones": [
+   "No. El umbral es \"igual o superior\" a 500.000 y no \"superior a\", y además es sin IVA (**art. 235**).",
+   "No. \"Igual a 500.000\" deja fuera los importes mayores: la ley dice igual o superior (**art. 235**).",
+   "Es esta. PBL igual o superior a 500.000 €, IVA excluido (**art. 235**).",
+   "No. La cifra y el \"igual o superior\" son correctos, pero el importe se calcula sin IVA, no con IVA (**art. 235**)."
+  ],
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección.",
+   "Atención (apuntes): aquí la ley no usa el valor estimado sino el presupuesto base de licitación, y sin IVA. La cifra de 500.000 € coincide con la de la clasificación obligatoria en obras (art. 77), aunque aquella se mide en valor estimado."
+  ],
+  "truco": [
+   "Truco: umbral de supervisión igual a PBL, sin IVA. Si la opción dice valor estimado o IVA incluido, es trampa."
+  ]
+ },
+ "pr-48-003": {
+  "justificaciones": [
+   "Es esta. La supervisión se hace una vez elaborado el proyecto y antes de aprobarlo (**art. 235**).",
+   "No. Tras aprobar el proyecto ya viene el replanteo, no la supervisión (**art. 236.1**).",
+   "No. Falla el orden: el replanteo se hace después de aprobar el proyecto y la supervisión va antes de aprobarlo (**art. 235** y **art. 236.1**).",
+   "No. Tras formalizar el contrato es demasiado tarde: la supervisión es previa a la aprobación del proyecto y del expediente (**art. 235**)."
+  ],
+  "en_clase": [
+   "Supervisión (apuntes): antes de aprobar el proyecto, el órgano de contratación pide informe a las oficinas o unidades de supervisión de proyectos (personal de la propia Administración), que verifican que el proyecto cumple las normas legales y técnicas aplicables.",
+   "Orden del proyecto de obras (apuntes): 1) elaboración, 2) supervisión, 3) aprobación, 4) replanteo. La supervisión va antes de aprobar y el replanteo después de aprobar y antes de aprobar el expediente de contratación (art. 236)."
+  ],
+  "truco": [
+   "Truco: supervisión antes de aprobar el proyecto. Replanteo después de aprobar el proyecto. No los cruces."
+  ]
+ },
+ "pr-48-004": {
+  "justificaciones": [
+   "No. El umbral se compara con el presupuesto base de licitación, no con el valor estimado (**art. 235**).",
+   "No. El umbral de 500.000 € es con IVA excluido. 592.900 € con IVA equivalen a 490.000 € sin IVA (**art. 235**).",
+   "Es esta. 592.900 / 1,21 = 490.000 €, por debajo de 500.000 €, así que el informe es facultativo salvo que afecte a estabilidad, seguridad o estanqueidad (**art. 235**).",
+   "No. No es facultativo \"en todo caso\": pasa a preceptivo si las obras afectan a estabilidad, seguridad o estanqueidad (**art. 235**)."
+  ],
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección.",
+   "Atención (apuntes): aquí la ley no usa el valor estimado sino el presupuesto base de licitación, y sin IVA. La cifra de 500.000 € coincide con la de la clasificación obligatoria en obras (art. 77), aunque aquella se mide en valor estimado."
+  ],
+  "truco": [
+   "Truco: umbral de supervisión igual a PBL, sin IVA. Si la opción dice valor estimado o IVA incluido, es trampa.",
+   "Truco de cálculo: para pasar de PBL con IVA a PBL sin IVA, divide entre 1,21."
+  ],
+  "razona": [
+   "Paso 1: el umbral se mide en PBL sin IVA, no en valor estimado.",
+   "Paso 2: PBL sin IVA = 592.900 / 1,21 = 490.000 €.",
+   "Paso 3: 490.000 € es menor que 500.000 €, luego el informe es facultativo, salvo afección a estabilidad, seguridad o estanqueidad (reforma de un edificio administrativo no indica esa afección)."
+  ]
+ },
+ "pr-48-005": {
+  "justificaciones": [
+   "No es el caso. 605.000 € con IVA son 500.000 € sin IVA: llega al umbral y el informe es preceptivo (**art. 235**).",
+   "No es el caso. Al afectar a la estanqueidad, el informe es preceptivo aunque la obra sea pequeña (**art. 235**).",
+   "No es el caso. Al afectar a la estabilidad, el informe es preceptivo aunque el PBL sea de solo 120.000 € (**art. 235**).",
+   "Es esta. 480.000 € con IVA son unos 396.694 € sin IVA, por debajo del umbral, y no hay afección a estabilidad, seguridad ni estanqueidad: el informe es facultativo (**art. 235**)."
+  ],
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección.",
+   "Contrato menor de obras (apuntes): por cuantía nunca llega a 500.000 €, pero su expediente debe incluir el informe de supervisión cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra."
+  ],
+  "truco": [
+   "Truco: por debajo de 500.000 € el informe es facultativo, pero si afecta a estabilidad, seguridad o estanqueidad pasa a preceptivo. Si el enunciado habla de reforzar estructura o cubierta que afecta a estanqueidad, piensa en esa excepción.",
+   "Truco de cálculo: para pasar de PBL con IVA a PBL sin IVA, divide entre 1,21."
+  ],
+  "razona": [
+   "Paso 1: busca el único caso sin afección a estabilidad, seguridad o estanqueidad y con PBL sin IVA menor que 500.000 €.",
+   "Paso 2: la a da 605.000 / 1,21 = 500.000 €, que llega al umbral. La b y la c tienen afección.",
+   "Paso 3: la d da 480.000 / 1,21 = 396.694 € y no hay afección: facultativo."
+  ]
+ },
+ "pr-53-019": {
+  "justificaciones": [
+   "No. Para comparar con el umbral hay que quitar el IVA: el PBL sin IVA es de 450.000 € y no llega a 500.000 (**art. 235**).",
+   "No. No existe una supervisión obligatoria siempre para proyectos de empresas externas: depende del PBL y de la afección a la obra (**art. 235**).",
+   "No. Que la redacción del proyecto se adjudicara por contrato menor no cambia la regla de la supervisión (**art. 235**).",
+   "Es esta. Por debajo de 500.000 € el informe es facultativo, salvo que las obras afecten a estabilidad, seguridad o estanqueidad (**art. 235**)."
+  ],
+  "ojo": "El enunciado no da los importes: la explicación de la opción a asume PBL de 544.500 € con IVA (450.000 € sin IVA), que son datos de un supuesto práctico no incluidos en la pregunta.",
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección.",
+   "Atención (apuntes): aquí la ley no usa el valor estimado sino el presupuesto base de licitación, y sin IVA. La cifra de 500.000 € coincide con la de la clasificación obligatoria en obras (art. 77), aunque aquella se mide en valor estimado."
+  ],
+  "truco": [
+   "Truco: por debajo de 500.000 € el informe es facultativo, pero si afecta a estabilidad, seguridad o estanqueidad pasa a preceptivo. Si el enunciado habla de reforzar estructura o cubierta que afecta a estanqueidad, piensa en esa excepción.",
+   "Truco de cálculo: para pasar de PBL con IVA a PBL sin IVA, divide entre 1,21."
+  ]
+ },
+ "pr-62-026": {
+  "justificaciones": [
+   "No. Por debajo de 500.000 € el informe es facultativo, con una excepción (**art. 235**).",
+   "No. Está al revés: es facultativo salvo que afecte a estabilidad, seguridad o estanqueidad, no preceptivo salvo que no afecte (**art. 235**).",
+   "No. La ley no habla de sectores económicos estratégicos, sino de estabilidad, seguridad o estanqueidad (**art. 235**).",
+   "Es esta. Es facultativo, salvo que las obras afecten a la estabilidad, seguridad o estanqueidad: entonces es preceptivo (**art. 235**)."
+  ],
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección."
+  ],
+  "truco": [
+   "Truco: por debajo de 500.000 € el informe es facultativo, pero si afecta a estabilidad, seguridad o estanqueidad pasa a preceptivo. Si el enunciado habla de reforzar estructura o cubierta que afecta a estanqueidad, piensa en esa excepción."
+  ]
+ },
+ "pr-65-018": {
+  "justificaciones": [
+   "No. No es cuestión de 250.000 € ni de IVA incluido: el informe es preceptivo por la afección a la estabilidad (**art. 235**).",
+   "No. El límite de 500.000 € se refiere al presupuesto base de licitación, no al valor estimado, y además hay que mirar si afecta a la estabilidad (**art. 235**).",
+   "No. 600.000 € no es umbral del art. 235 (es de 500.000 €), y se mide en PBL, no en valor estimado (**art. 235**).",
+   "Es esta. Aunque el PBL sea inferior a 500.000 €, el informe es preceptivo cuando las obras afectan a la estabilidad, seguridad o estanqueidad, y reforzar la estructura afecta a la estabilidad (**art. 235**)."
+  ],
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección.",
+   "Contrato menor de obras (apuntes): por cuantía nunca llega a 500.000 €, pero su expediente debe incluir el informe de supervisión cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra."
+  ],
+  "truco": [
+   "Truco: por debajo de 500.000 € el informe es facultativo, pero si afecta a estabilidad, seguridad o estanqueidad pasa a preceptivo. Si el enunciado habla de reforzar estructura o cubierta que afecta a estanqueidad, piensa en esa excepción.",
+   "Truco: umbral de supervisión igual a PBL, sin IVA. Si la opción dice valor estimado o IVA incluido, es trampa."
+  ]
+ },
+ "pr-66-056": {
+  "justificaciones": [
+   "No. El umbral de 500.000 € se mide en PBL, no en valor estimado, y la cifra no es de 350.000 (**art. 235**).",
+   "No. Acierta con PBL e IVA excluido, pero la cifra es de 500.000 € y no de 350.000 (**art. 235**).",
+   "No. La cifra y el IVA excluido son correctos, pero se mide sobre el presupuesto base de licitación y no sobre el valor estimado (**art. 235**).",
+   "Es esta. PBL igual o superior a 500.000 €, IVA excluido (**art. 235**)."
+  ],
+  "en_clase": [
+   "Preceptivo o facultativo (apuntes): es preceptivo si el presupuesto base de licitación es igual o superior a 500.000 €, IVA excluido, o si, aunque no llegue, las obras afectan a la estabilidad, seguridad o estanqueidad. Es facultativo si el PBL es inferior a 500.000 € y no se da esa afección.",
+   "Atención (apuntes): aquí la ley no usa el valor estimado sino el presupuesto base de licitación, y sin IVA. La cifra de 500.000 € coincide con la de la clasificación obligatoria en obras (art. 77), aunque aquella se mide en valor estimado."
+  ],
+  "truco": [
+   "Truco: umbral de supervisión igual a PBL, sin IVA. Si la opción dice valor estimado o IVA incluido, es trampa.",
+   "Truco: 500.000 € igual o superior, y coincide con la cifra de clasificación en obras (art. 77), aunque aquella se mide en valor estimado."
+  ]
+ }
+}

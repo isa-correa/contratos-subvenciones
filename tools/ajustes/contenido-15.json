@@ -1,0 +1,170 @@
+{
+ "au-27-008": {
+  "justificaciones": [
+   "No. Dar publicidad a la financiación pública es obligación del beneficiario, no de la entidad colaboradora (**art. 14.1.h LGS**).",
+   "No. Llevar los libros contables auditados es obligación del beneficiario (**art. 14.1.f LGS**). La entidad colaboradora tiene otras cuatro (**art. 15.1 LGS**).",
+   "Es esta. La entidad colaboradora debe justificar la entrega de los fondos percibidos ante el órgano concedente (**art. 15.1.c LGS**).",
+   "No. Exigir el reintegro corresponde al órgano concedente, que inicia y resuelve el procedimiento (**arts. 41 y 42 LGS**). A la entidad colaboradora no le toca."
+  ],
+  "truco": [
+   "Entidad colaboradora (art. 15 LGS) en una frase: entrega los fondos, comprueba, justifica la entrega y se somete a control. Cumplir el objetivo, publicidad, libros y reintegro son del beneficiario (art. 14)."
+  ]
+ },
+ "of-01-003": {
+  "justificaciones": [
+   "No. Si fuese cualquier ente del sector público sería como los otros contratos típicos. La concesión de servicios solo la celebran los poderes adjudicadores (**art. 15.1**).",
+   "No. Se queda corta: no hace falta ser Administración Pública, también puede un poder adjudicador que no lo sea, como una PANAP (**art. 15.1**).",
+   "No. La ley no limita el contrato a la AGE: lo puede celebrar cualquier poder adjudicador (**art. 15.1**).",
+   "Es esta. El art. 15.1 habla de 'uno o varios poderes adjudicadores' que encomiendan la gestión del servicio (**art. 15.1**)."
+  ],
+  "en_clase": [
+   "Es el único contrato típico que solo pueden adjudicar los poderes adjudicadores (niveles 1 y 2). Una sociedad mercantil estatal o una entidad pública empresarial (nivel 3) no pueden celebrarlo. Obras, concesión de obras, suministro y servicios los puede adjudicar cualquier ente del sector público (apuntes)."
+  ],
+  "truco": [
+   "Concesión de servicios = solo poderes adjudicadores. Si la opción dice 'todo el sector público' o 'solo Administración Pública', las dos sobran: está en medio."
+  ]
+ },
+ "vo-01-019": {
+  "justificaciones": [
+   "No. La concesión de servicios no la puede celebrar cualquier ente del sector público: solo los poderes adjudicadores (**art. 15.1**).",
+   "No. Se queda corta: no hace falta ser Administración Pública, basta ser poder adjudicador (**art. 15.1**).",
+   "No. No se limita a la AGE: lo puede celebrar cualquier poder adjudicador (**art. 15.1**).",
+   "Es esta. El art. 15.1 habla de poderes adjudicadores que encomiendan la gestión del servicio (**art. 15.1**)."
+  ],
+  "en_clase": [
+   "Es el único contrato típico que solo pueden adjudicar los poderes adjudicadores (niveles 1 y 2). Una sociedad mercantil estatal o una entidad pública empresarial (nivel 3) no pueden celebrarlo. Obras, concesión de obras, suministro y servicios los puede adjudicar cualquier ente del sector público (apuntes)."
+  ],
+  "truco": [
+   "Concesión de servicios = solo poderes adjudicadores. Si la opción dice 'todo el sector público' o 'solo Administración Pública', las dos sobran: está en medio."
+  ]
+ },
+ "vo-08-008": {
+  "justificaciones": [
+   "Es esta. El derecho de explotación implica transferir al concesionario el riesgo operacional (**art. 15.2**).",
+   "No. Dice 'nunca', y la ley dice lo contrario: sí implica transferencia del riesgo al concesionario (**art. 15.2**). Además lo suma 'o a la administración', que tampoco es.",
+   "No. El riesgo operacional se traslada al concesionario, no a la Administración (**art. 15.2**). Está al revés.",
+   "No. 'Nunca' es falso: el derecho de explotación siempre implica transferir el riesgo operacional al concesionario (**art. 15.2**)."
+  ],
+  "en_clase": [
+   "Servicios frente a concesión de servicios: mismo objeto, distinta contraprestación. En servicios hay precio fijo y no hay riesgo operacional. En la concesión se paga con el derecho a explotar (con o sin precio) y el resultado depende de la explotación, es decir, hay riesgo operacional (apuntes)."
+  ],
+  "truco": [
+   "Riesgo operacional: lo asume siempre el concesionario. 'Nunca' y 'la Administración' son las trampas."
+  ]
+ },
+ "pr-07-007": {
+  "justificaciones": [
+   "No. Es concesión de servicios, no contrato de servicios: el adjudicatario cobra de los usuarios y asume el riesgo operacional (**art. 15**).",
+   "Es esta. Concesión de servicios (cobra de los usuarios y asume el riesgo), administrativo porque lo celebra un Ayuntamiento, y SARA porque 5.600.000 supera el umbral de 5.404.000 (**arts. 15, 25.1.a y 20.1**).",
+   "No. Un contrato de concesión de servicios es administrativo cuando lo celebra una Administración Pública, y un Ayuntamiento lo es (**art. 25.1.a**). No es privado.",
+   "No. Sí está sujeto a regulación armonizada: el valor estimado de 5.600.000 es igual o superior a 5.404.000 (**art. 20.1**)."
+  ],
+  "en_clase": [
+   "Servicios frente a concesión de servicios: mismo objeto, distinta contraprestación. En servicios hay precio fijo y no hay riesgo operacional. En la concesión se paga con el derecho a explotar (con o sin precio) y el resultado depende de la explotación, es decir, hay riesgo operacional (apuntes)."
+  ],
+  "truco": [
+   "Pregunta de 'cómo se le paga': precio fijo, servicios. Ingresos de los usuarios y riesgo, concesión de servicios."
+  ],
+  "razona": [
+   "Paso 1: cobra de los usuarios y asume el riesgo operacional, luego es concesión de servicios (art. 15).",
+   "Paso 2: lo celebra un Ayuntamiento, que es Administración Pública, luego es administrativo (art. 25.1.a).",
+   "Paso 3: 5.600.000 es igual o superior a 5.404.000, luego es SARA (art. 20.1)."
+  ]
+ },
+ "pr-12-010": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La contrapartida es el derecho a explotar los servicios, solo o acompañado del de percibir un precio (**art. 15.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. En ningún caso pueden prestarse mediante concesión de servicios los servicios que impliquen ejercicio de la autoridad inherente a los poderes públicos. Y no vale 'excepcionalmente' (**art. 284.1**).",
+   "Es verdadera, así que no se marca. Solo los poderes adjudicadores pueden celebrarla (**art. 15.1**).",
+   "Es verdadera, así que no se marca. El derecho de explotación implica transferir el riesgo operacional al concesionario (**art. 15.2**)."
+  ],
+  "en_clase": [
+   "Como en la concesión de obras, la concesión de servicios nunca puede tener por objeto una actividad que implique ejercicio de autoridad (apuntes).",
+   "Es el único contrato típico que solo pueden adjudicar los poderes adjudicadores (niveles 1 y 2). Una sociedad mercantil estatal o una entidad pública empresarial (nivel 3) no pueden celebrarlo. Obras, concesión de obras, suministro y servicios los puede adjudicar cualquier ente del sector público (apuntes)."
+  ],
+  "truco": [
+   "Concesión de servicios = solo poderes adjudicadores. Si la opción dice 'todo el sector público' o 'solo Administración Pública', las dos sobran: está en medio."
+  ]
+ },
+ "pr-14-014": {
+  "justificaciones": [
+   "No. La gestión de servicios públicos era la figura de la ley anterior. Hoy esa figura es la concesión de servicios (**art. 15**).",
+   "Es esta. Gestiona un servicio, la contrapartida es explotarlo cobrando directamente de los usuarios y asume el riesgo operacional (**art. 15**).",
+   "No. En un contrato de servicios la Administración paga un precio y el contratista no asume riesgo operacional. Aquí cobra de los usuarios y asume el riesgo (**art. 15**).",
+   "No. Un contrato mixto junta prestaciones de distintas clases, y aquí hay una sola: gestionar y explotar la cafetería, que es una concesión de servicios (**art. 15**)."
+  ],
+  "en_clase": [
+   "Servicios frente a concesión de servicios: mismo objeto, distinta contraprestación. En servicios hay precio fijo y no hay riesgo operacional. En la concesión se paga con el derecho a explotar (con o sin precio) y el resultado depende de la explotación, es decir, hay riesgo operacional (apuntes)."
+  ],
+  "truco": [
+   "Pregunta de 'cómo se le paga': precio fijo, servicios. Ingresos de los usuarios y riesgo, concesión de servicios.",
+   "'Gestión de servicios públicos' era la figura de la ley anterior. En la LCSP 2017 es la concesión de servicios."
+  ]
+ },
+ "pr-22-024": {
+  "justificaciones": [
+   "No. La gestión de servicios públicos era la figura de la ley anterior, hoy sustituida por la concesión de servicios (**art. 15**).",
+   "No. En un contrato de servicios hay un precio y no hay riesgo operacional. Aquí el contratista asume el riesgo y cobra tarifas (**art. 15**).",
+   "No. El contrato administrativo especial es una figura residual para lo que no encaja en un tipo nominado. Esto encaja en uno: la concesión de servicios (**art. 15**).",
+   "Es esta. Gestiona un servicio, se retribuye explotándolo mediante tarifas y asume el riesgo operacional (**art. 15**)."
+  ],
+  "en_clase": [
+   "Servicios frente a concesión de servicios: mismo objeto, distinta contraprestación. En servicios hay precio fijo y no hay riesgo operacional. En la concesión se paga con el derecho a explotar (con o sin precio) y el resultado depende de la explotación, es decir, hay riesgo operacional (apuntes)."
+  ],
+  "truco": [
+   "Pregunta de 'cómo se le paga': precio fijo, servicios. Ingresos de los usuarios y riesgo, concesión de servicios.",
+   "'Gestión de servicios públicos' era la figura de la ley anterior. En la LCSP 2017 es la concesión de servicios."
+  ]
+ },
+ "pr-22-025": {
+  "justificaciones": [
+   "Es esta. La concesión de servicios solo la celebran los poderes adjudicadores (**art. 15.1**).",
+   "No. Se queda corta: no hace falta ser Administración Pública, también pueden las PANAP si son poder adjudicador (**art. 15.1**).",
+   "No. La clasificación es un requisito del contratista en ciertos contratos, no de quien contrata (**art. 15.1**).",
+   "No. No todo el sector público: una sociedad mercantil o una entidad pública empresarial que no sea poder adjudicador no puede (**art. 15.1**)."
+  ],
+  "en_clase": [
+   "Es el único contrato típico que solo pueden adjudicar los poderes adjudicadores (niveles 1 y 2). Una sociedad mercantil estatal o una entidad pública empresarial (nivel 3) no pueden celebrarlo. Obras, concesión de obras, suministro y servicios los puede adjudicar cualquier ente del sector público (apuntes)."
+  ],
+  "truco": [
+   "Concesión de servicios = solo poderes adjudicadores. Si la opción dice 'todo el sector público' o 'solo Administración Pública', las dos sobran: está en medio."
+  ]
+ },
+ "pr-22-031": {
+  "justificaciones": [
+   "No. 'Únicamente' es falso: la ley admite que el derecho de explotar vaya acompañado de un precio (**art. 15.1**).",
+   "No. Presenta el precio como alternativa a explotar ('o'). El precio solo puede acompañar a la explotación, nunca sustituirla (**art. 15.1**).",
+   "No. Dice que el precio acompañará siempre ('estará acompañado'). La ley solo dice que puede acompañarlo (**art. 15.1**).",
+   "Es esta. La contraprestación es el derecho a explotar los servicios, que podrá ir acompañado del de percibir un precio (**art. 15.1**)."
+  ],
+  "en_clase": [
+   "Concesión de servicios: uno o varios poderes adjudicadores encomiendan, a título oneroso, la gestión de un servicio de su titularidad o competencia, y la contraprestación es el derecho a explotar el servicio, solo o acompañado de un precio (apuntes)."
+  ],
+  "truco": [
+   "Contrapartida de la concesión: explotar, y como mucho también un precio. Nunca solo un precio, y el precio nunca es obligatorio."
+  ]
+ },
+ "pr-24-002": {
+  "justificaciones": [
+   "Es esta. El derecho de explotación implica transferir al concesionario el riesgo operacional (**art. 15.2**).",
+   "No. Un precio cierto es lo propio del contrato de servicios, sin riesgo. En la concesión la contrapartida es explotar el servicio (**art. 15.1 y 15.2**).",
+   "No. El riesgo operacional no se queda en el poder adjudicador: pasa al concesionario (**art. 15.2**).",
+   "No. El riesgo operacional no desaparece. Lo que importa es que se gestiona un servicio de titularidad o competencia del poder adjudicador, y el riesgo lo asume el concesionario (**art. 15.1 y 15.2**)."
+  ],
+  "en_clase": [
+   "Servicios frente a concesión de servicios: mismo objeto, distinta contraprestación. En servicios hay precio fijo y no hay riesgo operacional. En la concesión se paga con el derecho a explotar (con o sin precio) y el resultado depende de la explotación, es decir, hay riesgo operacional (apuntes)."
+  ],
+  "truco": [
+   "Riesgo operacional: lo asume siempre el concesionario. 'Nunca' y 'la Administración' son las trampas."
+  ]
+ },
+ "pr-56-014": {
+  "justificaciones": [
+   "Es esta. Justificar la entrega de los fondos percibidos ante el órgano concedente es obligación de la entidad colaboradora (**art. 15.1.c LGS**).",
+   "No. Cumplir el objetivo que fundamenta la concesión es obligación del beneficiario, no de la entidad colaboradora (**art. 14.1.a LGS**)."
+  ],
+  "truco": [
+   "Entidad colaboradora (art. 15 LGS) en una frase: entrega los fondos, comprueba, justifica la entrega y se somete a control. Cumplir el objetivo, publicidad, libros y reintegro son del beneficiario (art. 14)."
+  ]
+ }
+}

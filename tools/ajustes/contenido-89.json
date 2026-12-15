@@ -1,0 +1,159 @@
+{
+ "au-07-006": {
+  "justificaciones": [
+   "No. Dos años no es el plazo de la relación de suministros (**art. 89.1.a**).",
+   "Es esta. La relación de los principales suministros de igual o similar naturaleza abarca, como máximo, los **tres últimos años** (**art. 89.1.a**).",
+   "No. Cinco años es el plazo de la relación de obras (**art. 88.1.a**), no de suministros.",
+   "No. Diez años solo aparece de forma excepcional en ciertos subgrupos de obras, nunca en suministros (**art. 88.1.a**)."
+  ],
+  "en_clase": [
+   "La profe resume la solvencia técnica en una tabla: la relación de trabajos previos con aval es de 5 años en obras y de 3 años en suministro y servicios (apuntes)."
+  ],
+  "truco": [
+   "Años de la relación previa: obras 5, suministro 3, servicios 3. Si ves 5 años fuera de obras, o 3 en obras, la opción es falsa."
+  ]
+ },
+ "au-07-007": {
+  "justificaciones": [
+   "No. Las medidas de gestión medioambiental son medio de obras (**art. 88.1.d**) y de servicios (**art. 90.1.f**), no de suministros.",
+   "No. La declaración de plantilla media anual y directivos es medio de obras (**art. 88.1.e**) y de servicios (**art. 90.1.g**), no de suministros.",
+   "No. Indicar la parte que se subcontratará es un medio exclusivo del contrato de servicios (**art. 90.1.i**).",
+   "Es esta. Las muestras, descripciones y fotografías de los productos, con autenticidad certificable, son un medio exclusivo de suministros (**art. 89.1.e**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: obras y servicios se parecen mucho (títulos, medio ambiente, plantilla de 3 años, maquinaria), y suministro es el distinto, que no los tiene (apuntes).",
+   "Medios exclusivos: el control de la capacidad de producción y las muestras, descripciones y fotografías son solo de suministro. Indicar la parte que se subcontrata es solo de servicios (apuntes)."
+  ],
+  "truco": [
+   "Obras y servicios son gemelos (títulos, medio ambiente, plantilla, maquinaria). Si un medio de esa lista aparece en suministro, sospecha.",
+   "Tres exclusivos que se examinan mucho: muestras y control de producción son de suministro, y subcontratar es de servicios."
+  ]
+ },
+ "au-07-012": {
+  "justificaciones": [
+   "No. En obras no aparece este medio (**art. 88.1**), así que no puede ser solo de obras.",
+   "No. Es medio de servicios (**art. 90.1.c**), pero no solo de servicios: también lo es de suministros (**art. 89.1.c**).",
+   "No. Obras no incluye este medio en su lista (**art. 88.1**), así que esa combinación falla.",
+   "Es esta. La descripción de instalaciones técnicas, medidas de calidad y medios de estudio e investigación está en suministros (**art. 89.1.c**) y en servicios (**art. 90.1.c**)."
+  ],
+  "en_clase": [
+   "Instalaciones técnicas, medidas de calidad y medios de estudio e investigación: suministro y servicios sí, obras no (apuntes, tabla)."
+  ],
+  "truco": [
+   "Obras y servicios son gemelos (títulos, medio ambiente, plantilla, maquinaria). Si un medio de esa lista aparece en suministro, sospecha."
+  ]
+ },
+ "of-03-004": {
+  "justificaciones": [
+   "No. La declaración de plantilla media y directivos es medio de obras y de servicios, no de suministros (**arts. 88.1.e y 90.1.g**).",
+   "Es esta. La descripción de instalaciones técnicas, medidas de calidad y medios de estudio e investigación es un medio de suministros (**art. 89.1.c**).",
+   "No. En suministros la relación abarca, como máximo, los tres últimos años, no cinco (**art. 89.1.a**).",
+   "No. Las medidas de gestión medioambiental son medio de obras y servicios, no de suministros (**arts. 88.1.d y 90.1.f**)."
+  ],
+  "en_clase": [
+   "Instalaciones técnicas, medidas de calidad y medios de estudio e investigación: suministro y servicios sí, obras no (apuntes, tabla).",
+   "Regla de oro de la profe: obras y servicios se parecen mucho (títulos, medio ambiente, plantilla de 3 años, maquinaria), y suministro es el distinto, que no los tiene (apuntes)."
+  ],
+  "truco": [
+   "Obras y servicios son gemelos (títulos, medio ambiente, plantilla, maquinaria). Si un medio de esa lista aparece en suministro, sospecha.",
+   "Años de la relación previa: obras 5, suministro 3, servicios 3. Si ves 5 años fuera de obras, o 3 en obras, la opción es falsa."
+  ]
+ },
+ "vo-03-004": {
+  "justificaciones": [
+   "No. El patrimonio neto y los ratios son medios de solvencia económica y financiera, no técnica (**art. 87.1.c**).",
+   "Es esta. La descripción de instalaciones técnicas, medidas de calidad y medios de estudio e investigación es medio de solvencia técnica en suministros (**art. 89.1.c**).",
+   "No. En suministros la relación abarca, como máximo, los tres últimos años, no cinco (**art. 89.1.a**).",
+   "No. La plantilla media no figura entre los medios de suministros (**art. 89.1**): es de obras y servicios. Además aquí se dice cinco años, y serían tres."
+  ],
+  "ojo": "La relación de suministros se pedía antes a cinco años. Hoy el art. 89.1.a dice tres.",
+  "en_clase": [
+   "Instalaciones técnicas, medidas de calidad y medios de estudio e investigación: suministro y servicios sí, obras no (apuntes, tabla).",
+   "La solvencia económica y financiera son siempre los mismos tres medios (volumen anual de negocios del mejor de los 3 últimos ejercicios, seguro de responsabilidad civil y patrimonio neto), sea el contrato de obras, suministro o servicios. Lo que cambia según el contrato es la técnica (apuntes)."
+  ],
+  "truco": [
+   "Seguro de responsabilidad civil, patrimonio neto y volumen de negocios son siempre económicos. Si el medio habla de dinero, nunca es solvencia técnica.",
+   "Años de la relación previa: obras 5, suministro 3, servicios 3. Si ves 5 años fuera de obras, o 3 en obras, la opción es falsa."
+  ]
+ },
+ "vo-03-006": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Las muestras, descripciones y fotografías sirven en suministros (**art. 89.1.e**).",
+   "Es verdadera, así que no se marca. El control de la capacidad de producción por la entidad contratante sirve en suministros (**art. 89.1.d**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La plantilla media y los directivos no están entre los medios de suministros (**art. 89.1**). Sí están en obras y servicios.",
+   "Es verdadera, así que no se marca. La relación de suministros de los tres últimos años sí sirve (**art. 89.1.a**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: obras y servicios se parecen mucho (títulos, medio ambiente, plantilla de 3 años, maquinaria), y suministro es el distinto, que no los tiene (apuntes).",
+   "Medios exclusivos: el control de la capacidad de producción y las muestras, descripciones y fotografías son solo de suministro. Indicar la parte que se subcontrata es solo de servicios (apuntes)."
+  ],
+  "truco": [
+   "Obras y servicios son gemelos (títulos, medio ambiente, plantilla, maquinaria). Si un medio de esa lista aparece en suministro, sospecha.",
+   "En preguntas con NO o FALSA, busca primero el medio que pertenece a otro tipo de contrato o a la solvencia económica: casi siempre es el intruso."
+  ]
+ },
+ "vo-10-005": {
+  "justificaciones": [
+   "No. Las medidas de gestión medioambiental son de obras y servicios, no de suministros (**arts. 88.1.d y 90.1.f**).",
+   "Es esta. Muestras, descripciones y fotografías de los productos, con autenticidad certificable a petición de la entidad contratante (**art. 89.1.e**).",
+   "No. Indicar la parte a subcontratar es medio exclusivo de servicios (**art. 90.1.i**).",
+   "No. El volumen anual de negocios es medio de solvencia económica y financiera, no técnica (**art. 87.1.a**)."
+  ],
+  "en_clase": [
+   "Medios exclusivos: el control de la capacidad de producción y las muestras, descripciones y fotografías son solo de suministro. Indicar la parte que se subcontrata es solo de servicios (apuntes).",
+   "La solvencia económica y financiera son siempre los mismos tres medios (volumen anual de negocios del mejor de los 3 últimos ejercicios, seguro de responsabilidad civil y patrimonio neto), sea el contrato de obras, suministro o servicios. Lo que cambia según el contrato es la técnica (apuntes)."
+  ],
+  "truco": [
+   "Tres exclusivos que se examinan mucho: muestras y control de producción son de suministro, y subcontratar es de servicios.",
+   "Seguro de responsabilidad civil, patrimonio neto y volumen de negocios son siempre económicos. Si el medio habla de dinero, nunca es solvencia técnica."
+  ]
+ },
+ "pr-15-002": {
+  "justificaciones": [
+   "Es correcta. La relación de suministros similares de, como máximo, los tres últimos años es medio de suministros (**art. 89.1.a**).",
+   "Es correcta. Indicar el personal técnico o las unidades técnicas, integrados o no en la empresa, es medio de suministros (**art. 89.1.b**).",
+   "Es correcta. Las muestras, descripciones y fotografías de los productos son medio de suministros (**art. 89.1.e**).",
+   "No es correcta. La plantilla media anual y los directivos no están entre los medios de suministros (**art. 89.1**). Son medio de obras y servicios."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: obras y servicios se parecen mucho (títulos, medio ambiente, plantilla de 3 años, maquinaria), y suministro es el distinto, que no los tiene (apuntes).",
+   "Medios exclusivos: el control de la capacidad de producción y las muestras, descripciones y fotografías son solo de suministro. Indicar la parte que se subcontrata es solo de servicios (apuntes)."
+  ],
+  "truco": [
+   "Obras y servicios son gemelos (títulos, medio ambiente, plantilla, maquinaria). Si un medio de esa lista aparece en suministro, sospecha.",
+   "En las preguntas de varias respuestas correctas, ve opción por opción: marca las que encajan con el tipo de contrato y descarta las que son de otro."
+  ]
+ },
+ "pr-16-002": {
+  "justificaciones": [
+   "Es correcta. La descripción de instalaciones técnicas, medidas de calidad y medios de estudio e investigación es medio de suministros (**art. 89.1.c**).",
+   "Es correcta. Las muestras, descripciones y fotografías de los productos son medio de suministros (**art. 89.1.e**).",
+   "No es correcta. La plantilla media anual y los directivos no figuran entre los medios de suministros (**art. 89.1**). Para ordenadores portátiles, que es suministro, no vale.",
+   "Es correcta. La relación de suministros similares de, como máximo, los tres últimos años es medio de suministros (**art. 89.1.a**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: obras y servicios se parecen mucho (títulos, medio ambiente, plantilla de 3 años, maquinaria), y suministro es el distinto, que no los tiene (apuntes).",
+   "Instalaciones técnicas, medidas de calidad y medios de estudio e investigación: suministro y servicios sí, obras no (apuntes, tabla)."
+  ],
+  "truco": [
+   "Obras y servicios son gemelos (títulos, medio ambiente, plantilla, maquinaria). Si un medio de esa lista aparece en suministro, sospecha.",
+   "En las preguntas de varias respuestas correctas, ve opción por opción: marca las que encajan con el tipo de contrato y descarta las que son de otro."
+  ]
+ },
+ "pr-21-007": {
+  "justificaciones": [
+   "No. La plantilla media anual no está en el **art. 89.1**: es un medio de obras y servicios.",
+   "No. Las medidas de gestión medioambiental figuran en obras y servicios, no en suministros (**arts. 88.1.d y 90.1.f**).",
+   "Es esta. La descripción de instalaciones técnicas, medidas de calidad y medios de investigación es un medio de suministros (**art. 89.1.c**).",
+   "No. La relación de suministros es de, como máximo, los tres últimos años, no cinco (**art. 89.1.a**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: obras y servicios se parecen mucho (títulos, medio ambiente, plantilla de 3 años, maquinaria), y suministro es el distinto, que no los tiene (apuntes).",
+   "Instalaciones técnicas, medidas de calidad y medios de estudio e investigación: suministro y servicios sí, obras no (apuntes, tabla)."
+  ],
+  "truco": [
+   "Obras y servicios son gemelos (títulos, medio ambiente, plantilla, maquinaria). Si un medio de esa lista aparece en suministro, sospecha.",
+   "Años de la relación previa: obras 5, suministro 3, servicios 3. Si ves 5 años fuera de obras, o 3 en obras, la opción es falsa."
+  ]
+ }
+}
