@@ -1,0 +1,100 @@
+{
+ "au-23-012": {
+  "justificaciones": [
+   "No. Añade una excepción por fuerza mayor que la ley no contiene: la prohibición de contratar personal por servicios no admite salvedades (**art. 308.2**).",
+   "No. La emergencia tampoco es excepción. Se está colando una salvedad del régimen de emergencia que aquí no existe (**art. 308.2**).",
+   "No. Dice lo contrario de la ley: los menores por cuantía no quedan fuera de la prohibición, quedan dentro (**art. 308.2**).",
+   "Es esta. La ley prohíbe en ningún caso contratar personal por servicios, 'incluidos los que por razón de la cuantía se tramiten como contratos menores' (**art. 308.2**)."
+  ],
+  "en_clase": [
+   "No se puede contratar personal a través de un contrato de servicios, ni siquiera en los menores por cuantía. Y al acabar el contrato no hay consolidación como personal de la entidad contratante, en ningún caso. El acceso al empleo público se rige por el EBEP (igualdad, mérito y capacidad), no por la LCSP (apuntes)."
+  ],
+  "truco": [
+   "Contratos de servicios y personal: la respuesta del examen casi siempre es 'en ningún caso'. Si ves 'salvo...' o 'con más de X años', es la trampa."
+  ]
+ },
+ "au-23-013": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Los servicios que impliquen ejercicio de autoridad inherente a los poderes públicos no pueden ser objeto de este contrato (**art. 17**).",
+   "Es verdadera, así que no se marca. Redacción del proyecto y dirección de obra pueden contratarse juntas si se motiva que separarlas merma la calidad (**art. 308.4**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley dice justo lo contrario: en ningún caso se puede instrumentar la contratación de personal a través del contrato de servicios (**art. 308.2**).",
+   "Es verdadera, así que no se marca. Los contratos complementarios se resuelven en todo caso cuando se resuelve el principal (**art. 313.1.c**)."
+  ],
+  "en_clase": [
+   "No se puede contratar personal a través de un contrato de servicios, ni siquiera en los menores por cuantía. Y al acabar el contrato no hay consolidación como personal de la entidad contratante, en ningún caso. El acceso al empleo público se rige por el EBEP (igualdad, mérito y capacidad), no por la LCSP (apuntes)."
+  ],
+  "truco": [
+   "Contratos de servicios y personal: la respuesta del examen casi siempre es 'en ningún caso'. Si ves 'salvo...' o 'con más de X años', es la trampa."
+  ]
+ },
+ "vo-14-019": {
+  "justificaciones": [
+   "No. Sí pueden contratarse por la Administración. Lo que regula el artículo es qué pasa con los derechos de propiedad intelectual, no una prohibición (**art. 308.1**).",
+   "Es esta. La regla es que el contrato lleva aparejada la cesión del derecho a la Administración, salvo que los pliegos o el documento contractual digan otra cosa (**art. 308.1**).",
+   "No. Siguen siendo contratos de servicios (prestación de hacer: desarrollar y poner a disposición el producto). No se convierten en obras (**art. 308.1**).",
+   "No. Hay una respuesta correcta, la b, así que 'ninguna' no puede serlo (**art. 308.1**)."
+  ],
+  "en_clase": [
+   "Si un ministerio encarga una aplicación a medida, recibe con ella los derechos de propiedad intelectual, salvo que el pliego o el contrato digan otra cosa. Aunque se excluya la cesión, el órgano de contratación puede autorizar el uso a otros entes del sector público (apuntes)."
+  ],
+  "truco": [
+   "Cesión de propiedad intelectual: la regla general es que SÍ se cede a la Administración. La excepción necesita que lo diga el pliego o el contrato. Si una opción invierte la regla, descártala."
+  ]
+ },
+ "pr-51-009": {
+  "justificaciones": [
+   "No. Los pliegos no pueden prever la consolidación: la ley la prohíbe en ningún caso, sin importar el tiempo de servicio (**art. 308.2**).",
+   "No. Tres años tampoco abren la puerta. No hay umbral de antigüedad que permita la consolidación (**art. 308.2**).",
+   "No. Cinco años tampoco. Aunque lleven años con las prórrogas, siguen siendo personal de la empresa contratista (**art. 308.2**).",
+   "Es esta. A la extinción del contrato de servicios no puede producirse en ningún caso la consolidación como personal de la entidad contratante (**art. 308.2**)."
+  ],
+  "en_clase": [
+   "No se puede contratar personal a través de un contrato de servicios, ni siquiera en los menores por cuantía. Y al acabar el contrato no hay consolidación como personal de la entidad contratante, en ningún caso. El acceso al empleo público se rige por el EBEP (igualdad, mérito y capacidad), no por la LCSP (apuntes)."
+  ],
+  "truco": [
+   "Contratos de servicios y personal: la respuesta del examen casi siempre es 'en ningún caso'. Si ves 'salvo...' o 'con más de X años', es la trampa."
+  ]
+ },
+ "pr-51-010": {
+  "justificaciones": [
+   "No. Los motivos de orden técnico que vinculan al empresario a los estudios son del supuesto de proyecto más ejecución de la obra, no de proyecto más dirección (**art. 234.1.a**).",
+   "Es esta. Cabe contratar juntas la redacción del proyecto y la dirección de obra cuando la contratación separada merme la calidad al dificultar la coordinación entre redacción y ejecución, y se motiva en el expediente (**art. 308.4**).",
+   "No. Dimensión excepcional o dificultades técnicas singulares es el segundo supuesto de proyecto más ejecución de la obra (**art. 234.1.b**).",
+   "No. Sí está permitido: la ley admite esta contratación conjunta en el supuesto de merma de calidad (**art. 308.4**)."
+  ],
+  "en_clase": [
+   "En una obra hay tres contratos: redacción del proyecto, dirección de obra y ejecución. Proyecto más dirección de obra, excepcionalmente, si separarlos merma la calidad y dificulta la coordinación, y motivado en el expediente (art. 308.4). Dirección de obra más ejecución, nunca (apuntes)."
+  ],
+  "truco": [
+   "Proyecto + dirección de obra (art. 308.4): el motivo es la merma de calidad por falta de coordinación. Los motivos técnicos y de dimensión excepcional son de proyecto + obra (art. 234), no de este."
+  ]
+ },
+ "pr-62-049": {
+  "justificaciones": [
+   "No. No es imposible: la ley lo permite cuando la contratación separada merme la calidad (**art. 308.4**).",
+   "No. La ley no habla de 'causas excepcionales' justificadas en los pliegos. La causa es concreta: la merma de calidad, y se motiva en el expediente (**art. 308.4**).",
+   "Es esta. Se puede contratar de forma conjunta cuando la contratación separada conllevase una merma en la calidad de las prestaciones (**art. 308.4**).",
+   "No. No depende de los umbrales del contrato menor. El criterio es la calidad y la coordinación entre proyecto y obra (**art. 308.4**)."
+  ],
+  "en_clase": [
+   "En una obra hay tres contratos: redacción del proyecto, dirección de obra y ejecución. Proyecto más dirección de obra, excepcionalmente, si separarlos merma la calidad y dificulta la coordinación, y motivado en el expediente (art. 308.4). Dirección de obra más ejecución, nunca (apuntes)."
+  ],
+  "truco": [
+   "Proyecto + dirección de obra (art. 308.4): el motivo es la merma de calidad por falta de coordinación. Los motivos técnicos y de dimensión excepcional son de proyecto + obra (art. 234), no de este."
+  ]
+ },
+ "pr-62-051": {
+  "justificaciones": [
+   "Es esta. Llevan aparejada la cesión a la Administración, salvo que el contrato o los PCAP dispongan otra cosa (**art. 308.1**).",
+   "No. Está invertida: la regla es la cesión, y la excepción es que se pacte lo contrario (**art. 308.1**).",
+   "No. 'En todo caso' es demasiado: los pliegos o el documento contractual pueden disponer otra cosa (**art. 308.1**).",
+   "No. 'En ningún caso' invierte la regla: normalmente sí llevan aparejada la cesión (**art. 308.1**)."
+  ],
+  "en_clase": [
+   "Si un ministerio encarga una aplicación a medida, recibe con ella los derechos de propiedad intelectual, salvo que el pliego o el contrato digan otra cosa. Aunque se excluya la cesión, el órgano de contratación puede autorizar el uso a otros entes del sector público (apuntes)."
+  ],
+  "truco": [
+   "Cesión de propiedad intelectual: la regla general es que SÍ se cede a la Administración. La excepción necesita que lo diga el pliego o el contrato. Si una opción invierte la regla, descártala."
+  ]
+ }
+}

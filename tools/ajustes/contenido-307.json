@@ -1,0 +1,131 @@
+{
+ "au-23-009": {
+  "justificaciones": [
+   "No. El 3 % es el porcentaje bueno, pero se calcula sobre el precio de adjudicación sin IVA, no con IVA incluido (**art. 307.2**).",
+   "Es esta. Suspensión de la iniciación por causa de la Administración de más de 4 meses: solo 3 % del precio de adjudicación, IVA excluido, por todos los conceptos (**arts. 306.a y 307.2**).",
+   "No. Falla el porcentaje (es 3 %, no 6 %) y el IVA (se excluye) (**art. 307.2**).",
+   "No. El 6 % es el beneficio industrial de la letra b del art. 306, que se aplica a lo ya iniciado y solo sobre lo dejado de realizar (**art. 307.3**)."
+  ],
+  "en_clase": [
+   "La profe lo resume en dos filas. Desistimiento antes de iniciar el suministro, o suspensión de la iniciación por causa de la Administración de más de 4 meses: 3 % del precio de adjudicación. Desistimiento una vez iniciado, o suspensión del suministro de más de 8 meses: 6 % del precio de lo dejado de realizar, como beneficio industrial. Siempre IVA excluido (apuntes)."
+  ],
+  "truco": [
+   "Regla corta: 3 % antes de empezar (sobre todo el precio), 6 % una vez empezado (solo sobre lo que falta). Los plazos que acompañan: 4 meses y 8 meses (el doble).",
+   "Todas las cifras de este artículo son IVA excluido. Una opción con 'IVA incluido' es falsa aunque el porcentaje sea el bueno."
+  ]
+ },
+ "au-23-010": {
+  "justificaciones": [
+   "No. El 3 % es el porcentaje correcto, pero la base excluye el IVA (**art. 307.2**).",
+   "No. Falla en las dos: el porcentaje no es el 6 % y el IVA no se incluye (**art. 307.2**).",
+   "Es esta. Desistimiento antes de iniciar el suministro: 3 % del precio de adjudicación, IVA excluido, por todos los conceptos (**arts. 306.a y 307.2**).",
+   "No. El 6 % es para el desistimiento con el suministro ya iniciado y se calcula solo sobre lo dejado de realizar (**art. 307.3**)."
+  ],
+  "en_clase": [
+   "La profe lo resume en dos filas. Desistimiento antes de iniciar el suministro, o suspensión de la iniciación por causa de la Administración de más de 4 meses: 3 % del precio de adjudicación. Desistimiento una vez iniciado, o suspensión del suministro de más de 8 meses: 6 % del precio de lo dejado de realizar, como beneficio industrial. Siempre IVA excluido (apuntes)."
+  ],
+  "truco": [
+   "Regla corta: 3 % antes de empezar (sobre todo el precio), 6 % una vez empezado (solo sobre lo que falta). Los plazos que acompañan: 4 meses y 8 meses (el doble).",
+   "Todas las cifras de este artículo son IVA excluido. Una opción con 'IVA incluido' es falsa aunque el porcentaje sea el bueno."
+  ]
+ },
+ "au-23-011": {
+  "justificaciones": [
+   "No. Falla el porcentaje (es 6 %, no 3 %) y el IVA (se excluye) (**art. 307.3**).",
+   "No. El 6 % es el porcentaje bueno, pero el IVA no se incluye: la base es sin IVA (**art. 307.3**).",
+   "No. El 3 % es la indemnización del desistimiento antes de iniciar el suministro y se calcula sobre todo el precio (**art. 307.2**).",
+   "Es esta. Desistimiento con la ejecución ya iniciada: 6 % del precio de adjudicación de los suministros dejados de realizar, IVA excluido, como beneficio industrial (**arts. 306.b y 307.3**)."
+  ],
+  "en_clase": [
+   "La profe lo resume en dos filas. Desistimiento antes de iniciar el suministro, o suspensión de la iniciación por causa de la Administración de más de 4 meses: 3 % del precio de adjudicación. Desistimiento una vez iniciado, o suspensión del suministro de más de 8 meses: 6 % del precio de lo dejado de realizar, como beneficio industrial. Siempre IVA excluido (apuntes).",
+   "Lo dejado de realizar es la diferencia entre lo que reflejaba el contrato (con sus modificaciones aprobadas) y lo ya realizado hasta la notificación del desistimiento o de la suspensión (art. 307.3, ampliado en apuntes con el efecto general de pagar siempre lo ya entregado y recibido)."
+  ],
+  "truco": [
+   "Regla corta: 3 % antes de empezar (sobre todo el precio), 6 % una vez empezado (solo sobre lo que falta). Los plazos que acompañan: 4 meses y 8 meses (el doble).",
+   "La base del 3 % es el precio de adjudicación completo. La base del 6 % es solo lo dejado de realizar. Se confunden las bases, no los porcentajes."
+  ]
+ },
+ "of-07-015": {
+  "justificaciones": [
+   "Es esta. Suspensión de la iniciación de más de 4 meses por causa de la Administración: 3 % del precio de adjudicación, IVA excluido (**arts. 306.a y 307.2**).",
+   "No. El 5 % no existe en el suministro. El porcentaje es el 3 % (**art. 307.2**).",
+   "No. El 6 % sobre lo dejado de realizar, como beneficio industrial, es el del desistimiento (o suspensión de más de 8 meses) con el suministro ya iniciado (**art. 307.3**).",
+   "No. El 3 % es correcto, pero con IVA incluido la opción es falsa: se excluye el IVA (**art. 307.2**)."
+  ],
+  "en_clase": [
+   "La profe lo resume en dos filas. Desistimiento antes de iniciar el suministro, o suspensión de la iniciación por causa de la Administración de más de 4 meses: 3 % del precio de adjudicación. Desistimiento una vez iniciado, o suspensión del suministro de más de 8 meses: 6 % del precio de lo dejado de realizar, como beneficio industrial. Siempre IVA excluido (apuntes).",
+   "Atención de la profe: en suministro no hay un 2 %. El 2 % solo existe en obras (demora en la comprobación del replanteo). En suministro y servicios solo hay 3 % y 6 % (apuntes)."
+  ],
+  "truco": [
+   "En suministro no existen el 2 % ni el 5 %. El 2 % es de obras. Si ves 2 % o 5 % en una pregunta de suministro, descártala.",
+   "Todas las cifras de este artículo son IVA excluido. Una opción con 'IVA incluido' es falsa aunque el porcentaje sea el bueno."
+  ]
+ },
+ "vo-14-018": {
+  "justificaciones": [
+   "No. El 2 % no existe en el suministro, es un porcentaje de obras. Aquí es el 3 % (**art. 307.2**).",
+   "Es esta. Desistimiento antes de iniciar el suministro: 3 % del precio de adjudicación, IVA excluido (**art. 307.2**).",
+   "No. El 6 % por lo dejado de realizar, como beneficio industrial, es el desistimiento con el suministro ya iniciado (**art. 307.3**).",
+   "No. Mezcla cosas: el 3 % se aplica sobre todo el precio de adjudicación, y 'suministros dejados de realizar' con beneficio industrial es la fórmula del 6 % (**art. 307.3**)."
+  ],
+  "en_clase": [
+   "La profe lo resume en dos filas. Desistimiento antes de iniciar el suministro, o suspensión de la iniciación por causa de la Administración de más de 4 meses: 3 % del precio de adjudicación. Desistimiento una vez iniciado, o suspensión del suministro de más de 8 meses: 6 % del precio de lo dejado de realizar, como beneficio industrial. Siempre IVA excluido (apuntes).",
+   "Atención de la profe: en suministro no hay un 2 %. El 2 % solo existe en obras (demora en la comprobación del replanteo). En suministro y servicios solo hay 3 % y 6 % (apuntes)."
+  ],
+  "truco": [
+   "La base del 3 % es el precio de adjudicación completo. La base del 6 % es solo lo dejado de realizar. Se confunden las bases, no los porcentajes.",
+   "En suministro no existen el 2 % ni el 5 %. El 2 % es de obras. Si ves 2 % o 5 % en una pregunta de suministro, descártala."
+  ]
+ },
+ "pr-51-007": {
+  "justificaciones": [
+   "No. 6.000 euros es el 3 % de los 200.000 del contrato entero, que sería el caso de desistir antes de iniciar. Aquí ya se ha suministrado (**art. 307.2**).",
+   "Es esta. Desistimiento ya iniciado el suministro: 6 % de lo dejado de realizar, es decir, 7.200 euros (**art. 307.3**).",
+   "No. 12.000 euros es el 6 % de todo el contrato. Falta descontar lo ya suministrado (**art. 307.3**).",
+   "No. 4.800 euros es el 6 % de los 80.000 ya suministrados, y el 6 % se aplica sobre lo que falta, no sobre lo hecho (**art. 307.3**)."
+  ],
+  "en_clase": [
+   "Lo dejado de realizar es la diferencia entre lo que reflejaba el contrato (con sus modificaciones aprobadas) y lo ya realizado hasta la notificación del desistimiento o de la suspensión (art. 307.3, ampliado en apuntes con el efecto general de pagar siempre lo ya entregado y recibido)."
+  ],
+  "truco": [
+   "La base del 3 % es el precio de adjudicación completo. La base del 6 % es solo lo dejado de realizar. Se confunden las bases, no los porcentajes."
+  ],
+  "razona": [
+   "Paso 1: la Administración desiste con la ejecución ya iniciada, así que es el caso del 6 % (**art. 307.3**).",
+   "Paso 2: suministros dejados de realizar = 200.000 menos 80.000 = 120.000 euros.",
+   "Paso 3: 6 % de 120.000 = 7.200 euros, IVA excluido. Los 80.000 ya suministrados se pagan aparte, como precio de lo entregado (**art. 307.1**)."
+  ]
+ },
+ "pr-62-045": {
+  "justificaciones": [
+   "No. El 2 % es la indemnización por demora en la comprobación del replanteo, que solo existe en obras (**art. 246.2**), no en suministro.",
+   "Es esta. Desistimiento antes de iniciar el suministro: 3 % del precio de adjudicación, IVA excluido, por todos los conceptos (**arts. 306.a y 307.2**).",
+   "No. El 5 % no figura en el artículo 307. Solo hay 3 % y 6 % (**art. 307**).",
+   "No. El 6 % es el del desistimiento con el suministro ya iniciado y se calcula solo sobre lo dejado de realizar (**art. 307.3**)."
+  ],
+  "en_clase": [
+   "Atención de la profe: en suministro no hay un 2 %. El 2 % solo existe en obras (demora en la comprobación del replanteo). En suministro y servicios solo hay 3 % y 6 % (apuntes).",
+   "La profe lo resume en dos filas. Desistimiento antes de iniciar el suministro, o suspensión de la iniciación por causa de la Administración de más de 4 meses: 3 % del precio de adjudicación. Desistimiento una vez iniciado, o suspensión del suministro de más de 8 meses: 6 % del precio de lo dejado de realizar, como beneficio industrial. Siempre IVA excluido (apuntes)."
+  ],
+  "truco": [
+   "Regla corta: 3 % antes de empezar (sobre todo el precio), 6 % una vez empezado (solo sobre lo que falta). Los plazos que acompañan: 4 meses y 8 meses (el doble).",
+   "En suministro no existen el 2 % ni el 5 %. El 2 % es de obras. Si ves 2 % o 5 % en una pregunta de suministro, descártala."
+  ]
+ },
+ "pr-66-058": {
+  "justificaciones": [
+   "Es esta. Suspensión de más de 8 meses acordada por la Administración: causa de resolución y 6 % del precio de lo dejado de realizar, como beneficio industrial, IVA excluido (**arts. 306.b y 307.3**).",
+   "No. El 3 % es el de antes de iniciar el suministro (desistimiento o suspensión de la iniciación) y su base es todo el precio (**art. 307.2**).",
+   "No. Es el 3 % de la letra a, que corresponde a antes de iniciar, no a una suspensión de más de 8 meses (**art. 307.2**).",
+   "No. El 6 % es el porcentaje bueno, pero se calcula solo sobre los suministros dejados de realizar, no sobre todo el precio (**art. 307.3**)."
+  ],
+  "en_clase": [
+   "La profe lo resume en dos filas. Desistimiento antes de iniciar el suministro, o suspensión de la iniciación por causa de la Administración de más de 4 meses: 3 % del precio de adjudicación. Desistimiento una vez iniciado, o suspensión del suministro de más de 8 meses: 6 % del precio de lo dejado de realizar, como beneficio industrial. Siempre IVA excluido (apuntes).",
+   "Lo dejado de realizar es la diferencia entre lo que reflejaba el contrato (con sus modificaciones aprobadas) y lo ya realizado hasta la notificación del desistimiento o de la suspensión (art. 307.3, ampliado en apuntes con el efecto general de pagar siempre lo ya entregado y recibido)."
+  ],
+  "truco": [
+   "Regla corta: 3 % antes de empezar (sobre todo el precio), 6 % una vez empezado (solo sobre lo que falta). Los plazos que acompañan: 4 meses y 8 meses (el doble).",
+   "La base del 3 % es el precio de adjudicación completo. La base del 6 % es solo lo dejado de realizar. Se confunden las bases, no los porcentajes."
+  ]
+ }
+}

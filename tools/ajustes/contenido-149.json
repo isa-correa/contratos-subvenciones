@@ -1,0 +1,118 @@
+{
+ "au-14-012": {
+  "justificaciones": [
+   "Es esta. La exclusión solo es posible tras tramitar el procedimiento del art. 149: nunca de plano (**art. 149.1**).",
+   "No. Dice lo contrario: sin trámite no se puede excluir, hay que dar audiencia al licitador (**art. 149.1**).",
+   "No. Inventa una condición: la exclusión no depende de que concurran otros licitadores (**art. 149.1**).",
+   "No. Convierte la exclusión en obligación. La ley no obliga a excluir: solo la permite si, tras el procedimiento, la oferta no puede cumplirse (**art. 149.1 y 149.6**)."
+  ],
+  "en_clase": [
+   "Nunca se excluye una oferta directamente por anormalmente baja: antes hay que tramitar el procedimiento legal y escuchar al licitador (apuntes).",
+   "Audiencia: se requiere al licitador, con plazo suficiente, que justifique y desglose razonada y detalladamente el bajo nivel de precios o costes. Si no convence, el órgano de contratación la excluye y adjudica a la mejor oferta no anormal. Si convence, adjudica, pero con seguimiento pormenorizado de la ejecución (apuntes)."
+  ],
+  "truco": [
+   "Anormalmente baja: 'solo previa tramitación del procedimiento'. Cualquier opción que diga 'excluirá sin trámite' o 'deberá excluir' es falsa."
+  ]
+ },
+ "au-14-015": {
+  "justificaciones": [
+   "No. Falla el 'en todo caso': la función es de la mesa de contratación y solo en su defecto del órgano de contratación (**art. 149.2**).",
+   "Es esta. La mesa de contratación o, en su defecto, el órgano de contratación identifica las ofertas con presunción de anormalidad (**art. 149.2**).",
+   "No. El responsable del contrato actúa en la ejecución y no tiene esta función en la licitación (**art. 149.2**).",
+   "No. Tiene el orden invertido: primero la mesa de contratación, después, en su defecto, el órgano de contratación (**art. 149.2**)."
+  ],
+  "en_clase": [
+   "Identifica las ofertas con presunción de anormalidad la mesa de contratación o, en su defecto, el órgano de contratación. Los parámetros los fijan los pliegos (apuntes)."
+  ],
+  "truco": [
+   "Orden de los órganos: primero la mesa de contratación, en su defecto el órgano de contratación. La mesa identifica y propone, el órgano de contratación rechaza."
+  ]
+ },
+ "of-05-010": {
+  "justificaciones": [
+   "No. Con un solo licitador su oferta también puede ser anormalmente baja. Que el contrato pueda quedar desierto no la libra del procedimiento (**art. 149**).",
+   "Es esta. Si el órgano identifica una oferta en presunción de anormalidad, requiere al licitador, con plazo suficiente, para que justifique y desglose el bajo nivel de precios (**art. 149.4**).",
+   "No. La mesa debe motivar la propuesta de aceptación o rechazo, y en ningún caso se acepta la oferta sin propuesta motivada (**art. 149.6**).",
+   "No. Está al revés: la anormalidad es por baja, es decir, oferta inferior al presupuesto. Superar el presupuesto no define una oferta como anormalmente baja (**art. 149.2**)."
+  ],
+  "en_clase": [
+   "Audiencia: se requiere al licitador, con plazo suficiente, que justifique y desglose razonada y detalladamente el bajo nivel de precios o costes. Si no convence, el órgano de contratación la excluye y adjudica a la mejor oferta no anormal. Si convence, adjudica, pero con seguimiento pormenorizado de la ejecución (apuntes).",
+   "Art. 85 RGLCAP, precio como único criterio: con 1 licitador, anormal la oferta inferior al PBL en más de 25 puntos (PBL 100.000, por debajo de 75.000). Con 2, inferior a la otra oferta en más de 20 puntos. Con 3 o más, inferior a la media en más de 10 puntos (apuntes)."
+  ],
+  "truco": [
+   "Un solo licitador y solo precio: 25 puntos por debajo del PBL. Calcula PBL x 0,75. Las ofertas por encima del PBL nunca son anormalmente bajas."
+  ]
+ },
+ "pr-29-001": {
+  "justificaciones": [
+   "Es esta. Con un único licitador y el precio como único criterio, es anormal la oferta inferior al PBL en más de 25 puntos: 100.000 x 0,75 = 75.000 (**art. 149 y art. 85 RGLCAP**).",
+   "No. 80.000 sería una baja del 20 %, que no alcanza el umbral de 25 puntos (**art. 85 RGLCAP**).",
+   "No. 90.000 es una baja del 10 %, muy lejos del umbral (**art. 85 RGLCAP**).",
+   "No. 100.000 es el propio presupuesto base de licitación, sin baja alguna (**art. 85 RGLCAP**)."
+  ],
+  "ojo": "El porcentaje no está en la LCSP: lo fija el Reglamento general (art. 85 RGLCAP) para el caso de un solo licitador y precio como único criterio.",
+  "en_clase": [
+   "Art. 85 RGLCAP, precio como único criterio: con 1 licitador, anormal la oferta inferior al PBL en más de 25 puntos (PBL 100.000, por debajo de 75.000). Con 2, inferior a la otra oferta en más de 20 puntos. Con 3 o más, inferior a la media en más de 10 puntos (apuntes)."
+  ],
+  "truco": [
+   "Un solo licitador y solo precio: 25 puntos por debajo del PBL. Calcula PBL x 0,75. Las ofertas por encima del PBL nunca son anormalmente bajas."
+  ],
+  "razona": [
+   "Paso 1: un solo licitador y el precio es el único criterio, sin parámetros en los pliegos, así que valen los reglamentarios.",
+   "Paso 2: se presume anormal la oferta inferior al PBL en más de 25 unidades porcentuales.",
+   "Paso 3: 100.000 x 0,75 = 75.000. Anormal por debajo de 75.000 euros."
+  ]
+ },
+ "pr-29-002": {
+  "justificaciones": [
+   "No. La mesa identifica y propone, pero el rechazo lo decide el órgano de contratación a propuesta motivada de la mesa (**art. 149.6**).",
+   "No. El plazo para justificar es el que se considere suficiente: la ley no fija un mínimo de diez días hábiles (**art. 149.4**).",
+   "No. La garantía complementaria es una posibilidad que puede prever el pliego (hasta un 5 % más), no una obligación en todo caso (**art. 107.2**).",
+   "Es esta. Con varios criterios de adjudicación, los pliegos fijan los parámetros objetivos de anormalidad, referidos a la oferta considerada en su conjunto (**art. 149.2.b**)."
+  ],
+  "en_clase": [
+   "Con un solo criterio, el precio, se aplican los parámetros reglamentarios (art. 85 RGLCAP) salvo que los pliegos digan otra cosa. Con varios criterios, se estará a lo que establezcan los pliegos, referidos a la oferta en su conjunto (apuntes).",
+   "Si se adjudica a una oferta que estuvo en presunción de anormalidad, el pliego puede prever garantía complementaria de hasta otro 5 % (art. 107.2, apuntes)."
+  ],
+  "truco": [
+   "El plazo para justificar es 'suficiente', sin cifra legal. Si una opción da un mínimo de 10 días hábiles, es trampa.",
+   "Garantía complementaria tras una oferta anormal: es una posibilidad del pliego (hasta un 5 % más), no una obligación en todo caso."
+  ]
+ },
+ "pr-53-001": {
+  "justificaciones": [
+   "No. 140.000 no es el umbral: con un solo licitador es 25 puntos por debajo del PBL (**art. 85.1 RGLCAP**).",
+   "Es esta. Con un solo licitador es anormal la oferta inferior al PBL en más de 25 puntos: 200.000 x 0,75 = 150.000, y la oferta de 148.000 es menor (**art. 149.2 y art. 85.1 RGLCAP**).",
+   "No. 160.000 sería una baja de 20 puntos, que es el umbral del caso de dos licitadores, no de uno (**art. 85.1 RGLCAP**).",
+   "No. 180.000 sería una baja de solo 10 puntos, el umbral de tres o más licitadores respecto de la media (**art. 85.1 RGLCAP**)."
+  ],
+  "ojo": "El PCAP no fija parámetros propios, por lo que valen los reglamentarios del art. 85 del RGLCAP.",
+  "en_clase": [
+   "Art. 85 RGLCAP, precio como único criterio: con 1 licitador, anormal la oferta inferior al PBL en más de 25 puntos (PBL 100.000, por debajo de 75.000). Con 2, inferior a la otra oferta en más de 20 puntos. Con 3 o más, inferior a la media en más de 10 puntos (apuntes)."
+  ],
+  "truco": [
+   "Un solo licitador y solo precio: 25 puntos por debajo del PBL. Calcula PBL x 0,75. Las ofertas por encima del PBL nunca son anormalmente bajas."
+  ],
+  "razona": [
+   "Paso 1: un solo licitador (OBOE), PBL de 200.000 euros y sin parámetros propios en el PCAP.",
+   "Paso 2: aplica el art. 85 RGLCAP: anormal si es inferior al PBL en más de 25 puntos.",
+   "Paso 3: 200.000 x 0,75 = 150.000. La oferta de 148.000 está por debajo, así que es anormal."
+  ]
+ },
+ "pr-53-002": {
+  "justificaciones": [
+   "No. Ser el único licitador no impide el control: justo para ese caso el reglamento prevé un umbral de anormalidad (**art. 149 y art. 85 RGLCAP**).",
+   "No. Que el precio sea el único criterio no libra de nada: la anormalidad se controla igual y hasta tiene parámetros reglamentarios (**art. 149.2.a**).",
+   "No. La mesa identifica y propone, pero la exclusión la acuerda el órgano de contratación (**art. 149.6**).",
+   "Es esta. Se puede excluir, previa tramitación del procedimiento del art. 149, con audiencia al licitador para que justifique su oferta (**art. 149.1 y 149.4**)."
+  ],
+  "en_clase": [
+   "Nunca se excluye una oferta directamente por anormalmente baja: antes hay que tramitar el procedimiento legal y escuchar al licitador (apuntes).",
+   "Audiencia: se requiere al licitador, con plazo suficiente, que justifique y desglose razonada y detalladamente el bajo nivel de precios o costes. Si no convence, el órgano de contratación la excluye y adjudica a la mejor oferta no anormal. Si convence, adjudica, pero con seguimiento pormenorizado de la ejecución (apuntes)."
+  ],
+  "truco": [
+   "Anormalmente baja: 'solo previa tramitación del procedimiento'. Cualquier opción que diga 'excluirá sin trámite' o 'deberá excluir' es falsa.",
+   "Orden de los órganos: primero la mesa de contratación, en su defecto el órgano de contratación. La mesa identifica y propone, el órgano de contratación rechaza."
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "of-03-005": {
+  "justificaciones": [
+   "No. La ley no exige una certificación firmada por los socios. Los medios son documentos de constitución inscritos (**art. 84.1**).",
+   "No. Un acta del Consejo de Administración declarando la capacidad para un contrato concreto no es medio de acreditación. La capacidad se prueba con documentos de constitución, no con declaraciones de la propia empresa (**art. 84.1**).",
+   "Es esta. Se acredita con la escritura o documento de constitución, los estatutos o el acta fundacional, inscritos en su caso en el registro que corresponda (**art. 84.1**).",
+   "No. Una declaración jurada del Presidente no basta para una empresa española. La declaración jurada solo aparece, como alternativa, para empresas de la UE o del EEE (**art. 84.2**)."
+  ],
+  "en_clase": [
+   "Las personas jurídicas acreditan su capacidad de obrar con la escritura o documento de constitución, los estatutos o el acta fundacional, siempre debidamente inscritos en el registro que corresponda (normalmente el Registro Mercantil) (apuntes)."
+  ],
+  "truco": [
+   "Capacidad de obrar de una persona jurídica = documentos de constitución inscritos (escritura, estatutos, acta fundacional). Declaraciones, actas o certificados de socios son trampa."
+  ]
+ },
+ "of-03-011": {
+  "justificaciones": [
+   "Es esta. La capacidad de obrar de una persona jurídica española se acredita con la escritura o documento de constitución, los estatutos o el acta fundacional (**art. 84.1**).",
+   "No. La clasificación no acredita capacidad de obrar, sino solvencia. Además, en obras la clasificación es requisito indispensable a partir de 500.000 euros, no por debajo (**art. 77.1.a**).",
+   "No. La clasificación acredita solvencia, no capacidad de obrar, y en los contratos de servicios no es exigible (**art. 77.1.b**).",
+   "No. El volumen anual de negocios es un medio de acreditar la solvencia económica y financiera, no la capacidad de obrar (**art. 87.1.a**)."
+  ],
+  "en_clase": [
+   "Las personas jurídicas acreditan su capacidad de obrar con la escritura o documento de constitución, los estatutos o el acta fundacional, siempre debidamente inscritos en el registro que corresponda (normalmente el Registro Mercantil) (apuntes)."
+  ],
+  "truco": [
+   "Capacidad de obrar de una persona jurídica = documentos de constitución inscritos (escritura, estatutos, acta fundacional). Declaraciones, actas o certificados de socios son trampa.",
+   "No mezcles: capacidad de obrar (art. 84) se acredita con documentos de constitución. Solvencia (arts. 87 y siguientes) con volumen de negocios, seguro, títulos o clasificación."
+  ]
+ },
+ "vo-03-001": {
+  "justificaciones": [
+   "No. Una declaración jurada del Presidente no basta para acreditar la capacidad de obrar de una persona jurídica (**art. 84.1**).",
+   "No. La ley no pide certificación de todos los socios. Pide documentos de constitución inscritos (**art. 84.1**).",
+   "No. Un acta del Consejo de Administración para un contrato concreto no acredita la capacidad de obrar (**art. 84.1**).",
+   "Es esta. Escritura o documento de constitución, estatutos o acta fundacional, inscritos en el registro público que corresponda (**art. 84.1**)."
+  ],
+  "en_clase": [
+   "Las personas jurídicas acreditan su capacidad de obrar con la escritura o documento de constitución, los estatutos o el acta fundacional, siempre debidamente inscritos en el registro que corresponda (normalmente el Registro Mercantil) (apuntes)."
+  ],
+  "truco": [
+   "Capacidad de obrar de una persona jurídica = documentos de constitución inscritos (escritura, estatutos, acta fundacional). Declaraciones, actas o certificados de socios son trampa."
+  ]
+ },
+ "vo-09-023": {
+  "justificaciones": [
+   "No. Sí se inscriben: los acuerdos de clasificación de las Comisiones Clasificadoras del Estado se inscriben de oficio (**art. 81**).",
+   "No. Los acuerdos del Estado van al registro oficial estatal, el ROLECSP, no a los registros de todas las Comunidades Autónomas (**art. 81**).",
+   "No. La inscripción no depende de que lo pida la empresa: es de oficio (**art. 81**).",
+   "Es esta. Se inscriben de oficio en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (**art. 81**)."
+  ],
+  "ojo": "El enunciado está catalogado como art. 84, pero la inscripción de oficio de los acuerdos de clasificación está en el art. 81 (el art. 84 es la capacidad de obrar). Compruébalo en la ley.",
+  "en_clase": [
+   "Las clasificaciones se inscriben en el ROLECSP. Las de las Comisiones Clasificadoras del Estado se inscriben de oficio directamente en él. Las de las Comunidades Autónomas se inscriben de oficio en su registro autonómico y se comunican al ROLECSP (apuntes del art. 81)."
+  ],
+  "truco": [
+   "Las clasificaciones del Estado se inscriben DE OFICIO en el ROLECSP. No es a instancia de parte ni en los registros de todas las Comunidades Autónomas."
+  ],
+  "precepto": "art. 81"
+ },
+ "vo-10-001": {
+  "justificaciones": [
+   "Es esta. Los empresarios extranjeros que no son de la UE ni del EEE acreditan su capacidad con informe de la Misión Diplomática Permanente de España en su Estado (**art. 84.3**).",
+   "No. La inscripción en el registro del Estado donde están establecidos es la vía de los empresarios de la UE o del EEE, que es justo lo que excluye el enunciado (**art. 84.2**).",
+   "No. Escritura o estatutos inscritos es la vía de las personas jurídicas españolas (**art. 84.1**).",
+   "No. La oficina consular es alternativa a la misión diplomática, pero tiene que ser la de cuyo ámbito territorial radique el domicilio de la empresa, no el del órgano de contratación (**art. 84.3**)."
+  ],
+  "en_clase": [
+   "Empresas no comunitarias: acreditan con un informe de un órgano español, la misión diplomática permanente o la oficina consular de España en el país donde radique la empresa. Ese informe debe constatar también la reciprocidad (apuntes).",
+   "Empresas comunitarias (UE o EEE): acreditan según la legislación de su propio Estado, por inscripción en el registro de su país o por declaración jurada o certificado (apuntes)."
+  ],
+  "truco": [
+   "Tres vías, tres colectivos: españolas, escritura inscrita (84.1). UE o EEE, registro de su Estado o declaración jurada (84.2). Resto, informe de la Misión Diplomática u Oficina Consular (84.3)."
+  ]
+ },
+ "pr-21-001": {
+  "justificaciones": [
+   "No. La eslovena (UE) y la islandesa (EEE) acreditan su capacidad por inscripción en el registro de su Estado o con declaración jurada o certificado (**art. 84.2**). Solo la japonesa necesita informe.",
+   "No. Islandia pertenece al EEE y se trata como la UE: acredita por registro de su Estado, sin informe consular (**art. 84.2**).",
+   "Es esta. Solo la japonesa, que no es de la UE ni del EEE, aporta informe de la Misión Diplomática Permanente u Oficina Consular del lugar de su domicilio (**art. 84.3**).",
+   "No. La japonesa sí necesita el informe, pero la islandesa no, por ser del EEE (**art. 84.2**)."
+  ],
+  "en_clase": [
+   "Empresas comunitarias (UE o EEE): acreditan según la legislación de su propio Estado, por inscripción en el registro de su país o por declaración jurada o certificado (apuntes).",
+   "Empresas no comunitarias: acreditan con un informe de un órgano español, la misión diplomática permanente o la oficina consular de España en el país donde radique la empresa. Ese informe debe constatar también la reciprocidad (apuntes)."
+  ],
+  "truco": [
+   "Islandia, Noruega y Liechtenstein están en el EEE: se tratan como la UE. Solo Japón, EE. UU., etc. necesitan el informe consular.",
+   "Tres vías, tres colectivos: españolas, escritura inscrita (84.1). UE o EEE, registro de su Estado o declaración jurada (84.2). Resto, informe de la Misión Diplomática u Oficina Consular (84.3)."
+  ],
+  "razona": [
+   "Paso 1: Eslovenia es de la UE, así que su empresa acredita con registro de su Estado o declaración jurada (art. 84.2).",
+   "Paso 2: Islandia es del EEE, mismo régimen que la UE (art. 84.2).",
+   "Paso 3: Japón no es de la UE ni del EEE, así que necesita informe de la Misión Diplomática u Oficina Consular (art. 84.3). Solo la japonesa."
+  ]
+ },
+ "pr-27-021": {
+  "justificaciones": [
+   "No. Un seguro de responsabilidad civil acredita solvencia económica y financiera, no capacidad de obrar (**art. 87.1.b**).",
+   "Es esta. La capacidad de obrar de las personas jurídicas españolas se acredita con la escritura o documento de constitución inscrito en el registro que corresponda (**art. 84.1**).",
+   "No. La clasificación acredita solvencia, no capacidad de obrar (**art. 77.1.a**).",
+   "No. Los títulos académicos y profesionales son un medio de solvencia técnica o profesional, no de capacidad de obrar (**arts. 88.1.c y 90.1.e**)."
+  ],
+  "en_clase": [
+   "Las personas jurídicas acreditan su capacidad de obrar con la escritura o documento de constitución, los estatutos o el acta fundacional, siempre debidamente inscritos en el registro que corresponda (normalmente el Registro Mercantil) (apuntes)."
+  ],
+  "truco": [
+   "Capacidad de obrar de una persona jurídica = documentos de constitución inscritos (escritura, estatutos, acta fundacional). Declaraciones, actas o certificados de socios son trampa.",
+   "No mezcles: capacidad de obrar (art. 84) se acredita con documentos de constitución. Solvencia (arts. 87 y siguientes) con volumen de negocios, seguro, títulos o clasificación."
+  ]
+ }
+}

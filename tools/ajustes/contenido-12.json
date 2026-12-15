@@ -1,0 +1,100 @@
+{
+ "au-02-002": {
+  "justificaciones": [
+   "Es esta. El contrato de gestión de servicio público era una figura de la ley anterior: la LCSP la sustituyó por la concesión de servicios y no aparece en el art. 12 (**art. 12.1**).",
+   "No. El contrato de obras sí está incluido entre los tipos del art. 12 (**art. 12.1**).",
+   "No. La concesión de obras sí está incluida en el art. 12 (**art. 12.1**).",
+   "No. La concesión de servicios sí está incluida: es la figura que sustituyó a la gestión de servicio público (**art. 12.1**)."
+  ],
+  "en_clase": [
+   "Los cinco tipos contractuales que se califican por los arts. 13 a 17: obras, concesión de obras, concesión de servicios, suministro y servicios. El resto de contratos del sector público se califican por las normas administrativas o privadas que les sean aplicables (apuntes)."
+  ],
+  "truco": [
+   "Cinco tipos del art. 12: O-C-C-S-S (obras, concesión de obras, concesión de servicios, suministro, servicios). Si una lista tiene 'mixtos', 'concesión' a secas o 'gestión de servicio público', está mal."
+  ]
+ },
+ "au-02-007": {
+  "justificaciones": [
+   "Es esta. La compraventa es un negocio civil, no un tipo contractual de la LCSP. Para adquirir bienes muebles el contrato típico es el de suministro (**arts. 12 y 16**).",
+   "No. La concesión de servicios es un contrato típico (**art. 15**).",
+   "No. El suministro es un contrato típico (**art. 16**).",
+   "No. El contrato de servicios es un contrato típico (**art. 17**)."
+  ],
+  "en_clase": [
+   "La LCSP los regula en este orden: obras (13), concesión de obras (14), concesión de servicios (15), suministro (16) y servicios (17). Los contratos mixtos van aparte, en el art. 18 (apuntes)."
+  ],
+  "truco": [
+   "Cinco tipos del art. 12: O-C-C-S-S (obras, concesión de obras, concesión de servicios, suministro, servicios). Si una lista tiene 'mixtos', 'concesión' a secas o 'gestión de servicio público', está mal."
+  ]
+ },
+ "au-02-011": {
+  "justificaciones": [
+   "No. Falta la concesión de servicios: el art. 12 enumera dos concesiones, no una (**art. 12.1**).",
+   "Es esta. El art. 12.1 enumera cinco tipos: obras, concesión de obras, concesión de servicios, suministro y servicios (**art. 12.1**).",
+   "No. Faltan las dos concesiones, de obras y de servicios (**art. 12.1**).",
+   "No. Los mixtos no son un tipo más de esta clasificación: se regulan aparte, en el art. 18. Y 'concesión' no es un tipo único, son dos (**arts. 12.1 y 18**)."
+  ],
+  "en_clase": [
+   "Los cinco tipos contractuales que se califican por los arts. 13 a 17: obras, concesión de obras, concesión de servicios, suministro y servicios. El resto de contratos del sector público se califican por las normas administrativas o privadas que les sean aplicables (apuntes)."
+  ],
+  "truco": [
+   "Cinco tipos del art. 12: O-C-C-S-S (obras, concesión de obras, concesión de servicios, suministro, servicios). Si una lista tiene 'mixtos', 'concesión' a secas o 'gestión de servicio público', está mal."
+  ]
+ },
+ "vo-01-001": {
+  "justificaciones": [
+   "No. Los hábiles solo se cuentan cuando la ley lo dice expresamente. Si no, los plazos por días son naturales (**DA 12.ª**).",
+   "Es esta. Los plazos por días se entienden naturales, así que no se excluyen los inhábiles (**DA 12.ª**).",
+   "No. Excluir sábados, domingos y festivos es la forma de contar los días hábiles, y aquí son naturales (**DA 12.ª**).",
+   "No. Excluir solo sábados y domingos tampoco: en días naturales no se excluye ningún día (**DA 12.ª**)."
+  ],
+  "en_clase": [
+   "Los plazos por días de la LCSP son naturales, salvo que la ley diga expresamente que son hábiles. Si el último día es inhábil, se prorroga al primer hábil siguiente. Es la regla inversa a la de la Ley 39/2015 (apuntes)."
+  ],
+  "truco": [
+   "Plazo en días en la LCSP: naturales, salvo que diga 'hábiles'. Si el enunciado dice 'el precepto no establece lo contrario', son naturales. Y si acaba en inhábil, se prorroga, no se adelanta."
+  ]
+ },
+ "vo-01-011": {
+  "justificaciones": [
+   "No. El contrato mixto no es un tipo que se califique por esa sección: va aparte, en el art. 18 (**arts. 12 y 18**).",
+   "No. La 'concesión pública' no existe como tipo: son dos concesiones distintas, de obras y de servicios (**art. 12.1**).",
+   "Es esta. Obras, concesión de obras, concesión de servicios, suministro y servicios (**art. 12.1**).",
+   "No. Incluye 'mixtos' y 'concesión' sin distinguir entre obras y servicios, y el art. 12 distingue las dos (**art. 12.1**)."
+  ],
+  "en_clase": [
+   "Los cinco tipos contractuales que se califican por los arts. 13 a 17: obras, concesión de obras, concesión de servicios, suministro y servicios. El resto de contratos del sector público se califican por las normas administrativas o privadas que les sean aplicables (apuntes)."
+  ],
+  "truco": [
+   "Cinco tipos del art. 12: O-C-C-S-S (obras, concesión de obras, concesión de servicios, suministro, servicios). Si una lista tiene 'mixtos', 'concesión' a secas o 'gestión de servicio público', está mal."
+  ]
+ },
+ "pr-12-001": {
+  "justificaciones": [
+   "Es esta. Son 35 días naturales y, si el último cae en inhábil, se prorroga al primer hábil siguiente (**DA 12.ª**).",
+   "No. Los días son naturales, pero si el último es inhábil el plazo no acaba ese día: se prorroga (**DA 12.ª**).",
+   "No. Los días no son hábiles: el art. 156 no lo dice, así que son naturales (**DA 12.ª**).",
+   "No. Falla en las dos cosas: no son hábiles y el plazo no termina en el inhábil, se prorroga (**DA 12.ª**)."
+  ],
+  "en_clase": [
+   "Los plazos por días de la LCSP son naturales, salvo que la ley diga expresamente que son hábiles. Si el último día es inhábil, se prorroga al primer hábil siguiente. Es la regla inversa a la de la Ley 39/2015 (apuntes)."
+  ],
+  "truco": [
+   "Plazo en días en la LCSP: naturales, salvo que diga 'hábiles'. Si el enunciado dice 'el precepto no establece lo contrario', son naturales. Y si acaba en inhábil, se prorroga, no se adelanta."
+  ],
+  "razona": [
+   "Paso 1: busca si el precepto dice 'hábiles'. El plazo de 35 días de las proposiciones no lo dice.",
+   "Paso 2: sin esa indicación, son días naturales (DA 12.ª).",
+   "Paso 3: si el último día es inhábil, se prorroga al primer hábil siguiente."
+  ]
+ },
+ "pr-56-010": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Las comunidades autónomas y las corporaciones locales pueden ser entidades colaboradoras de las subvenciones de la AGE y de sus organismos públicos (**art. 12.3 LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley no exige estar inscrita en la BDNS para ser entidad colaboradora: la BDNS recoge información de las subvenciones y los requisitos están en las bases y en el art. 13 LGS (**arts. 13 y 20 LGS**)."
+  ],
+  "truco": [
+   "Cuidado con el número: art. 12 LGS son las entidades colaboradoras, no los tipos de contrato de la LCSP. En 'indique la incorrecta', desconfía de la opción que añade un requisito (como una inscripción) que la ley no menciona."
+  ]
+ }
+}

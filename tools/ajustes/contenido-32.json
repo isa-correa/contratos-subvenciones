@@ -1,0 +1,111 @@
+{
+ "of-02-009": {
+  "justificaciones": [
+   "Es esta. El documento de formalización del encargo se publica cuando el importe supera 50.000 euros, IVA excluido (**art. 32.6.b**, que remite al **art. 63.6**).",
+   "No. Los 5.000 euros no son el umbral de los encargos: sirven de excepción a la publicación trimestral de contratos menores y además aquí se habla de formalización (**art. 63.4**).",
+   "No. La cifra de 50.000 euros es correcta, pero el importe se cuenta sin IVA, no con IVA incluido (**art. 63.6**).",
+   "No. Falla en las dos cosas: ni el umbral es de 5.000 euros ni el IVA va incluido (**art. 63.6**)."
+  ],
+  "truco": [
+   "Encargos: se publican si superan 50.000 euros, IVA excluido. El 5.000 es otra cosa (contratos menores) y el IVA incluido es trampa clásica."
+  ]
+ },
+ "vo-01-038": {
+  "justificaciones": [
+   "No. La compensación no se mide por precios de mercado: el medio propio recibe una compensación tarifaria que cubre costes reales, sin lucro (**art. 32.2.a**).",
+   "Es esta. La compensación se fija por tarifas aprobadas por la entidad pública de la que depende el medio propio personificado (**art. 32.2.a**).",
+   "No. La ley habla de tarifas, no de una metodología de costes simplificados, y quien las aprueba no es el propio medio (**art. 32.2.a**).",
+   "No. Acierta con 'tarifas', pero las aprueba la entidad pública de la que depende el medio propio, no el propio medio. Quien cobra no puede fijar lo que cobra (**art. 32.2.a**)."
+  ],
+  "en_clase": [
+   "El medio propio no cobra precio de mercado sino una compensación tarifaria, fijada por la Administración de la que depende y calculada según el coste real de la prestación, sin lucro (apuntes)."
+  ],
+  "truco": [
+   "Compensación: tarifas aprobadas por la entidad pública de la que depende el medio propio. Si la opción dice 'aprobadas por el propio medio' o 'precios de mercado', falsa."
+  ]
+ },
+ "vo-01-039": {
+  "justificaciones": [
+   "Es esta. El encargo no es un contrato, pero sí está regulado en la ley, que fija sus requisitos y obligaciones de publicidad (**art. 32.6**).",
+   "No. Dice que sí son contratos, y la ley dice expresamente lo contrario (**art. 32.1 y 32.6**).",
+   "No. Acierta en que no son contratos, pero falla al decir que están excluidos de la ley: el propio art. 32 los regula (**art. 32.6**).",
+   "No. Falla en las dos cosas: no son contratos y además sí los regula la LCSP (**art. 32**)."
+  ],
+  "en_clase": [
+   "El encargo no es un contrato: no hay dos voluntades independientes, el poder adjudicador ordena a su propia empresa (apuntes)."
+  ],
+  "truco": [
+   "Truco: 'no es contrato' no es lo mismo que 'está excluido'. Un encargo queda fuera del concepto de contrato, pero dentro del articulado de la LCSP."
+  ]
+ },
+ "vo-08-024": {
+  "justificaciones": [
+   "Es esta. Primer requisito: el poder adjudicador puede conferirle encargos de ejecución obligatoria, siguiendo instrucciones fijadas unilateralmente (control análogo) (**art. 32.2.a**).",
+   "No. No se exige la totalidad de la actividad, sino más del 80 % (**art. 32.2.b**).",
+   "No. Para un ente de derecho privado, la totalidad de su capital o patrimonio debe ser público. El 80 % es el requisito de actividad, no de capital (**art. 32.2.c**).",
+   "No. La condición debe reconocerse expresamente en estatutos o acto de creación, no tácitamente (**art. 32.2.d**)."
+  ],
+  "en_clase": [
+   "La profe da cuatro requisitos del medio propio personificado: control análogo (el poder adjudicador puede conferirle encargos de ejecución obligatoria, como a sus propios servicios), más del 80 % de la actividad para los poderes adjudicadores que lo controlan, capital 100 % público si es de derecho privado, y condición expresa en sus estatutos (apuntes)."
+  ],
+  "truco": [
+   "Capital: 100 % público (la totalidad), no el 80 %. El 80 % es de actividad, no de capital. Se mezclan en el examen.",
+   "Condición de medio propio: expresa en estatutos o acto de creación. 'Tácita' o 'presunta' es siempre falso."
+  ]
+ },
+ "pr-12-030": {
+  "justificaciones": [
+   "No. No se exige la totalidad de la actividad: basta con más del 80 % (**art. 32.2.b**).",
+   "Es esta. Más del 80 % de la actividad debe llevarse a cabo en los cometidos confiados por el poder adjudicador que hace el encargo y lo controla (**art. 32.2.b**).",
+   "No. El 70 % no es el umbral legal. La ley dice 'más del 80 %' (**art. 32.2.b**).",
+   "No. El 50 % tampoco: el umbral es más alto, más del 80 % (**art. 32.2.b**)."
+  ],
+  "en_clase": [
+   "La profe da cuatro requisitos del medio propio personificado: control análogo (el poder adjudicador puede conferirle encargos de ejecución obligatoria, como a sus propios servicios), más del 80 % de la actividad para los poderes adjudicadores que lo controlan, capital 100 % público si es de derecho privado, y condición expresa en sus estatutos (apuntes)."
+  ],
+  "truco": [
+   "Siempre 'más del 80 %', nunca 'el 100 %' ni 70 o 50. Si ves 'la totalidad' en actividad, es trampa. Y el 80 se mide sobre los tres ejercicios anteriores a la formalización del encargo."
+  ]
+ },
+ "pr-22-032": {
+  "justificaciones": [
+   "No. Más del 50 % se queda muy corto: el umbral legal es más del 80 % (**art. 32.2.b**).",
+   "No. Más del 70 % tampoco llega: la ley exige más del 80 % (**art. 32.2.b**).",
+   "Es esta. Más del 80 % de la actividad debe hacerse en los cometidos confiados por la AGE o por personas jurídicas que ella controla (**art. 32.2.b**).",
+   "No. No se exige el 100 %: pedir la totalidad sería más duro que la ley, que se conforma con más del 80 % (**art. 32.2.b**)."
+  ],
+  "en_clase": [
+   "TRAGSA cumple los cuatro requisitos porque casi toda su actividad es para Administraciones. RENFE no es medio propio de nadie porque no llega al 80 %: trabaja sobre todo para el público en general (apuntes).",
+   "La profe da cuatro requisitos del medio propio personificado: control análogo (el poder adjudicador puede conferirle encargos de ejecución obligatoria, como a sus propios servicios), más del 80 % de la actividad para los poderes adjudicadores que lo controlan, capital 100 % público si es de derecho privado, y condición expresa en sus estatutos (apuntes)."
+  ],
+  "truco": [
+   "Siempre 'más del 80 %', nunca 'el 100 %' ni 70 o 50. Si ves 'la totalidad' en actividad, es trampa. Y el 80 se mide sobre los tres ejercicios anteriores a la formalización del encargo."
+  ]
+ },
+ "pr-65-023": {
+  "justificaciones": [
+   "No. Mayor del 40 % no es el umbral. El mínimo es más del 80 % (**art. 32.2.b**).",
+   "No. Mayor del 60 % tampoco: es más del 80 % (**art. 32.2.b**).",
+   "No. Mayor del 70 % se queda corto: la ley pide más del 80 % (**art. 32.2.b**).",
+   "Es esta. Más del 80 % de las actividades del ente destinatario del encargo, en los cometidos confiados por el poder adjudicador que hace el encargo (**art. 32.2.b**)."
+  ],
+  "en_clase": [
+   "La profe da cuatro requisitos del medio propio personificado: control análogo (el poder adjudicador puede conferirle encargos de ejecución obligatoria, como a sus propios servicios), más del 80 % de la actividad para los poderes adjudicadores que lo controlan, capital 100 % público si es de derecho privado, y condición expresa en sus estatutos (apuntes)."
+  ],
+  "truco": [
+   "Siempre 'más del 80 %', nunca 'el 100 %' ni 70 o 50. Si ves 'la totalidad' en actividad, es trampa. Y el 80 se mide sobre los tres ejercicios anteriores a la formalización del encargo."
+  ]
+ },
+ "pr-69-010": {
+  "justificaciones": [
+   "No. La relación de causalidad se analiza en el procedimiento de responsabilidad patrimonial, no se descarta de entrada. Además, sin ella no hay indemnización (**art. 32 Ley 40/2015**, cita de memoria).",
+   "No. El enunciado que ves no dice que el vado estuviera señalizado, así que no puedes apoyarte en un dato que no aparece (**art. 32 Ley 40/2015**).",
+   "No. Es contradictoria: aunque el daño sea evaluable económicamente, sin relación causa-efecto entre el servicio público y el daño no nace el derecho a indemnización (**art. 32 Ley 40/2015**).",
+   "Es esta. Hay derecho a indemnización si el daño es efectivo, evaluable económicamente e individualizado respecto de una persona o grupo de personas (**art. 32.2 Ley 40/2015**, cita de memoria)."
+  ],
+  "ojo": "La pregunta pertenece a un caso (D. Faustino) cuyos hechos no aparecen en el enunciado y cita el art. 32 de la Ley 40/2015 (responsabilidad patrimonial), no el art. 32 de la LCSP.",
+  "truco": [
+   "Art. 32 Ley 40/2015: daño efectivo, evaluable económicamente e individualizado. Los tres adjetivos juntos son la respuesta típica."
+  ]
+ }
+}

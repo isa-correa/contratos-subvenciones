@@ -1,0 +1,101 @@
+{
+ "vo-14-001": {
+  "justificaciones": [
+   "Es esta. La adjudicación requiere la previa elaboración, supervisión, aprobación y replanteo del proyecto: los cuatro pasos (**art. 231.1**).",
+   "No. Elaborar el proyecto es solo el primer paso. Faltan supervisión, aprobación y replanteo (**art. 231.1**).",
+   "No. Faltan los dos últimos pasos: la aprobación y el replanteo (**art. 231.1**).",
+   "No. Está casi completa, pero falta el replanteo, que es el cuarto paso (**art. 231.1**)."
+  ],
+  "en_clase": [
+   "Los cuatro pasos previos a la adjudicación de una obra, y en este orden: Elaboración, Supervisión, Aprobación, Replanteo (apuntes)."
+  ],
+  "truco": [
+   "Regla mnemotécnica del orden: E-S-A-R (Elaboración, Supervisión, Aprobación, Replanteo). Si una opción cambia dos de estas letras de sitio, está mal."
+  ]
+ },
+ "pr-48-001": {
+  "justificaciones": [
+   "No. Aprobar antes de supervisar invierte los pasos 2 y 3: antes de aprobar el órgano de contratación pide el informe de supervisión (**art. 235**).",
+   "No. El replanteo va después de aprobar el proyecto, no antes (**art. 236.1**).",
+   "Es esta. El orden es elaboración, supervisión, aprobación y replanteo (**arts. 231.1, 235 y 236.1**).",
+   "No. El replanteo no se hace después de aprobar el expediente de contratación: se hace una vez aprobado el proyecto y antes de aprobar el expediente (**art. 236.1**)."
+  ],
+  "en_clase": [
+   "Los cuatro pasos previos a la adjudicación de una obra, y en este orden: Elaboración, Supervisión, Aprobación, Replanteo (apuntes).",
+   "Replanteo del proyecto (art. 236): una vez aprobado el proyecto y antes de aprobar el expediente de contratación. Lo hace el personal técnico de la Administración, aún sin contratista. La ejecución empieza con el acta de comprobación del replanteo (art. 237), ya con contratista (apuntes)."
+  ],
+  "truco": [
+   "Regla mnemotécnica del orden: E-S-A-R (Elaboración, Supervisión, Aprobación, Replanteo). Si una opción cambia dos de estas letras de sitio, está mal."
+  ]
+ },
+ "pr-48-002": {
+  "justificaciones": [
+   "No. La oficina de supervisión de proyectos informa (**art. 235**), pero no aprueba el proyecto.",
+   "Es esta. Con carácter general aprueba el proyecto el órgano de contratación, salvo que una norma jurídica atribuya la competencia a otro órgano (**art. 231.1**).",
+   "No. El director facultativo vigila la ejecución de la obra e interpreta técnicamente el proyecto (**art. 238.1**), pero no lo aprueba.",
+   "No. La mesa de contratación asiste al órgano de contratación en la adjudicación. No interviene en la aprobación del proyecto (**art. 231.1**)."
+  ],
+  "en_clase": [
+   "Aprueba el proyecto el órgano de contratación, salvo que una norma atribuya esa competencia a otro órgano. La supervisión la informan las oficinas de supervisión de proyectos, que no aprueban (apuntes)."
+  ],
+  "truco": [
+   "Regla mnemotécnica del orden: E-S-A-R (Elaboración, Supervisión, Aprobación, Replanteo). Si una opción cambia dos de estas letras de sitio, está mal."
+  ]
+ },
+ "pr-48-010": {
+  "justificaciones": [
+   "No. Aprobar no basta: además hay que supervisar y replantear, y no pueden dejarse para durante la ejecución (**art. 231.2**).",
+   "No. El replanteo tampoco puede quedar para cuando las obras ya hayan empezado: la ejecución queda condicionada a supervisión, aprobación y replanteo (**art. 231.2**).",
+   "No. Solo con el proyecto elaborado no se empieza: supervisión, aprobación y replanteo son previos a la ejecución, no simultáneos (**art. 234.3**).",
+   "Es esta. En la adjudicación conjunta de proyecto y obra, la ejecución queda condicionada a que el órgano de contratación supervise, apruebe y replantee el proyecto (**arts. 231.2 y 234.3**)."
+  ],
+  "en_clase": [
+   "Si se adjudican conjuntamente proyecto y obra, es un único contrato, de obras. El contratista presenta el proyecto y la ejecución queda condicionada a que la Administración lo supervise, apruebe y replantee (apuntes)."
+  ],
+  "truco": [
+   "Conjunta = excepción, separada = regla. Los dos motivos de la excepción (técnico y dimensión excepcional) son de proyecto más obra. No se los atribuyas a la separada."
+  ]
+ },
+ "pr-62-022": {
+  "justificaciones": [
+   "Es esta. El orden previo a la adjudicación es elaboración, supervisión, aprobación y replanteo (**art. 231.1**).",
+   "No. El replanteo va después de la aprobación, no antes (**art. 236.1**).",
+   "No. Elaboración es lo primero y la supervisión le sigue, pero el replanteo no va antes de la supervisión ni de la aprobación: va el último (**arts. 231.1 y 236.1**).",
+   "No. La supervisión se hace antes de aprobar el proyecto, no después: el órgano de contratación pide el informe de supervisión antes de aprobar (**art. 235**)."
+  ],
+  "en_clase": [
+   "Los cuatro pasos previos a la adjudicación de una obra, y en este orden: Elaboración, Supervisión, Aprobación, Replanteo (apuntes)."
+  ],
+  "truco": [
+   "Regla mnemotécnica del orden: E-S-A-R (Elaboración, Supervisión, Aprobación, Replanteo). Si una opción cambia dos de estas letras de sitio, está mal."
+  ]
+ },
+ "pr-62-025": {
+  "justificaciones": [
+   "Es esta. Contratar por separado proyecto y obra es la regla general, y la contratación conjunta es excepcional (**art. 234.1**).",
+   "No. Está invertida: lo excepcional, y lo que debe justificarse en el expediente, es la contratación conjunta, no la separada (**art. 234.1**).",
+   "No. La dimensión excepcional o las dificultades técnicas singulares son uno de los supuestos que permiten la contratación conjunta, no la separada (**art. 234.1.b**).",
+   "No. Los motivos de orden técnico que vinculan al empresario a los estudios son el otro supuesto de la contratación conjunta, no de la separada (**art. 234.1.a**)."
+  ],
+  "en_clase": [
+   "El proyecto lo elabora un contratista, no la Administración. La regla es adjudicar por separado proyecto (contrato de servicios) y obra (contrato de obras). La adjudicación conjunta es excepcional, debe justificarse y solo cabe en dos supuestos: motivos técnicos que vinculan al empresario a los estudios, o dimensión excepcional o dificultades técnicas singulares (art. 234, apuntes)."
+  ],
+  "truco": [
+   "Conjunta = excepción, separada = regla. Los dos motivos de la excepción (técnico y dimensión excepcional) son de proyecto más obra. No se los atribuyas a la separada."
+  ]
+ },
+ "pr-69-008": {
+  "justificaciones": [
+   "No. Primero se aprueba el proyecto y después se replantea, no al revés (**arts. 231.1 y 236.1**).",
+   "Es esta. Durante la ejecución de las obras y hasta que se cumpla el plazo de garantía, el contratista responde de todos los defectos de construcción que se adviertan (**art. 238.3**).",
+   "No. La ejecución comienza con el acta de comprobación del replanteo, no con una 'comprobación del proyecto' (**art. 237**).",
+   "No. El órgano de contratación aprueba la certificación final dentro de tres meses desde la recepción, no seis (**art. 243.1**)."
+  ],
+  "en_clase": [
+   "Replanteo del proyecto (art. 236): una vez aprobado el proyecto y antes de aprobar el expediente de contratación. Lo hace el personal técnico de la Administración, aún sin contratista. La ejecución empieza con el acta de comprobación del replanteo (art. 237), ya con contratista (apuntes)."
+  ],
+  "truco": [
+   "Replanteo de proyecto (antes de aprobar el expediente, sin contratista) no es lo mismo que comprobación del replanteo (inicio de la ejecución, con contratista)."
+  ]
+ }
+}

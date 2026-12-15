@@ -1,0 +1,119 @@
+{
+ "au-20-002": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Una vez hecho el replanteo, el proyecto se incorpora al expediente de contratación (**art. 236.4**).",
+   "Es verdadera, así que no se marca. El replanteo comprueba la disponibilidad de los terrenos precisos para la normal ejecución de la obra (**art. 236.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El replanteo se hace aprobado el proyecto y antes de aprobar el expediente de contratación, no después (**art. 236.1**).",
+   "Es verdadera, así que no se marca. El replanteo comprueba la realidad geométrica de la obra (**art. 236.1**)."
+  ],
+  "en_clase": [
+   "Replanteo del proyecto. Cuándo: una vez aprobado el proyecto y antes de aprobar el expediente de contratación de la obra. Qué es: comprobar sobre el terreno la realidad geométrica de la obra y la disponibilidad de los terrenos precisos. Quién: personal técnico de la Administración, y todavía no hay contratista (apuntes)."
+  ],
+  "truco": [
+   "Si una opción dice 'adjudicadas', 'formalizado' o 'ejecutadas', ya pasó el momento del replanteo del proyecto: va antes de aprobar el expediente.",
+   "Cadena del proyecto: elaborar, supervisar, aprobar, replantear, y solo entonces aprobar el expediente de contratación. Cada trampa del test mueve una pieza de sitio."
+  ]
+ },
+ "au-20-012": {
+  "justificaciones": [
+   "No. El replanteo no comprueba la realidad económica ni la adecuación técnica. Comprueba realidad geométrica y terrenos (**art. 236.1**).",
+   "No. Acierta con los terrenos, pero la realidad económica no forma parte del replanteo (**art. 236.1**).",
+   "Es esta. Consiste en comprobar la realidad geométrica de la obra y la disponibilidad de los terrenos precisos para su normal ejecución (**art. 236.1**).",
+   "No. Acierta con la realidad geométrica, pero la adecuación técnica no es lo que se comprueba: falta la disponibilidad de terrenos (**art. 236.1**)."
+  ],
+  "en_clase": [
+   "Replanteo del proyecto. Cuándo: una vez aprobado el proyecto y antes de aprobar el expediente de contratación de la obra. Qué es: comprobar sobre el terreno la realidad geométrica de la obra y la disponibilidad de los terrenos precisos. Quién: personal técnico de la Administración, y todavía no hay contratista (apuntes)."
+  ],
+  "truco": [
+   "Replanteo = geometría + terrenos. No pregunta por la realidad económica ni por la adecuación técnica (eso suena a supervisión, art. 235)."
+  ]
+ },
+ "vo-14-003": {
+  "justificaciones": [
+   "No. Un plazo de hasta un mes desde la formalización, con el contratista, es la comprobación del replanteo (**art. 237**), no el replanteo del proyecto.",
+   "Es esta. El replanteo del proyecto se hace aprobado el proyecto y antes de aprobar el expediente de contratación de la obra (**art. 236.1**).",
+   "No. Ese plazo de quince días desde la formalización no aparece ni en el art. 236 ni en el 237. El replanteo del proyecto es anterior al expediente (**art. 236.1**).",
+   "No. La A describe la comprobación del replanteo (**art. 237**) y la C no es un plazo del replanteo del proyecto, así que ninguna de las dos es correcta (**art. 236.1**)."
+  ],
+  "en_clase": [
+   "Replanteo del proyecto. Cuándo: una vez aprobado el proyecto y antes de aprobar el expediente de contratación de la obra. Qué es: comprobar sobre el terreno la realidad geométrica de la obra y la disponibilidad de los terrenos precisos. Quién: personal técnico de la Administración, y todavía no hay contratista (apuntes)."
+  ],
+  "truco": [
+   "Replanteo del proyecto (art. 236): antes del expediente. Comprobación del replanteo (art. 237): después de formalizar, con el contratista y en el plazo máximo de un mes. Si la opción habla de contratista, formalización o acta, es el 237."
+  ]
+ },
+ "pr-48-006": {
+  "justificaciones": [
+   "No. El replanteo se hace sobre un proyecto ya aprobado. Entre elaborarlo y aprobarlo viene la supervisión (**art. 236.1**).",
+   "Es esta. Una vez aprobado el proyecto y antes de aprobar el expediente de contratación de las obras (**art. 236.1**).",
+   "No. Supervisado el proyecto, lo siguiente es aprobarlo, y el replanteo va después de la aprobación, no antes (**art. 236.1**).",
+   "No. Aprobado ya el expediente de contratación, el momento del replanteo del proyecto ya pasó, porque es previo a esa aprobación (**art. 236.1**)."
+  ],
+  "en_clase": [
+   "Replanteo del proyecto. Cuándo: una vez aprobado el proyecto y antes de aprobar el expediente de contratación de la obra. Qué es: comprobar sobre el terreno la realidad geométrica de la obra y la disponibilidad de los terrenos precisos. Quién: personal técnico de la Administración, y todavía no hay contratista (apuntes).",
+   "Orden de la profe: 1 elaboración, 2 supervisión, 3 aprobación, 4 replanteo. Tras el replanteo el proyecto se incorpora al expediente de contratación, y el órgano de contratación lo aprueba, con el gasto, para pasar a adjudicación, formalización y ejecución (apuntes)."
+  ],
+  "truco": [
+   "Cadena del proyecto: elaborar, supervisar, aprobar, replantear, y solo entonces aprobar el expediente de contratación. Cada trampa del test mueve una pieza de sitio."
+  ]
+ },
+ "pr-48-007": {
+  "justificaciones": [
+   "No. Verificar las condiciones para ejecutar las obras tras formalizar el contrato y con el contratista presente es la comprobación del replanteo (**art. 237**).",
+   "No. Verificar que el proyecto cumple las disposiciones legales, reglamentarias y técnicas es la supervisión del proyecto (**art. 235**).",
+   "Es esta. Comprobar la realidad geométrica de la obra, la disponibilidad de los terrenos y los supuestos básicos del proyecto (**art. 236.1**).",
+   "No. Comprobar que lo ejecutado se ajusta al proyecto para recibir las obras es la recepción, al final del contrato (**art. 243**)."
+  ],
+  "en_clase": [
+   "Replanteo del proyecto. Cuándo: una vez aprobado el proyecto y antes de aprobar el expediente de contratación de la obra. Qué es: comprobar sobre el terreno la realidad geométrica de la obra y la disponibilidad de los terrenos precisos. Quién: personal técnico de la Administración, y todavía no hay contratista (apuntes)."
+  ],
+  "truco": [
+   "Replanteo del proyecto (art. 236): antes del expediente. Comprobación del replanteo (art. 237): después de formalizar, con el contratista y en el plazo máximo de un mes. Si la opción habla de contratista, formalización o acta, es el 237.",
+   "Replanteo = geometría + terrenos. No pregunta por la realidad económica ni por la adecuación técnica (eso suena a supervisión, art. 235)."
+  ]
+ },
+ "pr-48-008": {
+  "justificaciones": [
+   "Es esta. En obras de infraestructuras hidráulicas, de transporte y de carreteras se dispensa del requisito previo de disponibilidad de terrenos (**art. 236.2**), aunque no se pueden iniciar las obras sin formalizar antes la ocupación.",
+   "No. La tramitación urgente no dispensa de este requisito. La dispensa depende del tipo de obra, no de la urgencia (**art. 236.2**).",
+   "No. Los terrenos cedidos por entidades públicas no se dispensan: basta con acreditar la disponibilidad aportando los acuerdos de cesión y aceptación (**art. 236.3**).",
+   "No. Sí hay un supuesto de dispensa: el de obras hidráulicas, de transporte y de carreteras (**art. 236.2**)."
+  ],
+  "en_clase": [
+   "Disponibilidad de terrenos: en obras hidráulicas, de transporte y de carreteras se dispensa del requisito previo (hay expropiaciones largas), pero no se pueden iniciar las obras hasta formalizar la ocupación conforme a la Ley de Expropiación Forzosa. Si los terrenos los cede una entidad pública, basta con aportar los acuerdos de cesión y aceptación (apuntes)."
+  ],
+  "truco": [
+   "Truco: dispensa de terrenos = obras largas de expropiar (agua, transporte, carreteras). Cesión por entidad pública no dispensa, solo facilita la prueba con los acuerdos."
+  ]
+ },
+ "pr-53-020": {
+  "justificaciones": [
+   "No. Una vez redactado el proyecto y antes de aprobarlo hay que supervisarlo. El replanteo es posterior a la aprobación (**art. 236.1**).",
+   "Es esta. Una vez aprobado el proyecto y antes de aprobar el expediente de contratación (**art. 236.1**).",
+   "No. Aprobado el expediente de contratación, el replanteo del proyecto ya debía estar hecho, porque es previo a esa aprobación (**art. 236.1**).",
+   "No. La comprobación del replanteo es posterior a la formalización, pero es otra actuación. El replanteo del proyecto es previo al expediente (**arts. 236.1 y 237**)."
+  ],
+  "en_clase": [
+   "Replanteo del proyecto. Cuándo: una vez aprobado el proyecto y antes de aprobar el expediente de contratación de la obra. Qué es: comprobar sobre el terreno la realidad geométrica de la obra y la disponibilidad de los terrenos precisos. Quién: personal técnico de la Administración, y todavía no hay contratista (apuntes).",
+   "Orden de la profe: 1 elaboración, 2 supervisión, 3 aprobación, 4 replanteo. Tras el replanteo el proyecto se incorpora al expediente de contratación, y el órgano de contratación lo aprueba, con el gasto, para pasar a adjudicación, formalización y ejecución (apuntes)."
+  ],
+  "truco": [
+   "Replanteo del proyecto (art. 236): antes del expediente. Comprobación del replanteo (art. 237): después de formalizar, con el contratista y en el plazo máximo de un mes. Si la opción habla de contratista, formalización o acta, es el 237."
+  ]
+ },
+ "pr-62-027": {
+  "justificaciones": [
+   "No. Tras adjudicar las obras, antes de iniciarlas, es la comprobación del replanteo, no el replanteo del proyecto (**art. 237**).",
+   "Es esta. Se lleva a cabo una vez aprobado el proyecto y antes de aprobar el expediente de contratación (**art. 236.1**).",
+   "No. La presencia del contratista es propia de la comprobación del replanteo. En el replanteo del proyecto todavía no hay contratista (**art. 237**).",
+   "No. El replanteo es previo a aprobar el expediente de contratación, no posterior (**art. 236.1**)."
+  ],
+  "en_clase": [
+   "Replanteo del proyecto. Cuándo: una vez aprobado el proyecto y antes de aprobar el expediente de contratación de la obra. Qué es: comprobar sobre el terreno la realidad geométrica de la obra y la disponibilidad de los terrenos precisos. Quién: personal técnico de la Administración, y todavía no hay contratista (apuntes)."
+  ],
+  "truco": [
+   "Replanteo del proyecto (art. 236): antes del expediente. Comprobación del replanteo (art. 237): después de formalizar, con el contratista y en el plazo máximo de un mes. Si la opción habla de contratista, formalización o acta, es el 237.",
+   "Si una opción dice 'adjudicadas', 'formalizado' o 'ejecutadas', ya pasó el momento del replanteo del proyecto: va antes de aprobar el expediente."
+  ]
+ }
+}
