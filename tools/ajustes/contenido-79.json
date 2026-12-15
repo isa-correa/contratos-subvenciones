@@ -1,0 +1,28 @@
+{
+ "au-06-006": {
+  "justificaciones": [
+   "Es esta. La clasificación se hace en función de la solvencia del empresario, valorada con los criterios reglamentarios (**art. 79.1**).",
+   "No. La liquidez es solo un elemento posible de la solvencia económica, no el criterio con el que se clasifica a las empresas (**art. 79.1**).",
+   "No. La rentabilidad no aparece como criterio de clasificación: el criterio legal es la solvencia (**art. 79.1**).",
+   "No. Es incorrecta porque la opción a) sí es correcta (**art. 79.1**)."
+  ],
+  "en_clase": [
+   "La clasificación se otorga en función de la solvencia del empresario y determina a qué contratos puede optar por su objeto (grupos y subgrupos según su naturaleza) y por su cuantía (categorías según su importe) (apuntes)."
+  ]
+ },
+ "au-06-025": {
+  "justificaciones": [
+   "No. Está al revés: las categorías son el último nivel y dependen de la cuantía, no el primero (**art. 79.1**).",
+   "No. Falta un nivel: además de los subgrupos, la ley habla de categorías por cuantía (**art. 79.1**).",
+   "No. Coloca las categorías al mismo nivel que los subgrupos dentro de los grupos. Los subgrupos acompañan a los grupos por la naturaleza, y las categorías van dentro de ellos por la cuantía (**art. 79.1**).",
+   "Es esta. Los contratos se dividen en grupos generales y subgrupos por su naturaleza, y dentro de estos por categorías, en función de su cuantía (**art. 79.1**)."
+  ],
+  "en_clase": [
+   "La clasificación se otorga en función de la solvencia del empresario y determina a qué contratos puede optar por su objeto (grupos y subgrupos según su naturaleza) y por su cuantía (categorías según su importe) (apuntes).",
+   "La clasificación no es un cheque en blanco: estar clasificado como contratista de obras no acredita solvencia para cualquier obra, solo para las del grupo, subgrupo y categoría que correspondan (apuntes)."
+  ],
+  "truco": [
+   "Orden de la clasificación: GRUPO, SUBGRUPO, CATEGORÍA. Objeto primero (grupos y subgrupos), cuantía al final (categorías). Si una opción pone las categorías al principio, está al revés."
+  ]
+ }
+}

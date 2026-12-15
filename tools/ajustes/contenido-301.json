@@ -1,0 +1,35 @@
+{
+ "pr-51-004": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Es requisito: el incremento no puede superar el 10 % del precio del contrato (**art. 301.2**).",
+   "Es verdadera, así que no se marca. Es requisito: el precio debe estar determinado mediante precios unitarios (**art. 301.2**).",
+   "Es verdadera, así que no se marca. Es requisito: debe haberse acreditado la correspondiente financiación en el expediente originario del contrato (**art. 301.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley no exige la aceptación expresa del contratista. Los requisitos son los precios unitarios, que lo prevea el PCAP, la financiación acreditada y el límite del 10 % (**art. 301.2**)."
+  ],
+  "en_clase": [
+   "Con precios unitarios, se puede incrementar el número de unidades a suministrar hasta el 10 % del precio del contrato, sin tramitar un expediente de modificación, siempre que (1) lo prevea el PCAP y (2) se haya acreditado la financiación en el expediente originario. Solo más unidades de lo mismo (sillas, no mesas) (apuntes)."
+  ],
+  "truco": [
+   "Requisitos del 10 % en suministros: precios unitarios, que lo prevea el PCAP, financiación acreditada en el expediente originario y tope del 10 % del precio del contrato. NO se pide aceptación del contratista ni modificación formal."
+  ]
+ },
+ "pr-53-012": {
+  "justificaciones": [
+   "Es esta. Se puede aumentar hasta el 10 % del precio del contrato, es decir, 600 euros sobre 6.000, sin IVA, si el PCAP lo prevé (**art. 301.2**).",
+   "No. El 10 % se calcula sobre el precio del contrato (el de adjudicación), no sobre el presupuesto base de licitación (**art. 301.2**).",
+   "No. El límite legal es del 10 %, no del 15 % (**art. 301.2**).",
+   "No. La cláusula es legal: la propia ley permite que el PCAP prevea ese aumento de unidades sin expediente de modificación (**art. 301.2**)."
+  ],
+  "en_clase": [
+   "Con precios unitarios, se puede incrementar el número de unidades a suministrar hasta el 10 % del precio del contrato, sin tramitar un expediente de modificación, siempre que (1) lo prevea el PCAP y (2) se haya acreditado la financiación en el expediente originario. Solo más unidades de lo mismo (sillas, no mesas) (apuntes)."
+  ],
+  "truco": [
+   "El 10 % se calcula sobre el precio del contrato (adjudicación), no sobre el presupuesto base de licitación, y sin IVA. Si te dan precio de adjudicación y presupuesto base, usa el de adjudicación."
+  ],
+  "razona": [
+   "Paso 1: el precio del contrato (el de adjudicación, sin IVA) es 6.000 euros.",
+   "Paso 2: el tope es el 10 % del precio del contrato: 6.000 x 0,10 = 600 euros.",
+   "Paso 3: el 660 sale de aplicar el 10 % al presupuesto base de licitación (6.600), que no es la base legal."
+  ]
+ }
+}

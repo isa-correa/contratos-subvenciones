@@ -1,0 +1,48 @@
+{
+ "au-17-011": {
+  "justificaciones": [
+   "No. La mitad del tiempo perdido no es el mínimo legal: la ampliación es, por lo menos, igual al tiempo perdido (**art. 195.2**).",
+   "Es esta. El plazo será, por lo menos, igual al tiempo perdido, a no ser que el contratista pida otro menor (**art. 195.2**).",
+   "No. Falla en la mitad y, además, el contratista solo puede pedir un plazo menor, no mayor (**art. 195.2**).",
+   "No. Acierta con el mínimo (el tiempo perdido), pero la excepción es que el contratista pida uno menor, no mayor (**art. 195.2**)."
+  ],
+  "en_clase": [
+   "Si el retraso no es culpa del contratista (por ejemplo, la Administración le ha ordenado parar la obra) y él ofrece cumplir si se amplía el plazo, el órgano de contratación concede la ampliación: un plazo al menos igual al tiempo perdido, a no ser que el contratista pidiese otro menor. Requisitos: retraso no imputable al contratista y ofrecimiento de cumplir si se amplía (apuntes).",
+   "Ejemplo de la profe: obra parada tres meses por orden de la Administración. Al contratista hay que darle, como mínimo, tres meses más; si él pide solo dos, se le dan dos (apuntes)."
+  ],
+  "truco": [
+   "Ampliación del plazo: 'por lo menos igual al tiempo perdido, salvo que el contratista pida MENOR'. Nunca 'mayor' (el contratista no puede pedir más que el tiempo perdido) ni 'la mitad'."
+  ]
+ },
+ "vo-06-011": {
+  "justificaciones": [
+   "Es esta. Le concederá un plazo al menos igual al tiempo perdido, salvo que el contratista pida uno menor (**art. 195.2**).",
+   "No. El mínimo es correcto, pero la excepción es pedir un plazo menor, no mayor (**art. 195.2**).",
+   "No. No es discrecional: la ley fija un mínimo, igual al tiempo perdido, y no deja al órgano la facultad de fijar el que estime suficiente (**art. 195.2**).",
+   "No. Resolver o penalizar es la opción cuando la demora SÍ es imputable al contratista, no cuando no lo es (**art. 193**)."
+  ],
+  "en_clase": [
+   "Si el retraso no es culpa del contratista (por ejemplo, la Administración le ha ordenado parar la obra) y él ofrece cumplir si se amplía el plazo, el órgano de contratación concede la ampliación: un plazo al menos igual al tiempo perdido, a no ser que el contratista pidiese otro menor. Requisitos: retraso no imputable al contratista y ofrecimiento de cumplir si se amplía (apuntes).",
+   "Si la demora sí es imputable al contratista y la Administración opta por resolver, lo acuerda el órgano de contratación con audiencia al contratista y, si este se opone, dictamen del Consejo de Estado (apuntes)."
+  ],
+  "truco": [
+   "Ampliación del plazo: 'por lo menos igual al tiempo perdido, salvo que el contratista pida MENOR'. Nunca 'mayor' (el contratista no puede pedir más que el tiempo perdido) ni 'la mitad'.",
+   "Demora NO imputable al contratista = ampliar plazo. Demora imputable = resolución o penalidades (art. 193). Cuidado con la opción que mezcla las dos."
+  ]
+ },
+ "pr-43-013": {
+  "justificaciones": [
+   "No. Si el retraso no es imputable al contratista y este ofrece cumplir con más plazo, no se resuelve: se concede la ampliación (**art. 195.2**).",
+   "No. La excepción es que el contratista pida un plazo menor, no mayor (**art. 195.2**).",
+   "Es esta. Inundación que impide el acceso, retraso acreditado como no imputable al contratista y ofrecimiento de cumplir: plazo al menos igual al tiempo perdido, salvo que pida otro menor (**art. 195.2**).",
+   "No. No es siempre exactamente igual: es un mínimo, y puede ser menor si lo pide el contratista (**art. 195.2**)."
+  ],
+  "en_clase": [
+   "Si el retraso no es culpa del contratista (por ejemplo, la Administración le ha ordenado parar la obra) y él ofrece cumplir si se amplía el plazo, el órgano de contratación concede la ampliación: un plazo al menos igual al tiempo perdido, a no ser que el contratista pidiese otro menor. Requisitos: retraso no imputable al contratista y ofrecimiento de cumplir si se amplía (apuntes)."
+  ],
+  "truco": [
+   "Ampliación del plazo: 'por lo menos igual al tiempo perdido, salvo que el contratista pida MENOR'. Nunca 'mayor' (el contratista no puede pedir más que el tiempo perdido) ni 'la mitad'.",
+   "Demora NO imputable al contratista = ampliar plazo. Demora imputable = resolución o penalidades (art. 193). Cuidado con la opción que mezcla las dos."
+  ]
+ }
+}

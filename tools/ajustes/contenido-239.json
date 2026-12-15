@@ -1,0 +1,31 @@
+{
+ "au-21-006": {
+  "justificaciones": [
+   "No. 'En todo caso' es falso: el derecho nace solo en casos de fuerza mayor (**art. 239.1**).",
+   "No. Falta el requisito de que no exista actuación imprudente del contratista: sin eso, no hay indemnización aunque sea fuerza mayor (**art. 239.1**).",
+   "Es esta. Hay derecho a indemnización en casos de fuerza mayor y siempre que no exista actuación imprudente del contratista (**art. 239.1**).",
+   "No. 'En ningún caso' es falso: la ley sí reconoce la indemnización en la fuerza mayor (**art. 239.1**)."
+  ],
+  "en_clase": [
+   "Fuerza mayor: el contratista tiene derecho a indemnización por los daños en la ejecución, siempre que no haya actuación imprudente por su parte. Es la excepción al riesgo y ventura (art. 197). Casos de fuerza mayor: incendios por electricidad atmosférica (el rayo), fenómenos naturales de efectos catastróficos (terremotos, inundaciones, movimientos del terreno...), destrozos violentos en tiempo de guerra, robos tumultuosos y alteraciones graves del orden público (apuntes).",
+   "La imprudencia anula la indemnización: si se anuncia una tormenta y el contratista deja la maquinaria junto al río, aunque la inundación sea fuerza mayor no cobra (apuntes)."
+  ],
+  "truco": [
+   "Regla general: riesgo y ventura del contratista. La fuerza mayor es la excepción, y solo si no hubo imprudencia. 'En todo caso' y 'en ningún caso' son trampas."
+  ]
+ },
+ "au-21-007": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Los incendios causados por la electricidad atmosférica sí son fuerza mayor (**art. 239.2.a**).",
+   "Es verdadera, así que no se marca. Los fenómenos naturales de efectos catastróficos sí son fuerza mayor (**art. 239.2.b**).",
+   "Es verdadera, así que no se marca. Los destrozos violentos en robos tumultuosos sí son fuerza mayor (**art. 239.2.c**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Las ruinas por defectos de la obra ejecutada en emergencia no están en el listado legal de fuerza mayor (**art. 239.2**)."
+  ],
+  "en_clase": [
+   "Fuerza mayor: el contratista tiene derecho a indemnización por los daños en la ejecución, siempre que no haya actuación imprudente por su parte. Es la excepción al riesgo y ventura (art. 197). Casos de fuerza mayor: incendios por electricidad atmosférica (el rayo), fenómenos naturales de efectos catastróficos (terremotos, inundaciones, movimientos del terreno...), destrozos violentos en tiempo de guerra, robos tumultuosos y alteraciones graves del orden público (apuntes)."
+  ],
+  "truco": [
+   "Fuerza mayor = rayo, catástrofe natural, guerra, robo tumultuoso, orden público. Lo que no cuadra (defectos de la obra, falta de medios, errores del contratista) es el intruso."
+  ]
+ }
+}

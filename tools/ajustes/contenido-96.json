@@ -1,0 +1,45 @@
+{
+ "vo-03-007": {
+  "justificaciones": [
+   "Es esta. La inscripción en el ROLECSP acredita, a tenor de lo reflejado y salvo prueba en contrario, las condiciones de aptitud frente a todos los órganos de contratación del sector público (**art. 96.1**).",
+   "No. El registro de una Comunidad Autónoma solo acredita frente a esa Comunidad, sus entidades locales y los entes dependientes de ambas, no frente a todo el sector público (**art. 96.2**).",
+   "No. Dice que a y b son incorrectas, pero la a es correcta (**art. 96.1**).",
+   "No. Dice que a y b son correctas, pero la b es falsa: el registro autonómico no vale frente a todo el sector público (**art. 96.2**)."
+  ],
+  "en_clase": [
+   "Tabla de la profe (apuntes): el ROLECSP (estatal) acredita, salvo prueba en contrario, frente a todos los órganos de contratación del sector público (estatal, autonómico y local). El registro de una Comunidad Autónoma, frente a los órganos de esa Comunidad, sus entidades locales y los organismos dependientes de una y otras."
+  ],
+  "truco": [
+   "Truco: 'todos' = registro estatal (ROLECSP). Registro autonómico = su Comunidad, sus entidades locales y entes dependientes. Si una opción mezcla 'todas las entidades locales del país' o 'entes independientes', es falsa."
+  ]
+ },
+ "vo-10-003": {
+  "justificaciones": [
+   "No. Frente a todos los órganos del sector público solo acredita el Registro Oficial estatal, el ROLECSP (**art. 96.1**).",
+   "No. Los organismos independientes de la Comunidad quedan fuera: el registro autonómico solo vale frente a los entes dependientes de la Comunidad y de sus entidades locales (**art. 96.2**).",
+   "No. Solo vale frente a las entidades locales incluidas en el ámbito territorial de esa Comunidad, no las de todo el país (**art. 96.2**).",
+   "Es esta. El registro autonómico acredita frente a la propia Comunidad Autónoma, y además frente a sus entidades locales y entes dependientes (**art. 96.2**)."
+  ],
+  "en_clase": [
+   "Tabla de la profe (apuntes): el ROLECSP (estatal) acredita, salvo prueba en contrario, frente a todos los órganos de contratación del sector público (estatal, autonómico y local). El registro de una Comunidad Autónoma, frente a los órganos de esa Comunidad, sus entidades locales y los organismos dependientes de una y otras."
+  ],
+  "truco": [
+   "Truco: 'todos' = registro estatal (ROLECSP). Registro autonómico = su Comunidad, sus entidades locales y entes dependientes. Si una opción mezcla 'todas las entidades locales del país' o 'entes independientes', es falsa."
+  ]
+ },
+ "pr-21-009": {
+  "justificaciones": [
+   "No. El ROLECSP inscribe también a empresarios sin clasificación: personalidad, capacidad, representación, habilitación, solvencia y prohibiciones de contratar (**art. 96.1**).",
+   "Es esta. La inscripción acredita, a tenor de lo reflejado y salvo prueba en contrario, las condiciones de aptitud del empresario frente a todos los órganos de contratación del sector público (**art. 96.1**).",
+   "No. No se limita al sector público estatal: acredita frente a todos los órganos de contratación del sector público, también autonómico y local (**art. 96.1**).",
+   "No. La inscripción no es presupuesto de admisibilidad: sirve para acreditar la aptitud (siempre con prueba en contrario), pero no se exige para poder licitar (**art. 96.1**)."
+  ],
+  "en_clase": [
+   "Error común (apuntes): pensar que el ROLECSP solo inscribe la clasificación. También inscribe, aunque no haya clasificación: personalidad y capacidad de obrar, representación, habilitación, solvencia y concurrencia o no de prohibiciones de contratar.",
+   "El certificado solo vale para lo que conste inscrito (apuntes): si falta la ausencia de prohibición de contratar, hay que acreditarla por otra vía."
+  ],
+  "truco": [
+   "Truco: 'todos' = registro estatal (ROLECSP). Registro autonómico = su Comunidad, sus entidades locales y entes dependientes. Si una opción mezcla 'todas las entidades locales del país' o 'entes independientes', es falsa."
+  ]
+ }
+}

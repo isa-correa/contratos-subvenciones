@@ -1,0 +1,68 @@
+{
+ "au-23-007": {
+  "justificaciones": [
+   "No. El plazo es de cuatro meses, no de dos (**art. 306.a**).",
+   "Es esta. Más de cuatro meses desde la fecha señalada para la entrega, salvo que el pliego señale otro menor (**art. 306.a**).",
+   "No. Ni son dos meses ni el pliego puede fijar un plazo mayor: solo puede ser menor (**art. 306.a**).",
+   "No. Los cuatro meses son correctos, pero el pliego solo puede señalar otro plazo menor, no mayor (**art. 306.a**)."
+  ],
+  "en_clase": [
+   "Causas de resolución específicas del suministro (art. 306): a) desistimiento antes de iniciar el suministro o suspensión de la iniciación por causa de la Administración por más de 4 meses desde la fecha de entrega señalada, salvo que el pliego señale otro menor; b) desistimiento ya iniciada la ejecución o suspensión acordada por la Administración por más de 8 meses, salvo pliego con otro menor (apuntes).",
+   "Indemnización (art. 307): 3 % del precio de adjudicación en el caso a); 6 % por beneficio industrial, sobre lo dejado de realizar, en el b). En suministro no hay 2 %, que es solo de obras (apuntes)."
+  ],
+  "truco": [
+   "Suministro: 4 meses si NO se ha iniciado, 8 meses si YA se ha iniciado. Y el pliego solo puede poner un plazo MENOR, nunca mayor.",
+   "'Salvo que el pliego señale otro menor': si una opción dice 'mayor', es falsa. El pliego puede acortar la espera, no alargarla."
+  ]
+ },
+ "au-23-008": {
+  "justificaciones": [
+   "No. Dos meses no es plazo del art. 306: con el suministro ya iniciado el plazo es de ocho meses (**art. 306.b**).",
+   "No. Cuatro meses es el plazo cuando el suministro todavía no se ha iniciado (**art. 306.a**), no cuando ya está en ejecución.",
+   "No. Seis meses no es plazo legal en ninguno de los dos supuestos (**art. 306**).",
+   "Es esta. Una vez iniciada la ejecución, la suspensión acordada por la Administración por más de ocho meses es causa de resolución, salvo que el pliego señale otro menor (**art. 306.b**)."
+  ],
+  "en_clase": [
+   "Causas de resolución específicas del suministro (art. 306): a) desistimiento antes de iniciar el suministro o suspensión de la iniciación por causa de la Administración por más de 4 meses desde la fecha de entrega señalada, salvo que el pliego señale otro menor; b) desistimiento ya iniciada la ejecución o suspensión acordada por la Administración por más de 8 meses, salvo pliego con otro menor (apuntes).",
+   "Indemnización (art. 307): 3 % del precio de adjudicación en el caso a); 6 % por beneficio industrial, sobre lo dejado de realizar, en el b). En suministro no hay 2 %, que es solo de obras (apuntes)."
+  ],
+  "truco": [
+   "Suministro: 4 meses si NO se ha iniciado, 8 meses si YA se ha iniciado. Y el pliego solo puede poner un plazo MENOR, nunca mayor.",
+   "Truco numérico: 4 y 8, el doble. Antes de empezar, la espera es de 4; ya empezado, 8."
+  ]
+ },
+ "of-07-008": {
+  "justificaciones": [
+   "Es esta. La suspensión del inicio del suministro por causa de la Administración durante seis meses supera los cuatro meses desde la fecha de entrega, así que el contratista puede resolver (**art. 306.a**).",
+   "No. La suspensión del inicio del suministro sí es causa de resolución cuando supera cuatro meses (**art. 306.a**).",
+   "No. Ocho meses es el plazo cuando el suministro ya está iniciado, no cuando se suspende el inicio (**art. 306.b**).",
+   "No. El plazo de la suspensión del inicio es de cuatro meses, no de seis (**art. 306.a**)."
+  ],
+  "en_clase": [
+   "Causas de resolución específicas del suministro (art. 306): a) desistimiento antes de iniciar el suministro o suspensión de la iniciación por causa de la Administración por más de 4 meses desde la fecha de entrega señalada, salvo que el pliego señale otro menor; b) desistimiento ya iniciada la ejecución o suspensión acordada por la Administración por más de 8 meses, salvo pliego con otro menor (apuntes)."
+  ],
+  "truco": [
+   "Suministro: 4 meses si NO se ha iniciado, 8 meses si YA se ha iniciado. Y el pliego solo puede poner un plazo MENOR, nunca mayor."
+  ],
+  "razona": [
+   "Paso 1: ¿se había iniciado el suministro? No, se suspende el inicio (306.a).",
+   "Paso 2: el plazo de 306.a es más de 4 meses desde la fecha de entrega.",
+   "Paso 3: 6 meses es más de 4, así que hay causa de resolución."
+  ]
+ },
+ "pr-62-046": {
+  "justificaciones": [
+   "No. Dos meses no es el plazo: ninguno de los dos supuestos del art. 306 lo usa.",
+   "No. Cuatro meses es el plazo de la suspensión de la iniciación del suministro (**art. 306.a**), no de la suspensión del suministro ya iniciado.",
+   "No. Seis meses no es el plazo legal en ningún supuesto del art. 306.",
+   "Es esta. La suspensión del suministro acordada por la Administración es causa de resolución si dura más de ocho meses, salvo que el pliego señale otro menor (**art. 306.b**)."
+  ],
+  "en_clase": [
+   "Causas de resolución específicas del suministro (art. 306): a) desistimiento antes de iniciar el suministro o suspensión de la iniciación por causa de la Administración por más de 4 meses desde la fecha de entrega señalada, salvo que el pliego señale otro menor; b) desistimiento ya iniciada la ejecución o suspensión acordada por la Administración por más de 8 meses, salvo pliego con otro menor (apuntes)."
+  ],
+  "truco": [
+   "Suministro: 4 meses si NO se ha iniciado, 8 meses si YA se ha iniciado. Y el pliego solo puede poner un plazo MENOR, nunca mayor.",
+   "Truco numérico: 4 y 8, el doble. Antes de empezar, la espera es de 4; ya empezado, 8."
+  ]
+ }
+}

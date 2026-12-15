@@ -1,0 +1,68 @@
+{
+ "au-27-003": {
+  "justificaciones": [
+   "No. Es cierta, pero no es la única: publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación es solo el bloque a) del **art. 8.3 LGS**.",
+   "No. Es cierta, pero no es la única: la eficacia en el cumplimiento de los objetivos es el bloque b) del **art. 8.3 LGS**.",
+   "No. Es cierta, pero no es la única: la eficiencia en la asignación y uso de recursos públicos es el bloque c) del **art. 8.3 LGS**.",
+   "Es esta. Las tres opciones recogen literalmente los tres apartados del **art. 8.3 LGS** (a, b y c), así que todas son correctas a la vez."
+  ],
+  "truco": [
+   "Principios del art. 8.3 LGS en tres bloques: (a) publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación; (b) eficacia; (c) eficiencia. Si ves solidaridad, participación ciudadana, coordinación o solvencia, es intruso."
+  ]
+ },
+ "au-27-006": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La transparencia es principio del bloque a) del **art. 8.3 LGS**.",
+   "Es verdadera, así que no se marca. La eficiencia en la asignación y utilización de los recursos públicos es el apartado c) del **art. 8.3 LGS**.",
+   "Es verdadera, así que no se marca. La publicidad abre la lista del apartado a) del **art. 8.3 LGS**.",
+   "Esta es la falsa, y por eso es la que hay que marcar. La solidaridad no figura entre los principios de gestión del **art. 8.3 LGS**."
+  ],
+  "truco": [
+   "Principios del art. 8.3 LGS en tres bloques: (a) publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación; (b) eficacia; (c) eficiencia. Si ves solidaridad, participación ciudadana, coordinación o solvencia, es intruso."
+  ]
+ },
+ "au-27-013": {
+  "justificaciones": [
+   "No. Cinco años se pasa de la regla general: el Reglamento fija tres años salvo que la naturaleza del sector aconseje otra duración.",
+   "No. Dos años se queda corto: la vigencia general del plan estratégico es de tres años.",
+   "No. Cuatro años no es plazo que aparezca como regla general para los planes estratégicos.",
+   "Es esta. Con carácter general los planes estratégicos prevén un periodo de vigencia de tres años (art. 11.4 del Reglamento, RD 887/2006)."
+  ],
+  "ojo": "La Ley 38/2003 (art. 8.1 LGS) exige el plan estratégico pero no fija su vigencia. Los tres años vienen del Reglamento (RD 887/2006).",
+  "truco": [
+   "Plan estratégico: tres años de vigencia como regla general (Reglamento). Cuatro y cinco son números de relleno."
+  ],
+  "revisar": "El dato no está en la Ley 38/2003 sino en su Reglamento (RD 887/2006). La cita del art. 11.4 es de memoria: conviene comprobarla en el texto del Reglamento."
+ },
+ "of-09-018": {
+  "justificaciones": [
+   "No. La ley no habla de plan anual: el instrumento previo se llama plan estratégico (**art. 8.1 LGS**).",
+   "Es esta. Concretar objetivos y efectos, plazo, costes previsibles y fuentes de financiación es justo la definición del plan estratégico de subvenciones (**art. 8.1 LGS**).",
+   "No. Trienal no es el nombre legal. Tres años es la vigencia habitual que fija el Reglamento, pero el plan se llama estratégico (**art. 8.1 LGS**).",
+   "No. Plurianual no aparece en la ley como nombre del plan (**art. 8.1 LGS**)."
+  ],
+  "truco": [
+   "Plan estratégico de subvenciones: es PREVIO a proponer cualquier subvención (art. 8.1 LGS). No existen el plan anual, trienal ni plurianual: el nombre es siempre estratégico."
+  ]
+ },
+ "pr-56-003": {
+  "justificaciones": [
+   "Es esta. Reproduce los principios del **art. 8.3 LGS**: publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación, eficacia y eficiencia.",
+   "No. Mezcla principios que la ley no recoge (participación ciudadana, solidaridad, coordinación, solvencia). Solo transparencia, objetividad y eficiencia coinciden con el **art. 8.3 LGS**."
+  ],
+  "truco": [
+   "Principios del art. 8.3 LGS en tres bloques: (a) publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación; (b) eficacia; (c) eficiencia. Si ves solidaridad, participación ciudadana, coordinación o solvencia, es intruso."
+  ]
+ },
+ "pr-56-004": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. No se aprueba un plan por cada Administración: lo aprueba cada departamento ministerial para sus subvenciones y las de sus organismos vinculados (**art. 8.1 LGS** y art. 10 del Reglamento).",
+   "Es verdadera, así que no se marca. Los planes prevén tres años, salvo que la naturaleza del sector aconseje otra duración (art. 11.4 del Reglamento)."
+  ],
+  "truco": [
+   "Plan estratégico de subvenciones: es PREVIO a proponer cualquier subvención (art. 8.1 LGS). No existen el plan anual, trienal ni plurianual: el nombre es siempre estratégico.",
+   "Plan estratégico: tres años de vigencia como regla general (Reglamento). Cuatro y cinco son números de relleno."
+  ],
+  "revisar": "El detalle del plan por departamento y los tres años vienen del Reglamento (RD 887/2006), no del texto de la LGS. Las citas de los arts. 10 y 11 del Reglamento son de memoria."
+ }
+}

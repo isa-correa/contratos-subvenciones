@@ -1,0 +1,17 @@
+{
+ "pr-62-050": {
+  "justificaciones": [
+   "No. El porcentaje es el 10 %, no el 20 %, y además se calcula sobre el precio del contrato y no sobre el valor estimado (**art. 309.1**).",
+   "No. La base de cálculo es correcta (el precio), pero el porcentaje es el 10 % y no el 20 % (**art. 309.1**).",
+   "No. El 10 % es correcto, pero la base es el precio del contrato, no el valor estimado (**art. 309.1**).",
+   "Es esta. Las variaciones en las unidades ejecutadas no son modificaciones siempre que no supongan un incremento del gasto superior al 10 % del precio del contrato (**art. 309.1**)."
+  ],
+  "en_clase": [
+   "En los contratos con precio por unidades de ejecución, las variaciones en el número de unidades realmente ejecutadas sobre las previstas no son modificaciones, si así lo prevé el PCAP y no suponen un incremento del gasto superior al 10 % del precio del contrato. Es el mismo 10 % que en el suministro (apuntes).",
+   "Ejemplo de la profe: mensajería a 10 euros por envío con un precio de 100.000 euros. Si el pliego lo prevé, se pueden hacer envíos de más hasta 10.000 euros adicionales sin modificar el contrato (apuntes)."
+  ],
+  "truco": [
+   "Unidades de ejecución en servicios: 10 % del PRECIO del contrato (no del valor estimado). Dos trampas: el 20 % y la base de cálculo."
+  ]
+ }
+}

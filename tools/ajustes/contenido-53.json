@@ -1,0 +1,81 @@
+{
+ "au-05-019": {
+  "justificaciones": [
+   "No. El anuncio de licitación recurrido no suspende por sí solo el procedimiento: solo suspende la adjudicación (**art. 53**). Para el anuncio hay que pedir una medida cautelar.",
+   "No. La admisión o inadmisión de licitadores es un acto de trámite recurrible, pero no suspende automáticamente (**art. 53**). Cabe pedir cautelar.",
+   "Es esta. Interpuesto el recurso, la tramitación queda en suspenso cuando el acto recurrido es el de adjudicación (**art. 53**), salvo acuerdo marco y SDA.",
+   "No. Recurrir los pliegos no suspende el procedimiento (**art. 53**). Solo se puede pedir como medida cautelar."
+  ],
+  "en_clase": [
+   "Cuando se recurre el acuerdo de adjudicación hay suspensión automática: no se puede formalizar el contrato hasta que se resuelva el recurso o se levante la suspensión (apuntes).",
+   "Contra cualquier otro acto (anuncio, pliegos, admisión de licitadores) no hay suspensión automática, pero se puede pedir una medida cautelar, incluida la suspensión del procedimiento, incluso antes de recurrir. El órgano resuelve en 5 días hábiles (apuntes)."
+  ],
+  "truco": [
+   "Truco: suspensión automática = solo cuando se recurre la ADJUDICACIÓN. Cualquier otro acto recurrido (anuncio, pliegos, exclusión, rescate) no suspende, solo cabe cautelar."
+  ]
+ },
+ "pr-13-020": {
+  "justificaciones": [
+   "No. La suspensión no depende de un acuerdo expreso: si se recurre la adjudicación, la tramitación queda en suspenso por sí sola (**art. 53**).",
+   "No. No suspende cualquiera que sea el acto: la suspensión automática solo juega cuando el acto recurrido es la adjudicación (**art. 53**).",
+   "No. Es verdad a medias, y por eso no es la mejor: omite las excepciones de los contratos basados en un acuerdo marco y de los específicos de un SDA (**art. 53**).",
+   "Es esta. Hay suspensión cuando el acto recurrido es la adjudicación, salvo en los contratos basados en un acuerdo marco y los específicos de un sistema dinámico de adquisición (**art. 53**)."
+  ],
+  "ojo": "Las opciones c y d empiezan igual. La c es cierta pero incompleta (falta la excepción); la d es la que recoge el artículo entero.",
+  "en_clase": [
+   "Cuando se recurre el acuerdo de adjudicación hay suspensión automática: no se puede formalizar el contrato hasta que se resuelva el recurso o se levante la suspensión (apuntes).",
+   "No hay suspensión automática en los contratos basados en un acuerdo marco ni en los específicos de un sistema dinámico de adquisición: se prioriza la celeridad (apuntes)."
+  ],
+  "truco": [
+   "Truco: suspensión automática = solo cuando se recurre la ADJUDICACIÓN. Cualquier otro acto recurrido (anuncio, pliegos, exclusión, rescate) no suspende, solo cabe cautelar.",
+   "Si ves 'en todo caso' o 'en ningún caso' en una pregunta sobre suspensión, desconfía: la regla tiene excepción (acuerdo marco y SDA)."
+  ]
+ },
+ "pr-24-030": {
+  "justificaciones": [
+   "Es esta. La tramitación se suspende cuando el acto recurrido es el acuerdo de adjudicación (**art. 53**).",
+   "No. El acuerdo de rescate de concesiones es un acto recurrible, pero no suspende por sí solo la tramitación: solo la adjudicación lo hace (**art. 53**).",
+   "No. El anuncio de licitación recurrido no suspende por sí solo. Habría que pedir una medida cautelar (**art. 53**).",
+   "No. Los pliegos y documentos contractuales son recurribles, pero recurrirlos no suspende por sí solo la tramitación (**art. 53**)."
+  ],
+  "en_clase": [
+   "Cuando se recurre el acuerdo de adjudicación hay suspensión automática: no se puede formalizar el contrato hasta que se resuelva el recurso o se levante la suspensión (apuntes).",
+   "Contra cualquier otro acto (anuncio, pliegos, admisión de licitadores) no hay suspensión automática, pero se puede pedir una medida cautelar, incluida la suspensión del procedimiento, incluso antes de recurrir. El órgano resuelve en 5 días hábiles (apuntes)."
+  ],
+  "truco": [
+   "Truco: suspensión automática = solo cuando se recurre la ADJUDICACIÓN. Cualquier otro acto recurrido (anuncio, pliegos, exclusión, rescate) no suspende, solo cabe cautelar."
+  ]
+ },
+ "pr-27-004": {
+  "justificaciones": [
+   "No. La suspensión no opera en todo caso: hay excepciones, como los contratos basados en un acuerdo marco (**art. 53**).",
+   "Es esta. En los contratos basados en un acuerdo marco no se suspende la tramitación aunque se recurra la adjudicación (**art. 53**). Lo mismo en los específicos de un SDA.",
+   "No. Salvo en esas excepciones, la regla general es que sí suspende cuando se recurre la adjudicación (**art. 53**).",
+   "No. Lo que se suspende es la tramitación del procedimiento, no el acto público de apertura de proposiciones (**art. 53**)."
+  ],
+  "en_clase": [
+   "Cuando se recurre el acuerdo de adjudicación hay suspensión automática: no se puede formalizar el contrato hasta que se resuelva el recurso o se levante la suspensión (apuntes).",
+   "No hay suspensión automática en los contratos basados en un acuerdo marco ni en los específicos de un sistema dinámico de adquisición: se prioriza la celeridad (apuntes)."
+  ],
+  "truco": [
+   "Truco: suspensión automática = solo cuando se recurre la ADJUDICACIÓN. Cualquier otro acto recurrido (anuncio, pliegos, exclusión, rescate) no suspende, solo cabe cautelar.",
+   "Si ves 'en todo caso' o 'en ningún caso' en una pregunta sobre suspensión, desconfía: la regla tiene excepción (acuerdo marco y SDA)."
+  ]
+ },
+ "pr-69-025": {
+  "justificaciones": [
+   "Es esta. Los convenios con compromisos económicos superiores a 600.000 euros se remiten al Tribunal de Cuentas en los tres meses siguientes a su suscripción (**art. 53 Ley 40/2015**). Aquí son 900.000 euros.",
+   "No. El destinatario no es el Ministerio de Hacienda sino el Tribunal de Cuentas (**art. 53 Ley 40/2015**).",
+   "No. El órgano es el Tribunal de Cuentas, pero el plazo es de tres meses, no de seis (**art. 53 Ley 40/2015**).",
+   "No. Falla en las dos cosas: ni es el Ministerio de Hacienda ni el plazo es de seis meses (**art. 53 Ley 40/2015**)."
+  ],
+  "truco": [
+   "Convenios de la Ley 40/2015: más de 600.000 euros, al Tribunal de Cuentas, en tres meses. Dos cifras y un órgano. No confundas este art. 53 con el de la LCSP."
+  ],
+  "razona": [
+   "Paso 1: el convenio supera 600.000 euros (son 900.000), así que hay que remitirlo.",
+   "Paso 2: se remite al Tribunal de Cuentas.",
+   "Paso 3: plazo de tres meses desde la suscripción."
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "pr-21-003": {
+  "justificaciones": [
+   "Es esta. Los documentos los determina el órgano de contratación, de entre los previstos en los arts. 87 a 91 (**art. 86.1**).",
+   "No. Los documentos de solvencia no los determina la mesa de contratación, sino el órgano de contratación (**art. 86.1**). La mesa valora y propone, no fija la solvencia.",
+   "No. Los documentos no los fija un reglamento: los determina el órgano de contratación de entre los de los arts. 87 a 91 (**art. 86.1**). Lo reglamentario es para la clasificación.",
+   "No. En un contrato de servicios la clasificación no es exigible, sea cual sea su valor, así que 580.000 euros no la hace preceptiva (**art. 77.1.b**). Solo es exigible en obras desde 500.000 euros."
+  ],
+  "en_clase": [
+   "La solvencia se acredita con los documentos que determine el órgano de contratación, de entre los de los arts. 87 a 91. En contratos no SARA se pueden admitir, de forma justificada, otros medios distintos. En contratos SARA no: hay que usar alguno de los medios de los arts. 87 a 91 (apuntes)."
+  ],
+  "truco": [
+   "La solvencia la fija el ÓRGANO DE CONTRATACIÓN en el pliego, nunca la mesa (la mesa valora y propone) ni un reglamento."
+  ]
+ },
+ "pr-21-004": {
+  "justificaciones": [
+   "Es esta. Una autoridad administrativa independiente aplica el umbral de 216.000 euros, no el de 140.000, así que un suministro de 200.000 euros no es SARA y se pueden admitir otros medios (**art. 86.1**).",
+   "No. Un organismo autónomo estatal aplica el umbral de 140.000 euros, y 150.000 euros lo supera: es SARA y no cabe admitir otros medios (**art. 86.1**).",
+   "No. Una fundación pública está en el umbral de 216.000 euros, y 225.000 euros lo supera: es SARA y no cabe admitir otros medios (**art. 86.1**).",
+   "No. Una concesión de obras de 5.500.000 euros supera el umbral de 5.404.000 euros: es SARA y no cabe admitir otros medios (**art. 86.1**)."
+  ],
+  "en_clase": [
+   "La solvencia se acredita con los documentos que determine el órgano de contratación, de entre los de los arts. 87 a 91. En contratos no SARA se pueden admitir, de forma justificada, otros medios distintos. En contratos SARA no: hay que usar alguno de los medios de los arts. 87 a 91 (apuntes).",
+   "Umbrales SARA desde el 1 de enero de 2026: obras, concesión de obras y de servicios desde 5.404.000 euros; suministro y servicios desde 140.000 euros en la AGE, sus organismos autónomos y la Seguridad Social, y desde 216.000 euros en el resto de poderes adjudicadores (apuntes). La cifra exacta ya es SARA."
+  ],
+  "truco": [
+   "'Otros medios de prueba' = contrato NO armonizado. Calcula siempre si el valor estimado llega al umbral de su tipo y de su entidad: 140.000 (AGE y OOAA), 216.000 (resto), 5.404.000 (obras)."
+  ],
+  "razona": [
+   "Paso 1: otros medios de prueba solo se admiten en contratos NO SARA.",
+   "Paso 2: elige el umbral según el tipo de contrato y la entidad (140.000 AGE y OOAA, 216.000 resto, 5.404.000 obras).",
+   "Paso 3: compara: a) 200.000 < 216.000 (no SARA); b) 150.000 >= 140.000 (SARA); c) 225.000 >= 216.000 (SARA); d) 5.500.000 >= 5.404.000 (SARA)."
+  ],
+  "revisar": "Los umbrales (140.000, 216.000 y 5.404.000) se actualizan cada dos años: los de los apuntes son los vigentes desde el 1 de enero de 2026."
+ },
+ "pr-27-016": {
+  "justificaciones": [
+   "No. La mesa de contratación valora ofertas y propone, pero no fija los documentos con los que se acredita la solvencia (**art. 86.1**).",
+   "Es esta. El órgano de contratación determina los documentos de solvencia, de entre los previstos en los arts. 87 a 91 (**art. 86.1**).",
+   "No. Las comisiones clasificadoras se ocupan de la clasificación de empresas, no de determinar los documentos de solvencia de cada contrato (**art. 86.1**).",
+   "No. Una mesa especial de clasificación no figura en el art. 86.1: los documentos los determina el órgano de contratación, no un órgano de clasificación."
+  ],
+  "en_clase": [
+   "La solvencia se acredita con los documentos que determine el órgano de contratación, de entre los de los arts. 87 a 91. En contratos no SARA se pueden admitir, de forma justificada, otros medios distintos. En contratos SARA no: hay que usar alguno de los medios de los arts. 87 a 91 (apuntes)."
+  ],
+  "truco": [
+   "La solvencia la fija el ÓRGANO DE CONTRATACIÓN en el pliego, nunca la mesa (la mesa valora y propone) ni un reglamento."
+  ]
+ }
+}

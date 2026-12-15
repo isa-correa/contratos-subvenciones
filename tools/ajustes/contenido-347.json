@@ -1,0 +1,31 @@
+{
+ "au-25-015": {
+  "justificaciones": [
+   "Es esta. Los perfiles de contratante del sector público estatal se alojan obligatoriamente en la Plataforma de Contratación del Sector Público, que además los difunde en exclusiva (**art. 347.2**).",
+   "No. El Registro de Contratos recoge los datos básicos de los contratos adjudicados, no aloja perfiles de contratante (**art. 346**).",
+   "No. El ROLECSP acredita la aptitud de los empresarios y la clasificación, no aloja perfiles de contratante (**art. 337**).",
+   "No. La 'Plataforma de Licitación del Estado' no existe en la ley: el nombre legal es Plataforma de Contratación del Sector Público (**art. 347.1**)."
+  ],
+  "en_clase": [
+   "Los perfiles de contratante de las entidades del sector público estatal deben alojarse obligatoriamente en la Plataforma de Contratación del Sector Público, gestionándose y difundiéndose exclusivamente a través de ella. En sus páginas web se pone un enlace al perfil (apuntes)."
+  ],
+  "truco": [
+   "Plataforma de Contratación del Sector Público: aloja los PERFILES de contratante. El Registro de Contratos recoge datos de contratos adjudicados y el ROLECSP acredita aptitud de empresarios: no alojan perfiles. 'Plataforma de Licitación del Estado' es inventada."
+  ]
+ },
+ "vo-14-032": {
+  "justificaciones": [
+   "Es esta. El texto original decía que las entidades locales optan de forma excluyente y exclusiva entre el servicio de su Comunidad Autónoma y la Plataforma (**art. 347.3**).",
+   "No. 'Restrictiva' no es el término de la ley: el texto decía excluyente y exclusiva (**art. 347.3**).",
+   "No. 'Particular' no es el término de la ley: el texto decía excluyente y exclusiva (**art. 347.3**).",
+   "No. 'Privativa' no es el término de la ley: el texto decía excluyente y exclusiva (**art. 347.3**)."
+  ],
+  "en_clase": [
+   "Las entidades locales pueden optar por alojar sus perfiles en el servicio de información de su Comunidad Autónoma o en la Plataforma. Los apuntes avisan de que el inciso 'de forma excluyente y exclusiva' fue declarado inconstitucional y nulo por la STC 68/2021: hoy pueden optar por una u otra sin esa exigencia (apuntes)."
+  ],
+  "truco": [
+   "Entidades locales: eligen entre el servicio de su CCAA o la Plataforma estatal. CCAA: pueden tener la suya o usar la Plataforma, pero siempre publican licitaciones y resultados en la Plataforma."
+  ],
+  "revisar": "El inciso 'de forma excluyente y exclusiva' fue declarado inconstitucional y nulo por la STC 68/2021, y los apuntes lo señalan: hoy las entidades locales pueden optar por una u otra sin esa exigencia. La clave sigue el texto original; conviene mantenerla como respuesta del test pero saber que ya no está vigente."
+ }
+}

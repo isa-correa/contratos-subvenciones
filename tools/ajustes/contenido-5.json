@@ -1,0 +1,57 @@
+{
+ "au-26-016": {
+  "justificaciones": [
+   "Es esta. Las subvenciones de consorcios y mancomunidades se regulan por su instrumento jurídico de creación, que debe ajustarse a la ley (**art. 5.2 LGS**).",
+   "No. El derecho administrativo en general es el segundo nivel del régimen común, no la norma propia de los consorcios (**art. 5.2 LGS**).",
+   "No. El reglamento orgánico no es lo que cita la ley: habla del instrumento jurídico de creación (o del convenio) (**art. 5.2 LGS**).",
+   "No. 'Exclusivamente' es falso: rige el instrumento de creación, que solo tiene que ajustarse a la ley (**art. 5.2 LGS**)."
+  ],
+  "truco": [
+   "Consorcios, mancomunidades y convenios: manda el instrumento de creación o el convenio, pero siempre ajustado a la LGS. Si una opción dice 'exclusivamente la ley' o 'solo el reglamento', es trampa."
+  ]
+ },
+ "au-29-022": {
+  "justificaciones": [
+   "No. Que la transmisión sea onerosa no es el criterio. La entrega gratuita de bienes se rige por la legislación patrimonial (**DA 5.ª.1 LGS**).",
+   "No. Que los bienes sean usados no cambia nada: el criterio es para qué se adquieren (**DA 5.ª.2 LGS**).",
+   "No. La naturaleza del beneficiario no decide el régimen: lo decide la finalidad de la adquisición (**DA 5.ª.2 LGS**).",
+   "Es esta. Se aplica la LGS cuando la ayuda es la entrega de bienes, derechos o servicios adquiridos con la finalidad exclusiva de entregarlos a un tercero (**DA 5.ª.2 LGS**). La adquisición se somete además a la normativa de contratación (**DA 5.ª.3 LGS**)."
+  ],
+  "truco": [
+   "Ayudas en especie: entrega gratuita de bienes, legislación patrimonial. Pero si se compran bienes con la finalidad exclusiva de dárselos a un tercero, se aplica la LGS (y la compra, la normativa de contratación)."
+  ]
+ },
+ "of-08-008": {
+  "justificaciones": [
+   "No. El derecho privado no rige 'en todo caso': solo entra en defecto de la ley y del derecho administrativo (**art. 5.1 LGS**).",
+   "No. La subvención la concede el Estado, así que se aplica la ley estatal. Que beneficie a agricultores de una comunidad no la convierte en autonómica (**art. 5.1 LGS**).",
+   "No. Coloca el derecho privado en primer lugar y el administrativo al final: el orden real es justo el inverso (**art. 5.1 LGS**).",
+   "Es esta. Orden: la LGS y su desarrollo, las restantes normas de derecho administrativo y, en su defecto, el derecho privado (**art. 5.1 LGS**)."
+  ],
+  "truco": [
+   "Orden de normas en subvenciones: 1.º la LGS y su desarrollo, 2.º el resto del derecho administrativo, 3.º (en su defecto) el derecho privado. El privado siempre va el último."
+  ]
+ },
+ "pr-56-001": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Reproduce el art. 5.2: consorcios y mancomunidades se rigen por su instrumento jurídico de creación (**art. 5.2 LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Invierte el orden: primero la ley y su desarrollo, luego el derecho administrativo y solo en defecto el privado, no 'derecho privado y supletoriamente administrativo' (**art. 5.1 LGS**)."
+  ],
+  "truco": [
+   "Orden de normas en subvenciones: 1.º la LGS y su desarrollo, 2.º el resto del derecho administrativo, 3.º (en su defecto) el derecho privado. El privado siempre va el último.",
+   "En preguntas de 'respuesta incorrecta' con solo dos opciones, una es verdadera y la otra la han alterado: busca la que cambia el orden o añade 'exclusivamente'."
+  ]
+ },
+ "pr-69-013": {
+  "justificaciones": [
+   "No. Cinco días es un plazo corto que no recoge la ley: el plazo es de diez días (**art. 5.6 Ley 39/2015**).",
+   "Es esta. La falta o insuficiente acreditación de la representación se subsana en diez días, o en un plazo superior si las circunstancias lo requieren (**art. 5.6 Ley 39/2015**).",
+   "No. Quince días no es el plazo del precepto: son diez (**art. 5.6 Ley 39/2015**).",
+   "No. Veinte días tampoco: el plazo base es de diez días, ampliable solo si las circunstancias del caso lo exigen (**art. 5.6 Ley 39/2015**)."
+  ],
+  "ojo": "La pregunta cita el art. 5.6 de la Ley 39/2015, no de la LGS ni de la LCSP. No hay texto de esa ley en los apuntes: cita de memoria.",
+  "truco": [
+   "Subsanar falta de representación (Ley 39/2015, art. 5.6): 10 días, ampliables. No confundir con los 10 días de subsanación de solicitud (art. 68), que se parecen pero son otro precepto."
+  ]
+ }
+}

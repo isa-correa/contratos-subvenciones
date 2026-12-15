@@ -1,0 +1,31 @@
+{
+ "pr-13-003": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La identificación de las partes es la primera mención obligatoria (**art. 35.1.a**).",
+   "Es verdadera, así que no se marca. El precio cierto, o el modo de determinarlo, es mención obligatoria (**art. 35.1.f**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. No es una mención del art. 35.1: al revés, el art. 35.2 prohíbe incluir derechos y obligaciones distintos de los de los pliegos (**art. 35.2**).",
+   "Es verdadera, así que no se marca. Los supuestos en que procede la resolución son mención obligatoria (**art. 35.1.k**)."
+  ],
+  "en_clase": [
+   "Contenido mínimo del documento de formalización, salvo que ya conste en los pliegos: partes, capacidad de los firmantes, objeto y tipo, legislación aplicable, documentos del contrato, precio cierto o modo de determinarlo, duración y prórrogas, recepción o entrega, condiciones de pago (apuntes)."
+  ],
+  "truco": [
+   "En 'cuál NO figura': repasa la lista del art. 35.1 (partes, capacidad, objeto, legislación, documentos, precio, duración, recepción, pago, modificación, resolución, crédito, confidencialidad, convenio colectivo) y marca la que suena a invento.",
+   "Art. 35.2: el contrato NO puede crear derechos y obligaciones distintos de los de los pliegos. Si una opción lo presenta como contenido permitido o como mención obligatoria, es la trampa."
+  ]
+ },
+ "pr-27-009": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. El documento no puede incluir estipulaciones con derechos y obligaciones distintos de los previstos en los pliegos (**art. 35.2**).",
+   "Es verdadera, así que no se marca. Sí debe incluirse la acreditación de la capacidad de los firmantes (**art. 35.1.b**).",
+   "Es verdadera, así que no se marca. La identificación de las partes es mención obligatoria (**art. 35.1.a**).",
+   "Es verdadera, así que no se marca. Las condiciones de pago son mención obligatoria si no constan ya en los pliegos (**art. 35.1.i**)."
+  ],
+  "en_clase": [
+   "Contenido mínimo del documento de formalización, salvo que ya conste en los pliegos: partes, capacidad de los firmantes, objeto y tipo, legislación aplicable, documentos del contrato, precio cierto o modo de determinarlo, duración y prórrogas, recepción o entrega, condiciones de pago (apuntes)."
+  ],
+  "truco": [
+   "Art. 35.2: el contrato NO puede crear derechos y obligaciones distintos de los de los pliegos. Si una opción lo presenta como contenido permitido o como mención obligatoria, es la trampa."
+  ]
+ }
+}

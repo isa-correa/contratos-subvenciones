@@ -1,0 +1,13 @@
+{
+ "pr-27-017": {
+  "justificaciones": [
+   "No. Sí tiene preferencia: la Administración contratante la tiene sobre cualquier otro acreedor, sea cual sea su crédito (**art. 113.1**).",
+   "No. Es incompleta: la preferencia no se limita a las garantías provisionales, alcanza también a las definitivas (**art. 113.1**).",
+   "No. Es incompleta: la preferencia no se limita a las garantías definitivas, alcanza también a las provisionales (**art. 113.1**).",
+   "Es esta. Para hacer efectivas las garantías, tanto provisionales como definitivas, la Administración tiene preferencia sobre cualquier otro acreedor (**art. 113.1**)."
+  ],
+  "truco": [
+   "Garantías: la Administración cobra la primera, tanto de la provisional como de la definitiva, sea cual sea el otro acreedor. Si la garantía no basta, cobra la diferencia por apremio (art. 113.2)."
+  ]
+ }
+}

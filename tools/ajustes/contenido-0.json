@@ -1,0 +1,187 @@
+{
+ "au-26-002": {
+  "justificaciones": [
+   "No. Conceder una licencia de obra menor es una autorización previa: actividad de **policía**, no de servicio público. La Administración controla, no presta.",
+   "Es esta. Abrir y gestionar un hospital es **servicio público**: la Administración presta ella misma una prestación a los ciudadanos, la asistencia sanitaria.",
+   "No. Una beca es una ayuda económica para que alguien estudie: actividad de **fomento**. No se presta un servicio, se incentiva una conducta.",
+   "No. Un premio reconoce y estimula una conducta ejemplar: actividad de **fomento** en su forma honorífica, no servicio público."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ },
+ "au-26-004": {
+  "justificaciones": [
+   "No. Construir un colegio es una prestación a los ciudadanos, es decir, **servicio público**. La Administración hace directamente la obra, no incentiva a nadie.",
+   "No. Autorizar la ocupación del dominio público es una autorización administrativa: actividad de **policía**, no de fomento.",
+   "No. La autorización de residencia es una autorización previa que controla una situación: actividad de **policía**, no de fomento.",
+   "Es esta. Exonerar de cuotas a quien contrata a personas con discapacidad es un incentivo económico para animar esa conducta: actividad de **fomento**."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración).",
+   "Licencia o autorización previa = policía, aunque sea algo favorable para el particular: la Administración controla que cumpla la norma, no le da dinero ni le presta un servicio."
+  ]
+ },
+ "au-26-009": {
+  "justificaciones": [
+   "No. El transporte público es un **servicio público**: la Administración presta algo a los ciudadanos, no los incentiva.",
+   "No. Las multas son sanciones, propias de la actividad de **policía** (limitación). Es lo contrario de un incentivo.",
+   "No. Las licencias de obra son autorizaciones previas: **policía**. Controlan que se cumpla la norma, no premian.",
+   "Es esta. Condecoraciones y títulos son fomento en su forma **honorífica**: se reconoce a quien actúa de forma ejemplar para animar a los demás."
+  ],
+  "truco": [
+   "El fomento tiene tres formas clásicas: económica (subvenciones, bonificaciones), honorífica (premios, condecoraciones, títulos) y jurídica (privilegios). Si ves premio o título, es fomento.",
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ },
+ "au-26-018": {
+  "justificaciones": [
+   "No. Es falso por las dos partes: el fomento no usa siempre medios económicos (también honoríficos y jurídicos) y el servicio público también emplea medios jurídicos.",
+   "Es esta. En el servicio público la Administración presta ella misma la actividad. En el fomento incentiva a los particulares para que sean ellos quienes la realicen.",
+   "No. El fomento no actúa por coacción, estimula sin imponer. Y es falso que en el servicio público no haya intervención administrativa: la hay, y mucha.",
+   "No. Está invertido: en el servicio público presta la Administración, y en el fomento son los particulares quienes cumplen el fin, animados por el incentivo."
+  ],
+  "ojo": "La Ley 38/2003 no define esta distinción. Es doctrina general sobre las formas de la actividad administrativa.",
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ },
+ "of-06-001": {
+  "justificaciones": [
+   "No. Con una inversión de 760.000 € sí hay que solicitar a la IGAE la designación de representante: el umbral es de 50.000 €, IVA excluido, y este contrato lo supera de largo.",
+   "Es esta. 760.000 € supera los 50.000 €, así que se solicita representante a la IGAE, que asiste de forma potestativa, con 30 días hábiles de antelación a la terminación (**art. 210 LCSP** y art. 28.4 RD 2188/1995).",
+   "No. La asistencia potestativa y la designación de representante son correctas, pero la antelación no es de 60 días hábiles: son 30 días hábiles (45 solo si la recepción es fuera de España).",
+   "No. A la Intervención se le pide un representante suyo, no se designa un arquitecto. Además la antelación de 60 días hábiles tampoco es la correcta."
+  ],
+  "en_clase": [
+   "La IGAE comprueba materialmente la inversión (ver el helicóptero, no solo la factura). Debe pedirse su representante, de asistencia potestativa, cuando la inversión es de 50.000 € o más, IVA excluido, con 30 días hábiles de antelación a la fecha prevista de terminación (45 si la recepción es fuera de España). Por debajo de 50.000 € comunicarlo no es obligatorio (apuntes, art. 210 y RD 2188/1995, art. 28.4)."
+  ],
+  "truco": [
+   "Pregunta de intervalo: 30 días hábiles para pedir representante a la IGAE (45 si es fuera de España) y desde 50.000 € IVA excluido. No mezcles con el plazo de recepción, que es 1 mes."
+  ],
+  "razona": [
+   "Paso 1: valor estimado 760.000 €, superior a 50.000 € IVA excluido, luego procede pedir representante a la IGAE.",
+   "Paso 2: plazo de solicitud, 30 días hábiles antes de la fecha prevista de terminación (en España).",
+   "Paso 3: la asistencia del representante es potestativa, no obligatoria."
+  ],
+  "revisar": "El plazo de 30 días hábiles y el umbral de 50.000 € vienen del RD 2188/1995, art. 28.4 (lo dicen los apuntes, bloque del art. 210), no de la LCSP. Cita de memoria, no verificada en texto legal local."
+ },
+ "of-08-001": {
+  "justificaciones": [
+   "No. La limitación restringe derechos o impone deberes (policía), y la subvención hace lo contrario: da una ayuda a favor del particular.",
+   "No. La actividad arbitral resuelve conflictos entre partes, y la subvención no resuelve ningún conflicto: concede una ayuda.",
+   "No. El servicio público es la prestación directa de servicios por la Administración, y en la subvención ella solo financia, el particular es quien actúa.",
+   "Es esta. La subvención es una técnica de **fomento**: estimula con una ayuda actividades de interés general. La propia exposición de motivos de la Ley 38/2003 la define así."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ],
+  "revisar": "Pregunta de doctrina. La exposición de motivos de la Ley 38/2003 habla de la subvención como técnica de fomento, pero el articulado no usa esa palabra. Razonada con doctrina general."
+ },
+ "of-08-002": {
+  "justificaciones": [
+   "No. Construir una carretera nacional es prestar un servicio público, aunque el ministerio se llame de Fomento. No hay incentivo a nadie.",
+   "Es esta. Un premio es un incentivo honorífico: una modalidad de **fomento** que reconoce y estimula conductas ejemplares.",
+   "No. Vacunar a viajeros es prestar directamente un servicio a los ciudadanos: **servicio público**, no incentivo.",
+   "No. La licencia sobre el dominio público es una autorización previa: actividad de limitación o **policía**, no de fomento."
+  ],
+  "truco": [
+   "No te fíes del nombre del ministerio: 'Ministerio de Fomento' hace obras y trenes, que son servicio público. Mira qué hace, no cómo se llama.",
+   "El fomento tiene tres formas clásicas: económica (subvenciones, bonificaciones), honorífica (premios, condecoraciones, títulos) y jurídica (privilegios). Si ves premio o título, es fomento."
+  ],
+  "revisar": "Pregunta de doctrina. No consta en la Ley 38/2003 con esas palabras. Razonada con doctrina general."
+ },
+ "of-08-004": {
+  "justificaciones": [
+   "No. El servicio público es la prestación directa de servicios por la Administración, y en la subvención ella solo financia una actividad que hace otro.",
+   "No. La actividad arbitral es de resolución de conflictos, y la subvención no resuelve ningún conflicto, concede una ayuda.",
+   "No. La limitación restringe derechos o impone deberes, y la subvención los favorece: entrega fondos a quien cumple unos requisitos.",
+   "Es esta. La subvención es un instrumento de **fomento**: persigue una actividad de utilidad pública o interés social (**art. 2.1.c LGS**)."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ],
+  "revisar": "El término fomento es doctrina. El art. 2.1.c LGS habla de fomentar una actividad de utilidad pública o interés social, y la exposición de motivos la llama técnica de fomento."
+ },
+ "pr-54-001": {
+  "justificaciones": [
+   "Es esta. Una bonificación en las cotizaciones es un incentivo económico para estimular una conducta, es decir, **fomento**.",
+   "No. No se presta ningún servicio a la ciudadanía: se concede una ventaja económica a quien cumple unas condiciones.",
+   "No. No limita derechos ni impone una conducta ni sanciona: al contrario, otorga un beneficio, que es propio del fomento."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ },
+ "pr-54-002": {
+  "justificaciones": [
+   "No. No se incentiva a nadie a actuar: se construye una infraestructura. El nombre del ministerio engaña, la actividad no es de fomento.",
+   "Es esta. Construir y explotar una línea de tren es prestar un **servicio público**, aunque el ministerio se llame de Fomento.",
+   "No. No se limita ninguna actividad privada ni se autoriza ni se sanciona a nadie: la Administración presta, no controla."
+  ],
+  "ojo": "El nombre del ministerio engaña: la actividad es de servicio público, no de fomento.",
+  "truco": [
+   "No te fíes del nombre del ministerio: 'Ministerio de Fomento' hace obras y trenes, que son servicio público. Mira qué hace, no cómo se llama."
+  ]
+ },
+ "pr-54-003": {
+  "justificaciones": [
+   "Es esta. Los incentivos fiscales para rehabilitar edificios estimulan una conducta privada: **fomento** económico.",
+   "No. No se presta ningún servicio: la Administración no rehabilita los edificios, anima a los propietarios a que lo hagan.",
+   "No. No limita derechos ni sanciona: concede una ventaja fiscal, lo contrario de una restricción."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ },
+ "pr-54-004": {
+  "justificaciones": [
+   "No. No se concede ninguna ventaja para incentivar nada: se exige cumplir una norma.",
+   "No. No se presta un servicio a los ciudadanos: se controla el cumplimiento de la normativa por una empresa.",
+   "Es esta. Requerir la subsanación de incumplimientos normativos es **policía** administrativa: actividad de limitación y control."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ },
+ "pr-54-005": {
+  "justificaciones": [
+   "No. No se incentiva a nadie a hacer algo: el propio ayuntamiento recoge los residuos.",
+   "Es esta. La recogida de residuos urbanos la presta el propio ayuntamiento a los vecinos: **servicio público**.",
+   "No. El ayuntamiento no restringe ninguna actividad ni derecho de los particulares, presta un servicio."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ },
+ "pr-54-006": {
+  "justificaciones": [
+   "Es esta. Las becas son ayudas económicas que estimulan una actividad de interés, estudiar: **fomento**.",
+   "No. No hay un servicio prestado directamente por el ministerio, se ayuda al estudiante a pagar los estudios.",
+   "No. No se limita ningún derecho ni se sanciona: se concede un beneficio económico."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ },
+ "pr-54-007": {
+  "justificaciones": [
+   "No. No se otorga ningún beneficio al restaurante, se le impone un cierre.",
+   "No. No se presta ningún servicio público: se ejerce autoridad sobre un establecimiento.",
+   "Es esta. Ordenar el cierre de un local por incumplir normas sanitarias es **policía**: actividad de limitación y sanción."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ },
+ "pr-54-008": {
+  "justificaciones": [
+   "Es esta. La ayuda a una entidad sin ánimo de lucro para un proyecto social es **fomento**, y suele canalizarse como subvención.",
+   "No. La Administración no presta el servicio directamente: financia a un tercero para que lo haga.",
+   "No. La Administración no restringe ninguna actividad de la entidad, la financia."
+  ],
+  "truco": [
+   "Truco de las tres formas: POLICÍA = limita, autoriza o sanciona (licencias, multas, cierres, requerimientos). SERVICIO PÚBLICO = la Administración presta ella misma (hospital, colegio, tren, basura). FOMENTO = incentiva con algo a favor (subvención, beca, bonificación, premio, condecoración)."
+  ]
+ }
+}

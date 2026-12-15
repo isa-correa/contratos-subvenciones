@@ -1,0 +1,16 @@
+{
+ "pr-37-009": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Si se limita el número de invitados al diálogo, el mínimo es de tres candidatos capacitados (**art. 174.2**).",
+   "Es verdadera, así que no se marca. Las necesidades y requisitos se dan a conocer en el anuncio de licitación y se definen en él o en un documento descriptivo (**art. 174.1**).",
+   "Es verdadera, así que no se marca. El documento descriptivo puede fijar primas o compensaciones para todos o algunos de los participantes (**art. 173.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La oferta definitiva se basa en la solución o soluciones viables del propio participante especificadas durante el diálogo, no en las de otros candidatos (**art. 175.5**). La mesa ni siquiera puede revelar las soluciones de unos a otros (**art. 175.2**)."
+  ],
+  "en_clase": [
+   "En el diálogo competitivo la Administración sabe qué necesita pero no cómo conseguirlo. No hay pliegos: hay un documento descriptivo, y una mesa especial dialoga con los candidatos. Si se limita el número de invitados, el mínimo es de 3. Las primas son opcionales. La oferta definitiva debe basarse en la solución o soluciones propias especificadas durante el diálogo (apuntes)."
+  ],
+  "truco": [
+   "En el diálogo competitivo, la oferta final es SIEMPRE sobre tu propia solución. Cualquier opción que diga 'cualquier solución de otros candidatos' es la trampa (además la mesa no puede revelar las soluciones de unos a otros)."
+  ]
+ }
+}

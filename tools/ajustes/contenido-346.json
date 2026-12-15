@@ -1,0 +1,36 @@
+{
+ "au-25-007": {
+  "justificaciones": [
+   "Es esta. Se inscriben los datos básicos de los contratos adjudicados por las distintas Administraciones Públicas y demás entidades del sector público sujetas a la ley (**art. 346.1**).",
+   "No. Se inscriben solo los datos básicos de los contratos, no todos sus datos (**art. 346.1**).",
+   "No. Los datos básicos están bien, pero no se limita a la Administración General del Estado: abarca todas las Administraciones y entidades sujetas (**art. 346.1**).",
+   "No. Falla en dos cosas: no son todos los datos, sino los básicos, y no son solo los de la AGE (**art. 346.1**)."
+  ],
+  "truco": [
+   "Truco: Registro de Contratos del Sector Público (art. 346) = Ministerio de Hacienda + datos BÁSICOS + contratos adjudicados por TODAS las Administraciones y entidades del sector público SUJETAS a la ley. Y es el sistema oficial central de información sobre la contratación pública."
+  ]
+ },
+ "au-25-008": {
+  "justificaciones": [
+   "No. El Registro Oficial de Licitadores y Empresas Clasificadas acredita la aptitud de los empresarios, no es el sistema central de información (**art. 96 y 337**).",
+   "Es esta. El Registro de Contratos del Sector Público constituye el sistema oficial central de información sobre la contratación pública en España (**art. 346.2**).",
+   "No. La estrategia de contratación pública es un instrumento de planificación, no un sistema de información (**art. 334**).",
+   "No. La Plataforma de Contratación del Sector Público difunde los perfiles de contratante, pero el sistema oficial central de información es el Registro de Contratos (**art. 346.2**)."
+  ],
+  "truco": [
+   "Truco: Registro de Contratos del Sector Público (art. 346) = Ministerio de Hacienda + datos BÁSICOS + contratos adjudicados por TODAS las Administraciones y entidades del sector público SUJETAS a la ley. Y es el sistema oficial central de información sobre la contratación pública.",
+   "Ojo a no mezclar: el ROLECSP es el registro de licitadores (aptitud), la Plataforma de Contratación difunde perfiles de contratante, y la estrategia de contratación es planificación. El sistema oficial central de información es el Registro de Contratos."
+  ]
+ },
+ "vo-14-031": {
+  "justificaciones": [
+   "No. Incluye a todas las Administraciones, no solo a la Administración General del Estado (**art. 346.1**).",
+   "No. Se inscriben datos básicos, no todos los datos de los contratos (**art. 346.1**).",
+   "No. Se refiere a las entidades del sector público sujetas a la ley, no a las no sujetas (**art. 346.1**).",
+   "Es esta. Los datos básicos de los contratos adjudicados por las distintas Administraciones Públicas y demás entidades del sector público sujetas a la ley (**art. 346.1**)."
+  ],
+  "truco": [
+   "Truco: Registro de Contratos del Sector Público (art. 346) = Ministerio de Hacienda + datos BÁSICOS + contratos adjudicados por TODAS las Administraciones y entidades del sector público SUJETAS a la ley. Y es el sistema oficial central de información sobre la contratación pública."
+  ]
+ }
+}

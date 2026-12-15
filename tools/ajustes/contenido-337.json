@@ -1,0 +1,62 @@
+{
+ "au-25-006": {
+  "justificaciones": [
+   "No. La Oficina Independiente supervisa la contratación, pero no gestiona el registro donde se inscribe la aptitud de los empresarios (**art. 337.1**).",
+   "No. La Oficina Nacional de Evaluación analiza la sostenibilidad financiera de las concesiones, no inscribe aptitud (**art. 333**).",
+   "Es esta. El Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público tiene por objeto inscribir los datos que acreditan la aptitud de los empresarios para contratar (**art. 337.1**).",
+   "No. El Comité de cooperación coordina criterios con las demás Administraciones, no inscribe datos de empresarios (**art. 329**)."
+  ],
+  "en_clase": [
+   "ROLECSP (Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público): depende del Ministerio de Hacienda y su llevanza corresponde a la Junta Consultiva de Contratación Pública del Estado. Sirve para inscribir los datos relevantes para acreditar la aptitud para contratar (capacidad de obrar, representación, habilitación, solvencia, no estar en prohibición de contratar y clasificación) y acreditarlos ante cualquier órgano de contratación (apuntes)."
+  ],
+  "truco": [
+   "Dos registros que se confunden: ROLECSP = empresas (aptitud, clasificación). Registro de Contratos = contratos adjudicados. Si la opción habla de contratos adjudicados, no es el ROLECSP."
+  ]
+ },
+ "au-25-014": {
+  "justificaciones": [
+   "No. Ese ministerio ya no es el competente. El registro depende del Ministerio de Hacienda (**art. 337.2**).",
+   "No. El registro no depende del Ministerio de Política Territorial. Depende del de Hacienda (**art. 337.2**).",
+   "Es esta. El registro depende del Ministerio de Hacienda y Función Pública (**art. 337.2**).",
+   "No. No depende del Ministerio de Asuntos Económicos. El registro depende de Hacienda (**art. 337.2**)."
+  ],
+  "en_clase": [
+   "ROLECSP (Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público): depende del Ministerio de Hacienda y su llevanza corresponde a la Junta Consultiva de Contratación Pública del Estado. Sirve para inscribir los datos relevantes para acreditar la aptitud para contratar (capacidad de obrar, representación, habilitación, solvencia, no estar en prohibición de contratar y clasificación) y acreditarlos ante cualquier órgano de contratación (apuntes)."
+  ],
+  "truco": [
+   "ROLECSP depende del Ministerio de Hacienda, no de una persona (Secretario de Estado) ni de un órgano colegiado (Junta de Contratación). La Junta Consultiva solo lo lleva.",
+   "Los nombres antiguos de ministerio (Administraciones Públicas, Política Territorial, Asuntos Económicos) son distractoras: el actual es Hacienda."
+  ]
+ },
+ "vo-14-030": {
+  "justificaciones": [
+   "No. El registro depende de un ministerio, el de Hacienda, no de un cargo concreto como el Secretario de Estado (**art. 337.2**).",
+   "No. La Junta de Contratación es un órgano de contratación de los departamentos, no el órgano del que depende el registro (**art. 337.2**).",
+   "Es esta. El registro depende del Ministerio de Hacienda y Función Pública (**art. 337.2**).",
+   "No. La Junta Consultiva lleva su gestión a través de sus órganos de apoyo técnico, pero no es de quien depende. Depende del Ministerio de Hacienda (**art. 337.2**)."
+  ],
+  "en_clase": [
+   "ROLECSP (Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público): depende del Ministerio de Hacienda y su llevanza corresponde a la Junta Consultiva de Contratación Pública del Estado. Sirve para inscribir los datos relevantes para acreditar la aptitud para contratar (capacidad de obrar, representación, habilitación, solvencia, no estar en prohibición de contratar y clasificación) y acreditarlos ante cualquier órgano de contratación (apuntes)."
+  ],
+  "truco": [
+   "ROLECSP depende del Ministerio de Hacienda, no de una persona (Secretario de Estado) ni de un órgano colegiado (Junta de Contratación). La Junta Consultiva solo lo lleva."
+  ]
+ },
+ "pr-62-060": {
+  "justificaciones": [
+   "No. El Registro sí hace constar las clasificaciones otorgadas por los órganos competentes de las Comunidades Autónomas, siempre que no contradigan las de la Junta Consultiva (**art. 338.1**).",
+   "No. Se interconecta con el Registro Electrónico de Apoderamientos de la AGE, no con el Registro Civil (**art. 337.4**).",
+   "No. Los datos básicos de los contratos adjudicados los lleva el Registro de Contratos del Sector Público (**art. 346**), no el Registro de Licitadores.",
+   "Es esta. El Registro depende del Ministerio de Hacienda y Función Pública (**art. 337.2**)."
+  ],
+  "en_clase": [
+   "ROLECSP (Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público): depende del Ministerio de Hacienda y su llevanza corresponde a la Junta Consultiva de Contratación Pública del Estado. Sirve para inscribir los datos relevantes para acreditar la aptitud para contratar (capacidad de obrar, representación, habilitación, solvencia, no estar en prohibición de contratar y clasificación) y acreditarlos ante cualquier órgano de contratación (apuntes).",
+   "El ROLECSP está interconectado y es interoperable con el Registro Electrónico de Apoderamientos (REA) de la AGE. La inscripción en los registros de licitadores es voluntaria, aunque se hacen constar de oficio las clasificaciones de la Junta Consultiva (apuntes).",
+   "El Registro de Contratos del Sector Público (art. 346) es otro registro distinto: lleva los datos básicos de los contratos adjudicados por el sector público y lo mantiene el Ministerio de Hacienda (apuntes)."
+  ],
+  "truco": [
+   "Dos registros que se confunden: ROLECSP = empresas (aptitud, clasificación). Registro de Contratos = contratos adjudicados. Si la opción habla de contratos adjudicados, no es el ROLECSP.",
+   "ROLECSP depende del Ministerio de Hacienda, no de una persona (Secretario de Estado) ni de un órgano colegiado (Junta de Contratación). La Junta Consultiva solo lo lleva."
+  ]
+ }
+}

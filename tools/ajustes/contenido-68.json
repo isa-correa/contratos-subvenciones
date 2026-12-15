@@ -1,0 +1,66 @@
+{
+ "vo-02-027": {
+  "justificaciones": [
+   "No. Los empresarios agrupados en una UTE quedan obligados solidariamente, no mancomunadamente (**art. 69.3**). Los poderes mancomunados son solo para cobros y pagos de cuantía significativa.",
+   "Es esta. El pliego puede exigir a las empresas no comunitarias adjudicatarias de contratos de obras que abran sucursal en España (**art. 68.2**). Una empresa chilena no es de la UE ni del EEE.",
+   "No. Los nacionales de la UE están exentos de acreditar la clasificación, pero siguen obligados a acreditar su solvencia (**art. 78.1**).",
+   "No. Los contratos de vigilancia, supervisión y dirección de la ejecución no pueden adjudicarse a la empresa adjudicataria del contrato supervisado ni a sus vinculadas (**art. 70.2**). Es justo lo contrario."
+  ],
+  "en_clase": [
+   "Solo si la empresa no comunitaria resulta adjudicataria de un contrato de obras, los pliegos podrán exigirle abrir sucursal en España, designar apoderado o representante e inscribirse en el Registro Mercantil. Es una posibilidad, no una obligación automática (apuntes)."
+  ],
+  "truco": [
+   "Sucursal en ESPAÑA + Registro MERCANTIL + contrato de OBRAS (no concesión de obras, no servicios) + empresa NO comunitaria + adjudicataria. Cada palabra es una trampa posible."
+  ]
+ },
+ "vo-09-016": {
+  "justificaciones": [
+   "No. Falla en dos cosas: la sucursal se exige en contratos de obras (no de concesión de obras) y la inscripción es en el Registro Mercantil, no en el de Licitadores (**art. 68.2**).",
+   "No. La sucursal se abre en España, no en Europa (**art. 68.2**).",
+   "Es esta. Contrato de obras, sucursal en España, apoderados o representantes e inscripción en el Registro Mercantil (**art. 68.2**).",
+   "No. Habla de concesión de obras, y el art. 68.2 se refiere a contratos de obras (**art. 68.2**)."
+  ],
+  "en_clase": [
+   "Solo si la empresa no comunitaria resulta adjudicataria de un contrato de obras, los pliegos podrán exigirle abrir sucursal en España, designar apoderado o representante e inscribirse en el Registro Mercantil. Es una posibilidad, no una obligación automática (apuntes)."
+  ],
+  "truco": [
+   "Sucursal en ESPAÑA + Registro MERCANTIL + contrato de OBRAS (no concesión de obras, no servicios) + empresa NO comunitaria + adjudicataria. Cada palabra es una trampa posible."
+  ]
+ },
+ "pr-13-028": {
+  "justificaciones": [
+   "Es esta. Una empresa de un Estado no UE ni EEE debe justificar mediante informe la reciprocidad: que India admite a empresas españolas en forma sustancialmente análoga (**art. 68.1**).",
+   "No. No existe ninguna autorización de la Comisión Europea. Lo que se pide es el informe de reciprocidad (**art. 68.1**).",
+   "No. Sucursal, apoderados y Registro Mercantil se pueden exigir solo a los adjudicatarios de contratos de obras (**art. 68.2**), y esto es un contrato de servicios.",
+   "No. La ley no obliga a concurrir en unión con una empresa española o comunitaria (**art. 68.1**)."
+  ],
+  "en_clase": [
+   "Empresas de fuera de la UE y del EEE (por ejemplo, de Tanzania): pueden contratar, pero deben acreditar reciprocidad con un informe que justifique que una empresa española podría licitar en su país en forma sustancialmente análoga (apuntes)."
+  ],
+  "truco": [
+   "Reciprocidad (informe) se pide al licitar, a toda empresa no UE/EEE. Sucursal se pide al adjudicar, solo en obras."
+  ]
+ },
+ "pr-67-001": {
+  "justificaciones": [
+   "No. El plazo de subsanación es de diez días, no de cinco, aunque la ampliación sí es de hasta cinco (**art. 68 LPACAP**).",
+   "Es esta. Diez días, ampliables prudencialmente hasta cinco más cuando la aportación de documentos presenta dificultades especiales (**art. 68.2 LPACAP**).",
+   "No. El plazo no es de quince días y, además, sí puede ampliarse (**art. 68 LPACAP**).",
+   "No. El plazo de diez días es correcto, pero sí puede ampliarse hasta cinco días cuando hay dificultades especiales, como indica el enunciado (**art. 68.2 LPACAP**)."
+  ],
+  "truco": [
+   "Subsanación en el art. 68 LPACAP: 10 días (hábiles), ampliables hasta 5 más. Si no subsana: desistimiento, previa resolución."
+  ]
+ },
+ "pr-67-002": {
+  "justificaciones": [
+   "Es esta. Si no subsana en plazo se le tendrá por desistido de su petición, previa resolución (**art. 68.1 LPACAP**).",
+   "No. Declarar decaído en el derecho al trámite es la consecuencia de no cumplir un trámite en plazo en general (**art. 73 LPACAP**), no de no subsanar una solicitud.",
+   "No. La caducidad por paralización exige que sea imputable al interesado y se produce a los tres meses, pero no es la consecuencia que el art. 68 prevé al no subsanar (**art. 68.1 LPACAP**).",
+   "No. No se archiva sin más: hay que dictar resolución que declare el desistimiento (**art. 68.1 LPACAP**)."
+  ],
+  "truco": [
+   "Subsanación en el art. 68 LPACAP: 10 días (hábiles), ampliables hasta 5 más. Si no subsana: desistimiento, previa resolución."
+  ]
+ }
+}

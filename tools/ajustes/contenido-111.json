@@ -1,0 +1,15 @@
+{
+ "pr-67-030": {
+  "justificaciones": [
+   "No. La revisión de oficio no se limita a actos ministeriales: alcanza también a los actos de los organismos públicos y sus órganos máximos.",
+   "No. El Consejo de Ministros revisa los actos de los Ministros, no los de un organismo público adscrito a través de una Secretaría de Estado.",
+   "No. La Presidenta dictó el acto que se quiere anular. Lo revisa el órgano superior a ella, no ella misma.",
+   "Es esta. El Instituto de la Juventud está adscrito a través de la Secretaría de Estado, y su titular revisa de oficio los actos del máximo órgano del organismo."
+  ],
+  "truco": [
+   "Revisión de oficio en la AGE: la resuelve el órgano superior al que dictó el acto. Un organismo público adscrito a un Ministerio a través de una Secretaría de Estado: revisa su Secretario de Estado. Cuanto más alto el autor, más alto el revisor (el Consejo de Ministros para los Ministros).",
+   "Nunca revisa el propio órgano que dictó el acto, salvo en los recursos de reposición (que es otra cosa)."
+  ],
+  "revisar": "El enunciado cita el art. 111 de la Ley 39/2015, pero la revisión de oficio de actos nulos es el art. 106 Ley 39/2015, y las reglas de competencia en la AGE están en la Ley 40/2015. No hay texto de ninguna en los apuntes: lo anterior es de memoria. Se mantiene la clave (d)."
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "au-16-012": {
+  "justificaciones": [
+   "No. Cinco es el mínimo de candidatos invitados en el procedimiento restringido, no en el de negociación (**art. 169.2**).",
+   "Es esta. En los procedimientos con negociación, si se limita el número, se invita a un mínimo de tres candidatos (**art. 169.2**).",
+   "No. Cuatro no es el mínimo de ningún procedimiento: el de la licitación con negociación es tres (**art. 169.2**).",
+   "No. Diez no es un mínimo legal. El mínimo para negociar es tres (**art. 169.2**)."
+  ],
+  "en_clase": [
+   "Si el órgano decide limitar el número de empresas a las que invita a negociar, el mínimo es 3, no 5. Si los candidatos que cumplen son menos de 3, se continúa con los que reúnan las condiciones, sin invitar a quien no pidió participar ni a quien no cumpla (apuntes).",
+   "Art. 170: el negociado sin publicidad se tramita igual que la licitación con negociación salvo la publicidad previa. Si participa un solo candidato, hay que negociar con él siempre que sea posible (apuntes)."
+  ],
+  "truco": [
+   "Licitación con negociación: mínimo 3 invitados. Restringido: mínimo 5. Y los 5 y 3 no se mezclan con 4 ni con 10, que no existen."
+  ]
+ },
+ "au-16-017": {
+  "justificaciones": [
+   "No. En la licitación con negociación el anuncio de licitación es obligatorio. Solo el negociado sin publicidad (art. 170) no lo lleva (**art. 169.1**).",
+   "No. El mínimo de candidatos invitados, si se limita su número, es tres, no cinco (**art. 169.2**). Cinco es el del restringido.",
+   "Es esta. No se negocian los requisitos mínimos de la prestación (**art. 169.5**), y tampoco los criterios de adjudicación.",
+   "No. Los criterios de adjudicación no se negocian (**art. 169.5**). Si lo que hay que negociar son precio, plazo o modelo, eso sí."
+  ],
+  "en_clase": [
+   "No son negociables los requisitos mínimos de la prestación ni los criterios de adjudicación. Ejemplo de la profe: se puede negociar precio, modelo o plazo del reloj de jubilación, pero no que sea un reloj ni los criterios con que se elige al ganador (apuntes).",
+   "En la licitación con negociación el anuncio de licitación es obligatorio. En el negociado sin publicidad (art. 170) no hay (apuntes)."
+  ],
+  "truco": [
+   "Lo que NO se negocia son dos cosas: requisitos mínimos Y criterios de adjudicación. Si una opción solo prohíbe una de las dos, es falsa."
+  ]
+ },
+ "vo-05-037": {
+  "justificaciones": [
+   "No. Cinco es el mínimo del restringido. En el procedimiento con negociación el mínimo de candidatos invitados es tres (**art. 169.2**).",
+   "Es esta. Al menos tres empresas, siempre que sea posible (**art. 169.2**).",
+   "No. Cuatro no existe como mínimo. El de la licitación con negociación es tres (**art. 169.2**).",
+   "No. Diez no es un mínimo legal: el mínimo es tres (**art. 169.2**)."
+  ],
+  "en_clase": [
+   "Si el órgano decide limitar el número de empresas a las que invita a negociar, el mínimo es 3, no 5. Si los candidatos que cumplen son menos de 3, se continúa con los que reúnan las condiciones, sin invitar a quien no pidió participar ni a quien no cumpla (apuntes)."
+  ],
+  "truco": [
+   "Licitación con negociación: mínimo 3 invitados. Restringido: mínimo 5. Y los 5 y 3 no se mezclan con 4 ni con 10, que no existen."
+  ]
+ },
+ "vo-12-020": {
+  "justificaciones": [
+   "No. Está redactada al revés: dice que sí se negocian los requisitos mínimos, cuando la ley prohíbe negociarlos y también los criterios de adjudicación (**art. 169.5**).",
+   "No. Es verdad que no se negocian los requisitos mínimos, pero tampoco se negocian los criterios de adjudicación (**art. 169.5**). Aquí dice que sí.",
+   "Es esta. No se negocian ni los requisitos mínimos de la prestación ni los criterios de adjudicación (**art. 169.5**).",
+   "No. Los requisitos mínimos no se negocian (**art. 169.5**). Aquí se afirma justo lo contrario."
+  ],
+  "ojo": "La opción a es confusa: su redacción (\"Se negociarán ... ni tampoco\") es gramaticalmente rara. Lee bien el 'ni tampoco'.",
+  "en_clase": [
+   "No son negociables los requisitos mínimos de la prestación ni los criterios de adjudicación. Ejemplo de la profe: se puede negociar precio, modelo o plazo del reloj de jubilación, pero no que sea un reloj ni los criterios con que se elige al ganador (apuntes)."
+  ],
+  "truco": [
+   "Lo que NO se negocia son dos cosas: requisitos mínimos Y criterios de adjudicación. Si una opción solo prohíbe una de las dos, es falsa."
+  ]
+ },
+ "pr-37-008": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. Se negocian las ofertas iniciales y las ulteriores, excepto las definitivas (**art. 169.5**). Con la oferta definitiva ya no se negocia.",
+   "Es verdadera, así que no se marca. Si se limita el número de invitados, el mínimo de candidatos es tres (**art. 169.2**).",
+   "Es verdadera, así que no se marca. No se negocian los requisitos mínimos ni los criterios de adjudicación (**art. 169.5**).",
+   "Es verdadera, así que no se marca. En lo no previsto se aplican las normas del restringido (**art. 169.2**)."
+  ],
+  "en_clase": [
+   "Se negocian las ofertas iniciales y las ulteriores, excepto las ofertas definitivas, que ya no se negocian. Al concluir, se informa a todos y se da un plazo común para las ofertas definitivas (apuntes).",
+   "En lo no previsto se aplican supletoriamente las reglas del restringido (apuntes)."
+  ],
+  "truco": [
+   "La oferta definitiva no se negocia: es el cierre de la negociación."
+  ]
+ }
+}

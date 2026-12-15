@@ -1,0 +1,28 @@
+{
+ "vo-09-008": {
+  "justificaciones": [
+   "Es esta. Se requiere al interesado para que subsane en tres días hábiles desde el siguiente a la notificación del requerimiento (**art. 51.2**).",
+   "No. Diez días hábiles es el plazo general de subsanación de la Ley 39/2015, pero el recurso especial tiene su plazo propio, más corto: tres días hábiles (**art. 51.2**).",
+   "No. Ni son quince días ni se cuentan desde la interposición: son tres días hábiles desde el día siguiente a la notificación del requerimiento (**art. 51.2**).",
+   "No. Sí se contempla: el defecto subsanable se corrige tras un requerimiento, y si no se atiende se tiene al recurrente por desistido (**art. 51.2**)."
+  ],
+  "en_clase": [
+   "Si al escrito de interposición le falta algo (acto recurrido, fundamento, medios de prueba), el órgano competente requiere al interesado para que lo subsane en 3 días hábiles desde la notificación. Si no lo hace, se le tiene por desistido de su petición (apuntes)."
+  ],
+  "truco": [
+   "Subsanar el escrito del recurso especial: 3 días hábiles, contados desde el día siguiente a la notificación del requerimiento. Los 10 o 15 días son trampas. Y si no subsanas, desistido."
+  ]
+ },
+ "pr-69-024": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El incumplimiento de las obligaciones y compromisos de un firmante es causa de resolución, y por tanto de extinción del convenio (**art. 51 Ley 40/2015**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Un acuerdo unilateral de una sola parte, aunque sea la AGE, no extingue el convenio. Lo que sí vale es el acuerdo unánime de todos los firmantes (**art. 51 Ley 40/2015**).",
+   "Es verdadera, así que no se marca. Si termina el plazo de vigencia y no se ha acordado la prórroga, el convenio se extingue (**art. 51 Ley 40/2015**).",
+   "Es verdadera, así que no se marca. Cumplidas las actuaciones que constituyen su objeto, el convenio se extingue por cumplimiento (**art. 51 Ley 40/2015**)."
+  ],
+  "ojo": "Esta pregunta es de la Ley 40/2015 (art. 51), no de la LCSP. Las causas de extinción de los convenios están citadas de memoria: no hay texto de esa ley en el proyecto.",
+  "truco": [
+   "Convenios (Ley 40/2015): hay causas de extinción que se dan 'solas' (cumplimiento, fin del plazo) y otras que exigen acuerdo de todos o resolución por incumplimiento. Una de las partes sola no puede romper el convenio por su cuenta."
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "au-21-008": {
+  "justificaciones": [
+   "Es esta. Las certificaciones se expiden en los diez primeros días siguientes al mes al que correspondan (**art. 240.1**).",
+   "No. No se expiden antes del mes que certifican, sino después, cuando ya se sabe qué obra se ha ejecutado (**art. 240.1**).",
+   "No. El plazo es de diez días, no de cinco (**art. 240.1**).",
+   "No. Falla por partida doble: son diez días y no cinco, y son siguientes al mes, no anteriores (**art. 240.1**)."
+  ],
+  "en_clase": [
+   "La Administración expide mensualmente, en los primeros diez días siguientes al mes al que correspondan, certificaciones que comprenden la obra ejecutada conforme al proyecto durante ese periodo (salvo que el PCAP disponga otra cosa). Son días naturales, porque la ley no dice hábiles (apuntes)."
+  ],
+  "truco": [
+   "Certificaciones: expide la ADMINISTRACIÓN (no el contratista), cada mes, en los 10 primeros días del mes SIGUIENTE. Tres datos, tres trampas: quién, cuántos días y cuándo."
+  ]
+ },
+ "vo-14-006": {
+  "justificaciones": [
+   "Es esta. La Administración las expide mensualmente, en los diez primeros días del mes siguiente al que correspondan (**art. 240.1**).",
+   "No. Las expide la Administración, no el contratista, y el plazo es de diez días, no de cinco (**art. 240.1**).",
+   "No. El plazo de diez días es correcto, pero las certificaciones las expide la Administración, no el contratista (**art. 240.1**).",
+   "No. La expedición no depende del valor estimado del contrato: es mensual en todos los contratos de obras, salvo previsión del PCAP (**art. 240.1**)."
+  ],
+  "en_clase": [
+   "La Administración expide mensualmente, en los primeros diez días siguientes al mes al que correspondan, certificaciones que comprenden la obra ejecutada conforme al proyecto durante ese periodo (salvo que el PCAP disponga otra cosa). Son días naturales, porque la ley no dice hábiles (apuntes)."
+  ],
+  "truco": [
+   "Certificaciones: expide la ADMINISTRACIÓN (no el contratista), cada mes, en los 10 primeros días del mes SIGUIENTE. Tres datos, tres trampas: quién, cuántos días y cuándo."
+  ]
+ },
+ "pr-49-004": {
+  "justificaciones": [
+   "No. La Administración expide la certificación, no la aprueba en ese plazo: los diez días son para expedirla (**art. 240.1**).",
+   "No. La certificación se refiere a un mes ya terminado, así que se expide en el mes siguiente, no en octubre (**art. 240.1**).",
+   "No. El plazo no es de días hábiles. La DA 12.ª LCSP entiende por naturales los plazos por días cuando no se dice otra cosa (**art. 240.1**).",
+   "Es esta. Se expide en los diez primeros días naturales siguientes al mes, es decir, del 1 al 10 de noviembre de 2026 (**art. 240.1**)."
+  ],
+  "en_clase": [
+   "La Administración expide mensualmente, en los primeros diez días siguientes al mes al que correspondan, certificaciones que comprenden la obra ejecutada conforme al proyecto durante ese periodo (salvo que el PCAP disponga otra cosa). Son días naturales, porque la ley no dice hábiles (apuntes).",
+   "Ejemplo de la profe: la obra de octubre se certifica entre el 1 y el 10 de noviembre (apuntes)."
+  ],
+  "truco": [
+   "Certificaciones: expide la ADMINISTRACIÓN (no el contratista), cada mes, en los 10 primeros días del mes SIGUIENTE. Tres datos, tres trampas: quién, cuántos días y cuándo."
+  ],
+  "razona": [
+   "Paso 1: la obra es de octubre de 2026.",
+   "Paso 2: se certifica en los diez primeros días del mes siguiente, noviembre.",
+   "Paso 3: son días naturales, así que hasta el 10 de noviembre de 2026."
+  ]
+ },
+ "pr-49-005": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Diciembre es el mes siguiente a noviembre y el día 9 está dentro de los diez primeros (**art. 240.1**).",
+   "Es verdadera, así que no se marca. El pago son treinta días desde la aprobación de la certificación, es decir, desde el 21 de diciembre (**art. 198.4**).",
+   "Es verdadera, así que no se marca. El abono de la certificación es un pago a cuenta, sujeto a las rectificaciones de la medición final (**art. 240.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El abono a cuenta no supone aprobación ni recepción de las obras que comprende (**art. 240.1**)."
+  ],
+  "en_clase": [
+   "La Administración expide mensualmente, en los primeros diez días siguientes al mes al que correspondan, certificaciones que comprenden la obra ejecutada conforme al proyecto durante ese periodo (salvo que el PCAP disponga otra cosa). Son días naturales, porque la ley no dice hábiles (apuntes).",
+   "Los abonos de las certificaciones son pagos a cuenta: están sujetos a las rectificaciones y variaciones de la medición final y no suponen aprobación ni recepción de las obras que comprenden (apuntes)."
+  ],
+  "truco": [
+   "Pago de certificación = pago a cuenta. Nunca equivale a recepción de la obra ni a darla por buena.",
+   "Dos relojes distintos: expedir la certificación = 10 días desde el fin del mes. Pagarla = 30 días desde su APROBACIÓN (art. 198.4), no desde que se expide."
+  ]
+ },
+ "pr-53-024": {
+  "justificaciones": [
+   "No. Los diez días para expedirla son correctos, pero el pago no cuenta desde la expedición, sino desde la aprobación de la certificación (**art. 198.4**).",
+   "Es esta. Se expide en los diez primeros días de abril y se abona dentro de los treinta días siguientes a su aprobación (**art. 240.1** y **art. 198.4**).",
+   "No. Fallan las dos cosas: el plazo de expedición es de diez días, no de cinco, y el pago cuenta desde la aprobación (**art. 240.1** y **art. 198.4**).",
+   "No. El pago desde la aprobación es correcto, pero el plazo de expedición es de diez días, no de cinco (**art. 240.1**)."
+  ],
+  "en_clase": [
+   "La Administración expide mensualmente, en los primeros diez días siguientes al mes al que correspondan, certificaciones que comprenden la obra ejecutada conforme al proyecto durante ese periodo (salvo que el PCAP disponga otra cosa). Son días naturales, porque la ley no dice hábiles (apuntes)."
+  ],
+  "truco": [
+   "Dos relojes distintos: expedir la certificación = 10 días desde el fin del mes. Pagarla = 30 días desde su APROBACIÓN (art. 198.4), no desde que se expide.",
+   "Certificaciones: expide la ADMINISTRACIÓN (no el contratista), cada mes, en los 10 primeros días del mes SIGUIENTE. Tres datos, tres trampas: quién, cuántos días y cuándo."
+  ]
+ },
+ "pr-62-030": {
+  "justificaciones": [
+   "No. La periodicidad no se pacta libremente: la ley fija el régimen mensual, salvo que el PCAP disponga otra cosa (**art. 240.1**).",
+   "No. No hay un plazo de cinco días para contratos inferiores a un año. El plazo legal es de diez días (**art. 240.1**).",
+   "Es esta. Las certificaciones son mensuales y se expiden en los diez primeros días siguientes al mes al que correspondan (**art. 240.1**).",
+   "No. Quince días no es el plazo: la ley dice diez (**art. 240.1**)."
+  ],
+  "en_clase": [
+   "La Administración expide mensualmente, en los primeros diez días siguientes al mes al que correspondan, certificaciones que comprenden la obra ejecutada conforme al proyecto durante ese periodo (salvo que el PCAP disponga otra cosa). Son días naturales, porque la ley no dice hábiles (apuntes)."
+  ],
+  "truco": [
+   "Certificaciones: expide la ADMINISTRACIÓN (no el contratista), cada mes, en los 10 primeros días del mes SIGUIENTE. Tres datos, tres trampas: quién, cuántos días y cuándo."
+  ]
+ }
+}

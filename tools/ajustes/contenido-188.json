@@ -1,0 +1,16 @@
+{
+ "vo-13-001": {
+  "justificaciones": [
+   "No. La regulación armonizada no deja fuera la ley española: los efectos se rigen siempre por las normas del art. 25.2 y los pliegos (**art. 188**).",
+   "No. El Código Civil solo aplica en defecto de las demás normas, nunca de forma exclusiva (**art. 188** y **art. 25.2**).",
+   "Es esta. Los efectos de los contratos administrativos se rigen por las normas del art. 25.2 y por los pliegos de cláusulas administrativas y de prescripciones técnicas (**art. 188**).",
+   "No. Los pliegos son solo una de las dos fuentes: falta el bloque de normas del art. 25.2, que va primero (**art. 188**)."
+  ],
+  "en_clase": [
+   "Los efectos de un contrato administrativo (lo que cada parte debe hacer y puede exigir) se rigen por dos grupos de reglas: 1) las normas del art. 25.2 (primero la LCSP y sus normas de desarrollo; supletoriamente, el resto del derecho administrativo; solo en su defecto, el derecho privado); 2) los pliegos, administrativos y técnicos, generales y particulares, que forman parte del contrato (apuntes)."
+  ],
+  "truco": [
+   "Art. 188 = dos fuentes: normas del art. 25.2 + pliegos (PCAP y PPT). Si una opción dice 'solo' o 'exclusivamente', descártala, porque la ley suma las dos."
+  ]
+ }
+}

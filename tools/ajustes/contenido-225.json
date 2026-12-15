@@ -1,0 +1,16 @@
+{
+ "pr-47-009": {
+  "justificaciones": [
+   "No. Es al revés: el sistema dinámico es una lista abierta que admite nuevas empresas durante toda su vigencia. Quien tiene lista cerrada es el acuerdo marco (**art. 225.1**).",
+   "No. No hace falta ser empresa de nueva creación ni ningún otro perfil: cualquier empresario interesado puede solicitar participar si cumple los criterios de selección (**art. 225.1**).",
+   "No. No existe límite al primer año: la posibilidad de solicitar participar dura todo el período de vigencia del sistema (**art. 225.1**).",
+   "Es esta. Durante todo el período de vigencia, cualquier empresario interesado puede solicitar participar en el sistema dinámico (**art. 225.1**)."
+  ],
+  "en_clase": [
+   "La profe (apuntes, cuadro AM y SDA): en el SDA la lista es abierta durante todo el período de vigencia, se entra adhiriéndose (basta solicitarlo y cumplir los criterios de selección, sin oferta previa), sin límite de número de admitidos. En el acuerdo marco, en cambio, la lista es cerrada."
+  ],
+  "truco": [
+   "Truco: SDA = lista abierta todo el tiempo; acuerdo marco = lista cerrada. Si la opción limita la entrada por tiempo ('solo el primer año') o por tipo de empresa, es falsa."
+  ]
+ }
+}

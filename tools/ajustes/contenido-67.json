@@ -1,0 +1,18 @@
+{
+ "pr-67-022": {
+  "justificaciones": [
+   "No. El año no se cuenta desde la caída: en daños físicos o psíquicos empieza desde la curación o la determinación del alcance de las secuelas (**art. 67.1 LPACAP**).",
+   "Es esta. El año se cuenta desde la determinación del alcance de las secuelas, y entre esa fecha y la reclamación no ha pasado un año (**art. 67.1 LPACAP**).",
+   "No. El plazo de prescripción es de un año, no de seis meses (**art. 67.1 LPACAP**), así que esa conclusión parte de un plazo equivocado.",
+   "No. El plazo no es de dos años y, además, tampoco se cuenta desde la caída sino desde las secuelas (**art. 67.1 LPACAP**)."
+  ],
+  "truco": [
+   "Responsabilidad patrimonial (art. 67 LPACAP): el año corre desde el hecho, pero si hay daño físico o psíquico corre desde la curación o desde que se conoce el alcance de las secuelas. Si te dan fechas, cuenta el año desde esa segunda fecha."
+  ],
+  "razona": [
+   "Paso 1: es un daño físico (una caída), así que el año empieza al determinarse el alcance de las secuelas: 15 de mayo de 2025.",
+   "Paso 2: un año después acaba el 15 de mayo de 2026.",
+   "Paso 3: reclamó el 16 de marzo de 2026, antes de esa fecha, luego está en plazo."
+  ]
+ }
+}

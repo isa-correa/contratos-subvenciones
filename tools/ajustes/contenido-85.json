@@ -1,0 +1,31 @@
+{
+ "au-07-003": {
+  "justificaciones": [
+   "No. El testimonio judicial es una de las vías, pero no la única: también vale la certificación administrativa, según los casos (**art. 85**).",
+   "Es esta. La prueba podrá hacerse mediante testimonio judicial o certificación administrativa, según los casos (**art. 85**).",
+   "No. La certificación administrativa vale, pero tampoco es la única: la ley admite también el testimonio judicial (**art. 85**).",
+   "No. La declaración responsable no es la regla general: solo sustituye al testimonio o a la certificación cuando la autoridad competente no puede expedirlos (**art. 85**)."
+  ],
+  "en_clase": [
+   "La prueba de no estar incurso en prohibición de contratar se hace, según los casos, con testimonio judicial (por ejemplo, que no hay condena firme por los delitos del art. 71) o con certificación administrativa (por ejemplo, no tener deudas con la Seguridad Social o Hacienda). Si la autoridad no puede expedir ese documento, se sustituye por una declaración responsable ante una autoridad administrativa, un notario o un organismo profesional cualificado (apuntes)."
+  ],
+  "truco": [
+   "Art. 85: testimonio judicial O certificación administrativa, 'según los casos'. Si una opción dice solo una de las dos, o 'en todo caso' declaración responsable, es trampa."
+  ]
+ },
+ "pr-21-002": {
+  "justificaciones": [
+   "No. El informe de auditoría y la certificación bancaria sirven para otras cosas (solvencia), no para probar que no hay prohibición de contratar (**art. 85**).",
+   "No. El testimonio judicial sí vale, pero la certificación bancaria no acredita la ausencia de prohibición. La que vale es la administrativa (**art. 85**).",
+   "No. La certificación administrativa sí vale, pero el informe de auditoría no acredita la ausencia de prohibición. Falta el testimonio judicial (**art. 85**).",
+   "Es esta. Se prueba mediante testimonio judicial o certificación administrativa, según los casos (**art. 85**)."
+  ],
+  "en_clase": [
+   "La prueba de no estar incurso en prohibición de contratar se hace, según los casos, con testimonio judicial (por ejemplo, que no hay condena firme por los delitos del art. 71) o con certificación administrativa (por ejemplo, no tener deudas con la Seguridad Social o Hacienda). Si la autoridad no puede expedir ese documento, se sustituye por una declaración responsable ante una autoridad administrativa, un notario o un organismo profesional cualificado (apuntes)."
+  ],
+  "truco": [
+   "Art. 85: testimonio judicial O certificación administrativa, 'según los casos'. Si una opción dice solo una de las dos, o 'en todo caso' declaración responsable, es trampa.",
+   "Prohibición de contratar = lo acredita un juez o la Administración. Auditoría y banco son de solvencia económica, no de prohibiciones."
+  ]
+ }
+}

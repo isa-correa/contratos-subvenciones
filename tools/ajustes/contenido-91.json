@@ -1,0 +1,59 @@
+{
+ "au-07-009": {
+  "justificaciones": [
+   "No. El art. 91 no remite a los medios de obras. Los de obras están en el art. 88 y esta regla no los usa (**art. 91**).",
+   "Es esta. En los contratos que no son de obras, servicios ni suministro, la solvencia técnica se acredita con los medios que el art. 90 prevé para los contratos de servicios (**art. 91**).",
+   "No. Los medios de suministro están en el art. 89 y el art. 91 no remite a ellos, sino al de servicios (**art. 91**).",
+   "No. La concesión de obras es uno de esos restantes contratos a los que se aplica el art. 91, pero no es el modelo al que se remite (**art. 91**)."
+  ],
+  "en_clase": [
+   "En los contratos distintos de obras, suministro y servicios (es decir, las concesiones), la solvencia técnica o profesional se acredita con los mismos documentos y medios previstos para los contratos de servicios (art. 90) (apuntes)."
+  ],
+  "truco": [
+   "Art. 91 = restantes contratos, y remite al art. 90 (servicios). Idea para recordar: el 91 va justo después del 90 y copia su régimen."
+  ]
+ },
+ "pr-67-025": {
+  "justificaciones": [
+   "No. El órgano y la fecha fallan: la caída ocurrió en un edificio del Ministerio de Juventud e Infancia, no en el de Cultura, y el plazo es de seis meses, no de tres (**art. 91.3 Ley 39/2015**).",
+   "No. El órgano es correcto, pero el plazo no: son seis meses, así que el 16 de marzo más seis meses da el 16 de septiembre, no el 16 de junio (**art. 91.3 Ley 39/2015**).",
+   "No. El plazo de seis meses es correcto, pero el órgano no: resuelve el Ministerio responsable del servicio, no el de Cultura.",
+   "Es esta. Resuelve el titular del Ministerio de Juventud e Infancia y el plazo máximo es de seis meses desde el 16 de marzo, es decir, hasta el 16 de septiembre de 2026 (**art. 91.3 Ley 39/2015**)."
+  ],
+  "truco": [
+   "Responsabilidad patrimonial: plazo máximo de 6 meses desde que se inicia el procedimiento, también cuando se inicia a solicitud del interesado. Cuenta de fecha a fecha: del 16 de julio al 16 de enero."
+  ],
+  "razona": [
+   "Paso 1: la solicitud se presentó el 16 de marzo de 2026.",
+   "Paso 2: plazo máximo para resolver y notificar: seis meses (**art. 91.3 Ley 39/2015**).",
+   "Paso 3: de fecha a fecha, 16 de marzo más seis meses es el 16 de septiembre de 2026."
+  ]
+ },
+ "pr-69-015": {
+  "justificaciones": [
+   "Es esta. El plazo máximo es de seis meses desde la solicitud, así que de fecha a fecha va del 16 de julio de 2024 al 16 de enero de 2025 (**art. 91.3 Ley 39/2015**).",
+   "No. Un día corto: los plazos por meses se cuentan de fecha a fecha, y el último día es el 16, no el 15 (**art. 91.3 Ley 39/2015**).",
+   "No. El 16 de diciembre de 2024 serían cinco meses y no seis (**art. 91.3 Ley 39/2015**).",
+   "No. El 15 de diciembre de 2024 quedaría en cinco meses menos un día, lejos de los seis que fija la ley (**art. 91.3 Ley 39/2015**)."
+  ],
+  "truco": [
+   "Responsabilidad patrimonial: plazo máximo de 6 meses desde que se inicia el procedimiento, también cuando se inicia a solicitud del interesado. Cuenta de fecha a fecha: del 16 de julio al 16 de enero."
+  ],
+  "razona": [
+   "Paso 1: la solicitud es del 16 de julio de 2024.",
+   "Paso 2: plazo máximo de seis meses (**art. 91.3 Ley 39/2015**).",
+   "Paso 3: de fecha a fecha, 16 de julio más seis meses es el 16 de enero de 2025."
+  ]
+ },
+ "pr-69-016": {
+  "justificaciones": [
+   "No. En responsabilidad patrimonial el silencio no es estimatorio: no se entiende concedida la indemnización por no resolver a tiempo (**art. 91.4 Ley 39/2015**).",
+   "Es esta. Vencido el plazo sin resolución expresa, el interesado puede entender desestimada su solicitud por silencio administrativo (**art. 91.4 Ley 39/2015**).",
+   "No. La subsanación ya se hizo, así que no queda nada que subsanar: el supuesto pregunta por el efecto de no resolver en plazo, que es el silencio.",
+   "No. La caducidad opera en procedimientos iniciados de oficio. Este se inició a solicitud del interesado, y lo que produce es silencio (**art. 91.4 Ley 39/2015**)."
+  ],
+  "truco": [
+   "En responsabilidad patrimonial el silencio es DESESTIMATORIO. Nunca estimatorio, aunque haya dinero de por medio."
+  ]
+ }
+}

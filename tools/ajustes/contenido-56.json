@@ -1,0 +1,48 @@
+{
+ "au-29-024": {
+  "justificaciones": [
+   "No. No aplicar las cantidades recibidas a los fines de la subvención es infracción muy grave (**art. 58.b LGS**), no leve.",
+   "No. Obtener la subvención falseando las condiciones requeridas es infracción muy grave (**art. 58.a LGS**), no leve.",
+   "Es esta. Presentar fuera de plazo las cuentas justificativas es infracción leve (**art. 56.a LGS**).",
+   "No. La falta de entrega de los fondos por la entidad colaboradora a los beneficiarios es infracción muy grave (**art. 58.d LGS**)."
+  ],
+  "truco": [
+   "Reparto de infracciones de la LGS: LEVE (art. 56) = cuentas fuera de plazo o inexactas, contabilidad y registros, conservar justificantes. GRAVE (art. 57) = no justificar pasado el plazo, alterar sustancialmente los fines. MUY GRAVE (art. 58) = falsear para obtener, no aplicar a los fines, no entregar fondos la entidad colaboradora.",
+   "Cuentas justificativas: fuera de plazo o inexactas = leve. Pero NO justificar, una vez pasado el plazo, ya es grave."
+  ]
+ },
+ "vo-15-018": {
+  "justificaciones": [
+   "Esta es la falsa, y por eso es la que hay que marcar. La falta de justificación del empleo de los fondos, una vez transcurrido el plazo, es infracción grave y no leve (**art. 57.c LGS**).",
+   "Es verdadera, así que no se marca. Presentar cuentas justificativas inexactas o incompletas es infracción leve (**art. 56.b LGS**).",
+   "Es verdadera, así que no se marca. La resistencia, obstrucción, excusa o negativa a las actuaciones de control financiero es leve en el **art. 56.g LGS**. Solo sube a muy grave si impide verificar el empleo de los fondos (**art. 58.c LGS**).",
+   "Es verdadera, así que no se marca. No llevar o no conservar la contabilidad es infracción leve (**art. 56.d.2.º LGS**)."
+  ],
+  "ojo": "La opción c es ambigua: la resistencia al control financiero es leve (art. 56.g) y pasa a muy grave solo si impide verificar el empleo de los fondos (art. 58.c). Se mantiene la clave a, que es grave sin discusión.",
+  "truco": [
+   "Reparto de infracciones de la LGS: LEVE (art. 56) = cuentas fuera de plazo o inexactas, contabilidad y registros, conservar justificantes. GRAVE (art. 57) = no justificar pasado el plazo, alterar sustancialmente los fines. MUY GRAVE (art. 58) = falsear para obtener, no aplicar a los fines, no entregar fondos la entidad colaboradora.",
+   "En 'NO es leve' busca la conducta que suena a documental pero es de fondo: falta de justificación del empleo de fondos (grave) o no aplicar la ayuda a su fin (muy grave)."
+  ],
+  "revisar": "Pregunta defectuosa: la opción c puede ser leve (56.g) o muy grave (58.c) según el caso, y la original la daba como muy grave. Se mantiene la respuesta a, que es la única inequívocamente no leve."
+ },
+ "pr-58-002": {
+  "justificaciones": [
+   "Es esta. Los incumplimientos de obligaciones de índole contable o registral son infracciones **leves** (**art. 56.d LGS**).",
+   "No. La conducta es leve, no grave: las infracciones graves del **art. 57 LGS** son otras, como no justificar los fondos pasado el plazo.",
+   "No. La conducta es leve, no muy grave: las muy graves del **art. 58 LGS** son falsear, no aplicar a los fines o no entregar fondos."
+  ],
+  "truco": [
+   "Reparto de infracciones de la LGS: LEVE (art. 56) = cuentas fuera de plazo o inexactas, contabilidad y registros, conservar justificantes. GRAVE (art. 57) = no justificar pasado el plazo, alterar sustancialmente los fines. MUY GRAVE (art. 58) = falsear para obtener, no aplicar a los fines, no entregar fondos la entidad colaboradora."
+  ]
+ },
+ "pr-58-003": {
+  "justificaciones": [
+   "Es esta. Presentar fuera de plazo las cuentas justificativas, o hacerlo de forma inexacta o incompleta, es infracción leve (**art. 56.a y 56.b LGS**).",
+   "No. Es leve, no grave. Lo grave es no justificar en absoluto una vez pasado el plazo (**art. 57.c LGS**), no justificar tarde o mal.",
+   "No. Es leve, no muy grave: las muy graves del **art. 58 LGS** son falsear para obtener, no aplicar a los fines o no entregar fondos."
+  ],
+  "truco": [
+   "Cuentas justificativas: fuera de plazo o inexactas = leve. Pero NO justificar, una vez pasado el plazo, ya es grave."
+  ]
+ }
+}
