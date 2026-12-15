@@ -1,0 +1,180 @@
+{
+ "au-24-003": {
+  "justificaciones": [
+   "No. El umbral no es de 10 millones sino de 12, y además la ley dice \"igual o superior\" (**art. 324.1.a**).",
+   "No. Acierta con \"igual o superior\", pero el importe es 12 millones y no 10 (**art. 324.1.a**).",
+   "No. Los 12 millones son correctos, pero \"superior a\" deja fuera el valor estimado de exactamente 12 millones, y la ley dice \"igual o superior\" (**art. 324.1.a**).",
+   "Es esta. Hace falta autorización del Consejo de Ministros cuando el valor estimado es igual o superior a 12 millones de euros: llegar justo a 12 ya cuenta (**art. 324.1.a**)."
+  ],
+  "en_clase": [
+   "Cuándo hace falta (apuntes): los órganos de contratación estatales con consideración de poder adjudicador necesitan autorización del Consejo de Ministros si (1) el valor estimado es igual o superior a 12.000.000 €, (2) el pago es por arrendamiento financiero o con opción de compra y las anualidades superan 4 años, (3) acuerdos marco y sistemas dinámicos de adquisición de valor estimado igual o superior a 12.000.000 €, o (4) cualquier otro contrato que el Consejo reclame.",
+   "Atención (apuntes): el umbral se mide en valor estimado, no en presupuesto base de licitación ni en precio de adjudicación, que ni siquiera se conoce al preparar el expediente."
+  ],
+  "truco": [
+   "Truco: el número que más sale es 12 millones, siempre de valor estimado. Si ves 10 millones, es trampa.",
+   "Truco: el 12 millones va con 'igual o superior' (llegar a 12 ya cuenta). Lo de las anualidades va con 'supere' cuatro años (4 justos no cuenta)."
+  ]
+ },
+ "au-24-004": {
+  "justificaciones": [
+   "No. Dos años es demasiado poco: el límite es que las anualidades superen cuatro años (**art. 324.1.b**).",
+   "No. Tres años tampoco: la ley exige que las anualidades superen cuatro años (**art. 324.1.b**).",
+   "Es esta. En arrendamiento financiero o con opción de compra se necesita autorización si las anualidades superan cuatro años (**art. 324.1.b**).",
+   "No. Cinco es una cifra más alta que el umbral: basta con superar cuatro años (**art. 324.1.b**)."
+  ],
+  "en_clase": [
+   "Cuándo hace falta (apuntes): los órganos de contratación estatales con consideración de poder adjudicador necesitan autorización del Consejo de Ministros si (1) el valor estimado es igual o superior a 12.000.000 €, (2) el pago es por arrendamiento financiero o con opción de compra y las anualidades superan 4 años, (3) acuerdos marco y sistemas dinámicos de adquisición de valor estimado igual o superior a 12.000.000 €, o (4) cualquier otro contrato que el Consejo reclame.",
+   "Ejemplo de la profe (apuntes): alquilar con opción de compra una flota de vehículos durante 5 años, con valor estimado de 3.000.000 €. Por cuantía no haría falta, pero como supera las 4 anualidades sí necesita la autorización. Con 4 años justos, no."
+  ],
+  "truco": [
+   "Truco: arrendamiento financiero o con opción de compra, más de 4 años. Cuatro justos no necesitan autorización, cinco sí."
+  ]
+ },
+ "au-24-010": {
+  "justificaciones": [
+   "No. El umbral de 12 millones se mide en valor estimado, no en presupuesto de licitación (**art. 324.1.a**). La opción cambia la magnitud.",
+   "No. En acuerdos marco el umbral es de 12 millones, no de 10 (**art. 324.1.c**).",
+   "Es esta. Con arrendamiento financiero o con opción de compra se necesita autorización si las anualidades superan cuatro años (**art. 324.1.b**).",
+   "No. Hay dos opciones que fallan (la a y la b), así que no todas son correctas (**art. 324.1**)."
+  ],
+  "ojo": "La opción a habla de \"contratos de obras\" y de presupuesto de licitación: el art. 324.1.a no distingue por tipo de contrato y mide el valor estimado.",
+  "en_clase": [
+   "Cuándo hace falta (apuntes): los órganos de contratación estatales con consideración de poder adjudicador necesitan autorización del Consejo de Ministros si (1) el valor estimado es igual o superior a 12.000.000 €, (2) el pago es por arrendamiento financiero o con opción de compra y las anualidades superan 4 años, (3) acuerdos marco y sistemas dinámicos de adquisición de valor estimado igual o superior a 12.000.000 €, o (4) cualquier otro contrato que el Consejo reclame.",
+   "Atención (apuntes): el umbral se mide en valor estimado, no en presupuesto base de licitación ni en precio de adjudicación, que ni siquiera se conoce al preparar el expediente."
+  ],
+  "truco": [
+   "Truco: valor estimado, no PBL. Si una opción habla de presupuesto base de licitación o de IVA, desconfía.",
+   "Truco: arrendamiento financiero o con opción de compra, más de 4 años. Cuatro justos no necesitan autorización, cinco sí."
+  ]
+ },
+ "au-24-013": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Es el umbral general de 12 millones de valor estimado (**art. 324.1.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El orden es al revés: el órgano de contratación aprueba el expediente y el gasto con carácter posterior a la autorización, no antes (**art. 324.2**).",
+   "Es verdadera, así que no se marca. En los acuerdos marco también se exige desde 12 millones de valor estimado (**art. 324.1.c**).",
+   "Es verdadera, así que no se marca. La autorización va antes de aprobar el expediente (**art. 324.2**)."
+  ],
+  "en_clase": [
+   "Momento (apuntes): la autorización se obtiene antes de aprobar el expediente. Es genérica: no valida los trámites ya hechos. Después, la aprobación del expediente y del gasto corresponde al órgano de contratación. El Consejo de Ministros autoriza, pero no aprueba el gasto."
+  ],
+  "truco": [
+   "Truco: Consejo de Ministros primero, expediente y gasto después. La autorización nunca lleva implícita la aprobación del gasto ni del expediente."
+  ]
+ },
+ "au-24-014": {
+  "justificaciones": [
+   "No. Debe obtenerse antes de aprobar el expediente. No vale \"simultáneamente\" (**art. 324.2**).",
+   "Es esta. El Consejo de Ministros puede reclamar discrecionalmente el conocimiento y la autorización de cualquier otro contrato, aunque no llegue a los umbrales (**art. 324.3**).",
+   "No. La autorización no implica aprobar el gasto: lo aprueba después el órgano de contratación (**art. 324.2**).",
+   "No. Tampoco implica aprobar el expediente, que también corresponde después al órgano de contratación (**art. 324.2**)."
+  ],
+  "en_clase": [
+   "Cuándo hace falta (apuntes): los órganos de contratación estatales con consideración de poder adjudicador necesitan autorización del Consejo de Ministros si (1) el valor estimado es igual o superior a 12.000.000 €, (2) el pago es por arrendamiento financiero o con opción de compra y las anualidades superan 4 años, (3) acuerdos marco y sistemas dinámicos de adquisición de valor estimado igual o superior a 12.000.000 €, o (4) cualquier otro contrato que el Consejo reclame.",
+   "Momento (apuntes): la autorización se obtiene antes de aprobar el expediente. Es genérica: no valida los trámites ya hechos. Después, la aprobación del expediente y del gasto corresponde al órgano de contratación. El Consejo de Ministros autoriza, pero no aprueba el gasto."
+  ],
+  "truco": [
+   "Truco: Consejo de Ministros primero, expediente y gasto después. La autorización nunca lleva implícita la aprobación del gasto ni del expediente."
+  ]
+ },
+ "au-24-015": {
+  "justificaciones": [
+   "No. Tres millones no es el umbral del informe de Hacienda en concesiones (**art. 324.6**).",
+   "No. Seis millones tampoco: el umbral es de doce (**art. 324.6**).",
+   "No. Diez millones no es la cifra, aunque se parezca a la de otras normas. Es doce (**art. 324.6**).",
+   "Es esta. El informe del Ministerio de Hacienda es preceptivo y vinculante en concesiones de obras o servicios de valor estimado igual o superior a doce millones (**art. 324.6**)."
+  ],
+  "en_clase": [
+   "Informe de Hacienda (apuntes): en el sector público estatal es preceptivo y vinculante el informe del Ministerio de Hacienda antes de celebrar una concesión de obras o de servicios de valor estimado igual o superior a 12.000.000 €. Se pide antes de la autorización del Consejo de Ministros y antes de aprobar el expediente y el gasto."
+  ],
+  "truco": [
+   "Truco: el informe de Hacienda también es de 12 millones, pero solo en concesiones (de obras o de servicios). No lo confundas con la autorización, que vale para cualquier contrato."
+  ]
+ },
+ "of-07-001": {
+  "justificaciones": [
+   "No. El Ministerio de Hacienda no autoriza aquí: la autorización es del Consejo de Ministros (**art. 324.1**).",
+   "No. La Junta de Contratación no es quien autoriza contratos de 12 millones o más (**art. 324.1**).",
+   "Es esta. Un organismo autónomo estatal con valor estimado de 18 millones supera los 12 millones, y por eso necesita autorización previa del Consejo de Ministros (**art. 324.1.a**).",
+   "No. Un informe de la Secretaría de Estado de Presupuestos y Gastos no sustituye la autorización del Consejo de Ministros (**art. 324.1**)."
+  ],
+  "en_clase": [
+   "Cuándo hace falta (apuntes): los órganos de contratación estatales con consideración de poder adjudicador necesitan autorización del Consejo de Ministros si (1) el valor estimado es igual o superior a 12.000.000 €, (2) el pago es por arrendamiento financiero o con opción de compra y las anualidades superan 4 años, (3) acuerdos marco y sistemas dinámicos de adquisición de valor estimado igual o superior a 12.000.000 €, o (4) cualquier otro contrato que el Consejo reclame."
+  ],
+  "truco": [
+   "Truco: el número que más sale es 12 millones, siempre de valor estimado. Si ves 10 millones, es trampa.",
+   "Truco: Consejo de Ministros primero, expediente y gasto después. La autorización nunca lleva implícita la aprobación del gasto ni del expediente."
+  ],
+  "razona": [
+   "Paso 1: el contrato es de obras, con valor estimado de 18.000.000 €.",
+   "Paso 2: el umbral del art. 324.1.a es igual o superior a 12.000.000 €.",
+   "Paso 3: 18 millones supera 12 millones, luego hace falta autorización previa del Consejo de Ministros."
+  ]
+ },
+ "vo-14-026": {
+  "justificaciones": [
+   "Es esta. Hace falta autorización cuando el valor estimado es igual o superior a doce millones de euros (**art. 324.1.a**).",
+   "No. En arrendamiento financiero se exige que las anualidades superen cuatro años, no tres (**art. 324.1.b**).",
+   "No. En acuerdos marco y sistemas dinámicos de adquisición el umbral es de doce millones, no de diez (**art. 324.1.c**).",
+   "No. Las subvenciones no están en el art. 324: tienen su propia regla, la autorización del Consejo de Ministros para subvenciones de cuantía superior a 12 millones (**art. 10.2 LGS**), no de diez."
+  ],
+  "en_clase": [
+   "Cuándo hace falta (apuntes): los órganos de contratación estatales con consideración de poder adjudicador necesitan autorización del Consejo de Ministros si (1) el valor estimado es igual o superior a 12.000.000 €, (2) el pago es por arrendamiento financiero o con opción de compra y las anualidades superan 4 años, (3) acuerdos marco y sistemas dinámicos de adquisición de valor estimado igual o superior a 12.000.000 €, o (4) cualquier otro contrato que el Consejo reclame."
+  ],
+  "truco": [
+   "Truco: el número que más sale es 12 millones, siempre de valor estimado. Si ves 10 millones, es trampa.",
+   "Truco: arrendamiento financiero o con opción de compra, más de 4 años. Cuatro justos no necesitan autorización, cinco sí."
+  ]
+ },
+ "pr-52-004": {
+  "justificaciones": [
+   "No. El valor estimado es de 10.000.000 €, por debajo de 12 millones. El PBL con IVA (12.100.000 €) no es la magnitud que cuenta (**art. 324.1.a**).",
+   "No. Cuatro anualidades justas no superan el límite: tendrían que ser más de cuatro años (**art. 324.1.b**).",
+   "No. Si el acuerdo marco ya fue autorizado, no hace falta autorizar otra vez los contratos basados en él (**art. 324.1.c**).",
+   "Es esta. Un sistema dinámico de adquisición con valor estimado de 12 millones (igual o superior) necesita autorización (**art. 324.1.c**)."
+  ],
+  "en_clase": [
+   "Cuándo hace falta (apuntes): los órganos de contratación estatales con consideración de poder adjudicador necesitan autorización del Consejo de Ministros si (1) el valor estimado es igual o superior a 12.000.000 €, (2) el pago es por arrendamiento financiero o con opción de compra y las anualidades superan 4 años, (3) acuerdos marco y sistemas dinámicos de adquisición de valor estimado igual o superior a 12.000.000 €, o (4) cualquier otro contrato que el Consejo reclame.",
+   "Contratos basados (apuntes): una vez autorizados el acuerdo marco o el sistema dinámico, no hace falta autorización del Consejo de Ministros para los contratos basados ni para los contratos específicos.",
+   "Atención (apuntes): el umbral se mide en valor estimado, no en presupuesto base de licitación ni en precio de adjudicación, que ni siquiera se conoce al preparar el expediente."
+  ],
+  "truco": [
+   "Truco: valor estimado, no PBL. Si una opción habla de presupuesto base de licitación o de IVA, desconfía.",
+   "Truco: el 12 millones va con 'igual o superior' (llegar a 12 ya cuenta). Lo de las anualidades va con 'supere' cuatro años (4 justos no cuenta).",
+   "Truco: arrendamiento financiero o con opción de compra, más de 4 años. Cuatro justos no necesitan autorización, cinco sí."
+  ],
+  "razona": [
+   "Paso 1: mira cada opción contra los tres supuestos del art. 324.1.",
+   "Paso 2: la a tiene VE de 10 M, menos de 12 M. La b tiene 4 anualidades, no más de 4. La c es un contrato basado ya cubierto.",
+   "Paso 3: la d es un SDA con VE de 12 M, igual o superior, y cumple."
+  ]
+ },
+ "pr-52-005": {
+  "justificaciones": [
+   "Es esta. La autorización se obtiene antes de aprobar el expediente y no implica la aprobación del gasto, que corresponde después al órgano de contratación (**art. 324.2**).",
+   "No. El momento es correcto, pero la autorización no lleva implícita la aprobación del gasto (**art. 324.2**).",
+   "No. No se pide tras valorar las ofertas: se obtiene antes de aprobar el expediente, es decir, antes de licitar (**art. 324.2**).",
+   "No. Falla en las dos cosas: ni va después de valorar las ofertas ni lleva implícito el gasto (**art. 324.2**)."
+  ],
+  "en_clase": [
+   "Momento (apuntes): la autorización se obtiene antes de aprobar el expediente. Es genérica: no valida los trámites ya hechos. Después, la aprobación del expediente y del gasto corresponde al órgano de contratación. El Consejo de Ministros autoriza, pero no aprueba el gasto."
+  ],
+  "truco": [
+   "Truco: Consejo de Ministros primero, expediente y gasto después. La autorización nunca lleva implícita la aprobación del gasto ni del expediente."
+  ]
+ },
+ "pr-67-021": {
+  "justificaciones": [
+   "No. En este supuesto la autorización se exige sea cual sea el valor estimado: no depende del umbral de 12 millones (**art. 324.1.b**).",
+   "No. No depende de que se ejerza la opción de compra: basta con el sistema de pago y el número de anualidades (**art. 324.1.b**).",
+   "No. El límite es \"supere cuatro años\", y cinco años lo supera. La opción confunde el umbral con el dato del enunciado (**art. 324.1.b**).",
+   "Es esta. Con arrendamiento con opción de compra, cinco anualidades superan las cuatro permitidas, así que hace falta autorización del Consejo de Ministros (**art. 324.1.b**)."
+  ],
+  "en_clase": [
+   "Cuándo hace falta (apuntes): los órganos de contratación estatales con consideración de poder adjudicador necesitan autorización del Consejo de Ministros si (1) el valor estimado es igual o superior a 12.000.000 €, (2) el pago es por arrendamiento financiero o con opción de compra y las anualidades superan 4 años, (3) acuerdos marco y sistemas dinámicos de adquisición de valor estimado igual o superior a 12.000.000 €, o (4) cualquier otro contrato que el Consejo reclame.",
+   "Ejemplo de la profe (apuntes): alquilar con opción de compra una flota de vehículos durante 5 años, con valor estimado de 3.000.000 €. Por cuantía no haría falta, pero como supera las 4 anualidades sí necesita la autorización. Con 4 años justos, no."
+  ],
+  "truco": [
+   "Truco: arrendamiento financiero o con opción de compra, más de 4 años. Cuatro justos no necesitan autorización, cinco sí."
+  ]
+ }
+}

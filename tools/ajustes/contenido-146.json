@@ -1,0 +1,143 @@
+{
+ "au-13-003": {
+  "justificaciones": [
+   "No. No es obligatorio que sea el precio: puede serlo, pero cabe también un criterio de rentabilidad (**art. 146.1**).",
+   "No. Tampoco es obligatorio el coste del ciclo de vida: es solo un ejemplo de criterio basado en la rentabilidad (**art. 146.1**).",
+   "No. La rentabilidad es una opción, igual que el precio. La ley dice 'pudiendo ser', no 'debiendo ser' (**art. 146.1**).",
+   "Es esta. Con un solo criterio, este debe estar relacionado con los costes y puede ser el precio o un criterio de rentabilidad como el ciclo de vida (**art. 146.1**)."
+  ],
+  "en_clase": [
+   "Si solo hay un criterio, debe estar relacionado con los costes: el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida. La respuesta correcta no es 'el precio' a secas: en la práctica casi siempre lo es, pero el test busca la fórmula legal (apuntes)."
+  ],
+  "truco": [
+   "Criterio único = relacionado con los costes (precio o ciclo de vida). Nunca cualitativo, nunca de juicio de valor. Si la opción dice 'obligatoriamente el precio', es falsa."
+  ]
+ },
+ "au-13-005": {
+  "justificaciones": [
+   "Es esta. Si por razones objetivas justificadas no se pueden ponderar, los criterios se enumeran por orden decreciente de importancia (**art. 146.3**).",
+   "No. El orden es decreciente, de más a menos importante, no creciente (**art. 146.3**).",
+   "No. La ley ordena por importancia, no por tipo de criterio: no pone primero los cualitativos (**art. 146.3**).",
+   "No. Tampoco pone primero los económicos: el único orden legal es el de importancia decreciente (**art. 146.3**)."
+  ],
+  "en_clase": [
+   "El PCAP precisa la ponderación de cada criterio, salvo que solo cuente el precio. Si la ponderación no es posible, los criterios se enumeran por orden decreciente de importancia (apuntes)."
+  ],
+  "truco": [
+   "Sin ponderación posible: orden DECRECIENTE de importancia. La ley no ordena por tipo de criterio (cualitativos o económicos primero)."
+  ]
+ },
+ "au-13-006": {
+  "justificaciones": [
+   "Es esta. El comité de expertos debe contar con un mínimo de tres miembros (**art. 146.2.a**).",
+   "No. Cinco no es el mínimo legal: son tres miembros (**art. 146.2.a**).",
+   "No. Siete tampoco: el mínimo es tres (**art. 146.2.a**).",
+   "No. Es falsa: los criterios de juicio de valor sí pueden tener más ponderación que los automáticos, y justo entonces interviene el comité de expertos (**art. 146.2.a**)."
+  ],
+  "en_clase": [
+   "En abierto o restringido, si los criterios de juicio de valor pesan más que los de fórmula, los valora un comité de al menos 3 expertos con cualificación apropiada, que no pueden pertenecer al órgano proponente, o un organismo técnico especializado (apuntes)."
+  ],
+  "truco": [
+   "Comité de expertos: mínimo 3 miembros, y solo cuando los criterios de juicio de valor pesan más que los de fórmula."
+  ]
+ },
+ "au-13-008": {
+  "justificaciones": [
+   "Es esta. Los criterios de fórmula se evalúan después de haber evaluado los que no se miden con fórmulas, es decir, los de juicio de valor (**art. 146.2**).",
+   "No. Es al revés: primero se valoran los criterios de juicio de valor y después los de fórmula (**art. 146.2**).",
+   "No. No son simultáneos: la ley fija un orden, primero los de juicio de valor y después los de fórmula (**art. 146.2**).",
+   "No. No es indistinto: el orden está fijado por la ley y la evaluación de fórmulas va siempre después (**art. 146.2**)."
+  ],
+  "en_clase": [
+   "Primero se evalúan los criterios de juicio de valor, a ciegas, y después los de fórmula. Así quien valora lo subjetivo no sabe ya los puntos de cada oferta y no puede manipular el resultado (apuntes)."
+  ],
+  "truco": [
+   "Primero lo subjetivo (juicio de valor), después lo medible (fórmulas). Se hace así para que nadie ajuste su 'opinión' sabiendo ya los puntos de cada oferta."
+  ]
+ },
+ "au-15-012": {
+  "justificaciones": [
+   "No. No es obligatorio el precio: con un criterio único también cabe uno de rentabilidad (**art. 146.1**).",
+   "No. Debe estar relacionado con los costes, no con la calidad (**art. 146.1**).",
+   "Es esta. Con un único criterio puede ser el precio o un criterio de rentabilidad, como el coste del ciclo de vida (**art. 146.1**).",
+   "No. Es falsa: el criterio único sí cabe, con el límite de que esté relacionado con los costes (**art. 146.1**)."
+  ],
+  "en_clase": [
+   "Si solo hay un criterio, debe estar relacionado con los costes: el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida. La respuesta correcta no es 'el precio' a secas: en la práctica casi siempre lo es, pero el test busca la fórmula legal (apuntes)."
+  ],
+  "truco": [
+   "Criterio único = relacionado con los costes (precio o ciclo de vida). Nunca cualitativo, nunca de juicio de valor. Si la opción dice 'obligatoriamente el precio', es falsa."
+  ]
+ },
+ "vo-04-034": {
+  "justificaciones": [
+   "Es esta. Cabe un único criterio si se relaciona con los costes y el precio es el caso típico (**art. 146.1**).",
+   "No. Un criterio único no puede ser cualitativo: debe estar relacionado con los costes (**art. 146.1**).",
+   "No. Es verdadera pero más amplia que la a. Un único criterio debe relacionarse con los costes, y el precio es la respuesta que marca la clave (**art. 146.1**).",
+   "No. Sí cabe un único criterio de adjudicación, siempre que esté relacionado con los costes (**art. 146.1**)."
+  ],
+  "en_clase": [
+   "Si solo hay un criterio, debe estar relacionado con los costes: el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida. La respuesta correcta no es 'el precio' a secas: en la práctica casi siempre lo es, pero el test busca la fórmula legal (apuntes)."
+  ],
+  "truco": [
+   "Criterio único = relacionado con los costes (precio o ciclo de vida). Nunca cualitativo, nunca de juicio de valor. Si la opción dice 'obligatoriamente el precio', es falsa."
+  ],
+  "revisar": "La clave marca la a ('siempre que sea el precio'), pero la ley dice que el criterio único debe estar relacionado con los costes, pudiendo ser el precio o la rentabilidad. La c ('debiendo estar relacionado con los costes') es la más fiel al art. 146.1. Se mantiene la clave."
+ },
+ "vo-11-020": {
+  "justificaciones": [
+   "No. Un criterio único no es de gasto de personal: debe estar relacionado con los costes en general (precio o rentabilidad) (**art. 146.1**).",
+   "No. Un criterio único no puede ser de juicio de valor: debe estar relacionado con los costes (**art. 146.1**).",
+   "Es esta. Puede ser el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida (**art. 146.1**).",
+   "No. El valor unitario de cada elemento no es lo que dice la ley: el criterio único es el precio o uno de rentabilidad (**art. 146.1**)."
+  ],
+  "en_clase": [
+   "Si solo hay un criterio, debe estar relacionado con los costes: el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida. La respuesta correcta no es 'el precio' a secas: en la práctica casi siempre lo es, pero el test busca la fórmula legal (apuntes)."
+  ],
+  "truco": [
+   "Criterio único = relacionado con los costes (precio o ciclo de vida). Nunca cualitativo, nunca de juicio de valor. Si la opción dice 'obligatoriamente el precio', es falsa."
+  ]
+ },
+ "pr-26-020": {
+  "justificaciones": [
+   "No. Los criterios económicos son siempre objetivos: se valoran con fórmulas, no con juicio de valor (apuntes sobre el art. 145).",
+   "No. Los cualitativos no siempre van por fórmulas: algunos, como la estética, dependen de un juicio de valor (**art. 146.2**).",
+   "No. Tampoco siempre por juicio de valor: muchos cualitativos, como el plazo de garantía o de entrega, se miden con fórmula (**art. 146.2**).",
+   "Es esta. Los criterios cualitativos pueden valorarse con fórmulas o con juicio de valor, según el criterio concreto (**art. 146.2**)."
+  ],
+  "en_clase": [
+   "Hay dos clasificaciones que no se mezclan. Por contenido: económicos o cualitativos. Por cómo se miden: objetivos (fórmula) o subjetivos (juicio de valor). Los económicos son siempre objetivos; los cualitativos pueden ser objetivos o subjetivos, y la mayoría son objetivos (apuntes)."
+  ],
+  "truco": [
+   "Contenido y medición son dos cosas distintas. Económicos: siempre fórmula. Cualitativos: fórmula o juicio de valor. Si una opción dice 'en todo caso' para los cualitativos, desconfía."
+  ]
+ },
+ "pr-26-023": {
+  "justificaciones": [
+   "No. Sí puede usar un único criterio de adjudicación, con el límite de que esté relacionado con los costes (**art. 146.1**).",
+   "No. No es obligatorio el precio: también cabe un criterio de rentabilidad, como el ciclo de vida (**art. 146.1**).",
+   "Es esta. Puede usar el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida (**art. 146.1**).",
+   "No. Un criterio único debe estar relacionado con los costes, no ser cualitativo, aunque se evalúe con fórmulas (**art. 146.1**)."
+  ],
+  "en_clase": [
+   "Si solo hay un criterio, debe estar relacionado con los costes: el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida. La respuesta correcta no es 'el precio' a secas: en la práctica casi siempre lo es, pero el test busca la fórmula legal (apuntes)."
+  ],
+  "truco": [
+   "Criterio único = relacionado con los costes (precio o ciclo de vida). Nunca cualitativo, nunca de juicio de valor. Si la opción dice 'obligatoriamente el precio', es falsa."
+  ]
+ },
+ "pr-28-021": {
+  "justificaciones": [
+   "No. Si solo hay un criterio, no sirve cualquiera vinculado al objeto: debe estar relacionado con los costes (**art. 146.1**).",
+   "No. Que sea cualitativo y evaluable con fórmulas no basta: el criterio único debe estar relacionado con los costes (**art. 146.1**).",
+   "Es esta. El criterio único debe estar relacionado con los costes, sea el precio o el coste del ciclo de vida (**art. 146.1**).",
+   "No. No es necesariamente el precio: también puede ser un criterio de rentabilidad como el coste del ciclo de vida (**art. 146.1**)."
+  ],
+  "en_clase": [
+   "Si solo hay un criterio, debe estar relacionado con los costes: el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida. La respuesta correcta no es 'el precio' a secas: en la práctica casi siempre lo es, pero el test busca la fórmula legal (apuntes)."
+  ],
+  "truco": [
+   "Criterio único = relacionado con los costes (precio o ciclo de vida). Nunca cualitativo, nunca de juicio de valor. Si la opción dice 'obligatoriamente el precio', es falsa."
+  ]
+ }
+}

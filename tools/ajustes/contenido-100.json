@@ -1,0 +1,219 @@
+{
+ "au-08-001": {
+  "justificaciones": [
+   "No. Meter al Consejo de Ministros en la definición es un añadido: el art. 100.1 no condiciona el concepto a ninguna autorización por cuantía (**art. 100.1**).",
+   "No. Tampoco: la definición no tiene excepciones por la autorización del Consejo de Ministros. Lo que sí tiene es el IVA (**art. 100.1**).",
+   "Es esta. El presupuesto base de licitación es el límite máximo de gasto que puede comprometer el órgano de contratación, incluido el IVA (**art. 100.1**).",
+   "No. Está al revés: incluye el IVA. El importe sin IVA es el del valor estimado (**art. 101.1**)."
+  ],
+  "en_clase": [
+   "PBL: límite máximo de gasto que puede comprometer el órgano de contratación, IVA incluido. Las ofertas que superen ese importe se inadmiten (apuntes).",
+   "Ejemplo de la profe: ir a comprar un colchón con 1.000 € en el bolsillo. Te enseñan colchones de hasta 1.000 €, nunca más, aunque el que compres cueste menos (apuntes)."
+  ],
+  "truco": [
+   "PBL con IVA, valor estimado sin IVA. Si el enunciado te da el dato sin IVA y pide el PBL, multiplica por 1,21 (tipo general).",
+   "Palabras exactas del art. 100.1: 'límite MÁXIMO de GASTO'. Si ves 'mínimo' o 'coste', es trampa."
+  ]
+ },
+ "au-08-007": {
+  "justificaciones": [
+   "Es esta. Es el límite máximo de gasto que puede comprometer el órgano de contratación, con IVA incluido (**art. 100.1**).",
+   "No. Acierta con el límite máximo de gasto, pero el IVA va incluido. Sin IVA es el valor estimado (**art. 101.1**).",
+   "No. El mejor precio ofertado sería la oferta, no el PBL, que se fija antes de licitar, y además lo excluye del IVA (**art. 100.1**).",
+   "No. Incluye el IVA, pero el PBL no depende de las ofertas: lo fija el órgano de contratación y las ofertas que lo superan se inadmiten (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "PBL: límite máximo de gasto que puede comprometer el órgano de contratación, IVA incluido. Las ofertas que superen ese importe se inadmiten (apuntes).",
+   "El precio de adjudicación puede ser igual o inferior al PBL, nunca superior (apuntes)."
+  ],
+  "truco": [
+   "PBL con IVA, valor estimado sin IVA. Si el enunciado te da el dato sin IVA y pide el PBL, multiplica por 1,21 (tipo general)."
+  ]
+ },
+ "vo-03-013": {
+  "justificaciones": [
+   "No. Es el límite máximo, no mínimo. Lo que no se puede es pasar de ahí (**art. 100.1**).",
+   "No. El IVA se incluye (salvo disposición en contrario). Excluirlo es propio del valor estimado (**art. 100.1**).",
+   "No. No es un límite a favor del contratista: es un tope del gasto que puede comprometer el órgano de contratación (**art. 100.1**).",
+   "Es esta. Límite máximo de gasto que puede comprometer el órgano de contratación, incluido el IVA, salvo disposición en contrario (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "PBL: límite máximo de gasto que puede comprometer el órgano de contratación, IVA incluido. Las ofertas que superen ese importe se inadmiten (apuntes)."
+  ],
+  "truco": [
+   "PBL con IVA, valor estimado sin IVA. Si el enunciado te da el dato sin IVA y pide el PBL, multiplica por 1,21 (tipo general).",
+   "Palabras exactas del art. 100.1: 'límite MÁXIMO de GASTO'. Si ves 'mínimo' o 'coste', es trampa."
+  ]
+ },
+ "vo-10-009": {
+  "justificaciones": [
+   "No. La ley dice límite máximo de GASTO, no de coste. Cambia una palabra y la definición ya no es la del art. 100.1 (**art. 100.1**).",
+   "No. Falla en dos sitios: dice coste en vez de gasto y excluye el IVA, que el PBL incluye (**art. 100.1**).",
+   "Es esta. Límite máximo de gasto, IVA incluido, salvo disposición en contrario (**art. 100.1**).",
+   "No. La palabra es la correcta (gasto), pero excluye el IVA, y el PBL lo incluye (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "PBL: límite máximo de gasto que puede comprometer el órgano de contratación, IVA incluido. Las ofertas que superen ese importe se inadmiten (apuntes)."
+  ],
+  "truco": [
+   "Palabras exactas del art. 100.1: 'límite MÁXIMO de GASTO'. Si ves 'mínimo' o 'coste', es trampa.",
+   "PBL con IVA, valor estimado sin IVA. Si el enunciado te da el dato sin IVA y pide el PBL, multiplica por 1,21 (tipo general)."
+  ]
+ },
+ "pr-17-001": {
+  "justificaciones": [
+   "No. 100.000 euros es el importe sin IVA. El PBL incluye el IVA (**art. 100.1**).",
+   "Es esta. El PBL es el límite máximo de gasto, IVA incluido, de lo que se licita: 100.000 más el 21 % son 121.000 euros (**art. 100.1**).",
+   "No. 200.000 euros suma la prórroga a 100.000. Con prórroga se calcula el valor estimado, no el PBL (**art. 101**).",
+   "No. 242.000 euros sería prórroga con IVA, y ni la prórroga ni la modificación forman parte del PBL (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: el PBL se calcula con costes laborales, gastos generales de estructura, beneficio industrial y otros costes de ejecución, más el IVA. El valor estimado suma además opciones eventuales, prórrogas, primas y modificaciones previstas, pero sin IVA (apuntes)."
+  ],
+  "truco": [
+   "Prórrogas, modificaciones, opciones y primas: solo van al valor estimado. El PBL no las lleva.",
+   "PBL con IVA, valor estimado sin IVA. Si el enunciado te da el dato sin IVA y pide el PBL, multiplica por 1,21 (tipo general)."
+  ],
+  "razona": [
+   "Paso 1: el PBL es lo que se puede comprometer en la licitación inicial, IVA incluido: 100.000 sin IVA.",
+   "Paso 2: el enunciado ya lo da: 121.000 euros (100.000 más el 21 %).",
+   "Paso 3: prórroga (100.000), modificación (20.000) y opción (10.000) no van al PBL. Solo cuentan para el valor estimado."
+  ]
+ },
+ "pr-18-003": {
+  "justificaciones": [
+   "Es esta. El PBL es el límite máximo de gasto con IVA para las obras inicialmente previstas: 500.000 más el 21 % son 605.000 euros (**art. 100.1**).",
+   "No. 570.000 euros es el valor estimado (500.000 más la modificación y las dos primas), sin IVA (**art. 101**).",
+   "No. 500.000 euros es el PBL sin IVA. Al PBL hay que sumarle el IVA (**art. 100.1**).",
+   "No. 400.000 euros es la oferta de Alvar sin IVA. La oferta no es el PBL, que se fija antes de licitar (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: el PBL se calcula con costes laborales, gastos generales de estructura, beneficio industrial y otros costes de ejecución, más el IVA. El valor estimado suma además opciones eventuales, prórrogas, primas y modificaciones previstas, pero sin IVA (apuntes)."
+  ],
+  "truco": [
+   "Prórrogas, modificaciones, opciones y primas: solo van al valor estimado. El PBL no las lleva.",
+   "PBL con IVA, valor estimado sin IVA. Si el enunciado te da el dato sin IVA y pide el PBL, multiplica por 1,21 (tipo general)."
+  ],
+  "razona": [
+   "Paso 1: PBL de las obras inicialmente previstas, sin IVA: 500.000 euros.",
+   "Paso 2: se añade el IVA del 21 %: 500.000 por 1,21 son 605.000.",
+   "Paso 3: la modificación (50.000) y las primas (2 por 10.000) no se suman al PBL. Con ellas el valor estimado sería 570.000 sin IVA."
+  ]
+ },
+ "pr-21-017": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El PBL es el límite máximo de gasto, IVA incluido (**art. 100.1**).",
+   "Es verdadera, así que no se marca. Se debe cuidar que el PBL sea adecuado a los precios de mercado (**art. 100.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Las prórrogas se cuentan en el valor estimado, no en el PBL (**art. 101**).",
+   "Es verdadera, así que no se marca. Antes de tramitar un acuerdo marco o un sistema dinámico de adquisición no hace falta aprobar PBL (**art. 100.3**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: el PBL se calcula con costes laborales, gastos generales de estructura, beneficio industrial y otros costes de ejecución, más el IVA. El valor estimado suma además opciones eventuales, prórrogas, primas y modificaciones previstas, pero sin IVA (apuntes).",
+   "Al elaborar el PBL hay que cuidar que se ajuste a precios de mercado: ni excesivo, ni tan bajo que el contrato quede desierto (apuntes).",
+   "No hace falta aprobar PBL para tramitar un acuerdo marco o un sistema dinámico de adquisición. Sí hará falta cuando se adjudique un contrato basado en ellos (apuntes)."
+  ],
+  "truco": [
+   "Prórrogas, modificaciones, opciones y primas: solo van al valor estimado. El PBL no las lleva."
+  ]
+ },
+ "pr-21-020": {
+  "justificaciones": [
+   "No. El IVA entra en el PBL, pero el valor estimado se calcula sin IVA, así que no es común a ambos (**art. 100.1**).",
+   "Es esta. Los gastos generales de estructura se tienen en cuenta tanto en el PBL como en el valor estimado (**arts. 100.2 y 101.2**).",
+   "No. Las prórrogas solo cuentan en el valor estimado. El PBL no las incluye (**art. 101.2**).",
+   "No. Las modificaciones previstas solo se suman al valor estimado, no al PBL (**art. 101.1**)."
+  ],
+  "ojo": "El art. 100.2 dice que el PBL se desglosa en costes directos e indirectos y otros gastos. Los gastos generales de estructura como tal se nombran en el art. 101.2. La respuesta se resuelve por la regla de oro: los cuatro primeros factores son comunes a PBL y valor estimado.",
+  "en_clase": [
+   "Regla de oro de la profe: el PBL se calcula con costes laborales, gastos generales de estructura, beneficio industrial y otros costes de ejecución, más el IVA. El valor estimado suma además opciones eventuales, prórrogas, primas y modificaciones previstas, pero sin IVA (apuntes)."
+  ],
+  "truco": [
+   "Prórrogas, modificaciones, opciones y primas: solo van al valor estimado. El PBL no las lleva."
+  ]
+ },
+ "pr-21-021": {
+  "justificaciones": [
+   "Es esta. El PBL es el límite máximo de gasto, así que el precio de adjudicación puede ser igual o inferior, nunca superior (**art. 100.1**).",
+   "No. No puede ser superior: las ofertas que superan el PBL se inadmiten (**art. 100.1**).",
+   "No. Lo de inferior es cierto, pero superior no cabe nunca: el PBL es un máximo (**art. 100.1**).",
+   "No. No tiene por qué coincidir. Es un tope, y las ofertas pueden bajarlo (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "El precio de adjudicación puede ser igual o inferior al PBL, nunca superior (apuntes).",
+   "Ejemplo de la profe: ir a comprar un colchón con 1.000 € en el bolsillo. Te enseñan colchones de hasta 1.000 €, nunca más, aunque el que compres cueste menos (apuntes)."
+  ],
+  "truco": [
+   "PBL = techo. Precio de adjudicación igual o menor. Si una opción permite 'superior' o exige 'en todo caso coincidir', descártala."
+  ]
+ },
+ "pr-22-005": {
+  "justificaciones": [
+   "No. 4.000.000 euros es el valor estimado, sin IVA. El PBL lleva IVA (**art. 100.1**).",
+   "No. 4.356.000 euros es el precio de adjudicación con IVA (3.600.000 por 1,21). El PBL es el techo, no lo adjudicado (**art. 100.1**).",
+   "No. 4.400.000 euros equivale a sumar un 10 % a 4.000.000, que no responde a ningún cálculo legal (**art. 100.1**).",
+   "Es esta. Sin prórrogas ni otros conceptos, el valor estimado coincide con el PBL sin IVA (4.000.000). Con el 21 % son 4.840.000 euros (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: el PBL se calcula con costes laborales, gastos generales de estructura, beneficio industrial y otros costes de ejecución, más el IVA. El valor estimado suma además opciones eventuales, prórrogas, primas y modificaciones previstas, pero sin IVA (apuntes)."
+  ],
+  "truco": [
+   "PBL con IVA, valor estimado sin IVA. Si el enunciado te da el dato sin IVA y pide el PBL, multiplica por 1,21 (tipo general)."
+  ],
+  "razona": [
+   "Paso 1: no hay prórrogas, modificaciones, opciones ni primas, así que valor estimado y PBL sin IVA coinciden: 4.000.000 euros.",
+   "Paso 2: el PBL incluye el IVA: 4.000.000 por 1,21 son 4.840.000 euros.",
+   "Paso 3: 4.356.000 es el precio adjudicado (3.600.000 más IVA), un distractor."
+  ]
+ },
+ "pr-27-019": {
+  "justificaciones": [
+   "No. 'Precio de licitación' no es un término de la LCSP para esta definición (**art. 100.1**).",
+   "No. El valor estimado se calcula sin IVA y no es un límite de gasto, sino el importe máximo que el contrato podría llegar a costar (**art. 101.1**).",
+   "Es esta. La definición de límite máximo de gasto con IVA es la del presupuesto base de licitación (**art. 100.1**).",
+   "No. El importe de adjudicación es el precio final tras la licitación, que puede ser igual o inferior al PBL (**art. 102**)."
+  ],
+  "en_clase": [
+   "PBL: límite máximo de gasto que puede comprometer el órgano de contratación, IVA incluido. Las ofertas que superen ese importe se inadmiten (apuntes)."
+  ],
+  "truco": [
+   "Palabras exactas del art. 100.1: 'límite MÁXIMO de GASTO'. Si ves 'mínimo' o 'coste', es trampa."
+  ]
+ },
+ "pr-28-003": {
+  "justificaciones": [
+   "No. 2.700.000 euros es el precio de adjudicación sin IVA según el supuesto. No es el PBL (**art. 100.1**).",
+   "No. 3.000.000 euros es el PBL sin IVA. Falta sumarle el IVA (**art. 100.1**).",
+   "No. 3.300.000 euros es el valor estimado, que es sin IVA e incluye más conceptos que el PBL (**art. 101**).",
+   "Es esta. El enunciado da el PBL sin IVA (3.000.000) y el tipo general del impuesto: 3.000.000 por 1,21 son 3.630.000 euros (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: el PBL se calcula con costes laborales, gastos generales de estructura, beneficio industrial y otros costes de ejecución, más el IVA. El valor estimado suma además opciones eventuales, prórrogas, primas y modificaciones previstas, pero sin IVA (apuntes)."
+  ],
+  "truco": [
+   "PBL con IVA, valor estimado sin IVA. Si el enunciado te da el dato sin IVA y pide el PBL, multiplica por 1,21 (tipo general)."
+  ],
+  "razona": [
+   "Paso 1: el supuesto dice que el PBL, IVA excluido, es 3.000.000 euros.",
+   "Paso 2: es aplicable el tipo general, el 21 %. Pero el PBL incluye IVA: 3.000.000 por 1,21 son 3.630.000.",
+   "Paso 3: 3.300.000 es el valor estimado y no hay que usarlo."
+  ]
+ },
+ "pr-67-019": {
+  "justificaciones": [
+   "No. 102.700 euros no sale de ningún cálculo con 130.000 y el 21 % (**art. 100.1**).",
+   "No. 130.000 euros es el valor estimado, sin IVA. Sin prórrogas ni otros conceptos coincide con el PBL sin IVA, pero al PBL hay que añadirle el IVA (**art. 100.1**).",
+   "No. 143.000 euros sumaría un 10 %, y el IVA de este servicio es el 21 % (**art. 100.1**).",
+   "Es esta. Sin prórrogas ni otros conceptos, el valor estimado (130.000) es el PBL sin IVA. Con el 21 %: 130.000 por 1,21 son 157.300 euros (**art. 100.1**)."
+  ],
+  "en_clase": [
+   "Regla de oro de la profe: el PBL se calcula con costes laborales, gastos generales de estructura, beneficio industrial y otros costes de ejecución, más el IVA. El valor estimado suma además opciones eventuales, prórrogas, primas y modificaciones previstas, pero sin IVA (apuntes)."
+  ],
+  "truco": [
+   "PBL con IVA, valor estimado sin IVA. Si el enunciado te da el dato sin IVA y pide el PBL, multiplica por 1,21 (tipo general)."
+  ],
+  "razona": [
+   "Paso 1: no hay prórrogas, modificaciones, opciones ni primas, así que el valor estimado (130.000) es el PBL sin IVA.",
+   "Paso 2: se suma el IVA del 21 %: 130.000 por 1,21 son 157.300 euros."
+  ]
+ }
+}

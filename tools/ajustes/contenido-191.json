@@ -1,0 +1,143 @@
+{
+ "au-17-006": {
+  "justificaciones": [
+   "No. El dictamen no es preceptivo siempre, solo en los casos del art. 191.3, por ejemplo con oposición del contratista (**art. 191.3**).",
+   "No. Está al revés en la parte de la vía administrativa: los acuerdos sí ponen fin a ella (**art. 191.4**).",
+   "No. Acierta con que ponen fin a la vía administrativa, pero falla en que no serían inmediatamente ejecutivos: lo son (**art. 191.4**).",
+   "Es esta. En todos estos procedimientos debe darse audiencia al contratista (**art. 191.1**)."
+  ],
+  "truco": [
+   "Truco: audiencia al contratista siempre en estos procedimientos. El dictamen no siempre, solo en los tres casos.",
+   "Truco: los acuerdos de prerrogativas ponen fin a la vía administrativa Y son inmediatamente ejecutivos. Si una opción rompe una de las dos mitades, es falsa.",
+   "Truco: dictamen del Consejo de Estado, tres casos. a) interpretación, nulidad y resolución con oposición del contratista; b) modificación no prevista de más del 20 % del precio inicial en contratos de 6.000.000 € o más; c) reclamaciones de responsabilidad contractual de 50.000 € o más."
+  ]
+ },
+ "au-17-020": {
+  "justificaciones": [
+   "No. Sí es preceptivo en un caso concreto: cuando el contratista se opone (**art. 191.3.a**).",
+   "No. No es preceptivo en todo caso, solo cuando hay oposición del contratista (**art. 191.3.a**).",
+   "No. La cuantía no es el criterio para la resolución. La cuantía cuenta en modificaciones y en reclamaciones de responsabilidad (**art. 191.3.b** y **c**).",
+   "Es esta. En la resolución del contrato se exige dictamen si el contratista formula oposición (**art. 191.3.a**)."
+  ],
+  "truco": [
+   "Truco: la oposición del contratista solo cuenta en interpretación, nulidad y resolución. En modificaciones y reclamaciones lo que cuenta es la cuantía.",
+   "Truco: dictamen del Consejo de Estado, tres casos. a) interpretación, nulidad y resolución con oposición del contratista; b) modificación no prevista de más del 20 % del precio inicial en contratos de 6.000.000 € o más; c) reclamaciones de responsabilidad contractual de 50.000 € o más."
+  ]
+ },
+ "au-17-021": {
+  "justificaciones": [
+   "Es esta. Se exige dictamen si la modificación no estaba prevista en el pliego, supera el 20 % del precio inicial sin IVA y el precio del contrato es de 6.000.000 € o más (**art. 191.3.b**).",
+   "No. Ni el porcentaje es del 25 % ni el importe de 3.000.000 €: son el 20 % y 6.000.000 € (**art. 191.3.b**).",
+   "No. Ni el 15 % ni los 5.000.000 € coinciden con la ley: son el 20 % y 6.000.000 € (**art. 191.3.b**).",
+   "No. El 20 % es correcto, pero el contrato debe llegar a 6.000.000 € y no a 4.000.000 € (**art. 191.3.b**)."
+  ],
+  "truco": [
+   "Truco: modificaciones no previstas, 20 % y 6 millones. Las dos condiciones a la vez: se pasa el 20 % del precio inicial (sin IVA) y el contrato es de 6.000.000 € o más.",
+   "Truco: dictamen del Consejo de Estado, tres casos. a) interpretación, nulidad y resolución con oposición del contratista; b) modificación no prevista de más del 20 % del precio inicial en contratos de 6.000.000 € o más; c) reclamaciones de responsabilidad contractual de 50.000 € o más."
+  ]
+ },
+ "vo-06-002": {
+  "justificaciones": [
+   "No. Sí ponen fin a la vía administrativa (**art. 191.4**).",
+   "Es esta. Los acuerdos del órgano de contratación en el ejercicio de sus prerrogativas ponen fin a la vía administrativa y son inmediatamente ejecutivos (**art. 191.4**).",
+   "No. Falla la segunda mitad: sí son inmediatamente ejecutivos (**art. 191.4**).",
+   "No. Falla la primera mitad: sí ponen fin a la vía administrativa (**art. 191.4**)."
+  ],
+  "truco": [
+   "Truco: los acuerdos de prerrogativas ponen fin a la vía administrativa Y son inmediatamente ejecutivos. Si una opción rompe una de las dos mitades, es falsa."
+  ]
+ },
+ "vo-06-003": {
+  "justificaciones": [
+   "No. En la nulidad solo es preceptivo el dictamen si el contratista formula oposición, no se formule o no (**art. 191.3.a**).",
+   "No. Si la modificación está prevista en el PCAP no hay dictamen preceptivo. El 20 % cuenta solo en las no previstas (**art. 191.3.b**).",
+   "Es esta. Interpretación, nulidad y resolución exigen dictamen cuando el contratista formula oposición (**art. 191.3.a**).",
+   "No. Para las no previstas no vale cualquier modificación: tiene que superar el 20 % del precio inicial y el contrato llegar a 6.000.000 € (**art. 191.3.b**)."
+  ],
+  "truco": [
+   "Truco: la oposición del contratista solo cuenta en interpretación, nulidad y resolución. En modificaciones y reclamaciones lo que cuenta es la cuantía.",
+   "Truco: modificaciones no previstas, 20 % y 6 millones. Las dos condiciones a la vez: se pasa el 20 % del precio inicial (sin IVA) y el contrato es de 6.000.000 € o más."
+  ]
+ },
+ "vo-13-003": {
+  "justificaciones": [
+   "No. El umbral de las reclamaciones por responsabilidad contractual es de 50.000 €, no de 40.000 (**art. 191.3.c**).",
+   "No. El 20 % es correcto, pero el contrato debe ser de 6.000.000 € o más, no de 8.000.000 € (**art. 191.3.b**).",
+   "No. 30.050 € no es el umbral actual: es de 50.000 € (**art. 191.3.c**).",
+   "Es esta. Modificaciones no previstas en el pliego que superen el 20 % del precio inicial, IVA excluido, en contratos de 6.000.000 € o más (**art. 191.3.b**)."
+  ],
+  "ojo": "El enunciado es incompleto: \"Será preceptivo el dictamen del Consejo de Estado:\" no encaja gramaticalmente con las opciones, que empiezan por \"Las...\".",
+  "truco": [
+   "Truco: modificaciones no previstas, 20 % y 6 millones. Las dos condiciones a la vez: se pasa el 20 % del precio inicial (sin IVA) y el contrato es de 6.000.000 € o más.",
+   "Truco: reclamaciones por responsabilidad contractual, 50.000 € o más. No confundir con 30.050 (cifra antigua) ni con 40.000."
+  ]
+ },
+ "pr-43-002": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La interpretación con oposición del contratista exige dictamen (**art. 191.3.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La suspensión de la ejecución no figura entre los casos del art. 191.3: interpretación, nulidad y resolución (**art. 191.3.a**).",
+   "Es verdadera, así que no se marca. La resolución con oposición del contratista exige dictamen (**art. 191.3.a**).",
+   "Es verdadera, así que no se marca. La nulidad con oposición del contratista exige dictamen (**art. 191.3.a**)."
+  ],
+  "truco": [
+   "Truco: la oposición del contratista solo cuenta en interpretación, nulidad y resolución. En modificaciones y reclamaciones lo que cuenta es la cuantía.",
+   "Truco: dictamen del Consejo de Estado, tres casos. a) interpretación, nulidad y resolución con oposición del contratista; b) modificación no prevista de más del 20 % del precio inicial en contratos de 6.000.000 € o más; c) reclamaciones de responsabilidad contractual de 50.000 € o más."
+  ]
+ },
+ "pr-43-003": {
+  "justificaciones": [
+   "No. Una modificación sobrevenida e imprevisible sí cabe aunque el PCAP no la prevea, por el art. 205 (**art. 205**).",
+   "No. El dictamen no se exige en cualquier caso: solo si supera el 20 % del precio inicial y el contrato es de 6.000.000 € o más (**art. 191.3.b**).",
+   "Es esta. El contrato es de 6.000.000 € (cumple el mínimo), y el 20 % de esa cifra son 1.200.000 €: el dictamen es preceptivo si la modificación lo supera (**art. 191.3.b**).",
+   "No. 3.000.000 € es el 50 %, que es el límite máximo de las modificaciones no previstas, no el umbral del dictamen (**art. 205.2**)."
+  ],
+  "truco": [
+   "Truco: modificaciones no previstas, 20 % y 6 millones. Las dos condiciones a la vez: se pasa el 20 % del precio inicial (sin IVA) y el contrato es de 6.000.000 € o más.",
+   "Truco de cálculo: el 20 % de un precio es precio por 0,2. Con 6.000.000 € son 1.200.000 €. Con 10.000.000 € son 2.000.000 €."
+  ],
+  "razona": [
+   "Paso 1: la modificación no está prevista en el PCAP, así que aplica el art. 191.3.b.",
+   "Paso 2: el contrato es de 6.000.000 € (igual o superior a 6 millones: cumple).",
+   "Paso 3: 20 % de 6.000.000 € = 1.200.000 €. El dictamen es preceptivo si la modificación supera esa cifra."
+  ]
+ },
+ "pr-43-004": {
+  "justificaciones": [
+   "No. 20.000 € no alcanza el umbral del dictamen, que es de 50.000 € (**art. 191.3.c**).",
+   "No. 40.000 € tampoco: el umbral es de 50.000 € (**art. 191.3.c**).",
+   "Es esta. El dictamen es preceptivo en reclamaciones por responsabilidad contractual de la Administración de 50.000 € o más (**art. 191.3.c**).",
+   "No. 100.000 € es más de lo que exige la ley: el dictamen ya es preceptivo desde 50.000 € (**art. 191.3.c**)."
+  ],
+  "truco": [
+   "Truco: reclamaciones por responsabilidad contractual, 50.000 € o más. No confundir con 30.050 (cifra antigua) ni con 40.000."
+  ]
+ },
+ "pr-43-005": {
+  "justificaciones": [
+   "Es esta. Los acuerdos del órgano de contratación en ejercicio de sus prerrogativas ponen fin a la vía administrativa y son inmediatamente ejecutivos (**art. 191.4**).",
+   "No. Acierta con la vía administrativa, pero sí son inmediatamente ejecutivos (**art. 191.4**).",
+   "No. Es justo al revés en la primera mitad: ponen fin a la vía administrativa (**art. 191.4**).",
+   "No. Fallan las dos mitades: ponen fin a la vía administrativa y son ejecutivos (**art. 191.4**)."
+  ],
+  "truco": [
+   "Truco: los acuerdos de prerrogativas ponen fin a la vía administrativa Y son inmediatamente ejecutivos. Si una opción rompe una de las dos mitades, es falsa."
+  ]
+ },
+ "pr-63-001": {
+  "justificaciones": [
+   "Es esta. Si no está prevista en el pliego, el dictamen es preceptivo con modificaciones superiores al 20 % del precio inicial, que son 2.000.000 €, en contratos de 6 millones o más (**art. 191.3.b**).",
+   "No. 5.000.000 € no es el umbral: el 20 % de 10 millones son 2.000.000 € (**art. 191.3.b**).",
+   "No. En modificaciones no cuenta la oposición del contratista, sino la cuantía. La oposición solo vale en interpretación, nulidad y resolución (**art. 191.3.a**).",
+   "No. Una modificación no prevista sí puede acordarse en los supuestos del art. 205 (**art. 205**)."
+  ],
+  "truco": [
+   "Truco: modificaciones no previstas, 20 % y 6 millones. Las dos condiciones a la vez: se pasa el 20 % del precio inicial (sin IVA) y el contrato es de 6.000.000 € o más.",
+   "Truco de cálculo: el 20 % de un precio es precio por 0,2. Con 6.000.000 € son 1.200.000 €. Con 10.000.000 € son 2.000.000 €."
+  ],
+  "razona": [
+   "Paso 1: la modificación no está prevista en el PCAP, aplica el art. 191.3.b.",
+   "Paso 2: el contrato es de 10.000.000 € (mayor que 6 millones, cumple).",
+   "Paso 3: 20 % de 10.000.000 € = 2.000.000 €. Hay que superar esa cifra."
+  ]
+ }
+}

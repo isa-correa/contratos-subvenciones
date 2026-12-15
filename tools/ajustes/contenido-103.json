@@ -1,0 +1,173 @@
+{
+ "au-08-018": {
+  "justificaciones": [
+   "No. La revisión sí está permitida, en los casos y términos del **art. 103**: periódica y predeterminada.",
+   "No. El **art. 103** no la limita a una sola vez: es periódica y predeterminada (**art. 103.1**).",
+   "Es esta. Cuando proceda, el PCAP detalla la fórmula de revisión, que es invariable durante la vigencia del contrato (**art. 103.4**).",
+   "No. Además del suministro de energía, cabe en obras, fabricación de armamento y contratos con recuperación de la inversión de cinco años o más (**art. 103.2**)."
+  ],
+  "en_clase": [
+   "Regla general (apuntes): los precios solo pueden revisarse de forma periódica y predeterminada. La fórmula debe constar en el PCAP y permanecer invariable durante toda la vigencia del contrato.",
+   "Contratos con revisión (apuntes): obras, suministros de fabricación de armamento y equipamiento de las Administraciones, suministro de energía, y contratos con período de recuperación de la inversión igual o superior a 5 años."
+  ],
+  "truco": [
+   "Truco: la fórmula de revisión está en el PCAP y es invariable durante el contrato. Si una opción dice que se puede modificar, es falsa.",
+   "Truco: si una opción dice \"en ningún caso\", \"solo\" o \"una sola vez\" sobre la revisión, desconfía: la revisión cabe en varios contratos y es periódica."
+  ]
+ },
+ "au-08-019": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La fabricación de armamento y equipamiento de las Administraciones admite revisión (**art. 103.2**).",
+   "Es verdadera, así que no se marca. El suministro de energía admite revisión (**art. 103.2**).",
+   "Es verdadera, así que no se marca. Los contratos de obra admiten revisión (**art. 103.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El umbral de recuperación de la inversión es de cinco años o más, no de tres: con tres años no cabe por esa vía (**art. 103.2**)."
+  ],
+  "en_clase": [
+   "Contratos con revisión (apuntes): obras, suministros de fabricación de armamento y equipamiento de las Administraciones, suministro de energía, y contratos con período de recuperación de la inversión igual o superior a 5 años.",
+   "Otros contratos (apuntes): aún cabe la revisión si materias primas, bienes intermedios y energía superan el 20 % del PBL, pero solo sobre esa fracción del precio. Ejemplo: transporte de viajeros con combustible al 50 % del PBL."
+  ],
+  "truco": [
+   "Truco: el 5 es de años de recuperación de la inversión (cinco o más), no de tres. Y es para contratos que no son obras, armamento ni energía."
+  ]
+ },
+ "au-08-020": {
+  "justificaciones": [
+   "No. Se excluye el primer 20 % ejecutado, pero el plazo es el primer año desde la formalización, no los dos primeros (**art. 103.5**).",
+   "Es esta. Quedan excluidos el primer 20 % ejecutado y el importe ejecutado en el primer año desde la formalización (**art. 103.5**).",
+   "No. Ni el porcentaje es del 10 % ni el plazo es de dos años: son el 20 % y un año (**art. 103.5**).",
+   "No. El plazo de un año es correcto, pero el porcentaje es del 20 % y no del 10 % (**art. 103.5**)."
+  ],
+  "en_clase": [
+   "Requisitos (apuntes): regla general, al menos el 20 % ejecutado y 1 año desde la formalización. Suministro de energía: ninguno de los dos. Concesión de servicios: no se exige el 20 %, sí se exige el año.",
+   "Excluido de la revisión (apuntes): el primer 20 % ejecutado y el importe ejecutado en el primer año desde la formalización."
+  ],
+  "truco": [
+   "Truco: el 20 % y un año. Dos requisitos a la vez (salvo energía y, en parte, concesión de servicios). Cambian los números en las trampas: 10 % o 15 %, y dos años.",
+   "Truco: el 20 % y el primer año se EXCLUYEN de la revisión. No se aplican, no se incluyen."
+  ]
+ },
+ "of-03-016": {
+  "justificaciones": [
+   "Es esta. Los costes de mano de obra de contratos que no son de obra ni de armamento se revisan cuando la recuperación de la inversión es de cinco años o más y el factor trabajo es significativo (**art. 103.2**).",
+   "No. Los costes financieros no son revisables en ningún caso (**art. 103.2**).",
+   "No. Los costes asociados a amortizaciones no son revisables en ningún caso (**art. 103.2**).",
+   "No. El beneficio industrial no es revisable en ningún caso (**art. 103.2**)."
+  ],
+  "en_clase": [
+   "Contratos con revisión (apuntes): obras, suministros de fabricación de armamento y equipamiento de las Administraciones, suministro de energía, y contratos con período de recuperación de la inversión igual o superior a 5 años."
+  ],
+  "truco": [
+   "Truco: nunca revisables: amortizaciones, costes financieros, gastos generales o de estructura y beneficio industrial. Si la pregunta pide un coste revisable, es la mano de obra (con condiciones).",
+   "Truco: el 5 es de años de recuperación de la inversión (cinco o más), no de tres. Y es para contratos que no son obras, armamento ni energía."
+  ]
+ },
+ "vo-03-017": {
+  "justificaciones": [
+   "No. El porcentaje es del 20 % y no del 10 %, y el plazo es de un año, no de dos (**art. 103.5**).",
+   "No. El plazo de un año es correcto, pero el porcentaje es del 20 % y no del 10 % (**art. 103.5**).",
+   "Es esta. Hace falta que se haya ejecutado al menos el 20 % del importe y que haya pasado un año desde la formalización (**art. 103.5**).",
+   "No. El 20 % es correcto, pero el plazo es de un año y no de dos (**art. 103.5**)."
+  ],
+  "en_clase": [
+   "Requisitos (apuntes): regla general, al menos el 20 % ejecutado y 1 año desde la formalización. Suministro de energía: ninguno de los dos. Concesión de servicios: no se exige el 20 %, sí se exige el año."
+  ],
+  "truco": [
+   "Truco: el 20 % y un año. Dos requisitos a la vez (salvo energía y, en parte, concesión de servicios). Cambian los números en las trampas: 10 % o 15 %, y dos años."
+  ]
+ },
+ "vo-03-018": {
+  "justificaciones": [
+   "Es esta. El PCAP detalla la fórmula de revisión aplicable, que es invariable durante la vigencia del contrato (**art. 103.4**).",
+   "No. En concesión de servicios lo que no se exige es el porcentaje de ejecución del 20 %. El plazo de un año sí se exige (**art. 103.5**).",
+   "No. Sí cabe la revisión periódica y predeterminada, con los límites del art. 103. Lo que ocurre en suministro de energía es que no se exigen el 20 % ni el año (**art. 103.5**).",
+   "No. No es solo para obras: también cabe en armamento, energía y contratos con recuperación de la inversión de cinco años o más, previa justificación en el expediente (**art. 103.2**)."
+  ],
+  "ojo": "La opción b dice que la condición del \"transcurso del plazo\" no se exige en concesión de servicios. Es justo al revés: en concesión de servicios no se exige el porcentaje de ejecución, y el plazo de un año sí.",
+  "en_clase": [
+   "Regla general (apuntes): los precios solo pueden revisarse de forma periódica y predeterminada. La fórmula debe constar en el PCAP y permanecer invariable durante toda la vigencia del contrato.",
+   "Requisitos (apuntes): regla general, al menos el 20 % ejecutado y 1 año desde la formalización. Suministro de energía: ninguno de los dos. Concesión de servicios: no se exige el 20 %, sí se exige el año."
+  ],
+  "truco": [
+   "Truco: la fórmula de revisión está en el PCAP y es invariable durante el contrato. Si una opción dice que se puede modificar, es falsa.",
+   "Truco: concesión de servicios, sin el 20 % pero con el año. Es lo que más cae de la tabla."
+  ]
+ },
+ "vo-10-012": {
+  "justificaciones": [
+   "No. El segundo requisito es de un año desde la formalización, no de dos (**art. 103.5**).",
+   "Es esta. El primer 20 % ejecutado y el importe ejecutado en el primer año desde la formalización quedan excluidos de la revisión (**art. 103.5**).",
+   "No. Quedan excluidos, no incluidos, y es el primer año, no los dos primeros (**art. 103.5**).",
+   "No. El porcentaje es del 20 % y no del 15 %, y el plazo es de un año y no de dos (**art. 103.5**)."
+  ],
+  "en_clase": [
+   "Requisitos (apuntes): regla general, al menos el 20 % ejecutado y 1 año desde la formalización. Suministro de energía: ninguno de los dos. Concesión de servicios: no se exige el 20 %, sí se exige el año.",
+   "Excluido de la revisión (apuntes): el primer 20 % ejecutado y el importe ejecutado en el primer año desde la formalización."
+  ],
+  "truco": [
+   "Truco: el 20 % y un año. Dos requisitos a la vez (salvo energía y, en parte, concesión de servicios). Cambian los números en las trampas: 10 % o 15 %, y dos años.",
+   "Truco: el 20 % y el primer año se EXCLUYEN de la revisión. No se aplican, no se incluyen."
+  ]
+ },
+ "pr-21-023": {
+  "justificaciones": [
+   "Es esta. La fórmula de revisión, fijada en el pliego, es invariable durante la vigencia del contrato (**art. 103.4**).",
+   "No. La revisión opera al alza o a la baja: los índices reflejan las variaciones reales de precios en ambos sentidos (**art. 103.8**).",
+   "No. Se excluye el importe ejecutado en el primer año desde la formalización, no el de los dos primeros (**art. 103.5**).",
+   "No. En obras la revisión cabe sin ese requisito. El período de recuperación de cinco años es la vía para contratos que no son obras, armamento ni energía (**art. 103.2**)."
+  ],
+  "en_clase": [
+   "Regla general (apuntes): los precios solo pueden revisarse de forma periódica y predeterminada. La fórmula debe constar en el PCAP y permanecer invariable durante toda la vigencia del contrato.",
+   "Contratos con revisión (apuntes): obras, suministros de fabricación de armamento y equipamiento de las Administraciones, suministro de energía, y contratos con período de recuperación de la inversión igual o superior a 5 años."
+  ],
+  "truco": [
+   "Truco: la fórmula de revisión está en el PCAP y es invariable durante el contrato. Si una opción dice que se puede modificar, es falsa.",
+   "Truco: el 5 es de años de recuperación de la inversión (cinco o más), no de tres. Y es para contratos que no son obras, armamento ni energía."
+  ]
+ },
+ "pr-21-024": {
+  "justificaciones": [
+   "No. En concesión de servicios no se exige haber ejecutado el 20 % (**art. 103.5**).",
+   "Es esta. En concesión de servicios no se exige el 20 % ejecutado, pero sí que haya pasado un año desde la formalización (**art. 103.5**).",
+   "No. El plazo es de un año, no de dos (**art. 103.5**).",
+   "No. No se puede revisar desde la formalización: hace falta que transcurra un año (**art. 103.5**)."
+  ],
+  "en_clase": [
+   "Requisitos (apuntes): regla general, al menos el 20 % ejecutado y 1 año desde la formalización. Suministro de energía: ninguno de los dos. Concesión de servicios: no se exige el 20 %, sí se exige el año."
+  ],
+  "truco": [
+   "Truco: concesión de servicios, sin el 20 % pero con el año. Es lo que más cae de la tabla."
+  ]
+ },
+ "pr-22-028": {
+  "justificaciones": [
+   "Es esta. En concesión de servicios no se exige el 20 % ejecutado, pero sí que haya pasado un año desde la formalización (**art. 103.5**).",
+   "No. Sí es exigible que haya transcurrido un año desde la formalización, aunque no el 20 % en este tipo de contrato (**art. 103.5**).",
+   "No. Fuera de la concesión de servicios haría falta también el 20 %, pero en este supuesto no se exige (**art. 103.5**).",
+   "No. Sí es exigible el transcurso de un año desde la formalización (**art. 103.5**)."
+  ],
+  "ojo": "El enunciado no dice que el contrato sea una concesión de servicios, pero la respuesta correcta lo da por hecho (supuesto práctico con datos que no aparecen aquí). Sin ese dato, la regla general exigiría el 20 % y un año.",
+  "en_clase": [
+   "Requisitos (apuntes): regla general, al menos el 20 % ejecutado y 1 año desde la formalización. Suministro de energía: ninguno de los dos. Concesión de servicios: no se exige el 20 %, sí se exige el año."
+  ],
+  "truco": [
+   "Truco: concesión de servicios, sin el 20 % pero con el año. Es lo que más cae de la tabla."
+  ]
+ },
+ "pr-28-024": {
+  "justificaciones": [
+   "No. La revisión de precios sí es admisible en los contratos de obras (**art. 103.2**).",
+   "No. El período de recuperación de cinco años es la vía para contratos que no son obras, armamento ni energía. En obras no se exige (**art. 103.2**).",
+   "No. La fórmula se fija en el pliego y es invariable durante la vigencia del contrato (**art. 103.4**).",
+   "Es esta. Quedan excluidos de la revisión el primer 20 % ejecutado y el importe ejecutado en el primer año desde la formalización (**art. 103.5**)."
+  ],
+  "ojo": "El enunciado no dice de qué tipo de contrato se trata, pero las opciones a y b asumen un contrato de obras.",
+  "en_clase": [
+   "Excluido de la revisión (apuntes): el primer 20 % ejecutado y el importe ejecutado en el primer año desde la formalización.",
+   "Regla general (apuntes): los precios solo pueden revisarse de forma periódica y predeterminada. La fórmula debe constar en el PCAP y permanecer invariable durante toda la vigencia del contrato."
+  ],
+  "truco": [
+   "Truco: el 20 % y el primer año se EXCLUYEN de la revisión. No se aplican, no se incluyen.",
+   "Truco: la fórmula de revisión está en el PCAP y es invariable durante el contrato. Si una opción dice que se puede modificar, es falsa."
+  ]
+ }
+}

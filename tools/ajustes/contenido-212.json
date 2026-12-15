@@ -1,0 +1,153 @@
+{
+ "au-18-009": {
+  "justificaciones": [
+   "No. El contratista no acuerda la resolución, solo puede pedirla, y 'de oficio' solo lo hace la Administración (**art. 212.1**).",
+   "No. Es incompleta: el órgano de contratación acuerda la resolución, pero también a instancia del contratista, no solo de oficio (**art. 212.1**).",
+   "No. Invierte los papeles: el contratista no acuerda nada, solo insta, y quien decide es el órgano de contratación (**art. 212.1**).",
+   "Es esta. La acuerda el órgano de contratación, de oficio o a instancia del contratista (**art. 212.1**)."
+  ],
+  "en_clase": [
+   "La resolución la acuerda el órgano de contratación, de oficio o a instancia del contratista. El contratista nunca resuelve por sí solo: lo pide y la Administración lo acuerda. Vale también para la demora en el pago superior a 6 meses (apuntes)."
+  ],
+  "truco": [
+   "Acuerda el órgano de contratación; el contratista solo insta. Ojo a 'el contratista, de oficio': de oficio solo actúa la Administración."
+  ]
+ },
+ "au-18-010": {
+  "justificaciones": [
+   "Es esta. Es una facultad: la Administración podrá acordar la continuación del contrato con los herederos o sucesores (**art. 212.3**).",
+   "No. La ley no limita la continuación a los herederos ni a la muerte: cubre muerte o incapacidad sobrevenida (**art. 212.3**).",
+   "No. La ley no limita la continuación a los sucesores ni a la incapacidad: cubre también la muerte (**art. 212.3**).",
+   "No. No es una obligación ('deberá'): es una facultad de la Administración ('podrá') (**art. 212.3**)."
+  ],
+  "ojo": "El enunciado cita el art. 213, pero esta regla está en el art. 212.3 (el 213 trata los efectos de la resolución).",
+  "en_clase": [
+   "Muerte o incapacidad sobrevenida del contratista individual: la Administración podrá acordar la continuación del contrato con sus herederos o sucesores (apuntes)."
+  ],
+  "truco": [
+   "Muerte o incapacidad del contratista individual: la Administración PUEDE continuar con herederos o sucesores. Si la opción dice 'deberá', es falsa."
+  ]
+ },
+ "au-18-011": {
+  "justificaciones": [
+   "Es esta. Solo cabe resolver por mutuo acuerdo cuando no concurra otra causa de resolución imputable al contratista (**art. 212.4**).",
+   "No. Tal como está escrita es falsa: la ley exige que el interés público haga innecesaria o inconveniente la permanencia del contrato, justo lo contrario de 'necesaria o conveniente' (**art. 212.4**).",
+   "No. Para que fuera correcta tendrían que ser verdaderas las dos, y la b es falsa por decir 'necesaria o conveniente' (**art. 212.4**).",
+   "No. La a sí es correcta, así que no pueden ser incorrectas las dos (**art. 212.4**)."
+  ],
+  "en_clase": [
+   "Mutuo acuerdo solo cuando se dan las dos cosas a la vez: (1) no concurre otra causa de resolución imputable al contratista y (2) razones de interés público hacen innecesaria o inconveniente la permanencia del contrato. No vale para tapar una causa imputable al contratista (apuntes)."
+  ],
+  "truco": [
+   "Mutuo acuerdo: dos requisitos a la vez. Sin causa imputable al contratista, y con interés público que haga innecesaria o inconveniente la permanencia. 'Necesaria o conveniente' es la trampa."
+  ],
+  "revisar": "La opción b dice 'necesaria o conveniente la permanencia', y el art. 212.4 dice 'innecesaria o inconveniente'. Puede ser una errata del banco y la respuesta oficial ser la c. Se mantiene la a, que es la que da la clave."
+ },
+ "au-18-012": {
+  "justificaciones": [
+   "No. Un mes queda muy por debajo del plazo legal, que es de ocho meses (**art. 212.8**).",
+   "No. Tres meses tampoco: el plazo máximo legal es de ocho meses (**art. 212.8**).",
+   "No. Seis meses es el plazo general de la Ley 39/2015, pero para resolver contratos la LCSP lo amplía a ocho (**art. 212.8**).",
+   "Es esta. Los expedientes de resolución deben instruirse y resolverse en un máximo de ocho meses (**art. 212.8**)."
+  ],
+  "ojo": "La STC 68/2021 declaró que el apartado 8 del art. 212 (plazo de 8 meses) no es conforme con el orden constitucional de competencias, por lo que no se impone a las Comunidades Autónomas. En el examen estatal la respuesta sigue siendo 8 meses.",
+  "en_clase": [
+   "Los expedientes de resolución contractual se instruyen y resuelven en un máximo de 8 meses, más largo que los 6 meses generales de la Ley 39/2015. Para resolver contratos son 8 meses, no 6 (apuntes). Pregunta de examen."
+  ],
+  "truco": [
+   "Resolución del contrato: 8 meses. Los 6 meses son la trampa (plazo general de la Ley 39/2015). Si ves 3, 4, 10 o 12, tampoco.",
+   "Si en el test aparece la STC 68/2021: el plazo de 8 meses es estatal y no se impone a las CCAA, pero la respuesta de examen sigue siendo 8 meses."
+  ],
+  "revisar": "Art. 212.8 con declaración de inconstitucionalidad competencial (STC 68/2021). La pregunta usa el plazo de la ley estatal y se mantiene la clave: 8 meses."
+ },
+ "of-06-006": {
+  "justificaciones": [
+   "Es esta. Los expedientes de resolución se instruyen y resuelven en un máximo de ocho meses (**art. 212.8**).",
+   "No. Diez meses es más de lo que fija la ley, que son ocho (**art. 212.8**).",
+   "No. Cuatro meses queda corto: el plazo legal es de ocho meses (**art. 212.8**).",
+   "No. Seis meses es el plazo general de la Ley 39/2015, no el de resolución de contratos, que es de ocho (**art. 212.8**)."
+  ],
+  "en_clase": [
+   "Los expedientes de resolución contractual se instruyen y resuelven en un máximo de 8 meses, más largo que los 6 meses generales de la Ley 39/2015. Para resolver contratos son 8 meses, no 6 (apuntes). Pregunta de examen."
+  ],
+  "truco": [
+   "Resolución del contrato: 8 meses. Los 6 meses son la trampa (plazo general de la Ley 39/2015). Si ves 3, 4, 10 o 12, tampoco."
+  ]
+ },
+ "vo-06-028": {
+  "justificaciones": [
+   "Es esta. Ocho meses es el plazo máximo para instruir y resolver el expediente de resolución contractual (**art. 212.8**).",
+   "No. Seis meses es el plazo general de la Ley 39/2015, pero para resolver contratos la LCSP fija ocho (**art. 212.8**).",
+   "No. Diez meses se pasa del plazo legal, que es de ocho meses (**art. 212.8**).",
+   "No. Cuatro meses queda corto: la ley da ocho meses (**art. 212.8**)."
+  ],
+  "en_clase": [
+   "Los expedientes de resolución contractual se instruyen y resuelven en un máximo de 8 meses, más largo que los 6 meses generales de la Ley 39/2015. Para resolver contratos son 8 meses, no 6 (apuntes). Pregunta de examen."
+  ],
+  "truco": [
+   "Resolución del contrato: 8 meses. Los 6 meses son la trampa (plazo general de la Ley 39/2015). Si ves 3, 4, 10 o 12, tampoco."
+  ]
+ },
+ "vo-13-015": {
+  "justificaciones": [
+   "No. Doce meses es mucho más que el plazo legal, que es de ocho meses (**art. 212.8**).",
+   "No. Tres meses queda muy corto: el plazo legal es de ocho meses (**art. 212.8**).",
+   "No. Seis meses es el plazo general de la Ley 39/2015, no el de resolución de contratos, que son ocho (**art. 212.8**).",
+   "Es esta. Ocho meses es el plazo máximo para instruir y resolver el expediente (**art. 212.8**)."
+  ],
+  "en_clase": [
+   "Los expedientes de resolución contractual se instruyen y resuelven en un máximo de 8 meses, más largo que los 6 meses generales de la Ley 39/2015. Para resolver contratos son 8 meses, no 6 (apuntes). Pregunta de examen."
+  ],
+  "truco": [
+   "Resolución del contrato: 8 meses. Los 6 meses son la trampa (plazo general de la Ley 39/2015). Si ves 3, 4, 10 o 12, tampoco."
+  ]
+ },
+ "pr-46-006": {
+  "justificaciones": [
+   "No. Falla en las dos cosas: puede iniciarse también a instancia del contratista, y el plazo es de ocho meses, no seis (**art. 212**).",
+   "No. Acierta con el plazo de ocho meses, pero el procedimiento no es exclusivamente de oficio: también puede ser a instancia del contratista (**art. 212.1 y 8**).",
+   "No. Acierta con el inicio (de oficio o a instancia del contratista), pero el plazo máximo es de ocho meses, no seis (**art. 212.8**).",
+   "Es esta. Se inicia de oficio o a instancia del contratista y se resuelve en un máximo de ocho meses (**art. 212.1 y 8**)."
+  ],
+  "en_clase": [
+   "La resolución la acuerda el órgano de contratación, de oficio o a instancia del contratista. El contratista nunca resuelve por sí solo: lo pide y la Administración lo acuerda. Vale también para la demora en el pago superior a 6 meses (apuntes).",
+   "Los expedientes de resolución contractual se instruyen y resuelven en un máximo de 8 meses, más largo que los 6 meses generales de la Ley 39/2015. Para resolver contratos son 8 meses, no 6 (apuntes). Pregunta de examen."
+  ],
+  "truco": [
+   "La resolución puede empezar de oficio o a instancia del contratista. Si una opción dice 'exclusivamente de oficio', es falsa.",
+   "Resolución del contrato: 8 meses. Los 6 meses son la trampa (plazo general de la Ley 39/2015). Si ves 3, 4, 10 o 12, tampoco."
+  ]
+ },
+ "pr-62-020": {
+  "justificaciones": [
+   "No. Tres meses queda corto: el plazo máximo para resolver un contrato es de ocho meses (**art. 212.8**).",
+   "No. Dos meses está muy por debajo del plazo legal de ocho meses (**art. 212.8**).",
+   "No. Seis meses es el plazo general de la Ley 39/2015, no el de resolución contractual, que son ocho (**art. 212.8**).",
+   "Es esta. Los expedientes de resolución se instruyen y resuelven en un máximo de ocho meses (**art. 212.8**)."
+  ],
+  "ojo": "La STC 68/2021 declaró que el apartado 8 del art. 212 (plazo de 8 meses) no es conforme con el orden constitucional de competencias, por lo que no se impone a las Comunidades Autónomas. En el examen estatal la respuesta sigue siendo 8 meses.",
+  "en_clase": [
+   "Los expedientes de resolución contractual se instruyen y resuelven en un máximo de 8 meses, más largo que los 6 meses generales de la Ley 39/2015. Para resolver contratos son 8 meses, no 6 (apuntes). Pregunta de examen."
+  ],
+  "truco": [
+   "Resolución del contrato: 8 meses. Los 6 meses son la trampa (plazo general de la Ley 39/2015). Si ves 3, 4, 10 o 12, tampoco.",
+   "Si en el test aparece la STC 68/2021: el plazo de 8 meses es estatal y no se impone a las CCAA, pero la respuesta de examen sigue siendo 8 meses."
+  ]
+ },
+ "pr-66-055": {
+  "justificaciones": [
+   "No. Cuatro meses queda corto: la ley fija ocho meses (**art. 212.8**).",
+   "No. Seis meses es el plazo general de la Ley 39/2015, no el de resolución de contratos (**art. 212.8**).",
+   "Es esta. El plazo máximo para instruir y resolver el expediente es de ocho meses (**art. 212.8**).",
+   "No. Doce meses se pasa mucho del plazo legal, que son ocho meses (**art. 212.8**)."
+  ],
+  "ojo": "La STC 68/2021 declaró que el apartado 8 del art. 212 (plazo de 8 meses) no es conforme con el orden constitucional de competencias, por lo que no se impone a las Comunidades Autónomas. En el examen estatal la respuesta sigue siendo 8 meses.",
+  "en_clase": [
+   "Los expedientes de resolución contractual se instruyen y resuelven en un máximo de 8 meses, más largo que los 6 meses generales de la Ley 39/2015. Para resolver contratos son 8 meses, no 6 (apuntes). Pregunta de examen."
+  ],
+  "truco": [
+   "Resolución del contrato: 8 meses. Los 6 meses son la trampa (plazo general de la Ley 39/2015). Si ves 3, 4, 10 o 12, tampoco.",
+   "Si en el test aparece la STC 68/2021: el plazo de 8 meses es estatal y no se impone a las CCAA, pero la respuesta de examen sigue siendo 8 meses."
+  ]
+ }
+}
