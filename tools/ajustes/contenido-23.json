@@ -1,0 +1,161 @@
+{
+ "au-28-012": {
+  "justificaciones": [
+   "No. Cinco días es menos de lo que da la ley. El plazo de subsanación es de diez días (**art. 23.5 LGS**).",
+   "No. Veinte días duplica el plazo real. La subsanación es de diez días máximo e improrrogables (**art. 23.5 LGS**).",
+   "No. Quince días es el plazo para aportar la documentación cuando se sustituyó por una declaración responsable (**art. 23.4 LGS**), no el de subsanar la solicitud (**art. 23.5 LGS**).",
+   "Es esta. La solicitud que no cumple la convocatoria se subsana en el plazo máximo e improrrogable de 10 días. Si no se hace, se tiene por desistido al interesado (**art. 23.5 LGS**)."
+  ],
+  "truco": [
+   "Plazos de la LGS que se confunden: subsanar la solicitud son 10 días improrrogables (art. 23.5). Los 15 días son para aportar la documentación cuando se sustituyó por declaración responsable (art. 23.4). Si ves 5 o 15 en subsanación, es trampa."
+  ]
+ },
+ "au-28-013": {
+  "justificaciones": [
+   "No. Las bases reguladoras fijan las reglas de la subvención, pero no inician el procedimiento. Lo inicia la convocatoria (**art. 23.2 LGS**).",
+   "No. La resolución de concesión es el final del procedimiento, no su inicio (**art. 25 LGS**).",
+   "Es esta. La iniciación de oficio se hace siempre mediante convocatoria aprobada por el órgano competente (**art. 23.2 LGS**).",
+   "No. El plan estratégico es un instrumento de planificación previo a las bases y a la convocatoria. No es el acto que inicia el procedimiento (**art. 8 LGS**)."
+  ],
+  "truco": [
+   "En subvenciones el procedimiento de concesión se inicia SIEMPRE de oficio, mediante convocatoria. Nunca a instancia de parte ni con la mera publicación de las bases. Las bases fijan reglas, la convocatoria arranca el procedimiento."
+  ]
+ },
+ "au-28-018": {
+  "justificaciones": [
+   "No. La convocatoria se publica siempre, sea cual sea el importe. Los 12 millones son el umbral a partir del cual hace falta autorización del Consejo de Ministros (**art. 10.2 LGS**).",
+   "No. En el BOE solo va un extracto, no el contenido íntegro. El contenido completo va en la BDNS (**art. 23.2 LGS**).",
+   "No. Los 60.000 euros son una cifra de la subcontratación (**art. 29.3 LGS**), no un umbral para publicar la convocatoria.",
+   "Es esta. La convocatoria se publica en la BDNS y un extracto de la misma en el BOE (**art. 23.2 LGS**)."
+  ],
+  "truco": [
+   "BDNS y BOE no se cambian: la convocatoria va en la BDNS y solo un extracto en el BOE. Regla para recordarlo: lo completo va a la base de datos, lo pequeño al boletín."
+  ]
+ },
+ "of-10-003": {
+  "justificaciones": [
+   "Es esta. El procedimiento de concesión de subvenciones se inicia siempre de oficio, mediante convocatoria (**art. 23.1 LGS**).",
+   "No. Nunca se inicia a instancia de parte. El interesado solicita dentro de un procedimiento que ya ha iniciado la Administración con la convocatoria (**art. 23.1 LGS**).",
+   "No. No hay doble vía. La ley dice solo de oficio, así que no vale la mezcla de oficio o a instancia de parte (**art. 23.1 LGS**).",
+   "No. Sí existe: la concurrencia competitiva es el procedimiento ordinario de concesión de subvenciones (**art. 22.1 LGS**)."
+  ],
+  "truco": [
+   "En subvenciones el procedimiento de concesión se inicia SIEMPRE de oficio, mediante convocatoria. Nunca a instancia de parte ni con la mera publicación de las bases. Las bases fijan reglas, la convocatoria arranca el procedimiento."
+  ]
+ },
+ "of-10-010": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. El objeto, las condiciones y la finalidad de la concesión son contenido necesario de la convocatoria (**art. 23.2.c LGS**).",
+   "Es verdadera, así que no se marca. El plazo de resolución y notificación es contenido necesario de la convocatoria (**art. 23.2.h LGS**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La convocatoria indica los órganos competentes para instruir y resolver (**art. 23.2.f LGS**), pero no identifica a los empleados públicos concretos que tramitan las solicitudes.",
+   "Es verdadera, así que no se marca. Los criterios de valoración de las solicitudes son contenido necesario de la convocatoria (**art. 23.2.l LGS**)."
+  ],
+  "truco": [
+   "Contenido de la convocatoria (art. 23.2, letras a a m): hay órganos de instrucción y resolución (f), pero no los nombres de los empleados. Si en el intruso aparece una persona concreta o un dato muy interno, es la falsa."
+  ]
+ },
+ "vo-08-014": {
+  "justificaciones": [
+   "No. La subvención ha de ser directa, no indirecta. Es una de las condiciones que exige la ley para que el contrato sea SARA (**art. 23.1**).",
+   "Es esta. Contrato de obras o de servicios subvencionado de forma directa y en más del 50 % de su importe por poderes adjudicadores (**art. 23.1**).",
+   "No. El porcentaje es más del 50 %, no del 60 %. Con un 55 % ya se cumple, así que 60 % pide de más (**art. 23.1**).",
+   "No. Quien subvenciona ha de ser un poder adjudicador, no cualquier ente del sector público. Hay entes del sector público que no son poder adjudicador (**art. 23.1**)."
+  ],
+  "en_clase": [
+   "Contratos subvencionados SARA (apuntes): es el único caso en que un contrato de una persona física o jurídica privada, que no es sector público, queda sujeto a la LCSP. Se exigen dos condiciones: subvención de más del 50 % del importe por uno o varios poderes adjudicadores, y obras con valor estimado igual o superior a 5.404.000 € o servicios vinculados a una obra de 216.000 € o más."
+  ],
+  "truco": [
+   "Art. 23 de la LCSP (SARA subvencionados) y art. 23 de la LGS (iniciación) no tienen nada que ver. Mira siempre la ley del enunciado antes de contestar."
+  ]
+ },
+ "pr-57-004": {
+  "justificaciones": [
+   "Es esta. La convocatoria debe indicar si la resolución pone fin a la vía administrativa y, si no, el órgano ante el que se interpone el recurso de alzada (**art. 23.2.k LGS**).",
+   "No. Falso sería negar ese contenido, y la ley lo exige expresamente como contenido necesario de la convocatoria (**art. 23.2.k LGS**)."
+  ],
+  "truco": [
+   "Pregunta de alzada: la alzada se interpone ante el superior jerárquico del que dictó el acto y su plazo es de un mes si el acto es expreso. Reposición, solo si el acto pone fin a la vía administrativa. Tres meses es el plazo del recurso cuando no hay acto expreso, no de la alzada."
+  ]
+ },
+ "pr-57-005": {
+  "justificaciones": [
+   "Es esta. Al presentar la solicitud, el beneficiario autoriza al órgano gestor a recabar los certificados de la AEAT y de la TGSS (**art. 23.3 LGS**).",
+   "No. Falso sería decir que hay que aportarlos siempre a mano. La propia presentación de la solicitud ya conlleva la autorización (**art. 23.3 LGS**)."
+  ]
+ },
+ "pr-57-006": {
+  "justificaciones": [
+   "No. La frase es falsa porque da 15 días y la ley da 10 (**art. 23.5 LGS**). Marcar verdadero sería aceptar el plazo equivocado.",
+   "Es esta. Es falsa: la subsanación es en el plazo máximo e improrrogable de 10 días, no de 15 (**art. 23.5 LGS**). Los 15 días son de la declaración responsable (**art. 23.4 LGS**)."
+  ],
+  "truco": [
+   "Plazos de la LGS que se confunden: subsanar la solicitud son 10 días improrrogables (art. 23.5). Los 15 días son para aportar la documentación cuando se sustituyó por declaración responsable (art. 23.4). Si ves 5 o 15 en subsanación, es trampa."
+  ]
+ },
+ "pr-57-007": {
+  "justificaciones": [
+   "No. La frase está invertida. Marcar verdadero supone aceptar que el BOE lleva la convocatoria completa (**art. 23.2 LGS**).",
+   "Es esta. Es falsa porque está al revés: la convocatoria se publica en la BDNS y su extracto en el BOE (**art. 23.2 LGS**)."
+  ],
+  "truco": [
+   "BDNS y BOE no se cambian: la convocatoria va en la BDNS y solo un extracto en el BOE. Regla para recordarlo: lo completo va a la base de datos, lo pequeño al boletín."
+  ]
+ },
+ "pr-59-005": {
+  "justificaciones": [
+   "No. La ley no fija 10 días hábiles. El plazo de presentación de solicitudes lo fija cada convocatoria (**art. 23.2.g LGS**).",
+   "No. La ley no fija 15 días hábiles. El plazo lo decide la convocatoria (**art. 23.2.g LGS**).",
+   "No. Tampoco hay 15 días naturales fijados por ley. El plazo es el de la convocatoria (**art. 23.2.g LGS**).",
+   "Es esta. El plazo de presentación de solicitudes es el que establezca la convocatoria, que lo incluye como contenido necesario (**art. 23.2.g LGS**)."
+  ],
+  "truco": [
+   "Plazos de la LGS que se confunden: subsanar la solicitud son 10 días improrrogables (art. 23.5). Los 15 días son para aportar la documentación cuando se sustituyó por declaración responsable (art. 23.4). Si ves 5 o 15 en subsanación, es trampa."
+  ]
+ },
+ "pr-59-006": {
+  "justificaciones": [
+   "No. Hay plazo de 10 días, pero no se puede prorrogar. La ley lo dice como máximo e improrrogable (**art. 23.5 LGS**).",
+   "No. Quince días no es el plazo de subsanar. Esos 15 días son de la declaración responsable (**art. 23.4 LGS**).",
+   "Es esta. La subsanación se hace en el plazo máximo e improrrogable de 10 días (**art. 23.5 LGS**).",
+   "No. Ni son 5 días ni cabe prórroga. El plazo es de 10 días improrrogables (**art. 23.5 LGS**)."
+  ],
+  "truco": [
+   "Plazos de la LGS que se confunden: subsanar la solicitud son 10 días improrrogables (art. 23.5). Los 15 días son para aportar la documentación cuando se sustituyó por declaración responsable (art. 23.4). Si ves 5 o 15 en subsanación, es trampa."
+  ]
+ },
+ "pr-60-002": {
+  "justificaciones": [
+   "Es esta. El plazo de subsanación es de diez días, máximo e improrrogable (**art. 23.5 LGS**).",
+   "No. Los diez días no se amplían a petición del interesado. La ley dice improrrogable (**art. 23.5 LGS**).",
+   "No. Tampoco se pueden ampliar por iniciativa del órgano. El plazo es improrrogable, sin ampliación alguna (**art. 23.5 LGS**).",
+   "No. No cabe ampliación ni a petición del interesado ni de oficio. Mezclar las dos vías sigue siendo falso, porque el plazo es improrrogable (**art. 23.5 LGS**)."
+  ],
+  "ojo": "El enunciado dice que el requerimiento daba cinco días, menos de los diez que fija la ley. La pregunta es cuál es el plazo legal, que son diez días improrrogables.",
+  "truco": [
+   "Plazos de la LGS que se confunden: subsanar la solicitud son 10 días improrrogables (art. 23.5). Los 15 días son para aportar la documentación cuando se sustituyó por declaración responsable (art. 23.4). Si ves 5 o 15 en subsanación, es trampa."
+  ]
+ },
+ "pr-60-009": {
+  "justificaciones": [
+   "Es esta. El procedimiento se inicia siempre de oficio, mediante convocatoria aprobada por el órgano competente (**art. 23.1 y 23.2 LGS**).",
+   "No. Es de oficio, pero no lo inicia la publicación de las bases. Las bases fijan reglas, y el inicio lo marca la convocatoria (**art. 23.2 LGS**).",
+   "No. Es de oficio, pero el extracto en la BDNS es la publicidad de una convocatoria ya aprobada, no el momento de inicio (**art. 23.2 LGS**).",
+   "No. Nunca se inicia a petición de los interesados. Su solicitud viene después, dentro del plazo que fija la convocatoria (**art. 23.1 LGS**)."
+  ],
+  "truco": [
+   "En subvenciones el procedimiento de concesión se inicia SIEMPRE de oficio, mediante convocatoria. Nunca a instancia de parte ni con la mera publicación de las bases. Las bases fijan reglas, la convocatoria arranca el procedimiento."
+  ]
+ },
+ "pr-60-013": {
+  "justificaciones": [
+   "Es esta. La resolución la dicta un Secretario de Estado, que tiene superior jerárquico, así que cabe recurso de alzada en el plazo de un mes (**art. 23.2.k LGS**, **arts. 121 y 122 Ley 39/2015**).",
+   "No. La reposición solo cabe contra actos que ponen fin a la vía administrativa. Aquí hay superior jerárquico, así que el recurso es la alzada (**arts. 112 y 123 Ley 39/2015**).",
+   "No. La alzada sí, pero el plazo es de un mes, no de tres. Son tres meses cuando no hay acto expreso, no el plazo normal (**art. 122.1 Ley 39/2015**).",
+   "No. Sí cabe recurso en vía administrativa, porque la resolución no agota la vía al tener el Secretario de Estado un superior (**art. 121 Ley 39/2015**)."
+  ],
+  "truco": [
+   "Pregunta de alzada: la alzada se interpone ante el superior jerárquico del que dictó el acto y su plazo es de un mes si el acto es expreso. Reposición, solo si el acto pone fin a la vía administrativa. Tres meses es el plazo del recurso cuando no hay acto expreso, no de la alzada."
+  ],
+  "revisar": "La convocatoria debe indicar si la resolución pone fin a la vía administrativa (art. 23.2.k LGS). Sin ese dato en el enunciado, se contesta alzada porque el Secretario de Estado tiene al Ministro como superior. Las citas de la Ley 39/2015 son de memoria, no hay texto en el repositorio."
+ }
+}

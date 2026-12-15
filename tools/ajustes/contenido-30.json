@@ -1,0 +1,219 @@
+{
+ "au-28-027": {
+  "justificaciones": [
+   "Es esta. Rendir la cuenta justificativa no es una opción: es un acto obligatorio del beneficiario o de la entidad colaboradora (**art. 30.2 LGS**).",
+   "No. La obligación no es solo del beneficiario: la ley nombra también a la entidad colaboradora (**art. 30.2 LGS**).",
+   "No. Los 6 meses no son el plazo. Lo fijan las bases y, a falta de ellas, son como máximo 3 meses desde que acaba el plazo de la actividad (**art. 30.2 LGS**).",
+   "No. La cuenta incluye los justificantes de gasto u otros documentos con validez jurídica. Que se rinda bajo responsabilidad del declarante no la convierte en una mera declaración responsable (**art. 30.2 LGS**)."
+  ],
+  "truco": [
+   "La cuenta justificativa lleva los justificantes del gasto. No se sustituye por una simple declaración responsable.",
+   "Plazo de la cuenta justificativa: lo que digan las bases. Si no dicen nada, 3 meses desde que acaba el plazo de la actividad. Los 6 meses y el 1 año son trampas típicas."
+  ]
+ },
+ "au-28-028": {
+  "justificaciones": [
+   "Es esta. Lo primero que manda son las bases reguladoras. Solo a falta de previsión rige el máximo de 3 meses desde el fin del plazo de la actividad (**art. 30.2 LGS**).",
+   "No. Los 6 meses no aparecen en la ley como plazo de justificación (**art. 30.2 LGS**).",
+   "No. Un año no es plazo legal de justificación. El supletorio es de 3 meses (**art. 30.2 LGS**).",
+   "No. Los 3 meses son solo el máximo supletorio, cuando las bases no dicen nada. Decir 'en todo caso' lo convierte en regla general y eso es falso (**art. 30.2 LGS**)."
+  ],
+  "truco": [
+   "Plazo de la cuenta justificativa: lo que digan las bases. Si no dicen nada, 3 meses desde que acaba el plazo de la actividad. Los 6 meses y el 1 año son trampas típicas."
+  ]
+ },
+ "of-10-007": {
+  "justificaciones": [
+   "No. Un mes es menos que el máximo supletorio, que es de 3 meses (**art. 30.2 LGS**).",
+   "No. Dos meses tampoco: el máximo supletorio es de 3 meses (**art. 30.2 LGS**).",
+   "Es esta. A falta de previsión en las bases, la cuenta se presenta como máximo en 3 meses desde que acaba el plazo para realizar la actividad (**art. 30.2 LGS**).",
+   "No. Seis meses es el doble del máximo supletorio de 3 meses (**art. 30.2 LGS**)."
+  ],
+  "truco": [
+   "Plazo de la cuenta justificativa: lo que digan las bases. Si no dicen nada, 3 meses desde que acaba el plazo de la actividad. Los 6 meses y el 1 año son trampas típicas."
+  ]
+ },
+ "of-10-031": {
+  "justificaciones": [
+   "No. Mezcla modalidades: la ley habla de cuenta justificativa, módulos y estados contables, no de informe de auditor ni de memoria económica como formas separadas (**art. 30.1 LGS**).",
+   "No. Las cuentas anuales auditadas o la auditoría de estados contables no son las tres formas que nombra la ley (**art. 30.1 LGS**).",
+   "No. La memoria de actuación o el muestreo de cuentas son elementos o controles dentro de la justificación, no las modalidades que enumera la ley (**art. 30.1 LGS**).",
+   "Es esta. La ley dice que la justificación puede revestir la forma de cuenta justificativa del gasto, acreditación del gasto por módulos o presentación de estados contables (**art. 30.1 LGS**)."
+  ],
+  "ojo": "La pregunta cita el Real Decreto 887/2006, pero la lista de tres modalidades (cuenta justificativa, módulos, estados contables) sale del art. 30.1 de la ley, y con eso se resuelve.",
+  "truco": [
+   "Tres formas de justificar: cuenta justificativa, módulos, estados contables. Si una opción mete 'auditoría', 'memoria' o 'muestra' como modalidad principal, desconfía."
+  ]
+ },
+ "vo-01-040": {
+  "justificaciones": [
+   "No. Es al revés: lo que se presta normalmente con medios propios son los servicios, no los suministros (**art. 30.3**).",
+   "No. En la fabricación de bienes muebles el ahorro exigido es superior al 20 % del presupuesto del suministro. El 5 % es el de las obras (**art. 30.2**).",
+   "Es esta. Las obras de mera conservación y mantenimiento son uno de los supuestos que permiten usar medios propios no personificados (**art. 30.1.g**).",
+   "No. Las obras sí pueden ejecutarse exclusivamente con medios propios no personificados cuando se da alguno de los supuestos del art. 30.1. Decir que 'no podrá' es falso (**art. 30.1**)."
+  ],
+  "en_clase": [
+   "En obras y suministro (fabricación), usar medios propios es solo una posibilidad y solo en supuestos tasados: talleres propios, ahorro de más del 5 % en obras o más del 20 % en muebles, licitación sin ofertas, emergencia, precio imposible de fijar y sustitución del contratista en unidades de obra modificadas (apuntes).",
+   "Para el test: obras y suministro, medios propios como posibilidad con supuestos tasados; servicios, medios propios como regla (apuntes)."
+  ],
+  "truco": [
+   "Medios propios: obras 5 %, fabricación de muebles 20 %, servicios sin porcentaje. Ordénalos por tamaño del objeto: lo más complejo (muebles) pide más ahorro."
+  ]
+ },
+ "vo-08-022": {
+  "justificaciones": [
+   "No. Ser municipio de gran población no figura entre los supuestos que permiten ejecutar obras con medios propios (**art. 30.1**).",
+   "Es esta. Que no haya habido ofertas de empresarios en la licitación previamente efectuada es uno de los supuestos de medios propios (**art. 30.1.c**).",
+   "No. Ser contrato menor no habilita por sí solo a la Administración a ejecutar la obra con sus servicios (**art. 30.1**).",
+   "No. El supuesto legal es la emergencia del art. 120, no la urgencia. Aquí confunden emergencia con urgencia (**art. 30.1.d**)."
+  ],
+  "en_clase": [
+   "En obras y suministro (fabricación), usar medios propios es solo una posibilidad y solo en supuestos tasados: talleres propios, ahorro de más del 5 % en obras o más del 20 % en muebles, licitación sin ofertas, emergencia, precio imposible de fijar y sustitución del contratista en unidades de obra modificadas (apuntes)."
+  ],
+  "truco": [
+   "Emergencia (art. 120) sí habilita medios propios en obras. Urgencia (art. 119) no. Se cambian una por otra en el examen."
+  ]
+ },
+ "vo-08-023": {
+  "justificaciones": [
+   "No. El ahorro exigido en obras no es del 20 %: es superior al 5 %. El 20 % es de fabricación de bienes muebles (**art. 30.1.b**).",
+   "No. Tampoco el 15 %: para obras basta con superar el 5 % del presupuesto del contrato (**art. 30.1.b**).",
+   "Es esta. En obras, los elementos auxiliares justifican medios propios si suponen una economía superior al 5 % del presupuesto del contrato o mayor celeridad (**art. 30.1.b**).",
+   "No. El 10 % tampoco: en obras el umbral es superior al 5 % (**art. 30.1.b**)."
+  ],
+  "en_clase": [
+   "En obras y suministro (fabricación), usar medios propios es solo una posibilidad y solo en supuestos tasados: talleres propios, ahorro de más del 5 % en obras o más del 20 % en muebles, licitación sin ofertas, emergencia, precio imposible de fijar y sustitución del contratista en unidades de obra modificadas (apuntes)."
+  ],
+  "truco": [
+   "Medios propios: obras 5 %, fabricación de muebles 20 %, servicios sin porcentaje. Ordénalos por tamaño del objeto: lo más complejo (muebles) pide más ahorro."
+  ]
+ },
+ "vo-15-011": {
+  "justificaciones": [
+   "No. No existe un plazo de 6 meses contado desde el otorgamiento. El supletorio se cuenta desde el fin del plazo de la actividad (**art. 30.2 LGS**).",
+   "No. El plazo no se cuenta desde el pago del último gasto, sino desde que termina el plazo para realizar la actividad (**art. 30.2 LGS**).",
+   "Es esta. A falta de previsión de las bases, la cuenta se presenta como máximo en 3 meses desde la finalización del plazo para realizar la actividad (**art. 30.2 LGS**).",
+   "No. Sí hay una opción correcta, la c (**art. 30.2 LGS**)."
+  ],
+  "truco": [
+   "Plazo de la cuenta justificativa: lo que digan las bases. Si no dicen nada, 3 meses desde que acaba el plazo de la actividad. Los 6 meses y el 1 año son trampas típicas."
+  ]
+ },
+ "pr-12-027": {
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La falta de ofertas en la licitación previa sí permite medios propios (**art. 30.1.c**).",
+   "Es verdadera, así que no se marca. Las obras de mera conservación y mantenimiento sí lo permiten (**art. 30.1.g**).",
+   "Es verdadera, así que no se marca. Que sea imposible fijar un precio cierto o un presupuesto por unidades simples sí lo permite (**art. 30.1.e**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El supuesto legal es la emergencia del art. 120, no la urgencia del art. 119 (**art. 30.1.d**)."
+  ],
+  "en_clase": [
+   "En obras y suministro (fabricación), usar medios propios es solo una posibilidad y solo en supuestos tasados: talleres propios, ahorro de más del 5 % en obras o más del 20 % en muebles, licitación sin ofertas, emergencia, precio imposible de fijar y sustitución del contratista en unidades de obra modificadas (apuntes)."
+  ],
+  "truco": [
+   "Emergencia (art. 120) sí habilita medios propios en obras. Urgencia (art. 119) no. Se cambian una por otra en el examen."
+  ]
+ },
+ "pr-12-028": {
+  "justificaciones": [
+   "No. El 5 % es el ahorro de las obras, no de la fabricación de bienes muebles (**art. 30.2**).",
+   "No. El 10 % no es umbral en el art. 30. Para fabricar bienes muebles se exige superar el 20 % (**art. 30.2**).",
+   "Es esta. Fabricar señales es fabricar bienes muebles, y con elementos auxiliares el ahorro debe superar el 20 % del presupuesto del suministro (**art. 30.2**).",
+   "No. El 25 % es más de lo que pide la ley: basta con superar el 20 % (**art. 30.2**)."
+  ],
+  "en_clase": [
+   "En obras y suministro (fabricación), usar medios propios es solo una posibilidad y solo en supuestos tasados: talleres propios, ahorro de más del 5 % en obras o más del 20 % en muebles, licitación sin ofertas, emergencia, precio imposible de fijar y sustitución del contratista en unidades de obra modificadas (apuntes)."
+  ],
+  "truco": [
+   "Medios propios: obras 5 %, fabricación de muebles 20 %, servicios sin porcentaje. Ordénalos por tamaño del objeto: lo más complejo (muebles) pide más ahorro."
+  ],
+  "razona": [
+   "Paso 1: señales metálicas son bienes muebles, así que es una fabricación (no obra ni servicio).",
+   "Paso 2: con taller y materiales propios se aplica la regla de los elementos auxiliares, pero con el umbral de fabricación.",
+   "Paso 3: ese umbral es superior al 20 % del presupuesto del suministro, no el 5 % de las obras."
+  ]
+ },
+ "pr-12-029": {
+  "justificaciones": [
+   "No. En servicios no se exige ningún porcentaje de economía. El 5 % es de obras (**art. 30.3**).",
+   "No. Ningún 10 % en servicios: la ley no pide economía mínima (**art. 30.3**).",
+   "No. El 20 % es de fabricación de bienes muebles, no de servicios (**art. 30.3**).",
+   "Es esta. Mantener parques y jardines es un servicio, y los servicios se prestan normalmente por la propia Administración con sus medios, sin exigir ahorro (**art. 30.3**)."
+  ],
+  "en_clase": [
+   "En servicios la profe lo resume como regla: la Administración presta el servicio con medios propios si los tiene cualificados, y solo contrata fuera cuando carece de medios, justificándolo con el informe de insuficiencia de medios (apuntes).",
+   "Para el test: obras y suministro, medios propios como posibilidad con supuestos tasados; servicios, medios propios como regla (apuntes)."
+  ],
+  "truco": [
+   "Si la pregunta habla de jardinería, limpieza, mantenimiento de parques: es servicio, y la ley dice 'normalmente por la propia Administración'. Sin porcentaje de ahorro."
+  ],
+  "razona": [
+   "Paso 1: mantener parques y jardines es una prestación de servicios.",
+   "Paso 2: para servicios la regla es medios propios si los hay, sin porcentaje."
+  ]
+ },
+ "pr-14-013": {
+  "justificaciones": [
+   "No. No hace falta que se haya quedado desierta una licitación: ese es un supuesto del art. 30.1 para obras (**art. 30.1.c**).",
+   "No. El 5 % es el criterio de ahorro de las obras. La limpieza es un servicio (**art. 30.1.b**).",
+   "No. El 20 % es el criterio de la fabricación de bienes muebles, no de los servicios (**art. 30.2**).",
+   "Es esta. La limpieza es un servicio y los servicios se prestan normalmente por la propia Administración con sus medios, si los tiene (**art. 30.3**)."
+  ],
+  "en_clase": [
+   "En servicios la profe lo resume como regla: la Administración presta el servicio con medios propios si los tiene cualificados, y solo contrata fuera cuando carece de medios, justificándolo con el informe de insuficiencia de medios (apuntes).",
+   "Para el test: obras y suministro, medios propios como posibilidad con supuestos tasados; servicios, medios propios como regla (apuntes)."
+  ],
+  "truco": [
+   "Si la pregunta habla de jardinería, limpieza, mantenimiento de parques: es servicio, y la ley dice 'normalmente por la propia Administración'. Sin porcentaje de ahorro."
+  ]
+ },
+ "pr-57-018": {
+  "justificaciones": [
+   "Es esta. Si la actividad se financió además con fondos propios u otras subvenciones o recursos, hay que acreditar su importe, procedencia y aplicación (**art. 30.4 LGS**).",
+   "No. Decir que es falso contradice el art. 30.4 LGS, que exige acreditar importe, procedencia y aplicación de esos otros fondos (**art. 30.4 LGS**)."
+  ],
+  "truco": [
+   "Las tres palabras del art. 30.4: importe, procedencia y aplicación de los otros fondos. Sirve para controlar la concurrencia de ayudas."
+  ]
+ },
+ "pr-59-011": {
+  "justificaciones": [
+   "No. Seis meses no es el máximo supletorio: son 3 meses (**art. 30.2 LGS**).",
+   "No. Un mes es menos que el máximo supletorio de 3 meses (**art. 30.2 LGS**).",
+   "Es esta. A falta de previsión de las bases, la cuenta se presenta como máximo en 3 meses desde que acaba el plazo de la actividad (**art. 30.2 LGS**).",
+   "No. Veinte días no es plazo del art. 30.2 LGS, que fija 3 meses como máximo supletorio (**art. 30.2 LGS**)."
+  ],
+  "truco": [
+   "Plazo de la cuenta justificativa: lo que digan las bases. Si no dicen nada, 3 meses desde que acaba el plazo de la actividad. Los 6 meses y el 1 año son trampas típicas."
+  ]
+ },
+ "pr-60-016": {
+  "justificaciones": [
+   "Es esta. Sin previsión en las bases, el máximo son 3 meses desde que finaliza el plazo para realizar la actividad (**art. 30.2 LGS**).",
+   "No. El plazo es de 3 meses, no de 6, aunque se cuente bien desde el fin de la actividad (**art. 30.2 LGS**).",
+   "No. Los 3 meses son correctos, pero se cuentan desde el fin del plazo de la actividad, no desde la notificación de la concesión (**art. 30.2 LGS**).",
+   "No. Falla en las dos cosas: 6 meses en vez de 3, y desde la notificación en vez de desde el fin de la actividad (**art. 30.2 LGS**)."
+  ],
+  "truco": [
+   "Plazo de la cuenta justificativa: lo que digan las bases. Si no dicen nada, 3 meses desde que acaba el plazo de la actividad. Los 6 meses y el 1 año son trampas típicas.",
+   "Dos trampas combinadas: la cifra (3 o 6) y el punto de partida (fin de la actividad o notificación). Comprueba las dos."
+  ]
+ },
+ "pr-69-018": {
+  "justificaciones": [
+   "No. Es el cómputo natural de 23 horas desde las 10:00 del viernes, pero sale en sábado, que es inhábil, y las horas solo cuentan en días hábiles (**art. 30 Ley 39/2015**).",
+   "No. Ni 10:00 ni sábado: ese día es inhábil y no puede ser el final del plazo (**art. 30 Ley 39/2015**).",
+   "No. El domingo también es inhábil, así que el plazo no puede acabar ese día (**art. 30 Ley 39/2015**).",
+   "Es esta. Las horas se cuentan solo en días hábiles. Del viernes 18 a las 10:00 quedan 14 horas hábiles, y las 9 restantes corren desde el lunes 21 a las 00:00 (**art. 30 Ley 39/2015**)."
+  ],
+  "truco": [
+   "Plazos por horas: solo cuentan horas de días hábiles (lunes a viernes, sin festivos), se cuentan de hora en hora y no pueden pasar de 24 horas."
+  ],
+  "razona": [
+   "Paso 1: la publicación es el viernes 18 de octubre a las 10:00 y el plazo es de 23 horas hábiles.",
+   "Paso 2: del viernes 10:00 a las 24:00 hay 14 horas.",
+   "Paso 3: faltan 23 menos 14, es decir, 9 horas.",
+   "Paso 4: sábado 19 y domingo 20 son inhábiles y no cuentan.",
+   "Paso 5: las 9 horas corren desde el lunes 21 a las 00:00, así que acaba a las 9:00 del lunes 21."
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "au-29-007": {
+  "justificaciones": [
+   "Es esta. Que las administraciones obligadas no suministren información a la Base de Datos Nacional de Subvenciones es infracción grave (**art. 57.f LGS**).",
+   "No. Obtener la subvención falseando las condiciones requeridas es infracción muy grave (**art. 58.a LGS**).",
+   "No. Incumplir la conservación de justificantes o documentos equivalentes es infracción leve (**art. 56.e LGS**).",
+   "No. Presentar cuentas justificativas inexactas o incompletas es infracción leve (**art. 56.b LGS**)."
+  ],
+  "truco": [
+   "Truco: las graves del art. 57 son seis y van de la a a la f: a) no comunicar otras ayudas, b) alterar sustancialmente los fines, c) no justificar pasado el plazo, d) falsear requisitos de entidad colaboradora, e) colaboradora que no verifica y hay reintegro, f) no suministrar a la BDNS. La g es la de la UE.",
+   "Truco leve o grave: presentar las cuentas fuera de plazo o inexactas es leve (art. 56.a y b); no justificar una vez vencido el plazo es grave (art. 57.c); no aplicar los fondos a su fin es muy grave (art. 58.b)."
+  ]
+ },
+ "of-11-007": {
+  "justificaciones": [
+   "No. Incomparecer en el lugar y tiempo señalados es una forma de resistencia u obstrucción al control, infracción leve (**art. 56.g LGS**).",
+   "No. Negar la entrada a locales donde hay indicios de la justificación de los fondos es resistencia u obstrucción, infracción leve (**art. 56.g LGS**).",
+   "Es esta. No justificar el empleo de los fondos una vez vencido el plazo de presentación es infracción grave (**art. 57.c LGS**).",
+   "No. Las coacciones al personal controlador son una forma de resistencia u obstrucción, infracción leve (**art. 56.g LGS**)."
+  ],
+  "truco": [
+   "Truco leve o grave: presentar las cuentas fuera de plazo o inexactas es leve (art. 56.a y b); no justificar una vez vencido el plazo es grave (art. 57.c); no aplicar los fondos a su fin es muy grave (art. 58.b).",
+   "Truco resistencia al control financiero: leve por regla general (56.g: no aportar documentos, no atender requerimientos, incomparecer, impedir la entrada, coacciones). Solo es muy grave si impide verificar los fondos (58.c). Nunca es grave."
+  ]
+ },
+ "of-11-013": {
+  "justificaciones": [
+   "No. La resistencia, obstrucción, excusa o negativa a las actuaciones de control financiero es, con carácter general, infracción leve (**art. 56.g LGS**).",
+   "No. Las cuentas justificativas inexactas o incompletas son infracción leve (**art. 56.b LGS**).",
+   "Es esta. No justificar el empleo de los fondos pasado el plazo es infracción grave (**art. 57.c LGS**).",
+   "No. No llevar o conservar la contabilidad y los registros es infracción leve (**art. 56.d LGS**)."
+  ],
+  "truco": [
+   "Truco leve o grave: presentar las cuentas fuera de plazo o inexactas es leve (art. 56.a y b); no justificar una vez vencido el plazo es grave (art. 57.c); no aplicar los fondos a su fin es muy grave (art. 58.b).",
+   "Truco resistencia al control financiero: leve por regla general (56.g: no aportar documentos, no atender requerimientos, incomparecer, impedir la entrada, coacciones). Solo es muy grave si impide verificar los fondos (58.c). Nunca es grave."
+  ]
+ },
+ "vo-07-026": {
+  "justificaciones": [
+   "No. La resistencia al control financiero es, por regla general, leve (**art. 56.g LGS**); solo es muy grave si impide verificar el uso de los fondos (**art. 58.c LGS**). Nunca es grave.",
+   "No. Las cuentas justificativas inexactas o incompletas son infracción leve (**art. 56.b LGS**).",
+   "Es esta. No justificar el empleo de los fondos pasado el plazo de presentación es infracción grave (**art. 57.c LGS**).",
+   "No. Incumplir la obligación de llevar o conservar la contabilidad es infracción leve (**art. 56.d LGS**)."
+  ],
+  "truco": [
+   "Truco leve o grave: presentar las cuentas fuera de plazo o inexactas es leve (art. 56.a y b); no justificar una vez vencido el plazo es grave (art. 57.c); no aplicar los fondos a su fin es muy grave (art. 58.b).",
+   "Truco resistencia al control financiero: leve por regla general (56.g: no aportar documentos, no atender requerimientos, incomparecer, impedir la entrada, coacciones). Solo es muy grave si impide verificar los fondos (58.c). Nunca es grave."
+  ]
+ },
+ "pr-24-025": {
+  "justificaciones": [
+   "Es esta. Pasados dos meses desde el día siguiente a la interposición sin resolución notificada, el recurso puede considerarse desestimado (**art. 57.5**).",
+   "No. Tres meses no es el plazo legal; son dos (**art. 57.5**).",
+   "No. Seis meses no es el plazo legal del recurso especial; son dos (**art. 57.5**).",
+   "No. Quince días hábiles es el plazo para interponer el recurso especial (**art. 50**), no el que debe pasar para entenderlo desestimado."
+  ],
+  "ojo": "En los apuntes el plazo de dos meses aparece bajo 'Resolución (art. 56)', pero en el texto legal está en el art. 57.5.",
+  "en_clase": [
+   "Resolución del recurso especial (apuntes): la resolución debe ser motivada y estima en todo o en parte, desestima o declara la inadmisión. Se dicta en el plazo de dos meses; pasado ese plazo sin resolución expresa, el interesado puede considerarlo desestimado a efectos de interponer recurso contencioso-administrativo.",
+   "Interposición (apuntes): el recurso especial se interpone por escrito en 15 días hábiles, contados de forma distinta según el acto recurrido. Es el plazo para recurrir, no el de resolver."
+  ],
+  "truco": [
+   "Truco: no mezcles los plazos del recurso especial. 15 días hábiles para interponerlo, 5 días hábiles para resolver tras las alegaciones (art. 57.1) y 2 meses para entenderlo desestimado (art. 57.5).",
+   "Truco: en el recurso especial el silencio es siempre desestimatorio, nunca estimatorio. Dos meses desde el día siguiente a la interposición."
+  ]
+ },
+ "pr-28-016": {
+  "justificaciones": [
+   "No. El plazo es de dos meses, no de tres (**art. 57.5**).",
+   "Es esta. Pasados dos meses desde la interposición sin resolución notificada, el recurso se puede entender desestimado (**art. 57.5**).",
+   "No. No es un mes. Lo que sí son cinco días hábiles es el plazo para resolver una vez recibidas las alegaciones (**art. 57.1**).",
+   "No. El silencio en el recurso especial es desestimatorio, no estimatorio (**art. 57.5**)."
+  ],
+  "en_clase": [
+   "Resolución del recurso especial (apuntes): la resolución debe ser motivada y estima en todo o en parte, desestima o declara la inadmisión. Se dicta en el plazo de dos meses; pasado ese plazo sin resolución expresa, el interesado puede considerarlo desestimado a efectos de interponer recurso contencioso-administrativo."
+  ],
+  "truco": [
+   "Truco: no mezcles los plazos del recurso especial. 15 días hábiles para interponerlo, 5 días hábiles para resolver tras las alegaciones (art. 57.1) y 2 meses para entenderlo desestimado (art. 57.5).",
+   "Truco: en el recurso especial el silencio es siempre desestimatorio, nunca estimatorio. Dos meses desde el día siguiente a la interposición."
+  ]
+ },
+ "pr-58-001": {
+  "justificaciones": [
+   "No. Alterar sustancialmente los fines de la subvención va más allá de un incumplimiento leve: está tipificado como grave (**art. 57.b LGS**).",
+   "Es esta. Incumplir las condiciones alterando sustancialmente los fines para los que se concedió la subvención es infracción grave (**art. 57.b LGS**).",
+   "No. No es muy grave: las muy graves son falsear para obtener la subvención o no aplicar los fondos a su fin (**art. 58.a y b LGS**)."
+  ],
+  "truco": [
+   "Truco: falsear para OBTENER la subvención es muy grave (58.a). Alterar sustancialmente los fines una vez concedida es grave (57.b). No aplicar los fondos es muy grave (58.b).",
+   "Truco: las graves del art. 57 son seis y van de la a a la f: a) no comunicar otras ayudas, b) alterar sustancialmente los fines, c) no justificar pasado el plazo, d) falsear requisitos de entidad colaboradora, e) colaboradora que no verifica y hay reintegro, f) no suministrar a la BDNS. La g es la de la UE."
+  ]
+ },
+ "pr-58-005": {
+  "justificaciones": [
+   "No. No es leve: si la entidad colaboradora no verifica y de ello se deriva reintegro, la ley lo tipifica como grave (**art. 57.e LGS**).",
+   "Es esta. Que la entidad colaboradora no verifique las condiciones del otorgamiento, cuando de ello se derive el reintegro, es infracción grave (**art. 57.e LGS**).",
+   "No. Para las entidades colaboradoras, la muy grave es no entregar a los beneficiarios los fondos recibidos (**art. 58.d LGS**), no esta conducta."
+  ],
+  "truco": [
+   "Truco entidad colaboradora: incumplir el art. 15 en general es leve (56.f); falsear los requisitos para serlo o no verificar con reintegro es grave (57.d y e); no entregar los fondos a los beneficiarios es muy grave (58.d).",
+   "Truco: las graves del art. 57 son seis y van de la a a la f: a) no comunicar otras ayudas, b) alterar sustancialmente los fines, c) no justificar pasado el plazo, d) falsear requisitos de entidad colaboradora, e) colaboradora que no verifica y hay reintegro, f) no suministrar a la BDNS. La g es la de la UE."
+  ]
+ },
+ "pr-58-007": {
+  "justificaciones": [
+   "No. Falsear los requisitos para ser entidad colaboradora no es leve: está tipificado como grave (**art. 57.d LGS**).",
+   "Es esta. Obtener la condición de entidad colaboradora falseando u ocultando requisitos es infracción grave (**art. 57.d LGS**).",
+   "No. No es muy grave. El falseamiento muy grave (**art. 58.a LGS**) es el de las condiciones para obtener la subvención, no la condición de colaboradora."
+  ],
+  "truco": [
+   "Truco entidad colaboradora: incumplir el art. 15 en general es leve (56.f); falsear los requisitos para serlo o no verificar con reintegro es grave (57.d y e); no entregar los fondos a los beneficiarios es muy grave (58.d).",
+   "Truco: falsear para OBTENER la subvención es muy grave (58.a). Alterar sustancialmente los fines una vez concedida es grave (57.b). No aplicar los fondos es muy grave (58.b)."
+  ]
+ },
+ "pr-58-008": {
+  "justificaciones": [
+   "No. No es leve: no suministrar información a la Base de Datos Nacional de Subvenciones está tipificado como grave (**art. 57.f LGS**).",
+   "Es esta. La falta de suministro de información a la BDNS por las administraciones y entidades obligadas es infracción grave (**art. 57.f LGS**).",
+   "No. No es muy grave; ninguna de las del **art. 58 LGS** se refiere al suministro de información a la BDNS."
+  ],
+  "truco": [
+   "Truco: las graves del art. 57 son seis y van de la a a la f: a) no comunicar otras ayudas, b) alterar sustancialmente los fines, c) no justificar pasado el plazo, d) falsear requisitos de entidad colaboradora, e) colaboradora que no verifica y hay reintegro, f) no suministrar a la BDNS. La g es la de la UE."
+  ]
+ },
+ "pr-58-010": {
+  "justificaciones": [
+   "No. No es leve. Lo leve es presentar las cuentas fuera de plazo (**art. 56.a LGS**); no justificar una vez vencido el plazo es grave.",
+   "Es esta. La falta de justificación del empleo de los fondos pasado el plazo de presentación es infracción grave (**art. 57.c LGS**).",
+   "No. No es muy grave. La muy grave es no aplicar los fondos a su fin (**art. 58.b LGS**), no solo dejar de justificarlos a tiempo."
+  ],
+  "truco": [
+   "Truco leve o grave: presentar las cuentas fuera de plazo o inexactas es leve (art. 56.a y b); no justificar una vez vencido el plazo es grave (art. 57.c); no aplicar los fondos a su fin es muy grave (art. 58.b).",
+   "Truco: las graves del art. 57 son seis y van de la a a la f: a) no comunicar otras ayudas, b) alterar sustancialmente los fines, c) no justificar pasado el plazo, d) falsear requisitos de entidad colaboradora, e) colaboradora que no verifica y hay reintegro, f) no suministrar a la BDNS. La g es la de la UE."
+  ]
+ },
+ "pr-60-024": {
+  "justificaciones": [
+   "No. No es muy grave: las muy graves son falsear las condiciones para obtener la subvención o no aplicar los fondos (**art. 58 LGS**), no omitir una comunicación.",
+   "Es esta. No comunicar al órgano concedente la obtención de otras ayudas para la misma finalidad es infracción grave (**art. 57.a LGS**).",
+   "No. No es leve: este incumplimiento de comunicar otras ayudas está tipificado como grave (**art. 57.a LGS**).",
+   "No. La infracción se comete por no comunicar, aunque la suma de ambas ayudas no supere el coste de la actividad (**art. 57.a LGS**)."
+  ],
+  "ojo": "El beneficiario debe comunicar toda ayuda para la misma finalidad (art. 14.1.d LGS), aunque no haya sobrefinanciación.",
+  "truco": [
+   "Truco: las graves del art. 57 son seis y van de la a a la f: a) no comunicar otras ayudas, b) alterar sustancialmente los fines, c) no justificar pasado el plazo, d) falsear requisitos de entidad colaboradora, e) colaboradora que no verifica y hay reintegro, f) no suministrar a la BDNS. La g es la de la UE."
+  ]
+ },
+ "pr-61-020": {
+  "justificaciones": [
+   "No. Un mes no es el plazo: son dos meses para entender desestimado el recurso (**art. 57.5**).",
+   "Es esta. Pasados dos meses desde el día siguiente a la interposición sin resolución notificada, el interesado puede considerarlo desestimado (**art. 57.5**).",
+   "No. Tres meses no es el plazo del recurso especial; son dos (**art. 57.5**).",
+   "No. Tres meses es incorrecto, y además el silencio en el recurso especial es desestimatorio, no estimatorio (**art. 57.5**)."
+  ],
+  "en_clase": [
+   "Resolución del recurso especial (apuntes): la resolución debe ser motivada y estima en todo o en parte, desestima o declara la inadmisión. Se dicta en el plazo de dos meses; pasado ese plazo sin resolución expresa, el interesado puede considerarlo desestimado a efectos de interponer recurso contencioso-administrativo."
+  ],
+  "truco": [
+   "Truco: no mezcles los plazos del recurso especial. 15 días hábiles para interponerlo, 5 días hábiles para resolver tras las alegaciones (art. 57.1) y 2 meses para entenderlo desestimado (art. 57.5).",
+   "Truco: en el recurso especial el silencio es siempre desestimatorio, nunca estimatorio. Dos meses desde el día siguiente a la interposición."
+  ]
+ }
+}
