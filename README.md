@@ -43,7 +43,7 @@ Para añadir un esquema nuevo: ponlo en la carpeta, añade una línea a la lista
 
 ## Volumen por bloques (tools/volumen.py)
 
-Además de los esquemas de `ordenado`, la web lleva el volumen «Contratos por bloques» (126 hojas: entrada y bloques 1 a 10). Se importa con:
+Además de los esquemas de `ordenado`, la web lleva el volumen «Contratos por bloques» (127 hojas: entrada y bloques 1 a 10). Se importa con:
 
 ```bash
 python3 -I tools/volumen.py /ruta/a/contratos_volumen   # copia las hojas a img/esquemas/v-*.webp y escribe tools/volumen.json

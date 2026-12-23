@@ -1086,6 +1086,15 @@
    },
    {
     "id": "v10-9",
+    "titulo": "Solvencia económica y financiera",
+    "w": 1638,
+    "h": 1157,
+    "a": "87",
+    "practica": false,
+    "entrada": false
+   },
+   {
+    "id": "v10-10",
     "titulo": "Solvencia técnica: obras, suministro y servicios",
     "w": 1638,
     "h": 1157,
@@ -1094,7 +1103,7 @@
     "entrada": false
    },
    {
-    "id": "v10-10",
+    "id": "v10-11",
     "titulo": "¿Hace falta clasificación?",
     "w": 1638,
     "h": 1157,
@@ -1103,7 +1112,7 @@
     "entrada": false
    },
    {
-    "id": "v10-11",
+    "id": "v10-12",
     "titulo": "Clasificación: otorgar, inscribir y mantener",
     "w": 1638,
     "h": 1157,
@@ -1112,7 +1121,7 @@
     "entrada": false
    },
    {
-    "id": "v10-12",
+    "id": "v10-13",
     "titulo": "Acreditar la aptitud y suceder al contratista",
     "w": 1638,
     "h": 1157,
@@ -1121,7 +1130,7 @@
     "entrada": false
    },
    {
-    "id": "v10-13",
+    "id": "v10-14",
     "titulo": "Práctica: órganos, perfil, aptitud y uniones",
     "w": 1638,
     "h": 1157,
@@ -1130,7 +1139,7 @@
     "entrada": false
    },
    {
-    "id": "v10-14",
+    "id": "v10-15",
     "titulo": "Práctica: prohibiciones, solvencia y clasificación",
     "w": 1638,
     "h": 1157,
