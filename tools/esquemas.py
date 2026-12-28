@@ -18,7 +18,7 @@ from PIL import Image
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANCHO = 2400          # píxeles de ancho: suficiente para acercar el zoom sin ver borroso
-MAX_POR_PREGUNTA = 5  # apuntes como máximo en el botón de una pregunta
+MAX_POR_PREGUNTA = 12  # tope de seguridad: el visor desliza, pero un precepto muy amplio no debe arrastrar decenas de hojas flojas
 RANGO_MAX = 40        # un precepto con un rango más ancho ("arts. 188 a 347") no apunta a nada concreto
 
 # ruta del PDF -> (id corto, título, artículos que cubre)
@@ -325,8 +325,8 @@ def main():
             lista = por_pregunta.setdefault(pid, [])
             if eid in lista: continue
             if arts is not None and not (articulos_citados(r.get("precepto", "") or "") & set(arts)): continue
-            if donde == "inicio": lista.insert(0, eid); del lista[MAX_POR_PREGUNTA:]
-            elif len(lista) < MAX_POR_PREGUNTA: lista.append(eid)
+            if donde == "inicio": lista.insert(0, eid); del lista[MAX_POR_PREGUNTA or len(lista):]
+            elif not MAX_POR_PREGUNTA or len(lista) < MAX_POR_PREGUNTA: lista.append(eid)
     por_pregunta = {k: v for k, v in por_pregunta.items() if v}
     # Ordenación para la pestaña Apuntes
     ficha = {}  # id -> (bloque, grupo, es_pdf)
