@@ -72,3 +72,11 @@ Las animaciones van en `js/movimiento.js`, con GSAP 3.13 y su plugin Flip copiad
 `pintar(tipo)` decide qué se anima: `"entrar"` (pantalla nueva), `"adelante"` y `"atras"` (otra pregunta), `"pestana"` y `"plegar"`.
 Sin tipo es un refresco de la misma pantalla y no se mueve nada. Con "reducir movimiento" activado en el sistema no se anima nada,
 y si GSAP no carga la app funciona igual.
+
+## Respuestas didácticas (tools/didactico)
+
+Los lotes `tools/didactico/NN.txt` llevan para cada pregunta los pasos de «Cómo se razona» (`r:`) y el «Truco para el examen» (`t:`), con los trucos del profe sacados de `LCSP_apuntes_fuente.html` (M-V-M, PESAR, PANAP y el huevo, 30-15-15, 2-3-6, 600-450-150, hábiles y naturales). `python3 tools/didactico/lote_txt.py tools/didactico/NN.txt` los convierte en `tools/ajustes/zz-didactico-NN.json`, que sustituye al `razona` y al `truco` anteriores de ese id. Después `python3 tools/construir.py` y subir el `?v=` de los data en `index.html`.
+
+## Esquemas por contenido (tools/vincular_contratos.py)
+
+Además de los esquemas por artículo, cada pregunta recibe los del procedimiento o tipo de contrato que menciona. Para el abierto, el simplificado y el abreviado van siempre los cinco esquemas de «más ágil», «cuándo se puede usar», «plazos mínimos», «tres variantes» y «especialidades de tramitación». Se ejecuta con `python3 -I tools/vincular_contratos.py` (no necesita los PDF) y lo llama `esquemas.py` al final.
