@@ -1,0 +1,84 @@
+# Lote 06: restringido (30-15-15 y 30-10-10), obras 2-3-6 y Tribunal de Cuentas 600-450-150
+@au-16-001
+r: En el restringido hay dos fases. En la primera pides entrar, y eso es una solicitud de participación. La proposición solo la presentas si te invitan.
+r: Por eso la opción buena habla de solicitud, no de proposición.
+t: Restringido = pedir entrada primero (solicitud) y ofertar después (proposición). Como una oposición con prueba de acceso y luego examen.
+@au-16-002
+r: Las proposiciones las presentan solo los seleccionados por el órgano, atendiendo a su solvencia. No cualquiera.
+r: Que cumplas la solvencia no basta: el órgano tiene que seleccionarte.
+t: Solicitar puede cualquiera; proponer, solo el seleccionado.
+@au-16-003
+r: Se pide la falsa. Tres afirmaciones son del restringido y una mezcla las fases: dice que solo piden participar los seleccionados.
+r: Pedir participar puede cualquiera. La selección viene después.
+t: Pregunta de fase: ¿quién solicita? Cualquiera. ¿Quién ofrece? Los seleccionados.
+@au-16-004
+r: Solicitud de participación en SARA: 30 días desde el envío del anuncio.
+t: Mnemotecnia del profe 30-15-15: solicitud 30 en SARA, 15 si hay urgencia, 15 en no SARA. Solo la urgencia rebaja la solicitud.
+@au-16-005
+r: No SARA y solicitud de participación: 15 días desde la publicación del anuncio.
+t: 30-15-15: el último 15 es no SARA. Para la solicitud el anuncio previo no sirve de rebaja.
+@au-16-006
+r: A cuántos invitar como mínimo: 5. Es una cifra para que haya competencia real.
+t: Restringido: 5 invitados mínimo. Piensa en una mano, cinco dedos.
+@au-16-007
+r: Proposiciones en restringido SARA: 30 días desde el envío de la invitación escrita, no desde el anuncio.
+r: Solo puede ofertar quien ha sido invitado, y por eso el reloj arranca con la invitación.
+t: Dos fases, dos arranques: la solicitud cuenta desde el anuncio y la proposición desde la invitación. Mnemotecnia de proposiciones: 30-10-10.
+@au-16-008
+r: Proposiciones en restringido no SARA: 10 días desde el envío de la invitación.
+r: Los 15 son de la solicitud, no de la proposición.
+t: 30-10-10: proposición, 30 en SARA, 10 con urgencia o no SARA. Solicitud 30-15-15.
+@au-16-009
+r: Tras seleccionar a los invitados, se adjudica como en el abierto. Es la remisión del art. 165.
+t: Restringido es un abierto con filtro: lo que cambia es la entrada, no la adjudicación.
+@au-16-014
+r: Solicitar participación y luego ser seleccionado: eso es restringido. El abierto no tiene solicitud y el diálogo y el negociado negocian.
+t: Solicitud de participación = restringido o procedimientos con negociación. Sin negociación y con solicitud, restringido.
+@au-21-001
+r: Pide la que NO es causa. Recuerda el patrón de la obra: tres umbrales de tiempo y un desistimiento. Suspender las obras ya empezadas lleva ocho meses, no seis.
+r: Las otras son causas de resolución de verdad.
+t: En obras, suspender la iniciación son 4 meses y suspender las obras empezadas son 8. Nunca 6.
+@au-21-002
+r: Desistimiento antes de empezar: indemnización del 3 % del precio de adjudicación, sin IVA.
+t: Regla 2-3-6 del profe: 2 % por demora en el replanteo, 3 % por problemas antes de empezar, 6 % por problemas con la obra ya empezada (pero solo sobre lo que falta).
+@au-21-015
+r: Se pide una causa específica de resolución de obras. El desistimiento lo es.
+r: Las otras mezclan «justificada» con «injustificada» y cambian los meses (tres, seis).
+t: «Demora injustificada» resuelve; «justificada» no.
+@au-21-016
+r: Demora injustificada en el replanteo: el contratista cobra el 2 % del precio de adjudicación, sin IVA.
+t: 2-3-6: el 2 es el pequeño porque es lo primero que pasa.
+@au-21-017
+r: Desistir antes de empezar o suspender el inicio más de cuatro meses: 3 %, sin IVA.
+t: 2-3-6: el 3 es antes de empezar.
+@au-21-018
+r: Con la obra empezada: ocho meses de suspensión y 6 % del precio de las obras dejadas de realizar.
+r: El 6 % no es del contrato entero: lo ejecutado se paga aparte.
+t: El 6 % tiene truco: solo sobre lo que falta por hacer. Ejemplo: obra de 1.000.000 con 600.000 ejecutados, se pagan los 600.000 y el 6 % de 400.000.
+@au-25-005
+r: Remisión al Tribunal de Cuentas: dentro de los tres meses siguientes a la formalización.
+t: 3 meses y tres cifras: 600, 450 y 150.
+@au-25-011
+r: Mira cada cifra. 600.000 es para obras, concesiones de obras, concesiones de servicios y acuerdos marco. Servicios y especiales, 150.000.
+t: Truco del profe: 600 para los gordos (obras y concesiones), 450 en medio (suministros) y 150 para servicios. Y 450 + 150 = 600.
+@au-25-012
+r: Servicios y administrativos especiales: 150.000. Las otras opciones ponen suministro en 150 y obras en 450, que son errores de reparto.
+t: 600 gordos, 450 suministros, 150 servicios. Las cifras usan «exceda de»: 150.000 justos no se remite.
+@of-07-016
+r: Demora injustificada en el replanteo: 2 % del precio de adjudicación, IVA excluido.
+t: 2 por demora al replantear, 3 antes de empezar, 6 con la obra en marcha.
+@vo-05-028
+r: Restringido: cualquier empresa interesada presenta solicitud de participación. Las otras opciones son del abierto o del negociado.
+t: Solicitud igual a restringido. Proposición directa igual a abierto.
+@vo-05-029
+r: Se pide la falsa. La falsa dice que cualquier empresa solvente presenta proposición directa: eso es el abierto.
+t: En el restringido nadie presenta proposición sin que le inviten.
+@vo-05-030
+r: No SARA y solicitud: 15 días desde la publicación del anuncio.
+t: 30-15-15, el último 15.
+@vo-05-031
+r: Mínimo de invitados: 5.
+t: Cinco invitados mínimo en el restringido.
+@vo-05-032
+r: Proposiciones en restringido SARA: 30 días, desde la invitación.
+t: 30-10-10 para proposiciones. Si dices 35, estás pensando en el abierto SARA.

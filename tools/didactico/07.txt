@@ -1,0 +1,101 @@
+# Lote 07: ámbito subjetivo, art. 3 (acrónimo PANAP y huevo del profe)
+@au-01-007
+r: Fundación pública: es un poder adjudicador que no es Administración Pública (PANAP).
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Ese nivel intermedio es el huevo entero.
+t: Truco del huevo del profe: la yema es la Administración Pública, el huevo entero es el poder adjudicador y el plato es el sector público. Quien está en la yema está también en el huevo y en el plato, pero no al revés.
+@au-01-012
+r: Un fondo sin personalidad jurídica entra en el sector público pero en el último nivel: ni poder adjudicador ni Administración Pública.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso lo deja en el plato, no en el huevo.
+t: Huevo y plato: lo que está en el plato pero fuera del huevo es sector público que no es poder adjudicador (EPE, sociedades mercantiles industriales, fondos sin personalidad).
+@au-01-013
+r: Se pide quién NO es Administración Pública. Las entidades gestoras y servicios comunes de la Seguridad Social sí lo son. Las mutuas no.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Aquí la clave es no mezclar mutuas con gestoras.
+t: Acrónimo de examen PANAP: Poder Adjudicador No Administración Pública. Sus dos ejemplos estrella son las fundaciones públicas y las mutuas colaboradoras con la Seguridad Social.
+@au-01-015
+r: Las mutuas colaboradoras son sector público y poder adjudicador, pero no Administración Pública: nivel 2.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Aquí la clave es no mezclar mutuas con gestoras.
+t: Acrónimo de examen PANAP: Poder Adjudicador No Administración Pública. Sus dos ejemplos estrella son las fundaciones públicas y las mutuas colaboradoras con la Seguridad Social.
+@au-01-017
+r: Se pide el intruso. Administraciones, fundaciones públicas y mutuas son poderes adjudicadores. Las entidades públicas empresariales se quedan en el nivel 3.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso lo deja en el plato, no en el huevo.
+t: Huevo y plato: lo que está en el plato pero fuera del huevo es sector público que no es poder adjudicador (EPE, sociedades mercantiles industriales, fondos sin personalidad).
+@au-01-018
+r: Las mutuas colaboradoras figuran como poder adjudicador (3.3.c). Las corporaciones de derecho público lo son solo con requisitos, no «en todos los casos».
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Aquí la clave es no mezclar mutuas con gestoras.
+t: Acrónimo de examen PANAP: Poder Adjudicador No Administración Pública. Sus dos ejemplos estrella son las fundaciones públicas y las mutuas colaboradoras con la Seguridad Social.
+@au-01-020
+r: Entre las opciones, solo las Administraciones Públicas son poder adjudicador. Sociedades mercantiles, EPE y fondos quedan fuera.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso lo deja en el plato, no en el huevo.
+t: Huevo y plato: lo que está en el plato pero fuera del huevo es sector público que no es poder adjudicador (EPE, sociedades mercantiles industriales, fondos sin personalidad).
+@of-01-007
+r: Fundaciones públicas: poder adjudicador sin ser Administración Pública.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. No son Administración, pero sí poder adjudicador.
+t: Acrónimo PANAP: fundaciones públicas y mutuas colaboradoras son poder adjudicador pero no Administración Pública.
+@of-01-025
+r: Se pide quién NO es poder adjudicador. Las corporaciones de derecho privado no están en la lista, solo las de derecho público con requisitos.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso lo deja en el plato, no en el huevo.
+t: Huevo y plato: lo que está en el plato pero fuera del huevo es sector público que no es poder adjudicador (EPE, sociedades mercantiles industriales, fondos sin personalidad).
+@of-01-030
+r: Se pide el intruso. Una asociación solo es poder adjudicador si la constituyen entes del sector público, no por estar en un registro.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso lo deja en el plato, no en el huevo.
+t: Huevo y plato: lo que está en el plato pero fuera del huevo es sector público que no es poder adjudicador (EPE, sociedades mercantiles industriales, fondos sin personalidad).
+@vo-01-004
+r: Se pide quién NO es poder adjudicador: la entidad pública empresarial, que actúa en el mercado.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso lo deja en el plato, no en el huevo.
+t: Huevo y plato: lo que está en el plato pero fuera del huevo es sector público que no es poder adjudicador (EPE, sociedades mercantiles industriales, fondos sin personalidad).
+@vo-01-005
+r: Fundaciones públicas: PANAP, es decir, poder adjudicador sin ser Administración Pública.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. No son Administración, pero sí poder adjudicador.
+t: Acrónimo PANAP: fundaciones públicas y mutuas colaboradoras son poder adjudicador pero no Administración Pública.
+@vo-01-006
+r: Se pide un PANAP. Las entidades gestoras de la Seguridad Social son Administración Pública. Las mutuas son PANAP.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Aquí la clave es no mezclar mutuas con gestoras.
+t: Acrónimo de examen PANAP: Poder Adjudicador No Administración Pública. Sus dos ejemplos estrella son las fundaciones públicas y las mutuas colaboradoras con la Seguridad Social.
+@vo-01-007
+r: EPE: sector público sin ser poder adjudicador, nivel 3.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso lo deja en el plato, no en el huevo.
+t: Huevo y plato: lo que está en el plato pero fuera del huevo es sector público que no es poder adjudicador (EPE, sociedades mercantiles industriales, fondos sin personalidad).
+@vo-08-005
+r: Se piden poderes adjudicadores que no son Administración. Ceuta y Melilla, entidades gestoras y universidades son Administración. Las mutuas no.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Aquí la clave es no mezclar mutuas con gestoras.
+t: Acrónimo de examen PANAP: Poder Adjudicador No Administración Pública. Sus dos ejemplos estrella son las fundaciones públicas y las mutuas colaboradoras con la Seguridad Social.
+@pr-01-001
+r: Entidades gestoras y servicios comunes de la Seguridad Social: Administración Pública. Se confunden con las mutuas.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Es el contrario exacto de las mutuas.
+t: Confusión explotada en el test: las gestoras y servicios comunes de la Seguridad Social (INSS, Tesorería) sí son Administración Pública; las mutuas, no, son PANAP.
+@pr-01-002
+r: Mutuas: PANAP, nivel 2.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Aquí la clave es no mezclar mutuas con gestoras.
+t: Acrónimo de examen PANAP: Poder Adjudicador No Administración Pública. Sus dos ejemplos estrella son las fundaciones públicas y las mutuas colaboradoras con la Seguridad Social.
+@pr-01-003
+r: Un organismo autónomo es Administración Pública (nivel 1).
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso es la yema, el nivel 1.
+t: Yema del huevo: Administración Pública. Si estás en la yema, estás también en el huevo (poder adjudicador) y en el plato (sector público).
+@pr-01-004
+r: La AGE es la yema por excelencia: Administración Pública.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso es la yema, el nivel 1.
+t: Yema del huevo: Administración Pública. Si estás en la yema, estás también en el huevo (poder adjudicador) y en el plato (sector público).
+@pr-01-005
+r: Las universidades públicas son Administración Pública.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso es la yema, el nivel 1.
+t: Yema del huevo: Administración Pública. Si estás en la yema, estás también en el huevo (poder adjudicador) y en el plato (sector público).
+@pr-01-006
+r: Las Diputaciones Forales son Administración Pública.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso es la yema, el nivel 1.
+t: Yema del huevo: Administración Pública. Si estás en la yema, estás también en el huevo (poder adjudicador) y en el plato (sector público).
+@pr-01-007
+r: Una sociedad mercantil estatal de fin industrial o mercantil: sector público sin ser poder adjudicador, nivel 3.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso lo deja en el plato, no en el huevo.
+t: Huevo y plato: lo que está en el plato pero fuera del huevo es sector público que no es poder adjudicador (EPE, sociedades mercantiles industriales, fondos sin personalidad).
+@pr-01-008
+r: Una autoridad administrativa independiente es Administración Pública.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso es la yema, el nivel 1.
+t: Yema del huevo: Administración Pública. Si estás en la yema, estás también en el huevo (poder adjudicador) y en el plato (sector público).
+@pr-01-009
+r: Una entidad pública empresarial actúa en el mercado: nivel 3, sector público sin ser poder adjudicador.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso lo deja en el plato, no en el huevo.
+t: Huevo y plato: lo que está en el plato pero fuera del huevo es sector público que no es poder adjudicador (EPE, sociedades mercantiles industriales, fondos sin personalidad).
+@pr-01-010
+r: La Administración de una comunidad autónoma es Administración Pública.
+r: Piensa en tres niveles que se meten uno dentro de otro. Primero mira en cuál está la entidad y luego contesta. Eso es la yema, el nivel 1.
+t: Yema del huevo: Administración Pública. Si estás en la yema, estás también en el huevo (poder adjudicador) y en el plato (sector público).

@@ -1,0 +1,263 @@
+{
+ "au-13-001": {
+  "razona": [
+   "La ley quiere calidad y precio juntos. Por eso habla de pluralidad de criterios y de mejor relación calidad-precio.",
+   "Descarta las opciones con «exclusivamente», que van contra esa idea."
+  ],
+  "truco": [
+   "Palabra trampa: «exclusivamente». La adjudicación nunca va solo por precio ni solo por calidad como regla."
+  ]
+ },
+ "au-13-002": {
+  "razona": [
+   "Un criterio cualitativo por sí solo podría salir carísimo. La ley lo compensa: tienen que ir acompañados de un criterio de costes.",
+   "Y tienen que estar vinculados al objeto del contrato, no «vinculados o no»."
+  ],
+  "truco": [
+   "Calidad sin coste no se admite. Siempre pareja: calidad más coste."
+  ]
+ },
+ "au-13-003": {
+  "razona": [
+   "Con un único criterio, tiene que ser de costes. Puede ser el precio o el coste del ciclo de vida.",
+   "Descarta «debiendo ser» el precio: es una posibilidad, no una obligación."
+  ],
+  "truco": [
+   "Verbo de las opciones: «puede» frente a «debe». Con un solo criterio, el precio es una posibilidad."
+  ]
+ },
+ "au-13-004": {
+  "razona": [
+   "Dos casos en los que la calidad debe pesar al menos el 51 %: servicios del Anexo IV y prestaciones intelectuales.",
+   "Piensa en psicólogos o arquitectos: no tiene sentido elegir al más barato. El precio sigue contando, pero puede llegar al 49 %."
+  ],
+  "truco": [
+   "Regla de pesar del profe: calidad al menos 51 % cuando el servicio es de personas o de cabeza (Anexo IV e intelectual). El precio, como máximo 49."
+  ]
+ },
+ "au-13-005": {
+  "razona": [
+   "Si no se pueden ponderar los criterios, se ordenan por importancia, de mayor a menor."
+  ],
+  "truco": [
+   "Sin porcentajes, orden decreciente: lo más importante primero."
+  ]
+ },
+ "au-13-006": {
+  "razona": [
+   "El comité de expertos para juicios de valor debe tener un mínimo de tres miembros."
+  ],
+  "truco": [
+   "Tres expertos mínimo. Mismo número que un tribunal de oposición pequeño."
+  ]
+ },
+ "au-13-007": {
+  "razona": [
+   "Para calcular costes se usa preferentemente el coste del ciclo de vida: todo lo que cuesta el producto desde que se fabrica hasta que se tira."
+  ],
+  "truco": [
+   "Ciclo de vida igual a coste total, no solo precio de compra."
+  ]
+ },
+ "au-13-008": {
+  "razona": [
+   "Primero lo subjetivo, después las fórmulas. Así el precio no condiciona la valoración de juicio de valor."
+  ],
+  "truco": [
+   "Orden de evaluación: juicio de valor primero, fórmula después. Es el mismo orden de los sobres 2 y 3."
+  ]
+ },
+ "au-13-009": {
+  "razona": [
+   "La documentación de desempate se aporta cuando se produce el empate, no antes."
+  ],
+  "truco": [
+   "Documento de desempate: solo cuando haya empate."
+  ]
+ },
+ "au-13-010": {
+  "razona": [
+   "A falta de pliego, el primer desempate es el mayor porcentaje de trabajadores con discapacidad o en exclusión social."
+  ],
+  "truco": [
+   "Desempate: primero lo social (discapacidad). El sorteo es el último recurso."
+  ]
+ },
+ "au-14-001": {
+  "razona": [
+   "Hay dos vías para no seguir adelante: renunciar por interés público o desistir por infracción no subsanable. Las dos van antes de formalizar.",
+   "La opción buena corresponde al desistimiento: infracción no subsanable."
+  ],
+  "truco": [
+   "Renuncia = interés público. Desistimiento = infracción no subsanable de las normas. Dos puertas distintas."
+  ]
+ },
+ "au-14-003": {
+  "razona": [
+   "Es la adjudicación de verdad, tras recibir la documentación: 5 días hábiles."
+  ],
+  "truco": [
+   "Desde el requerimiento hasta formalizar, los plazos para avanzar el procedimiento van en hábiles: 10 documentación, 5 adjudicar, 15 esperar."
+  ]
+ },
+ "au-14-004": {
+  "razona": [
+   "Los contratos basados en acuerdo marco y los específicos del sistema dinámico no se formalizan. Se perfeccionan con la adjudicación."
+  ],
+  "truco": [
+   "Acuerdo marco y SDA existen para ir rápido, y por eso se salta la formalización."
+  ]
+ },
+ "au-14-006": {
+  "razona": [
+   "Descarta las absolutas («en todo caso», «sin»). La correcta es la excepción de los contratos basados."
+  ],
+  "truco": [
+   "En estos temas, «en todo caso» casi siempre es trampa: hay excepciones."
+  ]
+ },
+ "au-14-007": {
+  "razona": [
+   "El desistimiento se puede acordar antes de la formalización, no después."
+  ],
+  "truco": [
+   "Antes de formalizar, aún se puede echar atrás. Después, no."
+  ]
+ },
+ "au-14-008": {
+  "razona": [
+   "Entre las opciones, solo los contratos específicos de un SDA no se formalizan."
+  ],
+  "truco": [
+   "SDA y acuerdo marco: sin formalización."
+  ]
+ },
+ "au-14-009": {
+  "razona": [
+   "Publicar la adjudicación en el perfil de contratante: 15 días, y son naturales."
+  ],
+  "truco": [
+   "Publicar o informar: 15 días naturales. Es la otra familia del profe, la que no avanza el procedimiento."
+  ]
+ },
+ "au-14-010": {
+  "razona": [
+   "No adjudicar o no celebrar el contrato por renuncia: solo por interés público justificado."
+  ],
+  "truco": [
+   "Interés público es de la renuncia; infracción no subsanable es del desistimiento."
+  ]
+ },
+ "au-14-011": {
+  "razona": [
+   "Con recurso especial hay que esperar al menos 15 días hábiles tras remitir la notificación. Es el tiempo para recurrir."
+  ],
+  "truco": [
+   "Con recurso posible: no antes de 15 hábiles. Sin recurso: no más tarde de 15 hábiles."
+  ]
+ },
+ "au-14-016": {
+  "razona": [
+   "En contratos armonizados con indicios de colusión, la CNMC tiene 20 días hábiles para informar."
+  ],
+  "truco": [
+   "20 hábiles para la CNMC: es un plazo de procedimiento."
+  ]
+ },
+ "au-14-017": {
+  "razona": [
+   "Si no presentas la definitiva a tiempo, se entiende que retiras la oferta y pagas el 3 % del presupuesto base de licitación, sin IVA."
+  ],
+  "truco": [
+   "3 % del PBL, no del precio de adjudicación. Porque aún no hay adjudicación."
+  ]
+ },
+ "au-14-018": {
+  "razona": [
+   "Sin recurso especial se formaliza a más tardar en 15 días hábiles."
+  ],
+  "truco": [
+   "«No antes» es con recurso; «no más tarde» es sin recurso."
+  ]
+ },
+ "au-14-019": {
+  "razona": [
+   "Si el adjudicatario no formaliza por su culpa, el 3 % del PBL, sin IVA."
+  ],
+  "truco": [
+   "Mismo 3 % del PBL que cuando no presentas la garantía."
+  ]
+ },
+ "au-14-020": {
+  "razona": [
+   "La formalización se publica en 15 días naturales desde el perfeccionamiento."
+  ],
+  "truco": [
+   "Publicar: 15 naturales."
+  ]
+ },
+ "au-15-012": {
+  "razona": [
+   "Con un único criterio, puede ser el precio o el ciclo de vida. No obliga el precio."
+  ],
+  "truco": [
+   "Un solo criterio, siempre de costes."
+  ]
+ },
+ "of-04-001": {
+  "razona": [
+   "Pluralidad de criterios y mejor relación calidad-precio."
+  ],
+  "truco": [
+   "«Exclusivamente» es trampa."
+  ]
+ },
+ "of-04-016": {
+  "razona": [
+   "El primer desempate es la discapacidad o exclusión social. El sorteo es el último."
+  ],
+  "truco": [
+   "Primero lo social, al final el sorteo."
+  ]
+ },
+ "of-04-021": {
+  "razona": [
+   "Pluralidad de criterios y calidad-precio. Descarta lo exclusivo."
+  ],
+  "truco": [
+   "Palabra trampa: «exclusivamente»."
+  ]
+ },
+ "of-05-004": {
+  "razona": [
+   "Publicar la adjudicación: 15 días naturales."
+  ],
+  "truco": [
+   "Si la ley no dice hábiles, son naturales (DA 12.ª)."
+  ]
+ },
+ "of-05-018": {
+  "razona": [
+   "Con recurso especial: esperar 15 días hábiles."
+  ],
+  "truco": [
+   "Con recurso, esperas. Sin recurso, apuras."
+  ]
+ },
+ "of-05-019": {
+  "razona": [
+   "Requerimiento al mejor licitador para aportar documentación y garantía: 10 días hábiles."
+  ],
+  "truco": [
+   "10 hábiles de documentación, 5 hábiles de adjudicar. La excepción rápida es el abierto simplificado: 7 hábiles."
+  ]
+ },
+ "vo-04-031": {
+  "razona": [
+   "Pluralidad de criterios y mejor relación calidad-precio."
+  ],
+  "truco": [
+   "«Exclusivamente» es trampa."
+  ]
+ }
+}
