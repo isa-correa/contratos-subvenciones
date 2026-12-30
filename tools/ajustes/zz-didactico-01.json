@@ -1,0 +1,238 @@
+{
+ "au-15-002": {
+  "razona": [
+   "Fíjate en las tres palabras clave del enunciado: obras, Administración Pública y no armonizado. Con eso ya sabes en qué fila de la tabla estás.",
+   "En el abierto no SARA los plazos se cuentan desde el día siguiente a la publicación en el perfil, y son mínimos y naturales. Para obras la cifra es 26."
+  ],
+  "truco": [
+   "Regla de agrupación: en no SARA la ley junta las obras con las concesiones (26) y deja aparte suministros y servicios (15). Piensa que lo que se construye o se explota necesita más tiempo para calcular la oferta.",
+   "Cuidado con «como máximo»: los plazos del 156 son siempre mínimos. El órgano puede dar más días, nunca menos."
+  ]
+ },
+ "au-15-011": {
+  "razona": [
+   "La pregunta pide la que NO es característica, así que busca la opción que suene a que la Administración está obligada a algo que en realidad no.",
+   "La mesa propone, pero no decide. La que decide es el órgano de contratación, y si se aparta de la propuesta tiene que motivarlo."
+  ],
+  "truco": [
+   "Mesa propone, órgano dispone. La propuesta no crea derecho alguno al licitador propuesto, así que nunca es vinculante.",
+   "Palabras trampa en una opción: «deberá adjudicar de acuerdo con» y «en todo caso». Si ves una de las dos pegada a la mesa, sospecha."
+  ]
+ },
+ "au-15-014": {
+  "razona": [
+   "El abierto se define con dos ideas: cualquiera puede presentar proposición y no se negocia.",
+   "Elimina primero las opciones que hablan de «solicitud de participación», que es lo propio del restringido (primero pides entrar, luego te invitan)."
+  ],
+  "truco": [
+   "Abierto = puerta abierta, precio cerrado. Proposición directa y cero negociación. Si ves «solicitud de participación», estás en el restringido."
+  ]
+ },
+ "au-15-015": {
+  "razona": [
+   "Se pide la incorrecta, y hay una cifra intrusa. Recorre las cuatro y pregúntate en cada una: ¿SARA? ¿obras, suministro, servicios o concesión?",
+   "En SARA el plazo general es 35 para obras, suministros y servicios. Solo las concesiones bajan a 30."
+  ],
+  "truco": [
+   "En SARA, el único que se sale del 35 es la concesión (30). Suministro no es especial: lleva 35 como obras y servicios.",
+   "La paradoja del profe: la concesión parece más compleja y tiene menos plazo (30). Se compensa porque casi no admite reducciones (solo baja a 25)."
+  ]
+ },
+ "au-15-016": {
+  "razona": [
+   "Es un plazo de la mesa, no de los licitadores: cuenta desde que termina el plazo de presentación.",
+   "La ley no dice «hábiles», así que por la regla general de la DA 12.ª son días naturales."
+  ],
+  "truco": [
+   "En la LCSP, si no pone «hábiles», son naturales. Es la regla contraria a la Ley 39/2015, y por eso cae tanto.",
+   "Secuencia del abierto con números: apertura en 20 días, adjudicación en 15 días o 2 meses según los criterios, y luego 5 días hábiles para la adjudicación de verdad."
+  ]
+ },
+ "au-15-017": {
+  "razona": [
+   "Cuatro afirmaciones, tres con una palabra absoluta: «en todo caso» dos veces y «deberá» en la otra. Casi siempre es la trampa.",
+   "La apertura de la oferta económica en acto público tiene excepción (medios electrónicos). Y la propuesta de la mesa no vincula. La buena es la que dice que no crea derecho alguno."
+  ],
+  "truco": [
+   "«En todo caso» y «siempre» en el abierto casi nunca son verdad: hay excepción para el acto público (electrónico) y para seguir la propuesta de la mesa (motivando).",
+   "Sobre 1 son los requisitos previos, y va separado de la proposición. No se mete dentro del sobre de la oferta."
+  ]
+ },
+ "au-16-013": {
+  "razona": [
+   "Mira las dos señales: «todo empresario» y «excluida toda negociación». Juntas, solo el abierto.",
+   "Descarta el diálogo competitivo y la asociación para la innovación, que son justo lo contrario: se negocia o se dialoga. El restringido tampoco, porque ahí solo ofertan los invitados."
+  ],
+  "truco": [
+   "Abierto: todos entran y nadie negocia. Restringido: entran los invitados y nadie negocia. Los otros tres: se negocia."
+  ]
+ },
+ "vo-05-010": {
+  "razona": [
+   "Dos datos en el enunciado: abierto y regulación armonizada. Obras SARA, plazo general.",
+   "El plazo se cuenta desde el envío del anuncio a la Oficina de Publicaciones de la UE."
+  ],
+  "truco": [
+   "En SARA obras, suministros y servicios van con 35 desde el envío al DOUE. Las concesiones, con 30.",
+   "Si dudas entre 35 y 30, pregúntate si es concesión. Solo ella baja a 30."
+  ]
+ },
+ "vo-05-011": {
+  "razona": [
+   "Es una concesión de obras, así que solo tiene una forma de reducir el plazo: aceptar ofertas por medios electrónicos, que quita 5 días.",
+   "El anuncio de información previa y la urgencia, que sí reducen a 15 en obras, suministros y servicios, aquí no valen."
+  ],
+  "truco": [
+   "Concesión = una sola rebaja, la electrónica (30 pasa a 25). Las otras dos rebajas (anuncio previo y urgencia) no son para ella.",
+   "Por eso en SARA suministro baja hasta 15 y concesión solo hasta 25: la ley compensa lo que parecía poco plazo."
+  ]
+ },
+ "vo-05-012": {
+  "razona": [
+   "El enunciado describe el procedimiento con dos rasgos: cualquier empresario presenta proposición y se excluye la negociación.",
+   "El concurso ya no existe como procedimiento en la LCSP y el negociado, el sin publicidad, es excepcional y sí negocia. La respuesta es el abierto."
+  ],
+  "truco": [
+   "«Todo empresario interesado» es la huella del abierto. Cuando la oyes en un enunciado, ya está."
+  ]
+ },
+ "vo-05-013": {
+  "razona": [
+   "Se pregunta por la apertura de proposiciones y la ley fija un tope de tiempo desde el final del plazo de presentación.",
+   "Son 20 días, naturales por la DA 12.ª."
+  ],
+  "truco": [
+   "Mnemotecnia: 20 de apertura, 15 o 2 meses para adjudicar. Primero mira cuántos criterios hay: solo precio, 15 días; varios criterios, 2 meses."
+  ]
+ },
+ "vo-12-008": {
+  "razona": [
+   "En obras hay dos mundos: SARA y no SARA. Mira cuál dice cada opción.",
+   "Las que dicen 30 días en SARA o 15 en SARA con electrónica no cuadran: en SARA es 35, que baja a 30 si hay ofertas electrónicas. En no SARA, 26."
+  ],
+  "truco": [
+   "Las obras no SARA tienen 26 días. Si lees 15 junto a obras no armonizadas, estás en suministros o servicios.",
+   "Las reducciones no se acumulan: no restes 5 a un plazo ya rebajado."
+  ]
+ },
+ "vo-12-009": {
+  "razona": [
+   "Es la misma pregunta del art. 157.3: plazo máximo para abrir proposiciones, 20 días.",
+   "Te intentan confundir con «días hábiles» y con dos meses (que es el plazo de adjudicar con varios criterios)."
+  ],
+  "truco": [
+   "20 sin apellidos son 20 naturales. Si la opción añade «hábiles», es una trampa."
+  ]
+ },
+ "pr-30-003": {
+  "razona": [
+   "Es un suministro por abierto con valor estimado de 300.000 euros, así que supera el umbral SARA de 140.000 y es armonizado. Plazo general 35.",
+   "Como se envió anuncio previo de información, se puede reducir a 15."
+  ],
+  "truco": [
+   "En SARA el anuncio previo o la urgencia llevan de 35 a 15 en suministros, obras y servicios. Es la rebaja gorda.",
+   "Antes de nada, mira el valor estimado y compáralo con el umbral SARA para saber en qué mundo estás."
+  ]
+ },
+ "pr-30-004": {
+  "razona": [
+   "Concesión de obras de 8.000.000: armonizada. Plazo general 30.",
+   "La urgencia no la rebaja, solo la rebaja la presentación electrónica en 5 días. Así que 25."
+  ],
+  "truco": [
+   "Concesión: 30 menos 5 por electrónica son 25, y de ahí no pasa. La urgencia no le sirve de nada."
+  ]
+ },
+ "pr-30-006": {
+  "razona": [
+   "Obra de 6.000.000: es armonizada (supera el umbral de obras SARA). Plazo general 35.",
+   "La urgencia que hace impracticable el general lleva el plazo a 15, contados desde el envío del anuncio."
+  ],
+  "truco": [
+   "Obra con urgencia en SARA: 15 días, igual que con anuncio previo. Los dos caminos de la rebaja gorda dan el mismo resultado."
+  ]
+ },
+ "pr-30-009": {
+  "razona": [
+   "Suministro de 1.250.000, armonizado, con anuncio previo: va a 15.",
+   "Los 5 días de la presentación electrónica se restan del plazo general (35), no de un plazo ya reducido."
+  ],
+  "truco": [
+   "Reducciones no acumulables: con anuncio previo y ofertas electrónicas el mínimo sigue siendo 15, no 10."
+  ]
+ },
+ "pr-30-010": {
+  "razona": [
+   "Mira primero la cifra: 3.000.000 de euros en concesión de servicios. El umbral SARA de las concesiones es 5.404.000, así que no llega y es no armonizada.",
+   "En no SARA, las concesiones llevan 26 días, contados desde el día siguiente a la publicación en el perfil."
+  ],
+  "truco": [
+   "En no SARA, 26 para obras y concesiones, 15 para suministros y servicios. Si la cifra no llega al umbral, usa esta escalera."
+  ]
+ },
+ "pr-31-004": {
+  "razona": [
+   "Concesión de servicios por 7.000.000: el umbral SARA de concesiones es 5.404.000, así que supera y es armonizada.",
+   "Plazo general de la concesión SARA: 30 días."
+  ],
+  "truco": [
+   "Para concesiones, compara con el umbral de concesiones (5.404.000), no con el de suministros. Si lo supera, 30; si no, 26."
+  ]
+ },
+ "pr-31-009": {
+  "razona": [
+   "Suministro de 150.000 euros, supera 140.000, así que es SARA. Con anuncio previo baja a 15.",
+   "Esta es la pregunta dudosa. La clave de la base da 10 (15 de la rebaja gorda y 5 más de la electrónica). Pero en tus apuntes las reducciones no se acumulan y el mínimo se queda en 15.",
+   "Si en tu clase el profe os dijo lo de los apuntes, la opción de 15 días sería la tuya. Mira el aviso de revisión de la pregunta."
+  ],
+  "truco": [
+   "Antes de restar 5, lee si el enunciado dice que se acepta presentación electrónica. Y recuerda qué regla manda en tu examen: los 5 días se restan del plazo general (35), no de uno ya rebajado."
+  ]
+ },
+ "pr-31-010": {
+  "razona": [
+   "Concesión de servicios de 8.000.000 en SARA: general 30.",
+   "La urgencia no le vale a la concesión, solo la presentación electrónica, que descuenta 5. Resultado: 25."
+  ],
+  "truco": [
+   "Si la pregunta junta urgencia y electrónica en una concesión, solo cuenta la electrónica: 30 menos 5."
+  ]
+ },
+ "pr-33-005": {
+  "razona": [
+   "Concesión de servicios por 6.000.000: armonizada, general 30.",
+   "Hay urgencia y se admiten ofertas electrónicas. La urgencia no cuenta en concesiones, la electrónica sí."
+  ],
+  "truco": [
+   "Suma el mapa mental: SARA concesión parte de 30 y solo baja a 25. Nada más."
+  ]
+ },
+ "pr-36-001": {
+  "razona": [
+   "Dos pistas: todo empresario puede presentar proposición y se excluye la negociación. Eso es abierto.",
+   "La opción «tanto el abierto como el restringido» tiene truco: en el restringido solo ofertan los invitados."
+  ],
+  "truco": [
+   "Abierto y restringido comparten que no se negocia, pero en el abierto presenta todo el mundo y en el restringido solo quien pasa la selección."
+  ]
+ },
+ "pr-36-006": {
+  "razona": [
+   "Cuenta los tipos de contenido: requisitos previos, criterios de juicio de valor y criterios de fórmula. Son tres tipos, luego tres sobres.",
+   "El sobre 1 siempre va separado de la proposición. La proposición se parte en dos cuando hay juicio de valor."
+  ],
+  "truco": [
+   "Tres sobres en orden: 1 requisitos, 2 juicio de valor, 3 fórmulas. Primero lo subjetivo, y solo después se abre el precio, para que el precio no influya en la valoración subjetiva.",
+   "Si solo hay criterios de fórmula, la proposición cabe en un sobre."
+  ]
+ },
+ "pr-36-007": {
+  "razona": [
+   "Mismo artículo 157.3: 20 días máximo para abrir proposiciones.",
+   "El truco está en desde cuándo cuenta: desde que termina el plazo de presentación, no desde la apertura de otro sobre."
+  ],
+  "truco": [
+   "Cuando el enunciado habla de plazos, pregunta siempre «desde cuándo». Aquí es desde el fin del plazo de presentación."
+  ]
+ }
+}

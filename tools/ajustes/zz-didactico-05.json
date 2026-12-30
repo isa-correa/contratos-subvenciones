@@ -1,0 +1,181 @@
+{
+ "au-20-001": {
+  "razona": [
+   "Piensa en una casa. Si lo que se rompe es un grifo, es reparación. Si se ve afectada la estructura que aguanta el edificio, la cosa es mucho más seria.",
+   "La ley lo llama gran reparación cuando afecta fundamentalmente a la estructura resistente (232.4). Las otras opciones suenan técnicas pero no existen."
+  ],
+  "truco": [
+   "Reparación simple, menoscabo accidental. Gran reparación, toca la estructura. El adjetivo «gran» siempre indica estructura."
+  ]
+ },
+ "au-20-002": {
+  "razona": [
+   "Se pide la falsa. Recuerda el orden del profe: Elaboración, Supervisión, Aprobación, Replanteo. El replanteo es el último paso, y va después de aprobar el proyecto.",
+   "La falsa dice que se hace después de aprobar el expediente de contratación. Es al revés: antes de aprobarlo."
+  ],
+  "truco": [
+   "PESAR: Proyecto, Elaboración, Supervisión, Aprobación, Replanteo. El replanteo cierra la lista y va justo antes del expediente de contratación.",
+   "Replanteo = comprobar que la obra cabe en el terreno de verdad: geometría y terrenos disponibles."
+  ]
+ },
+ "au-20-003": {
+  "razona": [
+   "Se pide la falsa, es decir, el grupo inventado. Repasa los grupos reales: primer establecimiento, reforma, restauración, rehabilitación, reparación, gran reparación, conservación y mantenimiento y demolición.",
+   "«Obras de sustitución» no está en la lista."
+  ],
+  "truco": [
+   "Para la lista de clases de obra, ordénalas por lo que pasa con el edificio: nace (primer establecimiento), mejora (reforma), se cuida (restauración y rehabilitación), se arregla (reparación y gran reparación), se mantiene o se tira."
+  ]
+ },
+ "au-20-004": {
+  "razona": [
+   "Primer establecimiento significa lo que dice: el primero. Se crea algo que antes no existía.",
+   "Y es un inmueble, no un mueble. Por eso la opción que dice «mueble o inmueble» falla."
+  ],
+  "truco": [
+   "Primer establecimiento = nace un inmueble. Si no se crea nada nuevo, es otra clase."
+  ]
+ },
+ "au-20-005": {
+  "razona": [
+   "La reforma amplía, mejora, moderniza, adapta o refuerza algo que ya existe. Todo suma.",
+   "Enmendar un menoscabo no suma nada: arregla lo roto. Eso es reparación."
+  ],
+  "truco": [
+   "Reforma suma, reparación arregla. Si la opción habla de algo estropeado, no es reforma."
+  ]
+ },
+ "au-20-006": {
+  "razona": [
+   "Reparación es arreglar un daño producido por causas fortuitas o accidentales.",
+   "El desgaste por el paso del tiempo es de conservación y mantenimiento, y conservar la estética es restauración."
+  ],
+  "truco": [
+   "Accidente = reparación. Paso del tiempo = conservación y mantenimiento. Dos causas, dos clases."
+  ]
+ },
+ "au-20-007": {
+  "razona": [
+   "La restauración respeta tres cosas: estética, valor histórico y funcionalidad. La funcionalidad se mantiene.",
+   "Si la dotas de una nueva funcionalidad ya es rehabilitación."
+  ],
+  "truco": [
+   "Restauración = como estaba. Rehabilitación = con un uso nuevo."
+  ]
+ },
+ "au-20-008": {
+  "razona": [
+   "Demolición es derribar o destruir un inmueble. Dos palabras que importan: destruir e inmueble.",
+   "Un bien mueble no se demuele en este sentido."
+  ],
+  "truco": [
+   "Primer establecimiento y demolición son opuestos y los dos hablan solo de inmuebles."
+  ]
+ },
+ "au-20-009": {
+  "razona": [
+   "La regla general es contratar por separado el proyecto y la obra, y la excepción es contratarlos juntos. Esto es excepcional (234.1).",
+   "Las otras opciones añaden requisitos que la ley no pone como suelen decirse, o niegan la necesidad de proyecto."
+  ],
+  "truco": [
+   "Separado es la regla; conjunto es la excepción y hay que justificarla en el expediente."
+  ]
+ },
+ "au-20-010": {
+  "razona": [
+   "Si el contratista hace proyecto y obra a la vez, él elabora el proyecto. Lo que presenta a la Administración es para que lo supervise, apruebe y replantee.",
+   "Elaborar es lo que él hace, así que es la opción falsa."
+  ],
+  "truco": [
+   "PESAR en la contratación conjunta: el contratista hace la E y entrega para S, A y R."
+  ]
+ },
+ "au-20-011": {
+  "razona": [
+   "El informe de supervisión es obligatorio a partir de 500.000 euros de presupuesto base de licitación, igual o superior y sin IVA.",
+   "Las otras opciones cambian el umbral, el IVA o el «igual»."
+  ],
+  "truco": [
+   "Cifra de PESAR: 500.000 sin IVA y con «igual o superior». Cuando el IVA se excluye, la cifra es la más baja."
+  ]
+ },
+ "au-20-012": {
+  "razona": [
+   "Replanteo = realidad geométrica y disponibilidad de terrenos. Nada de realidad económica ni adecuación técnica."
+  ],
+  "truco": [
+   "Replanteo son dos comprobaciones físicas: forma y suelo."
+  ]
+ },
+ "of-07-005": {
+  "razona": [
+   "Hay dos supuestos en que el informe de supervisión es obligatorio. Uno es la cifra de 500.000 y el otro, aunque no llegue, es cuando afecte a la estabilidad, seguridad o estanqueidad.",
+   "Tiene que pedirse antes de aprobar el proyecto, no antes de adjudicar."
+  ],
+  "truco": [
+   "La supervisión sale por cifra o por riesgo. Si el enunciado habla de estabilidad, seguridad o estanqueidad, es obligatoria aunque la obra sea pequeña."
+  ]
+ },
+ "of-07-006": {
+  "razona": [
+   "Contratar proyecto y obra juntos no está prohibido, pero es excepcional.",
+   "La buena exige que concurra un supuesto de los previstos y que se justifique en el expediente."
+  ],
+  "truco": [
+   "Excepción con justificación. Si dice «en ningún caso» o «sin necesidad de justificar», falla."
+  ]
+ },
+ "of-07-010": {
+  "razona": [
+   "Se construye un edificio nuevo: crea un bien inmueble que antes no existía."
+  ],
+  "truco": [
+   "Edificio nuevo = primer establecimiento."
+  ]
+ },
+ "of-07-013": {
+  "razona": [
+   "Hay dos datos: cuándo (antes de aprobar el proyecto) y cuánto (500.000 igual o superior).",
+   "Las opciones que dicen «después» o «300.000» son trampas."
+  ],
+  "truco": [
+   "La supervisión es la S de PESAR y va antes de la A de aprobación."
+  ]
+ },
+ "vo-14-001": {
+  "razona": [
+   "El art. 231 pide los cuatro pasos y en este orden: elaboración, supervisión, aprobación y replanteo.",
+   "Las otras opciones se quedan cortas."
+  ],
+  "truco": [
+   "PESAR, cuatro pasos: E, S, A, R. Con un truco de lectura: elabora, vigila, aprueba, comprueba el terreno."
+  ]
+ },
+ "vo-14-002": {
+  "razona": [
+   "Informe de supervisión antes de aprobar el proyecto: PBL igual o superior a 500.000 sin IVA.",
+   "Las opciones con «superior» a secas o con IVA fallan."
+  ],
+  "truco": [
+   "«Igual o superior» y «sin IVA»: las dos trampas de la cifra."
+  ]
+ },
+ "vo-14-003": {
+  "razona": [
+   "El replanteo del proyecto va con el proyecto ya aprobado y antes de aprobar el expediente de contratación.",
+   "Las otras opciones hablan del replanteo de la ejecución, que es otra cosa y viene después de formalizar."
+  ],
+  "truco": [
+   "Dos replanteos: el del proyecto (antes de contratar) y el de comprobación en la ejecución (tras formalizar). No los mezcles."
+  ]
+ },
+ "pr-48-001": {
+  "razona": [
+   "El orden de la pregunta es el de PESAR: elaboración, supervisión, aprobación, replanteo.",
+   "La opción 3 coloca el replanteo después de aprobar el expediente: error típico."
+  ],
+  "truco": [
+   "El replanteo cierra el proyecto, no la contratación."
+  ]
+ }
+}

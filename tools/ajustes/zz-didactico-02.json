@@ -1,0 +1,263 @@
+{
+ "au-15-001": {
+  "razona": [
+   "El abierto simplificado nace para contratos que no son grandes. Por eso en servicios y suministros el tope es el umbral SARA de la AGE (140.000): si llegas a esa cifra, ya eres armonizado y no entras.",
+   "En obras el tope sube a 2.000.000. Las concesiones no entran nunca, valgan lo que valgan."
+  ],
+  "truco": [
+   "Regla para razonar: en servicios y suministros el simplificado es lo que queda justo por debajo de SARA. Por eso dice «inferior a 140.000» y no «igual».",
+   "Solo hay un 2.000.000 en todo el 159 y es el único que admite «igual o inferior». Si ves ese número con «inferior», es trampa."
+  ]
+ },
+ "au-15-003": {
+  "razona": [
+   "Estamos en el artículo 159.6, el abreviado, el que el profe llama «supersimplificado». Pregúntate qué le quitaron para que sea más rápido.",
+   "Le quitaron el papeleo de acreditar la solvencia: se exime de acreditarla. Tienes que ser solvente, pero no hace falta que lo demuestres."
+  ],
+  "truco": [
+   "Abreviado = lo que quita. No pide acreditar solvencia, no pide garantía definitiva, deja un solo sobre y no hay acto público de apertura.",
+   "Trampa típica: «se exigirá clasificación» o «garantía definitiva del x %». En el abreviado ni una ni otra."
+  ]
+ },
+ "au-15-004": {
+  "razona": [
+   "Mira los números del abreviado: 80.000 en obras y 60.000 en suministros y servicios. Si una opción cambia los valores, ya está mal.",
+   "Y recuerda que en el abreviado el juicio de valor está prohibido: solo fórmulas."
+  ],
+  "truco": [
+   "Dos cifras que se piden por parejas: abreviado 80.000 / 60.000, simplificado 2.000.000 / 140.000. Cada uno con su «inferior» y el 2.000.000 con «igual o inferior».",
+   "Abreviado = solo fórmulas. Ni un 0,1 % de juicio de valor."
+  ]
+ },
+ "au-15-005": {
+  "razona": [
+   "Es el plazo del simplificado normal, no el del abreviado. Se cuenta en días naturales desde el día siguiente a la publicación en el perfil.",
+   "Obras necesitan más: 20 días. Suministros y servicios, 15."
+  ],
+  "truco": [
+   "Misma lógica que en el no SARA del 156: lo que se construye lleva más plazo. Obras 20, el resto 15.",
+   "Si la opción dice 10, estás mirando el abreviado, que además es en días hábiles."
+  ]
+ },
+ "au-15-006": {
+  "razona": [
+   "Se pregunta por el sumario, es decir, el abreviado. Su plazo general son 10 días hábiles.",
+   "Y hay una rebaja: en compras corrientes de bienes disponibles en el mercado, 5 días hábiles."
+  ],
+  "truco": [
+   "El abreviado es el único plazo de esta zona que va en hábiles. Los demás del 156 y del 159 son naturales.",
+   "10 como norma y 5 en compras corrientes. Si ves «sin excepción», es la trampa."
+  ]
+ },
+ "au-15-007": {
+  "razona": [
+   "Misma regla del abreviado: no se pide acreditar solvencia económica ni técnica. Tienes que serlo, pero no hay que probarlo.",
+   "Las otras opciones piden acreditar alguna de las dos, y eso no existe aquí."
+  ],
+  "truco": [
+   "«Eximir de acreditar» no es lo mismo que «no hace falta ser solvente». Sigues siendo solvente, solo te ahorras el papel."
+  ]
+ },
+ "au-15-008": {
+  "razona": [
+   "El 159.4 es la lista de especialidades de todo simplificado. Entre ellas, sin garantía provisional.",
+   "La opción 3 añade «ni definitiva»: la definitiva solo se quita en el abreviado, no en el simplificado normal."
+  ],
+  "truco": [
+   "Dos apartados, dos listas. Lo del 159.4 vale para todos; lo del 159.6 solo para el abreviado. Si una opción mezcla, mira de qué apartado sale cada trozo.",
+   "Garantía: provisional no hay en ninguno de los dos; definitiva no hay solo en el abreviado."
+  ]
+ },
+ "au-15-009": {
+  "razona": [
+   "Obras en el abreviado: valor estimado inferior a 80.000. No es 100.000, ni 60.000, ni 50.000.",
+   "El 60.000 es el de suministros y servicios, y es la trampa más fácil."
+  ],
+  "truco": [
+   "Abreviado: obras 80, resto 60. Piensa que obras siempre tienen cifras más grandes."
+  ]
+ },
+ "au-15-010": {
+  "razona": [
+   "Es servicios en el simplificado normal, no en el abreviado. Descarta lo que sea del abreviado: 60.000, garantía definitiva exenta.",
+   "Lo del simplificado es que todos los licitadores estén inscritos en el ROLECSP (basta haberlo solicitado antes del último día de ofertas)."
+  ],
+  "truco": [
+   "Simplificado normal: ROLECSP obligatorio, sin garantía provisional, registro indicado en el anuncio, y 7 días hábiles para la definitiva.",
+   "El plazo de 20 días es de obras, no de servicios (15)."
+  ]
+ },
+ "au-15-013": {
+  "razona": [
+   "Las tres primeras opciones son obras, servicios y suministros dentro de sus topes. La que tiene intruso es una concesión de servicios.",
+   "El simplificado solo existe para obras, suministros y servicios. Las concesiones están fuera, aunque su valor sea pequeño."
+  ],
+  "truco": [
+   "Antes de mirar el valor, mira el tipo de contrato. Si es concesión, ya no entra en el simplificado.",
+   "Fíjate en la jugada: 175.000 es mayor que 140.000, pero la razón de fondo no es la cifra, es el tipo."
+  ]
+ },
+ "au-15-018": {
+  "razona": [
+   "Precio único: la adjudicación se hace en 15 días, contados desde el día siguiente a la apertura de las proposiciones.",
+   "El truco de la pregunta es el punto de partida: desde la apertura, no desde que acaba el plazo de presentación."
+  ],
+  "truco": [
+   "Un criterio solo, el precio: 15 días. Varios criterios: 2 meses. Siempre desde la apertura.",
+   "Esta es la «adjudicación entre comillas». La de verdad llega después: 5 días hábiles tras recibir la documentación."
+  ]
+ },
+ "au-15-019": {
+  "razona": [
+   "Con pluralidad de criterios (o un solo criterio de coste del ciclo de vida) el plazo son 2 meses desde la apertura.",
+   "Si el PCAP fija otro plazo, manda el PCAP."
+  ],
+  "truco": [
+   "Más criterios, más tiempo de evaluar. 15 días si solo hay precio; 2 meses si hay varios."
+  ]
+ },
+ "au-15-020": {
+  "razona": [
+   "Obras en el simplificado: igual o inferior a 2.000.000. Es el único umbral del 159 que admite el valor igual.",
+   "Las otras cifras de la pregunta (3 millones, 5.404.000, 140.000) son de otros contratos o de otros umbrales."
+  ],
+  "truco": [
+   "2.000.000 con «igual o inferior»; 140.000 con «inferior». Dos cifras, dos palabras distintas."
+  ]
+ },
+ "au-15-021": {
+  "razona": [
+   "El simplificado limita el juicio de valor al 25 % de la puntuación. En prestaciones intelectuales sube a 45 %.",
+   "Las otras opciones mezclan 25 y 45 sin la excepción correcta."
+  ],
+  "truco": [
+   "Intelectual pesa más: 25 pasa a 45. Es lógico porque en ingeniería o arquitectura la calidad no se puede medir solo con fórmulas."
+  ]
+ },
+ "au-15-022": {
+  "razona": [
+   "Se pide la que NO es especialidad del 159.4. Las tres primeras son de ese apartado.",
+   "La firma de aceptación como formalización viene del 159.6.g, es decir, del abreviado."
+  ],
+  "truco": [
+   "Cuando una lista dice «del apartado 4», comprueba que ninguna opción sea del 6. La formalización por firma es del abreviado."
+  ]
+ },
+ "au-15-023": {
+  "razona": [
+   "Se pide la incorrecta. Piensa: ¿puede un contrato no formalizarse? No. En el abreviado cambia la forma, no la existencia.",
+   "Las otras tres son verdaderas del abreviado: solvencia exenta, sin garantía definitiva, un solo sobre."
+  ],
+  "truco": [
+   "En el abreviado se formaliza con la firma de aceptación de la adjudicación. «No se requiere formalización» es falso."
+  ]
+ },
+ "au-15-024": {
+  "razona": [
+   "Suministros y servicios en el abreviado: inferior a 60.000.",
+   "80.000 es el de obras, 140.000 es el del simplificado, y 100.000 no es de este artículo."
+  ],
+  "truco": [
+   "Mira el contrato: obras 80, resto 60. El 140 es del simplificado normal."
+  ]
+ },
+ "au-15-025": {
+  "razona": [
+   "Obras en el abreviado: plazo de 10 días hábiles desde el día siguiente a la publicación en el perfil.",
+   "Las otras opciones, 26, 20 y 15, son plazos naturales de otros procedimientos."
+  ],
+  "truco": [
+   "Si ves «hábiles» en el 159, estás en el abreviado."
+  ]
+ },
+ "of-05-001": {
+  "razona": [
+   "El 159.4.b dice que no procede la garantía provisional. Es la buena.",
+   "El plazo de 30 días hábiles no existe, el anuncio no tiene que ir al BOE y no se exige clasificación."
+  ],
+  "truco": [
+   "En el simplificado, el anuncio solo tiene que ir al perfil de contratante. El BOE puede ser opcional."
+  ]
+ },
+ "of-05-002": {
+  "razona": [
+   "Abreviado en suministros bajo 60.000: se exime de acreditar solvencia.",
+   "Las otras opciones hablan de garantía definitiva o de clasificación, y en el abreviado no hay ninguna de las dos."
+  ],
+  "truco": [
+   "Abreviado: sin solvencia que acreditar, sin definitiva, sin clasificación."
+  ]
+ },
+ "of-05-003": {
+  "razona": [
+   "Para el abreviado, comprueba tres cosas en cada opción: valor (60.000 o 80.000), solo fórmulas y que no sea prestación intelectual.",
+   "La opción buena es servicios de 30.000 con solo fórmulas. Las demás fallan en valor."
+  ],
+  "truco": [
+   "Tres filtros del abreviado: valor inferior, solo fórmulas, nada intelectual. Si falla uno, no entra."
+  ]
+ },
+ "of-05-006": {
+  "razona": [
+   "Plazo del simplificado normal en obras: 20 días naturales, desde el día siguiente a la publicación.",
+   "«No podrá ser superior» es una trampa: son plazos mínimos."
+  ],
+  "truco": [
+   "Plazos mínimos, nunca máximos. Lo que no puede es ser inferior."
+  ]
+ },
+ "of-05-007": {
+  "razona": [
+   "Un proyecto de arquitectura es prestación intelectual, y en estas el juicio de valor puede llegar al 45 %.",
+   "Con un 40 % de juicio de valor, sigue cabiendo el simplificado."
+  ],
+  "truco": [
+   "Cuando veas arquitectura o ingeniería, piensa en prestación intelectual y cambia 25 por 45."
+  ]
+ },
+ "of-05-008": {
+  "razona": [
+   "Obra de 79.000 con 20 % de juicio de valor: cabe el simplificado normal (hasta 2.000.000 y 25 %).",
+   "El abreviado no, porque tiene juicio de valor."
+  ],
+  "truco": [
+   "El abreviado tiene cero juicio de valor. Un 20 % te saca del abreviado, pero te deja en el simplificado normal."
+  ]
+ },
+ "of-05-009": {
+  "razona": [
+   "Precio único, 15 días desde el siguiente a la apertura de las proposiciones.",
+   "No cuentan desde el final de la presentación ni desde la publicación."
+  ],
+  "truco": [
+   "Si preguntan por adjudicar, el punto de partida es la apertura."
+  ]
+ },
+ "of-05-011": {
+  "razona": [
+   "Varios criterios: 2 meses desde la apertura, salvo que el PCAP fije otro.",
+   "15 o 20 días son plazos de precio único o de otras fases."
+  ],
+  "truco": [
+   "Precio único, 15 días. Varios criterios, 2 meses."
+  ]
+ },
+ "of-05-013": {
+  "razona": [
+   "La opción buena es la de dos meses con pluralidad de criterios.",
+   "Las de 15 y 10 días mezclan el precio único con cifras que no existen."
+  ],
+  "truco": [
+   "Dos plazos de adjudicación: 15 días y 2 meses. El 10 y el 20 no existen."
+  ]
+ },
+ "of-05-016": {
+  "razona": [
+   "Un servicio de asistencia técnica entra en el simplificado si su valor estimado es inferior a 140.000.",
+   "El 80.000 es del abreviado en obras, y 216.000 es el umbral SARA para otras entidades."
+  ],
+  "truco": [
+   "Servicios y suministros por la AGE: 140.000 como techo del simplificado."
+  ]
+ }
+}

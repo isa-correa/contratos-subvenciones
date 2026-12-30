@@ -1,0 +1,75 @@
+# Lote 04: nulidad y anulabilidad, arts. 39 y 40 (truco M-V-M del profe)
+@au-05-009
+r: Se pide la causa de nulidad. Primero clasifica cada opción. Ventajas por haber contratado antes, incumplir los requisitos de modificación y encargos a medios propios sin requisitos suenan a las tres típicas de anulabilidad.
+r: Eso deja la carencia de crédito, que es causa de nulidad de pleno derecho (39.2.b), salvo en emergencia.
+t: Truco M-V-M del profe. Las tres causas específicas de anulabilidad son Modificación incumplida, Ventajas injustificadas y Medio propio irregular. Si la opción es una de las tres, es anulable; si no, y no es la cláusula general, es nulidad.
+t: Falta de crédito = nula, salvo emergencia (la emergencia actúa primero y regulariza después).
+@au-05-015
+r: Para este tipo de pregunta pasa cada causa por el filtro M-V-M. La falta de crédito no es ni Modificación, ni Ventajas, ni Medio propio.
+r: Así que es nulidad, no anulabilidad. Y la salvedad de emergencia tiene sentido: ahí se contrata sin tramitar expediente.
+t: M-V-M: si no es ninguna de las tres, tira a nulidad.
+@au-05-016
+r: Lee qué describe la opción: una cláusula que da ventaja a quien ya contrató antes con la Administración. Es la V de M-V-M.
+r: Por eso es anulabilidad de derecho administrativo (40.b), no nulidad.
+t: V de Ventajas. Tienes un truco visual: contratar antes no debe dar premio, y si lo da, el contrato es anulable, no nulo.
+@of-02-016
+r: La falta de solvencia no encaja en M-V-M: no es una modificación, ni una ventaja, ni un medio propio.
+r: Por tanto va a nulidad. El 39.2.a recoge la falta de capacidad, de solvencia o la prohibición de contratar.
+t: Quien no puede contratar (sin capacidad, sin solvencia, con prohibición) hace nulo el contrato. Piénsalo así: ni siquiera estaba habilitado para jugar.
+@of-02-017
+r: Formalizar con un recurso especial pendiente es saltarse la suspensión automática. No es M, V ni M.
+r: Por eso es nulidad (39.2.e).
+t: La suspensión del recurso es sagrada: formalizar saltándosela es nulo. Es la excepción del acuerdo marco y SDA la que sí permite seguir.
+@of-02-018
+r: Falta de crédito no es de M-V-M, es nulidad. Descarta además la opción que añade «salvo urgencia»: la salvedad es solo la emergencia.
+r: Urgencia y emergencia no son lo mismo. La urgencia acelera el procedimiento y la emergencia lo salta.
+t: Salvedad de la nulidad por falta de crédito: solo emergencia. Nunca urgencia.
+@of-02-020
+r: Sin anuncio de licitación publicado cuando es preceptivo, el contrato nace sin competencia. No es M-V-M, así que es nulidad.
+t: Falta de publicidad del anuncio = nulo (39.2.c). Imagínate una oposición que no se anuncia: no vale.
+@vo-02-005
+r: Sin publicar el anuncio de licitación no hay competencia posible. No es M-V-M: nulidad.
+t: Regla para razonar: lo que impide que otros concurran vicia desde el origen, y por eso es nulidad.
+@vo-02-006
+r: Incumplir los requisitos de modificación (204 y 205) es la M de M-V-M: anulabilidad de derecho administrativo.
+t: M de Modificación: anulable, no nula.
+@vo-02-007
+r: Falta de solvencia económica: no es M, V ni M, así que es nulidad (39.2.a).
+t: Sin solvencia no podías contratar, y esa falta de aptitud hace nulo el contrato.
+@vo-06-018
+r: Incumplir los requisitos de los arts. 204 y 205 sobre modificación: la M de M-V-M, anulabilidad.
+t: Si ves 204 y 205 junto a invalidez, piensa M de M-V-M.
+@vo-09-002
+r: Busca la opción que sea causa de nulidad. Descarta ventajas por contratar antes (V) y encargos a medios propios (M): son de anulabilidad.
+r: Quedan dos parecidas sobre falta de crédito; la buena es la que mantiene la salvedad de emergencia.
+t: Cuando dos opciones casi iguales difieren en una salvedad, pregúntate cuál recoge la excepción real: aquí la emergencia.
+@vo-09-003
+r: Se pide una causa de anulabilidad. La opción con ventajas por haber contratado antes es la V de M-V-M.
+r: No vale remitirse al art. 47 de la Ley 39/2015, porque la LCSP tiene lista propia.
+t: V de Ventajas y listo. La cláusula general sobre infracciones del ordenamiento también es anulabilidad.
+@pr-13-005
+r: Se pide la que NO es de nulidad. Busca la que sea de anulabilidad: la modificación incumplida es la M de M-V-M.
+r: Las otras (sin publicidad, formalizar sin respetar la suspensión, falta de capacidad) son nulidad.
+t: Si te piden «la que no es nulidad», busca la M, la V o el medio propio.
+@pr-13-006
+r: Se pide la anulabilidad. De las cuatro solo una es V de ventajas por contratar antes.
+r: Prescindir del procedimiento, prohibición de contratar e incompetencia manifiesta son nulidad.
+t: Anulable = M-V-M. Todo lo demás grave, nulo.
+@pr-13-007
+r: Carencia de crédito: nulidad, y la salvedad es la emergencia. Las opciones con urgencia o con «en todo caso» fallan.
+t: «Urgencia o emergencia» es la trampa. Solo la emergencia salva.
+@pr-14-012
+r: Pregunta por la anulabilidad en un contrato de limpieza. Pasa cada opción por M-V-M: los pliegos que dan ventajas a quien contrató antes son la V.
+r: Prohibición de contratar, falta de publicidad y falta de crédito son de nulidad.
+t: Pliegos con ventajas por contratar antes: anulables.
+@pr-22-033
+r: TRAGSA incumple el porcentaje mínimo de actividad del art. 32. Eso es incumplir los requisitos de medio propio: la M final de M-V-M.
+r: Anulabilidad de derecho administrativo (40.c).
+t: Medio propio irregular, anulable. Piensa en los requisitos del art. 32 como el carnet: sin él, el encargo se puede anular.
+@pr-27-015
+r: Encargos a medios propios sin cumplir los requisitos de su condición: M de Medio propio. Anulabilidad.
+t: M-V-M entero: Modificación, Ventajas, Medio propio.
+@pr-61-003
+r: El PCAP da ventajas por haber contratado antes con la Administración: V de M-V-M, anulabilidad (40.b).
+r: No se puede valorar como mérito la experiencia previa con las Administraciones para dar ventaja.
+t: Contratar antes no es mérito automático: dar ventaja por ello vicia el contrato (anulable).

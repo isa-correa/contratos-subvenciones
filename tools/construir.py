@@ -46,6 +46,8 @@ for p in D["preguntas"]:
 for p in D["preguntas"]:
     if p["id"] not in R and clave(p) in primera:
         R[p["id"]] = R[primera[clave(p)]]
+        if primera[clave(p)] in AJUSTES:  # la repetida hereda también los ajustes («razona», «truco», «en_clase»)
+            AJUSTES[p["id"]] = AJUSTES[primera[clave(p)]]
 salida = []
 for p in D["preguntas"]:
     r = R.get(p["id"])

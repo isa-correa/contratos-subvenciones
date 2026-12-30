@@ -368,6 +368,12 @@ def main():
         f.write("window.ESQ_PREG = " + json.dumps(por_pregunta, ensure_ascii=False) + ";\n")
     total = sum(1 for r in respuestas().values() if r.get("bloque", "").startswith("lcsp-"))
     print("esquemas:", len(catalogo), "· preguntas LCSP con esquema:", len(por_pregunta), "de", total)
+    # Segunda pasada: esquemas por contenido (procedimientos y tipos de contrato). Parte de lo que acaba de salir por artículo.
+    base = os.path.join(RAIZ, "tools", "esq_articulos.json")
+    if os.path.exists(base): os.remove(base)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import vincular_contratos
+    vincular_contratos.main()
     sin = [e for e in catalogo if not any(e in v for v in por_pregunta.values())]
     print("esquemas sin ninguna pregunta:", sin)
 
