@@ -1,0 +1,67 @@
+# Lote 47: contrato menor, art. 118 (reescrito a mano)
+@vo-04-008
+r: Primero el tipo: un contrato menor de obras tiene un valor estimado inferior a 40.000 y una duración no superior a un año, sin prórroga.
+r: Cifra justa: «inferior a 40.000», así que 40.000 justos NO es menor. Los 15.000 son para suministros y servicios.
+t: Obras: 40.000. Suministros y servicios: 15.000. Siempre «inferior».
+@vo-04-009
+r: En los contratos menores el expediente exige el informe del órgano de contratación que motive la necesidad del contrato.
+r: Además, hay que añadir el presupuesto de las obras y, si hace falta, el proyecto. No se exige declaración de urgencia.
+t: Menor: informe motivado y poco más.
+@vo-11-004
+r: Menores: valor estimado inferior a 40.000 en obras (e inferior a 15.000 en suministros y servicios). El valor estimado, no el presupuesto.
+r: Cifra justa: con «inferior», 40.000 justos queda fuera.
+t: Valor estimado, y siempre «inferior».
+@pr-23-007
+r: Se pide el que NO es menor. La redacción de un proyecto es un servicio: 18.000 supera los 15.000, así que no puede ser menor.
+r: Una reparación de obra de 39.500 sí, y los suministros y servicios de 14.500 y 14.900 también.
+t: Servicio o suministro: menos de 15.000. Obra: menos de 40.000.
+@pr-23-008
+r: La rampa es una obra de 18.000: inferior a 40.000, así que puede ser menor.
+r: La reforma de 40.000 justos no (no es inferior), y los microscopios de 15.000 justos tampoco. La reparación de un equipo es un servicio de 18.000: supera 15.000.
+t: En obras caben cifras altas; en servicios y suministros, la mitad de la mitad.
+@pr-23-009
+r: Se pide lo que NO hay que incorporar. En obras menores que no afectan a la estabilidad, el informe de la oficina de supervisión no es necesario.
+r: Sí hay que añadir el informe del órgano de contratación, el presupuesto de las obras y la aprobación del gasto con la factura.
+t: Menor de obras: sin supervisión si no toca la estructura.
+@pr-25-018
+r: Máximo del menor de arreglo de la puerta (obra): 39.999,99. Es el último céntimo antes de los 40.000.
+r: Cifra justa: 40.000 justos NO vale.
+t: El máximo del menor siempre es la cifra menos un céntimo.
+@pr-27-028
+r: Los menores de suministro tienen valor estimado inferior a 15.000. Los de obra son inferiores a 40.000, no «iguales o inferiores».
+r: En servicios, el umbral es 15.000, pero «inferior»: la opción con «igual o inferior» falla, y la de dirección facultativa es un servicio, así que su cifra es 15.000.
+t: «Inferior»: la cifra exacta nunca es menor.
+@pr-39-005
+r: Servicio de 20.000 con criterios de juicio de valor del 35 %. El menor ya no cabe (supera 15.000).
+r: El supersimplificado no admite juicio de valor, y el simplificado solo hasta un 25 % (45 % en servicios intelectuales). Con 35 % hay que ir al abierto.
+t: Juicio de valor por encima del 25 %: abierto ordinario.
+@pr-40-001
+r: Obras de 35.500 con solo el precio como criterio: inferior a 40.000, así que puede ser menor y es lo más rápido.
+t: Obra por debajo de 40.000: menor.
+@pr-42-001
+r: Servicio de 14.875: inferior a 15.000, así que puede ser menor, que es lo más ágil.
+t: Servicio menor de 15.000.
+@pr-42-004
+r: Obras de 80.000: superan los 40.000 del menor, pero son inferiores a 2.000.000. El más ágil es el abierto simplificado.
+r: El supersimplificado llega a 80.000 en obras según los apuntes, pero la duración condiciona: la clave elige el simplificado.
+t: Entre el menor y los 2 millones, simplificado.
+@pr-42-006
+r: Servicio con juicio de valor del 10 % (menos del 25 %): puede ir por abierto simplificado si el valor estimado es inferior a 140.000.
+r: Cifra justa: «inferior a 140.000», así que 140.000 justos NO. El menor con 17.000 no vale (supera 15.000). Y SARA de la AGE empieza en 140.000, no en 216.000.
+t: Simplificado: debajo de 140.000.
+@pr-53-018
+r: Servicio menor: máximo 14.999,99. Lo exacto, 15.000, no es inferior.
+t: Menos un céntimo.
+@pr-61-025
+r: Un contrato de ciberseguridad de valor bajo puede tramitarse por el supersimplificado y también como menor: ambas vías caben.
+t: Menor y supersimplificado conviven por debajo de 15.000.
+@pr-61-028
+r: Menor de servicios: valor estimado máximo 14.999,99. 15.000 justos no es menor.
+t: Servicios: menos de 15.000.
+@pr-65-013
+r: Pintar una fachada es una obra de importe menor: cabe contrato menor, y hay que añadir el presupuesto de las obras.
+r: Su duración nunca supera un año y no hay que publicar anuncio de licitación.
+t: Menor de obras: presupuesto sí, anuncio no.
+@pr-65-014
+r: El expediente necesita el informe del órgano de contratación que justifique motivadamente la necesidad del contrato y que no se alteró el objeto para eludir umbrales.
+t: Menor: informe motivado y anti-fraccionamiento.
