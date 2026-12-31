@@ -1,0 +1,99 @@
+# Lote 68: suministro, servicios, órganos de contratación, mesa y registros, arts. 306 a 337 (reescrito a mano)
+@au-23-007
+r: En suministros, el desistimiento antes de empezar, o suspender el inicio por causa de la Administración, es causa de resolución si dura más de cuatro meses desde la fecha de entrega.
+r: Cifra justa: «superior a cuatro meses»: cuatro justos no basta. El pliego puede fijar un plazo menor.
+t: Antes de empezar: cuatro meses. Empezado: ocho.
+@au-23-008
+r: Una vez iniciada la ejecución del suministro, la suspensión por la Administración es causa de resolución si supera ocho meses.
+r: Cifra justa: «superior a ocho meses»: ocho justos no basta.
+t: Empezado: ocho meses.
+@au-23-014
+r: Los cursos de formación del personal público dados por personas físicas quedan fuera de la LCSP en preparación y adjudicación.
+t: Cursos con profesor: sin preparación ni adjudicación.
+@au-25-006
+r: Inscribir los datos de aptitud de los empresarios es la función del Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público.
+t: ROLECSP: aptitud.
+@au-25-014
+r: El Registro Oficial de Licitadores y Empresas Clasificadas depende del Ministerio de Hacienda.
+t: ROLECSP: Hacienda.
+@of-07-008
+r: Suspender el inicio del suministro por causa de la Administración durante seis meses permite resolver, porque supera cuatro meses.
+t: Antes de empezar, más de cuatro meses.
+@pr-51-012
+r: Se pide lo que NO es especialidad. En estos contratos no puede autorizarse la cesión (art. 310.2).
+r: Sí son especialidades: no se aplican la preparación y adjudicación, hay pago anticipado y basta el nombramiento para acreditar su existencia.
+t: Cursos: no se cede.
+@pr-51-013
+r: Servicio ya iniciado: la suspensión permite resolver cuando supera ocho meses. Del 1 de marzo al 1 de octubre son siete, así que no procede resolver.
+r: Cifra justa: «superior a ocho meses».
+t: Empezado: ocho meses.
+@pr-51-014
+r: Si se resuelve el contrato de servicios complementario por resolverse el principal, el contratista cobra el 3 % del precio de adjudicación: 3 % de 150.000 son 4.500.
+t: Complementario resuelto: 3 % del precio.
+@pr-52-001
+r: En un Ministerio, órganos de contratación son el ministro y los secretarios de Estado, en sus competencias.
+t: Ministro y secretarios de Estado.
+@pr-52-002
+r: Un servicio común a dos secretarías de Estado corresponde al ministro, salvo que lo tenga atribuido la Junta de Contratación.
+t: Común: ministro.
+@pr-52-003
+r: En un organismo autónomo, órgano de contratación es su presidente o director, salvo norma específica.
+t: OOAA: su presidente.
+@pr-52-004
+r: Necesita autorización del Consejo de Ministros un sistema dinámico de valor estimado igual o superior a 12.000.000.
+r: Cifra justa: «igual o superior a 12 millones»: 12.000.000 justos sí. Las obras de 10 millones, no.
+t: Consejo de Ministros: 12 millones o más.
+@pr-52-005
+r: La autorización del Consejo de Ministros se obtiene antes de aprobar el expediente de contratación y no implica la aprobación del gasto.
+t: Antes del expediente, sin gasto.
+@pr-52-007
+r: La mesa es potestativa en el negociado sin publicidad y en el abierto simplificado del art. 159.6 (el supersimplificado).
+t: Mesa: potestativa en negociado sin publicidad y supersimplificado.
+@pr-52-008
+r: Se pide lo que NO hace la mesa. Rechazar una oferta anormal lo acuerda el órgano de contratación, no la mesa: la mesa solo propone.
+r: La mesa califica documentación, valora y propone la adjudicación.
+t: Mesa propone; órgano decide.
+@pr-52-009
+r: Se pide la INCORRECTA. Los funcionarios interinos solo forman parte de la mesa si no hay funcionarios de carrera con suficiente cualificación.
+t: Interino: solo si faltan funcionarios de carrera.
+@pr-52-012
+r: Se remite al Tribunal de Cuentas copia de la formalización de servicios con precio de adjudicación superior a 150.000: 180.000 supera el umbral.
+r: Cifra justa: «superior a 150.000».
+t: Tribunal de Cuentas: obras 600.000, suministros 450.000, servicios y otros 150.000.
+@pr-53-004
+r: En un organismo autónomo, quien contrata es su director.
+t: OOAA: director.
+@pr-53-016
+r: En desistimiento de un contrato de servicios, el contratista cobra el 6 % de los servicios dejados de prestar: 6 % de 48.000 son 2.880.
+t: 6 % de lo que queda.
+@pr-62-046
+r: En suministros, la suspensión acordada por la Administración con la ejecución iniciada es causa de resolución si supera ocho meses.
+t: Empezado: ocho meses.
+@pr-62-052
+r: En estos cursos con personas físicas no se aplica la Ley en preparación y adjudicación.
+t: Sin preparación ni adjudicación.
+@pr-62-053
+r: Si se resuelve el contrato complementario por resolverse el principal, el contratista cobra el 3 % del precio de adjudicación, IVA excluido.
+t: 3 % del precio.
+@pr-62-055
+r: Es órgano de contratación el director general del INSS (una entidad gestora), no un subsecretario ni el Consejo de Ministros.
+t: Entidades gestoras: su director.
+@pr-62-056
+r: La mesa es potestativa en el abierto simplificado del art. 159.6. En diálogo y negociación es obligatoria.
+t: Supersimplificado: mesa opcional.
+@pr-62-057
+r: La autorización del Consejo de Ministros se obtiene antes de aprobar el expediente de contratación (art. 324.2).
+r: No es a partir de un PBL de 12 millones, sino de un valor estimado igual o superior.
+t: Antes del expediente.
+@pr-62-058
+r: Se envía al Tribunal de Cuentas dentro de los tres meses siguientes a la formalización.
+t: Tres meses desde formalizar.
+@pr-62-059
+r: Un contrato administrativo especial con precio de adjudicación superior a 150.000 debe enviarse al Tribunal de Cuentas.
+t: Especiales y servicios: más de 150.000.
+@pr-62-060
+r: El Registro Oficial de Licitadores y Empresas Clasificadas depende del Ministerio de Hacienda.
+t: ROLECSP: Hacienda.
+@pr-66-061
+r: Se pide lo INCORRECTO. La mesa no adjudica: propone al órgano de contratación, que adjudica.
+t: La mesa propone.

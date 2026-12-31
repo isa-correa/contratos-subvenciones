@@ -1,0 +1,250 @@
+{
+ "au-23-007": {
+  "razona": [
+   "En suministros, el desistimiento antes de empezar, o suspender el inicio por causa de la Administración, es causa de resolución si dura más de cuatro meses desde la fecha de entrega.",
+   "Cifra justa: «superior a cuatro meses»: cuatro justos no basta. El pliego puede fijar un plazo menor."
+  ],
+  "truco": [
+   "Antes de empezar: cuatro meses. Empezado: ocho."
+  ]
+ },
+ "au-23-008": {
+  "razona": [
+   "Una vez iniciada la ejecución del suministro, la suspensión por la Administración es causa de resolución si supera ocho meses.",
+   "Cifra justa: «superior a ocho meses»: ocho justos no basta."
+  ],
+  "truco": [
+   "Empezado: ocho meses."
+  ]
+ },
+ "au-23-014": {
+  "razona": [
+   "Los cursos de formación del personal público dados por personas físicas quedan fuera de la LCSP en preparación y adjudicación."
+  ],
+  "truco": [
+   "Cursos con profesor: sin preparación ni adjudicación."
+  ]
+ },
+ "au-25-006": {
+  "razona": [
+   "Inscribir los datos de aptitud de los empresarios es la función del Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público."
+  ],
+  "truco": [
+   "ROLECSP: aptitud."
+  ]
+ },
+ "au-25-014": {
+  "razona": [
+   "El Registro Oficial de Licitadores y Empresas Clasificadas depende del Ministerio de Hacienda."
+  ],
+  "truco": [
+   "ROLECSP: Hacienda."
+  ]
+ },
+ "of-07-008": {
+  "razona": [
+   "Suspender el inicio del suministro por causa de la Administración durante seis meses permite resolver, porque supera cuatro meses."
+  ],
+  "truco": [
+   "Antes de empezar, más de cuatro meses."
+  ]
+ },
+ "pr-51-012": {
+  "razona": [
+   "Se pide lo que NO es especialidad. En estos contratos no puede autorizarse la cesión (art. 310.2).",
+   "Sí son especialidades: no se aplican la preparación y adjudicación, hay pago anticipado y basta el nombramiento para acreditar su existencia."
+  ],
+  "truco": [
+   "Cursos: no se cede."
+  ]
+ },
+ "pr-51-013": {
+  "razona": [
+   "Servicio ya iniciado: la suspensión permite resolver cuando supera ocho meses. Del 1 de marzo al 1 de octubre son siete, así que no procede resolver.",
+   "Cifra justa: «superior a ocho meses»."
+  ],
+  "truco": [
+   "Empezado: ocho meses."
+  ]
+ },
+ "pr-51-014": {
+  "razona": [
+   "Si se resuelve el contrato de servicios complementario por resolverse el principal, el contratista cobra el 3 % del precio de adjudicación: 3 % de 150.000 son 4.500."
+  ],
+  "truco": [
+   "Complementario resuelto: 3 % del precio."
+  ]
+ },
+ "pr-52-001": {
+  "razona": [
+   "En un Ministerio, órganos de contratación son el ministro y los secretarios de Estado, en sus competencias."
+  ],
+  "truco": [
+   "Ministro y secretarios de Estado."
+  ]
+ },
+ "pr-52-002": {
+  "razona": [
+   "Un servicio común a dos secretarías de Estado corresponde al ministro, salvo que lo tenga atribuido la Junta de Contratación."
+  ],
+  "truco": [
+   "Común: ministro."
+  ]
+ },
+ "pr-52-003": {
+  "razona": [
+   "En un organismo autónomo, órgano de contratación es su presidente o director, salvo norma específica."
+  ],
+  "truco": [
+   "OOAA: su presidente."
+  ]
+ },
+ "pr-52-004": {
+  "razona": [
+   "Necesita autorización del Consejo de Ministros un sistema dinámico de valor estimado igual o superior a 12.000.000.",
+   "Cifra justa: «igual o superior a 12 millones»: 12.000.000 justos sí. Las obras de 10 millones, no."
+  ],
+  "truco": [
+   "Consejo de Ministros: 12 millones o más."
+  ]
+ },
+ "pr-52-005": {
+  "razona": [
+   "La autorización del Consejo de Ministros se obtiene antes de aprobar el expediente de contratación y no implica la aprobación del gasto."
+  ],
+  "truco": [
+   "Antes del expediente, sin gasto."
+  ]
+ },
+ "pr-52-007": {
+  "razona": [
+   "La mesa es potestativa en el negociado sin publicidad y en el abierto simplificado del art. 159.6 (el supersimplificado)."
+  ],
+  "truco": [
+   "Mesa: potestativa en negociado sin publicidad y supersimplificado."
+  ]
+ },
+ "pr-52-008": {
+  "razona": [
+   "Se pide lo que NO hace la mesa. Rechazar una oferta anormal lo acuerda el órgano de contratación, no la mesa: la mesa solo propone.",
+   "La mesa califica documentación, valora y propone la adjudicación."
+  ],
+  "truco": [
+   "Mesa propone; órgano decide."
+  ]
+ },
+ "pr-52-009": {
+  "razona": [
+   "Se pide la INCORRECTA. Los funcionarios interinos solo forman parte de la mesa si no hay funcionarios de carrera con suficiente cualificación."
+  ],
+  "truco": [
+   "Interino: solo si faltan funcionarios de carrera."
+  ]
+ },
+ "pr-52-012": {
+  "razona": [
+   "Se remite al Tribunal de Cuentas copia de la formalización de servicios con precio de adjudicación superior a 150.000: 180.000 supera el umbral.",
+   "Cifra justa: «superior a 150.000»."
+  ],
+  "truco": [
+   "Tribunal de Cuentas: obras 600.000, suministros 450.000, servicios y otros 150.000."
+  ]
+ },
+ "pr-53-004": {
+  "razona": [
+   "En un organismo autónomo, quien contrata es su director."
+  ],
+  "truco": [
+   "OOAA: director."
+  ]
+ },
+ "pr-53-016": {
+  "razona": [
+   "En desistimiento de un contrato de servicios, el contratista cobra el 6 % de los servicios dejados de prestar: 6 % de 48.000 son 2.880."
+  ],
+  "truco": [
+   "6 % de lo que queda."
+  ]
+ },
+ "pr-62-046": {
+  "razona": [
+   "En suministros, la suspensión acordada por la Administración con la ejecución iniciada es causa de resolución si supera ocho meses."
+  ],
+  "truco": [
+   "Empezado: ocho meses."
+  ]
+ },
+ "pr-62-052": {
+  "razona": [
+   "En estos cursos con personas físicas no se aplica la Ley en preparación y adjudicación."
+  ],
+  "truco": [
+   "Sin preparación ni adjudicación."
+  ]
+ },
+ "pr-62-053": {
+  "razona": [
+   "Si se resuelve el contrato complementario por resolverse el principal, el contratista cobra el 3 % del precio de adjudicación, IVA excluido."
+  ],
+  "truco": [
+   "3 % del precio."
+  ]
+ },
+ "pr-62-055": {
+  "razona": [
+   "Es órgano de contratación el director general del INSS (una entidad gestora), no un subsecretario ni el Consejo de Ministros."
+  ],
+  "truco": [
+   "Entidades gestoras: su director."
+  ]
+ },
+ "pr-62-056": {
+  "razona": [
+   "La mesa es potestativa en el abierto simplificado del art. 159.6. En diálogo y negociación es obligatoria."
+  ],
+  "truco": [
+   "Supersimplificado: mesa opcional."
+  ]
+ },
+ "pr-62-057": {
+  "razona": [
+   "La autorización del Consejo de Ministros se obtiene antes de aprobar el expediente de contratación (art. 324.2).",
+   "No es a partir de un PBL de 12 millones, sino de un valor estimado igual o superior."
+  ],
+  "truco": [
+   "Antes del expediente."
+  ]
+ },
+ "pr-62-058": {
+  "razona": [
+   "Se envía al Tribunal de Cuentas dentro de los tres meses siguientes a la formalización."
+  ],
+  "truco": [
+   "Tres meses desde formalizar."
+  ]
+ },
+ "pr-62-059": {
+  "razona": [
+   "Un contrato administrativo especial con precio de adjudicación superior a 150.000 debe enviarse al Tribunal de Cuentas."
+  ],
+  "truco": [
+   "Especiales y servicios: más de 150.000."
+  ]
+ },
+ "pr-62-060": {
+  "razona": [
+   "El Registro Oficial de Licitadores y Empresas Clasificadas depende del Ministerio de Hacienda."
+  ],
+  "truco": [
+   "ROLECSP: Hacienda."
+  ]
+ },
+ "pr-66-061": {
+  "razona": [
+   "Se pide lo INCORRECTO. La mesa no adjudica: propone al órgano de contratación, que adjudica."
+  ],
+  "truco": [
+   "La mesa propone."
+  ]
+ }
+}

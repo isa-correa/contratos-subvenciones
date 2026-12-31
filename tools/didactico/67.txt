@@ -1,0 +1,119 @@
+# Lote 67: acuerdo marco, contratación centralizada y obras (proyecto, replanteo, certificaciones, vicios), arts. 219 a 245 (reescrito a mano)
+@pr-47-002
+r: Un acuerdo marco dura como máximo cuatro años, salvo casos excepcionales justificados.
+r: Cifra justa: «no podrá exceder de cuatro años»: cuatro justos sí cabe.
+t: Marco: 4 años.
+@pr-47-003
+r: Los contratos basados solo se pueden celebrar con las empresas que fueron parte del acuerdo marco desde el origen. Una empresa nueva no puede entrar después.
+t: Marco cerrado: quien está dentro, desde el principio.
+@pr-47-004
+r: Si el acuerdo marco con varias empresas no fija todos los términos, los contratos basados se adjudican invitando a una nueva licitación a las empresas del marco.
+t: Términos incompletos: se compite entre ellas.
+@pr-47-005
+r: Si el marco con varias empresas fija todos los términos, los basados se adjudican con o sin nueva licitación.
+t: Todo definido: a elegir; incompleto: nueva licitación.
+@pr-47-006
+r: El contrato basado se rige por el art. 29, no por la vigencia del marco. En servicios de prestación sucesiva, hasta cinco años con prórrogas.
+t: Basado: su propia duración.
+@pr-48-007
+r: El replanteo del proyecto comprueba la realidad geométrica de la obra, la disponibilidad de terrenos y los supuestos básicos del proyecto.
+t: Replanteo: lo básico del proyecto en el terreno.
+@pr-48-008
+r: En obras hidráulicas, de transporte y de carreteras se dispensa la disponibilidad previa de terrenos.
+t: Hidráulicas, transporte y carreteras: sin terrenos previos.
+@pr-48-009
+r: Se contrata conjuntamente proyecto y obra cuando hay dificultades técnicas que exigen soluciones con medios propios de las empresas.
+t: Solo por razones técnicas.
+@pr-48-010
+r: En proyecto y obra conjuntos, la ejecución exige haber supervisado, aprobado y replanteado el proyecto.
+t: Tres pasos antes de ejecutar.
+@pr-48-011
+r: Si se contrata conjuntamente proyecto y obra, la Administración debe redactar antes un anteproyecto o documento similar.
+t: Conjunto: antes, anteproyecto.
+@pr-49-001
+r: La ejecución del contrato de obras comienza con el acta de comprobación del replanteo.
+t: Acta de replanteo: arranque.
+@pr-49-002
+r: La comprobación del replanteo se hace en el plazo del contrato, como máximo un mes desde la formalización, salvo casos excepcionales.
+r: Cifra justa: «un mes», el día final aún vale.
+t: Un mes desde la formalización.
+@pr-49-004
+r: La certificación mensual se expide en los diez primeros días naturales del mes siguiente. Octubre se certifica en los diez primeros días naturales de noviembre.
+t: Mensual: del 1 al 10 del mes siguiente.
+@pr-49-005
+r: Se pide la INCORRECTA. Abonar la certificación no supone recepción de conformidad: es un pago a cuenta, sujeto a rectificaciones.
+t: Certificar y pagar no es recibir.
+@pr-50-007
+r: El contratista responde de vicios ocultos durante quince años desde la recepción de las obras.
+t: 15 años, desde la recepción.
+@pr-50-009
+r: Se pide lo que NO es causa específica. La suspensión de las obras por la Administración se resuelve a los ocho meses, no a los seis.
+t: Suspensión de obras: ocho meses.
+@pr-50-015
+r: La suspensión de obras ya iniciadas permite resolver si dura más de ocho meses. Desde el 10 de febrero, ocho meses son el 10 de octubre: se supera el 11 de octubre.
+r: Cifra justa: «superior a ocho meses»: el 10 de octubre justo no basta.
+t: Más de ocho meses.
+@pr-51-011
+r: No pueden contratarse conjuntamente la dirección de obra y su ejecución. Sí cabe contratar proyecto y obra, o proyecto y dirección.
+t: Quien dirige no es quien ejecuta.
+@pr-53-019
+r: Por debajo de 500.000 el informe de supervisión es facultativo, salvo obras que afecten a la estabilidad, seguridad o estanqueidad.
+r: Cifra justa: «igual o superior a 500.000» sería obligatorio.
+t: Supervisión: 500.000, o afecta a la estructura.
+@pr-53-020
+r: El replanteo del proyecto se hace una vez aprobado el proyecto y antes de aprobar el expediente de contratación.
+t: Primero aprobar el proyecto, luego replantear.
+@pr-53-023
+r: La ejecución empieza con el acta de comprobación del replanteo, como máximo un mes desde la formalización (20 de marzo de 2026).
+t: Acta, no replanteo.
+@pr-53-024
+r: La certificación se expide en los diez primeros días del mes siguiente y se abona dentro de los treinta días siguientes a su aprobación.
+t: Expide en diez, paga en treinta.
+@pr-53-030
+r: Los vicios ocultos se responden quince años, contados desde la recepción de las obras (28 de diciembre de 2026).
+t: 15 años desde la recepción.
+@pr-62-017
+r: Un acuerdo marco no puede exceder de cuatro años, salvo casos excepcionales debidamente justificados.
+t: Cuatro, con excepción.
+@pr-62-018
+r: Declara la contratación centralizada el Ministro de Hacienda.
+t: Declara Hacienda.
+@pr-62-019
+r: El órgano de contratación del sistema estatal es la Junta de Contratación Centralizada.
+t: Centralizada, junta centralizada.
+@pr-62-021
+r: Si el marco con varias empresas fija todos los términos, se adjudican con o sin nueva licitación.
+t: Todo fijado: con o sin licitación.
+@pr-62-022
+r: El proyecto de obras sigue el orden PESAR: elaboración, supervisión, aprobación y replanteo.
+t: Elaborar, supervisar, aprobar, replantear.
+@pr-62-025
+r: Contratar por separado proyecto y obra es la regla general. La contratación conjunta es excepcional.
+t: Separado, la regla.
+@pr-62-026
+r: Bajo 500.000, el informe de supervisión es facultativo, salvo que se afecte a estabilidad, seguridad o estanqueidad.
+t: Supervisión: facultativa salvo estructura.
+@pr-62-027
+r: El replanteo del proyecto se hace tras aprobar el proyecto de obras.
+t: Replanteo tras aprobar.
+@pr-62-028
+r: La comprobación del replanteo se hace en el plazo del contrato, que no puede superar un mes desde la formalización.
+t: Un mes desde la formalización.
+@pr-62-029
+r: La ejecución del contrato de obras empieza con el acta de comprobación del replanteo.
+t: Acta: arranque.
+@pr-62-030
+r: Las certificaciones de obra son mensuales y se expiden en los diez primeros días siguientes al mes al que correspondan.
+t: Diez días.
+@pr-62-037
+r: Se pide lo que NO es causa. La suspensión de obras por la Administración exige más de ocho meses, no seis.
+t: Ocho meses.
+@pr-63-009
+r: La duración del contrato basado es independiente de la del acuerdo marco y se rige por el art. 29: en servicios, hasta cinco años con prórrogas.
+t: Basado: art. 29.
+@pr-65-016
+r: Con un marco de varias empresas y todos los términos fijados, los contratos basados se adjudican con o sin nueva licitación.
+t: Términos completos: con o sin.
+@pr-65-018
+r: El informe de supervisión es preceptivo si el proyecto afecta a la estabilidad de la obra, aunque no llegue a 500.000.
+t: Estructura: siempre supervisión.
