@@ -1,0 +1,137 @@
+# Subvenciones. Lote 81: formas de actividad, concepto y ámbito (au-26-001 a au-27-013)
+@au-26-001
+r: Piensa en qué hace la Administración con el particular: aquí el bar necesita un permiso antes de abrir. Cuando la Administración limita lo que puedes hacer o te exige autorización, es policía.
+r: Descarta lo demás: la subvención y las bonificaciones de cotización son ayudas para animar una conducta (fomento) y el transporte es una prestación que da la propia Administración (servicio público).
+t: Los tres verbos: limita o autoriza es POLICÍA, presta ella misma es SERVICIO PÚBLICO, incentiva o premia es FOMENTO.
+t: Dato de clase: la policía previene y reprime, y si se altera el orden público se restablece con la fuerza. El fomento nunca usa la coacción.
+@au-26-002
+r: Pregúntate quién hace el trabajo. Abrir un hospital es dar asistencia sanitaria con medios de la propia Administración: servicio público.
+r: Las demás son otra cosa: la licencia limita (policía) y la beca y el premio Príncipe de Asturias incentivan (fomento).
+t: En el servicio público la Administración cumple el fin directamente y con sus propios medios (hospital, colegio, tren). En el fomento anima a que lo haga el particular.
+@au-26-003
+r: La pregunta pide la que NO es requisito. Repasa el art. 2.1: la entrega es sin contraprestación directa, sujeta a un objetivo o proyecto y de utilidad pública o interés social.
+r: Las opciones A y D dicen lo contrario una de la otra, y la que contradice el artículo es A, porque con contraprestación ya sería un contrato.
+t: Subvención es dinero SIN nada a cambio directo. Si ves contraprestación, es contrato.
+t: Tres requisitos del art. 2.1: sin contraprestación, sujeta a un fin, y de utilidad pública o interés social.
+@au-26-004
+r: Busca el incentivo para animar una conducta. Exonerar cuotas a quien contrata personas con discapacidad es dar una ventaja económica para que se contrate: fomento.
+r: Descarta: obras de un colegio es servicio público; licencia de dominio público y autorización de residencia son policía.
+t: Bonificaciones, exenciones y subvenciones son fomento por medios económicos. Licencias y autorizaciones son policía.
+@au-26-005
+r: Es una pregunta de «incorrecta». Mira la opción B: es casi la definición de subvención del art. 2.1, así que sí lo es y por eso es la falsa.
+r: Las otras tres sí aparecen en el art. 2.4 como no subvenciones: beneficios fiscales y de cotización, prestaciones de la Seguridad Social y prestaciones del Fondo de Garantía Salarial.
+t: Lista de lo que no es subvención: Seguridad Social, clases pasivas, FOGASA, terrorismo, VIH y síndrome tóxico, beneficios fiscales y crédito oficial. Si suena a prestación social, no es subvención.
+@au-26-006
+r: Hay que encontrar la única que SÍ es subvención. Tres opciones están en la lista del art. 2.4 como no subvenciones (prestaciones de la Seguridad Social y beneficios fiscales).
+r: Los premios van por la solicitud: el art. 4.a solo excluye los concedidos sin previa solicitud. Con solicitud, entran en la ley.
+t: Premio SIN pedirlo, fuera de la ley. Premio pedido, dentro.
+@au-26-007
+r: La pregunta es lo que NO está excluido. El art. 4 excluye los premios sin solicitud, las de la ley electoral, las de financiación de partidos y las de grupos parlamentarios y políticos.
+r: Las nominativas de los presupuestos no están excluidas: son una forma de concesión directa del art. 22.2.a, pero siguen sujetas a la ley.
+t: Mnemotecnia de las exclusiones del art. 4: premios, elecciones, partidos, grupos.
+t: Directa no significa excluida: la nominativa se concede sin convocatoria, pero se rige por la LGS.
+@au-26-008
+r: Está en la lista del art. 2.4.a: las prestaciones contributivas y no contributivas de la Seguridad Social no son subvenciones. Las dos, sin distinguir.
+r: Por eso se caen A y B, que separan unas de otras, y D, que las declara subvenciones.
+t: Si una opción reparte la regla («solo las contributivas»), sospecha: el artículo mete a las dos en el mismo saco.
+@au-26-009
+r: Condecoraciones y títulos son recompensas honoríficas para animar a la gente a hacer cosas ejemplares: fomento por medios honoríficos.
+r: Transporte es servicio público, y multas y licencias son policía.
+t: Fomento según el medio: HONORÍFICO (condecoraciones, títulos, diplomas), ECONÓMICO (subvenciones, primas, exenciones fiscales) y JURÍDICO (situación de privilegio).
+@au-26-010
+r: El fomento no manda ni impone: dirige la acción de los particulares hacia fines de interés general mediante incentivos.
+r: Mantener el orden público y reprimir conductas es policía; suministrar prestaciones es servicio público.
+t: Fomento = convencer sin fuerza. La palabra clave que lo define es «sin coacción».
+@au-26-011
+r: Busca el requisito falso. El art. 2.1 no dice que la entregue «una persona física o jurídica» cualquiera: la entrega la hace alguno de los sujetos del art. 3, es decir, las Administraciones públicas y sus entes dependientes.
+r: El resto son los tres requisitos de verdad: sin contraprestación, sujeta a un objetivo y de utilidad pública o interés social.
+t: Quien da una subvención es siempre sector público: Administraciones y entes de derecho público vinculados o dependientes (art. 3).
+@au-26-012
+r: «Incorrecta». El art. 2.3 excluye el crédito oficial, pero con una excepción: si la Administración subvenciona al prestatario los intereses u otras contraprestaciones del crédito, eso sí es subvención.
+r: Por eso B, tal y como está redactada («subvención a los intereses»), SÍ es subvención y es la falsa de la pregunta.
+t: Crédito oficial: no es subvención, salvo que se subvencione el coste (intereses) del préstamo.
+@au-26-013
+r: Las subvenciones de la ley electoral están excluidas del ámbito de la ley por el art. 4.b. Excluida no es lo mismo que no ser subvención.
+r: Por eso la respuesta es «están excluidas» (D) y no «no tienen carácter de subvención» (C): son subvenciones, pero se regulan por su propia ley.
+t: Dos fórmulas que no se intercambian: excluidas del ámbito (art. 4) y no tienen carácter de subvención (art. 2.3).
+@au-26-014
+r: Los demás supuestos son exclusiones del art. 4: grupos parlamentarios, financiación de partidos y premios sin solicitud.
+r: La concurrencia competitiva es el procedimiento ordinario de concesión (art. 22.1), el que más centro tiene dentro de la ley.
+t: Concurrencia competitiva es la regla y está dentro de la LGS. Lo excluido es lo del art. 4.
+@au-26-015
+r: El art. 2.2 deja fuera las aportaciones entre agentes de una misma Administración cuando no nacen de una convocatoria pública. Eso es D.
+r: Ojo con A: las aportaciones entre Administraciones que quedan fuera son las que financian globalmente la actividad de la receptora; con esa precisión, A está incompleta. Y B y C son subvenciones (nominativa y premio con solicitud).
+t: Entre Administraciones o entre agentes de una Administración, para financiar de forma global: son transferencias, no subvenciones.
+@au-26-016
+r: Consorcios y mancomunidades se rigen por su instrumento de creación (o por el convenio) y, en todo caso, deben ajustarse a la LGS (art. 5.2).
+r: Las opciones con «exclusivamente la ley» o «por el reglamento del consorcio» son demasiado extremas.
+t: Consorcio, mancomunidad o convenio: manda su instrumento, pero siempre dentro de la LGS.
+@au-26-017
+r: Fondos de la Unión Europea: normas comunitarias y nacionales de desarrollo o transposición (art. 6.1). Es el orden natural: primero Europa.
+r: Descarta «exclusivamente la Ley 38/2003» y «derecho internacional», que no son lo que dice el artículo.
+t: Con dinero europeo, primero el derecho de la UE, luego el nacional que lo desarrolla.
+@au-26-018
+r: Piensa en quién ejecuta el fin. En el servicio público lo hace la Administración con sus medios, directamente. En el fomento, indirectamente, a través de particulares incentivados.
+r: Es la distinción de clase (Jordana de Pozas): fomento sin coacción, servicio público con medios propios.
+t: SERVICIO PÚBLICO = directo y con sus medios. FOMENTO = indirecto: son los particulares los que cumplen.
+@au-26-019
+r: Aplica el art. 2.1: sin contraprestación directa y sujeta a un objetivo, proyecto, actividad, comportamiento o situación.
+r: Descarta A (con contraprestación), C (la ley no limita a personas físicas ni a actividades ya realizadas) y D (una prestación de servicios sería un contrato).
+t: Dinero sin contraprestación, atado a un fin y de interés social. Si falta alguna pata, no es subvención.
+@au-26-020
+r: Solo una opción habla de una aportación entre Administraciones que financia globalmente la actividad de la receptora: B. Eso es justo lo que el art. 2.2 deja fuera.
+r: Las otras tres son subvenciones a un privado con un fin concreto, que sí entran.
+t: Si la aportación financia TODA la actividad de otra Administración, no es subvención; si financia un proyecto concreto, sí.
+@au-27-001
+r: En la AGE conceden los Ministros y los Secretarios de Estado (art. 10.1).
+r: Descarta Subsecretarios y Secretarios Generales, que no tienen esa competencia, y el Presidente del Gobierno.
+t: Concede la cúspide política: Ministros y Secretarios de Estado. Los de nivel directivo (Subsecretario, Director General) no conceden.
+@au-27-002
+r: En la AGE las bases reguladoras las aprueba el Ministro correspondiente por orden ministerial, con informe previo de los servicios jurídicos y de la Intervención Delegada, y se publican en el BOE (art. 17.1).
+r: No son un real decreto ni una ley: son normas ministeriales.
+t: Bases reguladoras en la AGE: ORDEN MINISTERIAL + informe de servicios jurídicos e Intervención Delegada + BOE.
+@au-27-003
+r: El art. 8.3 enumera tres bloques de principios: publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación (a); eficacia (b); eficiencia (c).
+r: Como A, B y C reproducen cada uno de esos apartados, todas son correctas y la respuesta es D.
+t: Tres bloques del art. 8.3: publicidad y compañía, eficacia, eficiencia. Si te meten solidaridad o participación, es trampa.
+@au-27-004
+r: Busca el absoluto que sí está en el artículo: el art. 19.3 dice que el importe en ningún caso puede superar el coste de la actividad.
+r: Las otras negaciones son falsas: la normativa SÍ puede exigir financiación propia, y las ayudas pueden ser compatibles o incompatibles según las bases.
+t: Tope de la subvención: el coste de la actividad, solas o sumadas a otras ayudas.
+t: Para exigir financiación propia basta la normativa reguladora (en clase: «te pueden exigir demostrar más cuantía al inicio»).
+@au-27-005
+r: Lo que impide ser entidad colaboradora son las prohibiciones del art. 13.2: entre ellas no estar al corriente de obligaciones tributarias.
+r: A, B y D sí pueden serlo: sociedades públicas, corporaciones locales y organismos autónomos son entes que pueden colaborar (art. 12).
+t: Mismo catálogo para beneficiarios y entidades colaboradoras (art. 13): condena penal, concurso, resolución culpable de contrato, deudas con Hacienda o Seguridad Social, paraíso fiscal, deuda por reintegro y sanción firme.
+@au-27-006
+r: Se pide el principio que NO está. En el art. 8.3 aparecen publicidad, transparencia, concurrencia, objetividad, igualdad, no discriminación, eficacia y eficiencia.
+r: Solidaridad no figura, así que D es la falsa.
+t: Los principios de subvenciones son de gestión eficiente y limpia: ni solidaridad ni participación ciudadana.
+@au-27-007
+r: «Incorrecta». Por encima de 12 millones hace falta la autorización del Consejo de Ministros, pero esa autorización no es la concesión: concede el órgano competente (art. 10.2).
+r: Comprueba el resto con el art. 9: aprobación del gasto, publicación de las bases en el BOE y fiscalización previa sí son requisitos.
+t: 12 millones: el Consejo de Ministros AUTORIZA, no concede. Y la autorización no aprueba el gasto.
+@au-27-008
+r: La entidad colaboradora justifica la entrega de los fondos al órgano concedente (art. 15). Publicidad, libros auditados y reintegro son del beneficiario (art. 14).
+r: Y quien inicia el reintegro es el órgano concedente, no la entidad colaboradora.
+t: Entidad colaboradora: entrega, comprueba, justifica la entrega y se somete a control. El resto es del beneficiario.
+@au-27-009
+r: Recita los requisitos del art. 9.2: competencia, crédito adecuado y suficiente, tramitación del procedimiento, fiscalización previa y aprobación del gasto.
+r: La nacionalidad española del beneficiario no está en esa lista.
+t: Cinco pasos de la Administración: competencia, crédito, procedimiento, fiscalización y gasto. Los requisitos de la persona son otro tema (art. 13).
+@au-27-010
+r: La desconcentración de las facultades de conceder se hace por real decreto acordado en Consejo de Ministros (art. 10).
+r: Nada de órdenes del Presidente ni órdenes ministeriales: la desconcentración exige norma de nivel de real decreto.
+t: Desconcentrar = real decreto acordado en Consejo de Ministros.
+@au-27-011
+r: La BDNS es el sistema nacional de publicidad de subvenciones (art. 18.1) y la gestiona la IGAE (art. 20).
+r: Los otros nombres suenan a registro, pero no son lo que dice la ley.
+t: BDNS = publicidad de subvenciones; IGAE = su responsable.
+@au-27-012
+r: Art. 20: la BDNS puede suministrar información pública sobre las sanciones firmes por infracciones muy graves. Solo muy graves.
+r: Ni graves ni leves: la publicidad se reserva para las más serias.
+t: BDNS publica sanciones FIRMES y por infracciones MUY GRAVES.
+@au-27-013
+r: El plan estratégico lo exige la LGS (art. 8) pero la vigencia viene del Reglamento (RD 887/2006): tres años, salvo que la naturaleza del sector aconseje otra duración.
+r: Las otras duraciones (dos, cuatro, cinco) son los típicos distractores numéricos.
+t: Plan estratégico: UN plan por Ministerio, TRES años, informe anual antes del 30 de abril.

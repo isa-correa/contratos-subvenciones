@@ -1,0 +1,221 @@
+# Subvenciones. Lote 83: au-29-009 a of-10-004
+@au-29-009
+r: Todas las infracciones, sean leves, graves o muy graves, prescriben a los cuatro años desde el día en que se cometieron (art. 65.1). La gravedad no cambia el plazo.
+r: Por eso A, B y C, que ligan un plazo distinto a cada gravedad, son trampas.
+t: Infracciones: 4 años desde que se cometen. Sanciones: 4 años desde el día siguiente a la firmeza.
+@au-29-010
+r: Quien exige el reintegro es el órgano concedente, mediante la resolución del procedimiento, cuando aprecia una causa del art. 37 (art. 41).
+r: La IGAE controla, el Tribunal de Cuentas fiscaliza y el Consejo de Ministros no entra: el que dio el dinero es el que lo reclama.
+t: Quien concede, reclama. La IGAE solo detecta y avisa (su informe de control financiero puede iniciar el procedimiento).
+@au-29-011
+r: En el procedimiento de reintegro, vencer el plazo sin resolución expresa produce la caducidad (art. 42.4), sin perjuicio de seguir las actuaciones.
+r: No es silencio, ni estimatorio ni desestimatorio, y no es prescripción: son figuras distintas. Y las actuaciones hasta ese momento no interrumpen la prescripción.
+t: Concesión: silencio desestimatorio. Reintegro: caducidad.
+@au-29-012
+r: Del art. 36.1: son causas de nulidad las del art. 47 de la Ley 39/2015 y la carencia o insuficiencia de crédito.
+r: Los defectos de forma o ser constitutiva de infracción son vicios que dan, como mucho, anulabilidad. No justificar fondos ya percibidos es causa de reintegro, no de nulidad.
+t: NULIDAD: art. 47 más falta de crédito. ANULABILIDAD: el resto de infracciones del ordenamiento.
+@au-29-013
+r: El plazo de prescripción de una infracción muy grave es de cuatro años (art. 65.1), igual que el de cualquier otra.
+r: No hay plazos más largos para las muy graves: tres, dos o cinco años no están en la ley.
+t: El 4 vale para todas las infracciones.
+@au-29-014
+r: Busca lo que no es causa de reintegro. La falta de crédito suficiente es causa de nulidad de la resolución (art. 36.1.b), no de reintegro.
+r: Las otras tres sí están en el art. 37: falsear condiciones, no justificar y no difundir.
+t: Nulidad (art. 36) y reintegro (art. 37) son dos listas distintas. Si hay causa de reintegro, no se acude a la revisión de oficio.
+@au-29-015
+r: Si la subvención supera el coste de la actividad (art. 37.3), se reintegra solo el exceso, con interés de demora.
+r: No se devuelve todo, porque la actividad sí se hizo, y no se perdona el interés. Tampoco hace falta revisión de oficio.
+t: Pasarse del coste: devuelves el EXCESO más intereses.
+@au-29-016
+r: Se pide la incorrecta. El reintegro es independiente de las sanciones: se puede devolver el dinero y además ser sancionado (art. 40).
+r: Las demás son ciertas: prescripción de cuatro años, carácter siempre administrativo y reintegro total o parcial con intereses.
+t: Reintegro = devolver. Sanción = castigar. Son compatibles.
+@au-29-017
+r: El órgano concedente es el competente para exigir el reintegro (art. 41).
+r: No es sancionador (devuelve dinero), el plazo es de 12 meses y no seis, y la audiencia se garantiza siempre.
+t: Reintegro: concedente, 12 meses, audiencia obligatoria y de oficio.
+@au-29-018
+r: Muy grave: que las entidades colaboradoras no entreguen a los beneficiarios los fondos recibidos (art. 58.d).
+r: C es grave (alterar sustancialmente los fines) y A y D son leves.
+t: Entidad colaboradora que se queda con el dinero de los beneficiarios: muy grave.
+@au-29-019
+r: Las sanciones las acuerdan e imponen los Ministros o los Secretarios de Estado de los departamentos concedentes (art. 66).
+r: Si la sanción es de las gordas (perder subvenciones, prohibir contratar o ser entidad colaboradora), pasa al Ministro de Hacienda.
+t: Sanciona el mismo nivel que concede, salvo las no pecuniarias, que sanciona Hacienda.
+@au-29-020
+r: Perder la posibilidad de obtener subvenciones, ayudas y avales del Estado la acuerda el Ministro de Hacienda (art. 66).
+r: El Consejo de Ministros y el Presidente no son los competentes.
+t: Sanción que cierra puertas (no subvenciones, no contratos, no colaborar): Ministro de Hacienda.
+@au-29-021
+r: El control financiero puede ser un examen de registros, examen de operaciones, comprobación de aspectos parciales, comprobación material de inversiones y otras comprobaciones (art. 44.4).
+r: «Exclusivamente» y «solo control previo» limitan lo que la ley deja abierto.
+t: El control financiero es abierto: la lista termina con «cualesquiera otras comprobaciones».
+@au-29-022
+r: La disposición adicional quinta aplica la LGS a las ayudas en especie cuando se adquieren bienes, derechos o servicios con la finalidad exclusiva de entregarlos a un tercero.
+r: Además, esa adquisición se somete a la normativa de contratación pública.
+t: Ayuda en especie: se compra para regalar, y esa compra se rige por la LCSP.
+@au-29-023
+r: El reintegro se inicia siempre de oficio por acuerdo del órgano competente (art. 42.2), por iniciativa propia, orden superior, petición razonada, denuncia o informe de control financiero.
+r: Por eso no es solo por denuncia, no siempre por informe de la IGAE, y nunca a instancia del beneficiario.
+t: Cinco vías de inicio, un solo origen: de oficio.
+@au-29-024
+r: Es leve presentar fuera de plazo las cuentas justificativas (art. 56.a).
+r: Falsear condiciones, no aplicar el dinero al fin y que una entidad colaboradora no entregue los fondos son muy graves.
+t: Lo leve son papeles tardíos o incompletos. Lo grave y muy grave es el dinero y el engaño.
+@au-29-025
+r: Las sanciones no pecuniarias, solo para infracciones graves o muy graves, consisten en perder o tener prohibido hasta cinco años obtener subvenciones, ser entidad colaboradora o contratar con las Administraciones (art. 59.3).
+r: Diez años y «pérdida de la personalidad jurídica» no existen en la ley.
+t: Hasta 5 años. Tres cosas: subvenciones, entidad colaboradora y contratar.
+@of-08-001
+r: Desde la perspectiva administrativa las subvenciones son una técnica de fomento (art. 2 y exposición de motivos). Lo dice tu Tema 5.
+r: Limitación es policía, arbitral es otra forma y servicio público es prestar directamente.
+t: Subvención = fomento por medios económicos.
+@of-08-002
+r: Un premio es un incentivo honorífico: fomento (Premio Nacional de Literatura).
+r: La carretera es servicio público, la vacunación es servicio público sanitario y la licencia de dominio público es policía.
+t: Premios y condecoraciones: fomento honorífico.
+@of-08-003
+r: El art. 3 incluye a las entidades que integran la Administración local. Las ayudas sociales de un Ayuntamiento entran en la ley.
+r: Las demás son exclusiones del art. 4: grupos parlamentarios, ley electoral y premios sin solicitud.
+t: Administración local: dentro. Exclusiones: premios sin pedirlos, elecciones, partidos y grupos.
+@of-08-004
+r: La subvención es un instrumento de fomento, con el que se persigue una actividad de utilidad pública o interés social (art. 2.1.c).
+r: Servicio público, arbitral y limitación no encajan con una ayuda para animar una conducta.
+t: Si te dan dinero para que hagas algo de interés general, es fomento.
+@of-08-005
+r: Las nominativas de los Presupuestos están dentro de la ley: se conceden de forma directa pero con sujeción a ella (art. 22.2.a).
+r: Los premios sin solicitud, la ley electoral y los grupos parlamentarios están excluidos (art. 4).
+t: Directa no es excluida.
+@of-08-006
+r: Las prestaciones del Fondo de Garantía Salarial no son subvenciones (art. 2.4).
+r: A es falsa porque limita el objetivo a uno ya realizado: el art. 2.1 admite objetivos «ya realizados o por desarrollar». B es falsa (las prestaciones no contributivas de la Seguridad Social tampoco son subvención) y C es falsa (el premio concedido a solicitud del beneficiario sí entra en la ley).
+t: Seguridad Social, FOGASA, clases pasivas: prestaciones, no subvenciones.
+@of-08-007
+r: Los premios con solicitud previa sí están incluidos (art. 4.a). Solo quedan fuera los concedidos sin que se pidan.
+r: La ley electoral, la financiación de partidos y los grupos parlamentarios están excluidas.
+t: Sin solicitud, fuera. Con solicitud, dentro.
+@of-08-008
+r: Una subvención del Estado se rige por la LGS y su desarrollo, luego por el derecho administrativo y, en su defecto, por el derecho privado (art. 5.1).
+r: El orden importa: lo privado es siempre el último recurso. Las demás opciones lo invierten o lo ponen delante.
+t: Orden de normas: LGS, derecho administrativo, derecho privado.
+@of-08-009
+r: Las subvenciones a los grupos parlamentarios de las Cortes Generales están explícitamente excluidas (art. 4.d).
+r: La ley no distingue por representación territorial ni dice que no tengan acceso.
+t: Grupos parlamentarios y grupos políticos locales: excluidos.
+@of-08-010
+r: Los beneficios fiscales y los beneficios en la cotización a la Seguridad Social no son subvenciones (art. 2.4).
+r: Las ayudas de la PAC, las de ciencia y las de interés social sí son subvenciones.
+t: Una ventaja en impuestos o en cuotas no es una disposición dineraria: no es subvención.
+@of-08-011
+r: Fondos UE: se rigen por las normas comunitarias y por las nacionales de desarrollo o transposición, y la LGS es supletoria de las de aplicación directa (art. 6).
+r: Descarta las opciones que ponen el derecho privado o la LGS por encima del derecho europeo, o «exclusivamente» nacional.
+t: Primero la UE, y la LGS solo rellena huecos.
+@of-09-001
+r: Hay que estar al corriente de obligaciones tributarias Y con la Seguridad Social (art. 13.2.e), las dos juntas.
+r: Las opciones «solo» una de ellas son recortes del artículo.
+t: Hacienda y Seguridad Social van siempre de la mano.
+@of-09-002
+r: Conceden los Ministros, los Secretarios de Estado y los Presidentes o Directores de los organismos públicos (art. 10.1).
+r: No exclusivamente el Ministro, no el Consejo de Ministros (que solo autoriza por encima de 12 millones, no de 6) y la LGS sí regula la competencia.
+t: Cuatro categorías en la AGE: Ministros, Secretarios de Estado, Presidentes y Directores de organismos.
+@of-09-003
+r: La BDNS no publica las subvenciones cuando hacerlo pueda ser contrario al honor, la intimidad personal o familiar de personas físicas y así lo prevea la normativa reguladora.
+r: Que sea concurrencia competitiva, fondos estructurales o personas físicas no impide publicar.
+t: Excepción a la publicidad: honor e intimidad, y solo si lo dice la normativa.
+@of-09-004
+r: Antes de otorgar deben aprobarse las bases reguladoras (art. 9.1), con publicación en el BOE o el diario oficial.
+r: Las otras mezclan el orden: las bases van antes de tramitar el procedimiento y no tras fiscalizar.
+t: Primero bases, luego convocatoria, luego procedimiento.
+@of-09-005
+r: Conceden los Ministros, los Secretarios de Estado y los Presidentes o Directores de los organismos públicos (art. 10.1).
+r: Los Subdirectores, Subsecretarios y Directores Generales no, ni el Consejo de Ministros por sí solo.
+t: Los de abajo no conceden; los de la cumbre política, sí.
+@of-09-006
+r: La IGAE administra y custodia la BDNS (art. 20.3).
+r: Las Direcciones Generales de Presupuestos o de Fondos Europeos y las Subsecretarías no.
+t: IGAE: BDNS, control financiero y plan anual de auditorías. Es su casa.
+@of-09-007
+r: El beneficiario puede ser persona física o jurídica (art. 11). La ley habla de «persona».
+r: No hay que ser necesariamente persona jurídica ni solo física, y la persona física también recibe subvenciones.
+t: Beneficiario: quien hace la actividad o está en la situación, sea física o jurídica.
+@of-09-008
+r: Conceden los Ministros y los Secretarios de Estado (art. 10.1).
+r: Los Directores Generales no, y ni el Consejo de Ministros ni la Comisión Delegada conceden: solo autorizan por encima de 12 millones.
+t: Los órganos colegiados autorizan, no conceden.
+@of-09-009
+r: Quien concede es el Presidente o Director del organismo autónomo, pero por encima de 12 millones necesita la autorización previa del Consejo de Ministros (art. 10.1 y 10.2).
+r: No concede el titular del Departamento ni el Consejo de Ministros por sí mismo.
+t: 12 millones: concede quien concedía, con autorización previa del Consejo de Ministros.
+@of-09-010
+r: Quien dio lugar, siendo declarado culpable, a la resolución firme de un contrato con la Administración no puede ser beneficiario (art. 13.2).
+r: Residir fuera de España no basta (solo el paraíso fiscal) y las resoluciones o sentencias que no sean firmes no inhabilitan.
+t: Palabra mágica del art. 13: FIRME. Sin firmeza, no hay prohibición.
+@of-09-011
+r: Los Subsecretarios no tienen atribuida la competencia de conceder (art. 10.1).
+r: Los Ministros, los Secretarios de Estado y los Presidentes o Directores de organismos sí.
+t: Subsecretario: gestión interna, no concede subvenciones.
+@of-09-012
+r: Concede la cúspide política: Ministros y Secretarios de Estado (art. 10.1).
+r: B parece cierta pero confunde autorizar con conceder.
+t: Cuidado con B: 12 millones es AUTORIZACIÓN.
+@of-09-013
+r: Por encima de 12 millones hace falta la autorización previa del Consejo de Ministros o de la Comisión Delegada si lo dice la normativa (art. 10.2).
+r: Quince, diez y veinte son los distractores.
+t: Doce millones, ni uno más.
+@of-09-014
+r: La regla es el Consejo de Ministros y, solo si lo establece la normativa reguladora, la Comisión Delegada para Asuntos Económicos (art. 10.2).
+r: A y D invierten la regla; B las pone juntas.
+t: Regla: Consejo de Ministros. Excepción: Comisión Delegada.
+@of-09-015
+r: Los Secretarios de Estado son órgano competente (art. 10.1).
+r: Subdirectores Generales y los órganos colegiados no conceden.
+t: Concede un órgano unipersonal de nivel político.
+@of-09-016
+r: El art. 9 pide competencia, crédito, procedimiento, fiscalización previa y aprobación del gasto.
+r: La comunicación posterior al Tribunal de Cuentas no es requisito de otorgamiento.
+t: Cinco requisitos y todos son previos a otorgar.
+@of-09-017
+r: La audiencia pública no figura entre los requisitos del art. 9.
+r: Sí figuran la tramitación del procedimiento, la competencia y el crédito adecuado y suficiente.
+t: La audiencia es un trámite del procedimiento, no un requisito de otorgamiento.
+@of-09-018
+r: El plan estratégico de subvenciones concreta objetivos y efectos, plazo, costes previsibles y fuentes de financiación (art. 8.1).
+r: Anual, trienal o plurianual no son su nombre legal, aunque dure tres años.
+t: Plan ESTRATÉGICO, de tres años de vigencia.
+@of-09-019
+r: La Intervención General de la Administración del Estado administra y custodia la BDNS (art. 20.3).
+r: Ni la Secretaría de Estado de Hacienda ni la Agencia Tributaria.
+t: IGAE y BDNS, pareja inseparable.
+@of-09-020
+r: En el ámbito estatal las bases se aprueban por orden ministerial (art. 17.1), con informes previos y publicación en el BOE.
+r: No por real decreto, resolución ni ley orgánica.
+t: Orden ministerial, siempre.
+@of-09-021
+r: Con 10 millones no se llega al umbral de 12, así que no hace falta autorización del Consejo de Ministros: concede el Presidente o Director del organismo autónomo.
+r: Y las facultades de conceder sí pueden desconcentrarse (art. 10.3), por eso C.
+t: Hasta 12 millones, sin autorización. Desconcentrable siempre mediante real decreto del Consejo de Ministros.
+@of-09-022
+r: La IGAE administra y custodia la BDNS (art. 20.3).
+r: Ni el Ministerio de Hacienda en general ni la AIReF.
+t: Misma pregunta, misma respuesta: IGAE.
+@of-09-023
+r: Pueden desconcentrarse las facultades de conceder subvenciones, mediante real decreto acordado en Consejo de Ministros (art. 10.3).
+r: No se desconcentra la autorización del Consejo, ni la aprobación del gasto, ni la competencia de las corporaciones locales, que se rigen por su legislación.
+t: Desconcentrar es repartir la competencia de conceder, no la de autorizar.
+@of-10-001
+r: Si las bases permiten subcontratar sin fijar un porcentaje, el tope es el 50 % del importe de la actividad (art. 29.2).
+r: 20, 30 y 40 son números inventados; el 20 % solo aparece para exigir contrato escrito y autorización.
+t: 50 % de tope si las bases callan.
+@of-10-002
+r: El procedimiento ordinario es la concurrencia competitiva (art. 22.1).
+r: Concesión indirecta y concurrencia no competitiva no existen.
+t: Ordinario = competir.
+@of-10-003
+r: El procedimiento de concesión se inicia siempre de oficio (art. 23.1), con una convocatoria.
+r: Nunca a instancia de parte: el interesado presenta solicitud dentro de un procedimiento que ya inició la Administración.
+t: La solicitud del interesado no inicia el procedimiento de subvenciones.
+@of-10-004
+r: Si vence el plazo máximo sin notificar la resolución de concesión, el interesado puede entender desestimada su solicitud por silencio (art. 25.5).
+r: No se estima ni se declara caducado el procedimiento: esa es la regla del reintegro.
+t: Concesión: silencio negativo. Reintegro: caducidad.

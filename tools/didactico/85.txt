@@ -1,0 +1,545 @@
+# Subvenciones. Lote 85: vo-15-008 a pr-60-025
+@vo-15-008
+r: Con carácter excepcional se conceden de forma directa las subvenciones con razones de interés público, social, económico o humanitario u otras justificadas que dificulten su convocatoria pública (art. 22.2.c).
+r: B y C inventan criterios (cuantía, no estar en presupuestos) y D dice «reglamentario», cuando hace falta una norma con rango de ley.
+t: Directa por razón excepcional: interés público, social, económico o humanitario.
+@vo-15-009
+r: El plazo de seis meses para resolver y notificar en concurrencia competitiva se cuenta desde la publicación de la convocatoria (art. 25.4), salvo que la convocatoria lo posponga.
+r: No desde las bases, ni desde el fin del plazo de solicitudes, ni desde que se aprueba la convocatoria.
+t: Seis meses: desde que se publica la convocatoria.
+@vo-15-010
+r: Hace falta contrato escrito y autorización previa cuando lo subcontratado exceda del 20 % del importe de la subvención y ese importe sea superior a 60.000 € (art. 29.3).
+r: Cuidado con las variantes: 50.000 €, 30 % o «igual o superior a 60.000» son trampas de cifra.
+t: 20 % y MÁS de 60.000 €, las dos a la vez.
+@vo-15-011
+r: Sin previsión en la norma reguladora, la justificación se hace como máximo en tres meses desde que acaba el plazo para realizar la actividad (art. 30.2).
+r: No cuenta desde el otorgamiento ni desde el último pago.
+t: 3 meses desde el fin de la actividad.
+@vo-15-012
+r: Los impuestos indirectos susceptibles de recuperación o compensación no son subvencionables en ningún caso (art. 31.8).
+r: Los tributos que el beneficiario paga efectivamente sí lo son. Los gastos financieros y de asesoría, si son indispensables, también.
+t: Impuesto que te devuelven, no se subvenciona. Impuesto que pagas y no recuperas, sí.
+@vo-15-013
+r: La resolución de concesión conlleva el compromiso del gasto (art. 34.2).
+r: A y C confunden el orden: la aprobación va antes de la convocatoria, y la convocatoria no compromete el gasto.
+t: Aprobación antes, compromiso con la resolución.
+@vo-15-014
+r: Se pide lo que NO es causa de reintegro. La carencia o insuficiencia de crédito es causa de nulidad (art. 36.1.b), no de reintegro.
+r: Falsear, no justificar y resistirse al control están en el art. 37.1.
+t: Falta de crédito: nulidad.
+@vo-15-015
+r: El interés de demora corre desde el pago de la subvención hasta la fecha en que se acuerde la procedencia del reintegro (art. 37.1).
+r: No desde el gasto ni desde la justificación, y es hasta que se acuerda, no hasta que se notifica.
+t: Desde que cobras hasta que se acuerda devolver.
+@vo-15-016
+r: El derecho de la Administración a liquidar el reintegro prescribe a los cuatro años (art. 39.1).
+r: Tres, cinco y seis años no están en la ley.
+t: Reintegro e infracciones: 4 años.
+@vo-15-017
+r: El reintegro se resuelve y notifica en 12 meses desde la FECHA del acuerdo de iniciación (art. 42.4).
+r: A dice «desde la notificación», que es una trampa de cómputo. Seis y tres meses no están.
+t: Cuenta desde la fecha del acuerdo, no desde la notificación.
+@vo-15-018
+r: Se pide lo que NO es leve. No justificar el empleo de los fondos pasado el plazo es grave (art. 57.c).
+r: Cuentas inexactas, resistirse al control financiero (sin impedir verificar) y no llevar contabilidad son leves (art. 56).
+t: Leve: papeles. Grave: no justificar.
+@vo-15-019
+r: La multa fija va de 75 a 6.000 € (art. 59.2).
+r: La proporcional es del tanto al TRIPLE, no al doble. 65 € es una cifra inventada.
+t: 75 a 6.000 €. Proporcional: hasta el triple.
+@vo-15-020
+r: Las infracciones prescriben a los cuatro años desde el día en que se cometieron (art. 65.1).
+r: C describe el cómputo de las sanciones (desde la firmeza).
+t: Infracción: desde que se comete. Sanción: desde la firmeza.
+@pr-54-001
+r: Una bonificación en las cotizaciones es un incentivo para estimular una conducta, es decir, fomento.
+r: No presta un servicio ni limita derechos.
+t: Incentivar con dinero o ventajas: fomento.
+@pr-54-002
+r: Construir y explotar una línea de tren es prestar un servicio público, aunque el ministerio se llame de Fomento.
+r: El nombre del ministerio es la trampa.
+t: Obra o servicio que usa la gente: servicio público.
+@pr-54-003
+r: Un incentivo fiscal estimula una conducta privada (rehabilitar): fomento.
+r: Policía sería prohibir u ordenar, y servicio público sería prestar algo directamente.
+t: Premiar o incentivar: fomento.
+@pr-54-004
+r: Requerir que se corrijan incumplimientos de la normativa es policía: limitación y control.
+r: No se da ni se presta nada.
+t: Inspeccionar, ordenar y sancionar: policía.
+@pr-54-005
+r: La Administración recoge ella misma los residuos de los vecinos: servicio público.
+r: No es fomento porque no se incentiva a nadie, ni policía porque no se limita.
+t: Prestar algo a los ciudadanos: servicio público.
+@pr-54-006
+r: Las becas son ayudas económicas que estimulan estudiar: fomento.
+r: Educar a los estudiantes sería servicio público, pero dar dinero para que estudien es fomento.
+t: Dar dinero para que hagas algo de interés: fomento.
+@pr-54-007
+r: Ordenar el cierre de un local por incumplir normas sanitarias es policía: limita y sanciona.
+r: No es fomento ni servicio.
+t: Cerrar, prohibir, multar: policía.
+@pr-54-008
+r: La ayuda a una entidad sin ánimo de lucro para un proyecto social es fomento, y suele tramitarse como subvención.
+r: No hay servicio directo ni limitación.
+t: Ayuda para un fin social: fomento.
+@pr-55-001
+r: Una ayuda a un estudiante, sin contraprestación y sujeta a requisitos, es subvención y se aplica la Ley 38/2003 (art. 2.1).
+r: No está en ninguna de las exclusiones.
+t: Dinero sin contraprestación y para un fin: subvención.
+@pr-55-002
+r: Las prestaciones contributivas de la Seguridad Social no tienen carácter de subvención (art. 2.4.a).
+r: Ojo con la palabra: «no tienen carácter», no es lo mismo que «excluidos del ámbito» (art. 4).
+t: Prestaciones del sistema, no subvenciones.
+@pr-55-003
+r: Las aportaciones entre Administraciones para financiar globalmente la actividad de la receptora no están comprendidas en el ámbito de la ley (art. 2.2).
+r: Se pone B, «no comprendidas», no D («excluidas», que es el art. 4).
+t: Art. 2.2: no comprendidas. Art. 4: excluidas.
+@pr-55-004
+r: Los premios concedidos sin solicitud previa del beneficiario están excluidos del ámbito de la ley (art. 4.a).
+r: Esta vez es D, «excluidos», porque la exclusión viene del art. 4.
+t: Sin pedirlo: excluido.
+@pr-55-005
+r: Los beneficios fiscales no tienen carácter de subvención (art. 2.4.g).
+r: La bonificación fiscal es una ventaja tributaria, no una entrega de dinero.
+t: Ventaja fiscal: no es subvención.
+@pr-55-006
+r: Una ayuda condicionada a contratar y mantener empleo es una subvención, y la ley también se aplica a las Comunidades Autónomas (arts. 2.1 y 3).
+r: No encaja en ninguna exclusión.
+t: Ayuda a cambio de un compromiso, no de un servicio: subvención.
+@pr-55-007
+r: Las subvenciones de la Ley Orgánica de Financiación de los Partidos Políticos están excluidas (art. 4.c).
+r: Se marca «excluidos» (D) y no «no comprendidas» (B).
+t: Elecciones, partidos y grupos: excluidos.
+@pr-55-008
+r: Las ayudas de emergencia o urgencia social gestionadas por servicios sociales no tienen carácter de subvención (art. 2.4.j).
+r: Recuerda la diferencia: «no tienen carácter» es el art. 2.4.
+t: Emergencia social: no es subvención.
+@pr-55-009
+r: Un premio al que se concurre voluntariamente tiene solicitud previa, así que no está excluido y se aplica la ley (arts. 2.1 y 4.a).
+r: La exclusión es solo para premios sin solicitud.
+t: Con solicitud, se aplica la ley.
+@pr-55-010
+r: La aportación de la AGE a una Comunidad para financiar globalmente su actividad no está comprendida en el ámbito de la ley (art. 2.2).
+r: No es subvención en sentido de la ley, que exige una finalidad concreta.
+t: Aportación global entre Administraciones: no comprendida.
+@pr-56-001
+r: Se pide la incorrecta. B invierte el orden de fuentes: primero la LGS y su desarrollo, luego el derecho administrativo y solo en defecto el privado (art. 5).
+r: A es verdad: las de consorcios y mancomunidades se rigen por su instrumento de creación.
+t: El derecho privado va el último.
+@pr-56-002
+r: Se pide la incorrecta. A dice «exclusivamente normativa española», pero las financiadas con fondos de la UE se rigen por las normas comunitarias y las nacionales de desarrollo o transposición (art. 6).
+r: B es el texto de la ley.
+t: UE primero. Siempre.
+@pr-56-003
+r: A recoge los principios del art. 8.3: publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación, eficacia y eficiencia.
+r: B mezcla principios de otras leyes (participación, solidaridad, coordinación).
+t: Siete principios: PTCO-IEE (publicidad, transparencia, concurrencia, objetividad, igualdad, eficacia, eficiencia).
+@pr-56-004
+r: Se pide la incorrecta. No hay un plan por Administración: lo aprueba cada Departamento ministerial para sus subvenciones y las de sus organismos vinculados (art. 8.1 y art. 10 del Reglamento).
+r: B es cierta: tres años salvo que el sector aconseje otra cosa.
+t: Un plan por Departamento, no por Administración.
+@pr-56-005
+r: Los planes estratégicos los aprueba el Ministro responsable y se remiten a la Secretaría de Estado de Hacienda y Presupuestos y a las Cortes Generales (art. 12 del Reglamento).
+r: A falla en la fecha: el informe anual se emite antes del 30 de abril, no del 31 de octubre (art. 14.2).
+t: Informe del plan: antes del 30 de abril.
+@pr-56-006
+r: La aprobación del gasto por el órgano competente es requisito del otorgamiento (art. 9.4.e).
+r: A falla en que las bases se publican íntegras en el diario oficial, no solo un extracto: el extracto es de la convocatoria.
+t: Bases: íntegras. Convocatoria: extracto.
+@pr-56-007
+r: Se pide la incorrecta. Por encima de 12 millones el Consejo de Ministros solo AUTORIZA, la competencia sigue en el órgano que concede (art. 10.2).
+r: A es cierta: en los organismos conceden sus Presidentes o Directores.
+t: Consejo de Ministros: autoriza, no concede.
+@pr-56-008
+r: Las facultades de conceder pueden desconcentrarse por real decreto acordado en Consejo de Ministros (art. 10.3).
+r: A es falsa: la competencia para conceder no lleva aparejada la de aprobar el gasto, que la tiene quien dice la ley de presupuestos.
+t: Desconcentrar: real decreto.
+@pr-56-009
+r: Se pide la incorrecta. Las agrupaciones sin personalidad no siempre pueden ser beneficiarias: hace falta que las bases lo prevean expresamente (art. 11.3).
+r: B es cierta: deben nombrar un representante apoderado.
+t: Agrupación sin personalidad: si las bases lo permiten, con representante.
+@pr-56-010
+r: Se pide la incorrecta. La ley no exige estar inscrita en la BDNS para ser entidad colaboradora.
+r: A es cierta: las Comunidades Autónomas y las corporaciones locales pueden serlo respecto de la AGE.
+t: BDNS publica, no habilita.
+@pr-56-011
+r: No estar al corriente de las obligaciones tributarias y con la Seguridad Social impide ser beneficiario (art. 13.2.e).
+r: A falla porque la prohibición es residir en un paraíso fiscal, no en cualquier país extranjero.
+t: Paraíso fiscal sí, extranjero a secas no.
+@pr-56-012
+r: La ausencia de prohibiciones puede acreditarse con testimonio judicial, certificados telemáticos o certificación administrativa (art. 13.7).
+r: B omite que la sanción debe ser firme.
+t: Tres formas de acreditar: testimonio judicial, telemático y administrativo.
+@pr-56-013
+r: Se pide la incorrecta. La obligación de comunicar otras ayudas se refiere a las que financian las mismas actividades subvencionadas (art. 14.1.d), no a las de distinta finalidad.
+r: B es cierta (art. 14.1.e): hay que acreditar estar al corriente antes de la propuesta de resolución.
+t: Se comunican las ayudas para lo mismo.
+@pr-56-014
+r: Justificar ante el órgano concedente la entrega de los fondos es obligación de la entidad colaboradora (art. 15.1.c).
+r: Cumplir el objetivo es del beneficiario.
+t: Colaboradora: entrega y justifica. Beneficiario: cumple.
+@pr-56-015
+r: El convenio con la colaboradora, con las prórrogas, no puede exceder de seis años (art. 16.2).
+r: B exige autorización escrita del concedente, pero la ley no lo dice.
+t: 4 años y 6 con prórrogas.
+@pr-56-016
+r: Se pide la incorrecta. Las bases estatales se aprueban por orden ministerial, no por acuerdo del Consejo de Ministros (art. 17.1).
+r: B es cierta: las bases fijan los criterios objetivos de otorgamiento y su ponderación.
+t: Bases: orden ministerial.
+@pr-56-017
+r: La BDNS opera como sistema nacional de publicidad de las subvenciones (art. 18.1).
+r: A falla: solo suministra información pública sobre sanciones firmes por infracciones muy graves (art. 20.9).
+t: BDNS publica lo muy grave y firme.
+@pr-56-018
+r: Se pide la incorrecta. Sí puede percibirse otra subvención para la misma finalidad: lo regula la normativa reguladora, y solo se limita el exceso sobre el coste (art. 19).
+r: A es cierta: nunca se supera el coste de la actividad.
+t: Compatibles salvo que la norma diga que no, y siempre hasta el coste.
+@pr-56-019
+r: Se pide la incorrecta. La BDNS la administra y custodia la IGAE, no el Tribunal de Cuentas (art. 20.3).
+r: B es cierta: las Administraciones remiten convocatorias y resoluciones.
+t: IGAE y BDNS.
+@pr-56-020
+r: Se pide la incorrecta. Quienes publicitan las ayudas percibidas son los beneficiarios, no las entidades colaboradoras (art. 18.3).
+r: B es cierta: no se publica cuando afecte al honor o la intimidad de personas físicas y así lo prevea la normativa.
+t: Publicidad de lo cobrado: el beneficiario.
+@pr-57-001
+r: Verdadero. El procedimiento ordinario es la concurrencia competitiva (art. 22.1).
+r: La directa es la excepción.
+t: Ordinario = competir.
+@pr-57-002
+r: Verdadero. Excepcionalmente, si lo prevén las bases, se prorratea entre los beneficiarios el importe global máximo (art. 22.1).
+r: Es la excepción y requiere previsión expresa.
+t: Prorrateo: solo si las bases lo dicen.
+@pr-57-003
+r: Falso. La concesión directa por norma exige una norma con rango de ley, no reglamentaria (art. 22.2.b).
+r: Una sola palabra, «reglamentariamente», la hace falsa.
+t: Directa por norma: rango de ley.
+@pr-57-004
+r: Verdadero. La convocatoria debe indicar si la resolución pone fin a la vía administrativa y, si no, el órgano ante el que se interpone alzada (art. 23.2.k).
+r: Es contenido necesario.
+t: En la convocatoria: vía administrativa y recurso.
+@pr-57-005
+r: Verdadero. Al presentar la solicitud se autoriza al órgano gestor a recabar los certificados de la AEAT y de la TGSS (art. 23.3).
+r: Salvo que el solicitante se oponga expresamente.
+t: Solicitar es autorizar la consulta.
+@pr-57-006
+r: Falso. La subsanación es en un plazo máximo e improrrogable de 10 días, no de 15 (art. 23.5).
+r: Los 15 días son de otra cosa (declaración responsable).
+t: Subsanar: 10 días, improrrogables.
+@pr-57-007
+r: Falso. Está al revés: la convocatoria se publica en la BDNS y un extracto en el BOE (art. 23.2).
+r: Las bases sí se publican íntegras en el diario oficial.
+t: BDNS: convocatoria. BOE: extracto.
+@pr-57-008
+r: Falso. La instrucción corresponde al órgano que designe la convocatoria, que puede no ser el concedente (art. 24.1).
+r: Por eso hay instructor y concedente separados.
+t: Instruye uno, concede otro.
+@pr-57-009
+r: Verdadero. La propuesta definitiva se notifica a los propuestos como beneficiarios para que comuniquen su aceptación (art. 24.5).
+r: Es un trámite de aceptación, no de alegaciones.
+t: Provisional: alegaciones. Definitiva: aceptación.
+@pr-57-010
+r: Verdadero. Ni la propuesta provisional ni la definitiva crean derecho alguno hasta que se notifique la resolución de concesión (art. 24.6).
+r: Hasta entonces es solo una expectativa.
+t: Propuesta no es derecho.
+@pr-57-011
+r: Verdadero. La resolución relaciona a quienes se concede y hace constar de forma expresa la desestimación del resto (art. 25.3).
+r: Si no lo dice, el silencio es desestimatorio.
+t: Resolución: concede y desestima expresamente.
+@pr-57-012
+r: Falso. Los seis meses se cuentan desde la publicación de la convocatoria, no desde la solicitud (art. 25.4).
+r: Es una trampa de cómputo.
+t: Seis meses desde la convocatoria.
+@pr-57-013
+r: Verdadero. Si la propuesta provisional es inferior a lo solicitado y las bases lo prevén, se puede pedir la reformulación (art. 27.1).
+r: Es una facultad condicionada a las bases.
+t: Reformular: si lo prevén las bases.
+@pr-57-014
+r: Falso. El instrumento habitual de las nominativas es el convenio, no el contrato (art. 28.1).
+r: El contrato exige contraprestación, y la subvención no.
+t: Subvención: convenio.
+@pr-57-015
+r: Falso. Se puede subcontratar total o parcialmente, y solo cuando la normativa reguladora lo prevea (art. 29.2).
+r: La palabra «únicamente parcialmente» es la trampa.
+t: Subcontratar: total o parcial, si lo prevé la norma.
+@pr-57-016
+r: Verdadero. Los contratistas quedan obligados solo ante el beneficiario, que asume la total responsabilidad frente a la Administración (art. 29.5).
+r: La Administración no tiene relación con el subcontratista.
+t: Responde el beneficiario de todo.
+@pr-57-017
+r: Falso. Las bases no pueden permitir subcontratar con personas incursas en las prohibiciones del art. 13 (art. 29.7.a).
+r: Es una prohibición absoluta.
+t: Subcontratar con prohibidos: nunca.
+@pr-57-018
+r: Verdadero. Si la actividad se financió además con fondos propios u otras subvenciones o recursos, hay que acreditar su importe, procedencia y aplicación (art. 30.4).
+r: Así se comprueba que no se supere el coste.
+t: Justificar también los otros fondos.
+@pr-57-019
+r: Falso. Los tributos que el beneficiario abona efectivamente sí son gasto subvencionable. No lo son los impuestos indirectos recuperables (art. 31.8).
+r: «En ningún caso» es demasiado absoluto.
+t: Impuesto pagado y no recuperable: subvencionable.
+@pr-57-020
+r: Verdadero. Si el gasto supera el importe del contrato menor hay que pedir como mínimo tres ofertas de proveedores diferentes antes de contraer el compromiso (art. 31.3).
+r: Salvo que no exista suficiente número de proveedores o ya se hubiera hecho el gasto.
+t: Más que contrato menor: tres ofertas.
+@pr-58-001
+r: Incumplir las condiciones alterando sustancialmente los fines de la subvención es infracción grave (art. 57.b).
+r: No es leve, porque altera lo esencial, y no es muy grave, porque no hay falseamiento ni desvío total.
+t: Alterar los fines: grave.
+@pr-58-002
+r: El incumplimiento de obligaciones contables o registrales es infracción leve (art. 56.d).
+r: Es papeleo, no dinero.
+t: Contabilidad y registros: leve.
+@pr-58-003
+r: Presentar fuera de plazo, o de forma inexacta o incompleta, las cuentas justificativas es leve (art. 56.a y 56.b).
+r: No justificar del todo, ya vencido el plazo, es grave (art. 57.c).
+t: Tarde o incompleto: leve. Sin justificar: grave.
+@pr-58-004
+r: No aplicar, en todo o en parte, las cantidades recibidas a los fines de la subvención es muy grave (art. 58.b).
+r: Es usar el dinero para otra cosa.
+t: Desviar el dinero: muy grave.
+@pr-58-005
+r: Que la entidad colaboradora no verifique las condiciones del otorgamiento, cuando de ello derive reintegro, es grave (art. 57.e).
+r: No es muy grave porque no hay apropiación del dinero.
+t: Colaboradora que no verifica: grave.
+@pr-58-006
+r: La resistencia al control cuando impide verificar el empleo de los fondos es muy grave (art. 58.c).
+r: Si no impide verificar es leve o grave.
+t: Obstruir hasta no poder comprobar: muy grave.
+@pr-58-007
+r: Obtener la condición de entidad colaboradora falseando u ocultando requisitos es grave (art. 57.d).
+r: Falsear para obtener una subvención es muy grave, pero para ser colaboradora es solo grave.
+t: Falsear para ser colaboradora: grave. Para cobrar subvención: muy grave.
+@pr-58-008
+r: La falta de suministro de información a la BDNS por las Administraciones y entidades obligadas es grave (art. 57.f).
+r: No es leve porque afecta a la publicidad del sistema.
+t: Información a la BDNS: grave.
+@pr-58-009
+r: Obtener la subvención falseando las condiciones u ocultando las que lo habrían impedido es muy grave (art. 58.a).
+r: Es el engaño original.
+t: Falsear para cobrar: muy grave.
+@pr-58-010
+r: No justificar el empleo de los fondos una vez vencido el plazo es grave (art. 57.c).
+r: Si la presentación es solo tarde o inexacta, sería leve.
+t: Sin justificar y plazo vencido: grave.
+@pr-59-001
+r: Los planes estratégicos prevén una vigencia de tres años, salvo que el sector aconseje otra (art. 11.4 del Reglamento).
+r: Uno, cuatro años o seis meses no están.
+t: Plan estratégico: 3 años.
+@pr-59-002
+r: El informe sobre el grado de avance se emite antes del 30 de abril de cada año (art. 14.2 del Reglamento).
+r: Octubre, diciembre y septiembre son fechas inventadas.
+t: Informe del plan: 30 de abril.
+@pr-59-003
+r: Hace falta autorización del Consejo de Ministros cuando la cuantía es SUPERIOR a 12 millones (art. 10.2).
+r: Con exactamente 12 millones no hace falta. «Igual o superior» y 10 millones son trampas.
+t: Más de 12 millones, ni uno menos.
+@pr-59-004
+r: Los convenios con entidades colaboradoras no pueden durar más de cuatro años, con prórrogas hasta seis (art. 16.2).
+r: Uno y tres años no figuran, y sí viene determinado.
+t: 4 años de vigencia.
+@pr-59-005
+r: El plazo de presentación de solicitudes es el que fije la convocatoria (art. 23.2.g).
+r: Ni 10 ni 15 días vienen fijados por la ley.
+t: Plazo de solicitud: el que diga la convocatoria.
+@pr-59-006
+r: La subsanación de la solicitud es de 10 días máximo e improrrogable (art. 23.5).
+r: No se prorroga, ni son 5 ni 15 días.
+t: Subsanar: 10 improrrogables.
+@pr-59-007
+r: A la propuesta provisional se concede un plazo de 10 días para alegaciones (art. 24.4).
+r: No son 15, ni un mes, ni 20.
+t: Alegaciones: 10 días.
+@pr-59-008
+r: El plazo máximo para resolver y notificar en concurrencia no puede exceder de seis meses (art. 25.4), salvo norma con rango de ley o normativa de la UE.
+r: 3, 9 y 12 meses no son el plazo.
+t: Concesión: 6 meses.
+@pr-59-009
+r: Si la normativa permite subcontratar sin indicar porcentaje, no se excede del 50 % del importe de la actividad (art. 29.2).
+r: 20 % es el umbral de autorización, no el límite.
+t: 50 % de tope si no dice nada.
+@pr-59-010
+r: Hace falta contrato escrito y autorización previa cuando se excede del 20 % del importe de la subvención y esta supera 60.000 € (art. 29.3).
+r: 40.000 € y los porcentajes del 50 % son trampas.
+t: 20 % y 60.000 €.
+@pr-59-011
+r: Sin previsión de las bases, la justificación se presenta como máximo en tres meses (art. 30.2).
+r: Un mes, seis meses y 20 días no son lo que dice la ley.
+t: Justificar: 3 meses.
+@pr-59-012
+r: Los beneficiarios de subvenciones inferiores a 3.000 € quedan exonerados de garantía, salvo que las bases digan otra cosa (art. 42.2.b del Reglamento).
+r: 1.000, 6.000 y 10.000 € no son los umbrales.
+t: Garantía: menos de 3.000 €, exentos.
+@pr-59-013
+r: El interés de demora es el interés legal del dinero incrementado en un 25 %, salvo otro fijado por la Ley de Presupuestos (art. 38.2).
+r: 20, 30 y 40 son números inventados.
+t: Interés legal más 25 %.
+@pr-59-014
+r: El reintegro se resuelve y notifica como máximo en 12 meses (art. 42.4).
+r: Tres, seis y nueve meses son otros plazos.
+t: Reintegro: 12 meses.
+@pr-59-015
+r: El derecho de la Administración a reconocer o liquidar el reintegro prescribe a los cuatro años (art. 39.1).
+r: Uno, tres y cinco años no son.
+t: 4 años.
+@pr-59-016
+r: Las actuaciones de control financiero deben concluir en 12 meses, ampliables en casos de especial complejidad (art. 49.7).
+r: Tres, seis y 18 meses no son el plazo base.
+t: Control financiero: 12 meses.
+@pr-59-017
+r: La prohibición de actuar como entidad colaboradora puede durar hasta cinco años (art. 59.3.b).
+r: Uno, tres y seis años no son el máximo.
+t: Sanciones no pecuniarias: hasta 5 años.
+@pr-59-018
+r: Las infracciones, también las graves, prescriben a los cuatro años (art. 65.1).
+r: La gravedad no cambia el plazo.
+t: Todas las infracciones: 4 años.
+@pr-59-019
+r: Las sanciones prescriben a los cuatro años desde el día siguiente a la firmeza de la resolución, aunque sean por infracción leve (art. 65.2).
+r: No hay plazos más cortos para las leves.
+t: Sanciones: 4 años, sin distinguir.
+@pr-59-020
+r: El plazo máximo para resolver y notificar el procedimiento sancionador es de seis meses (art. 102.1 del Reglamento).
+r: No son 3, 9 ni 12.
+t: Sancionador: 6 meses. Reintegro: 12.
+@pr-60-001
+r: Una persona jurídica está obligada a relacionarse por medios electrónicos. Si presentó en papel y se le requiere para subsanar, la solicitud se considera presentada el día de la subsanación, el 20 de diciembre (art. 68.4 de la Ley 39/2015).
+r: Como el 20 de diciembre estaba dentro del plazo de la convocatoria, no se inadmite.
+t: Obligado a lo electrónico y se equivoca: la fecha buena es la de la subsanación.
+@pr-60-002
+r: La subsanación se hace en el plazo máximo e improrrogable de diez días (art. 23.5).
+r: No cabe ampliación ni a petición del interesado ni de oficio.
+t: Subsanar: 10 días, sin prórroga.
+@pr-60-003
+r: El Ministro de Cultura y Deporte aprueba las bases por orden ministerial (art. 17.1).
+r: No hace falta real decreto, no corresponde al concedente en todo caso y no se aprueban por resolución del Secretario de Estado.
+t: Bases: orden ministerial del Ministro.
+@pr-60-004
+r: Las bases se publican en el BOE (art. 9.3), y de la convocatoria se publica el extracto en el BOE y el texto en la BDNS (art. 23.2).
+r: Por eso las dos publicaciones son correctas.
+t: Bases íntegras, convocatoria en extracto.
+@pr-60-005
+r: Son órganos concedentes los Ministros y los Secretarios de Estado (art. 10.1).
+r: El Consejo de Ministros no concede, y no son solo los Ministros.
+t: Concede: Ministro o Secretario de Estado.
+@pr-60-006
+r: La autorización del Consejo de Ministros solo hace falta cuando la cuantía es SUPERIOR a 12 millones (art. 10.2). Con 12.000.000 exactos no se necesita.
+r: Las demás opciones aplican una regla que no corresponde, y la autorización tampoco implica la aprobación del gasto.
+t: 12 millones justos: no hace falta Consejo.
+@pr-60-007
+r: La aprobación del gasto es previa a la convocatoria o a la concesión directa (art. 34.1).
+r: No es anterior a las bases ni «cualquier momento» ni conjunta con la convocatoria.
+t: Primero se aprueba el gasto, luego se convoca.
+@pr-60-008
+r: Haber solicitado la declaración de concurso voluntario inhabilita para ser beneficiario (art. 13.2.b).
+r: Haber cobrado otras ayudas, residir en el extranjero o haber sido parte en un contrato extinguido no inhabilitan por sí solos.
+t: Concurso, insolvencia o condena: inhabilitan.
+@pr-60-009
+r: El procedimiento se inicia siempre de oficio, mediante convocatoria aprobada por el órgano competente (art. 23.1 y 23.2).
+r: Nunca a petición de los interesados, y no se inicia con las bases ni con el extracto.
+t: Convocatoria = inicio de oficio.
+@pr-60-010
+r: Con carácter excepcional se concede directamente cuando hay razones que dificultan la convocatoria pública (art. 22.2.c).
+r: No solo las nominativas, ni «discriminación positiva», ni por norma reglamentaria.
+t: Directa: nominativa, norma con rango de ley o razones excepcionales.
+@pr-60-011
+r: Seis meses desde la publicación de la convocatoria, el 21 de noviembre de 2025, vencen el 21 de mayo de 2026 (art. 25.4).
+r: El cómputo se hace de fecha a fecha, no sumando 180 días.
+t: Seis meses: de fecha a fecha.
+@pr-60-012
+r: Si vence el plazo sin notificar la resolución de concesión, el interesado puede entender desestimada su solicitud (art. 25.5).
+r: No es estimatorio ni caduca el procedimiento.
+t: Concesión: silencio negativo.
+@pr-60-013
+r: La resolución la dicta un Secretario de Estado, que tiene superior jerárquico, así que cabe recurso de alzada en el plazo de un mes (art. 23.2.k LGS y arts. 121 y 122 de la Ley 39/2015).
+r: No es reposición ni tres meses, y sí cabe recurso en vía administrativa.
+t: Resolución no definitiva: alzada y un mes.
+@pr-60-014
+r: Solo se puede subcontratar cuando la normativa reguladora de la subvención lo prevea (art. 29.2).
+r: No en cualquier caso, y no hace falta autorización expresa salvo los umbrales del art. 29.3.
+t: Subcontratar: si lo prevé la norma.
+@pr-60-015
+r: Solo los gastos de garantía bancaria pueden subvencionarse excepcionalmente (art. 31.7).
+r: Los intereses deudores, los impuestos personales sobre la renta y los procedimientos judiciales no son subvencionables.
+t: Excepción única: la garantía bancaria.
+@pr-60-016
+r: Sin previsión de las bases, la cuenta justificativa se presenta como máximo en tres meses desde que acaba el plazo de realización de la actividad (art. 30.2).
+r: No desde la resolución, y no seis meses.
+t: Tres meses desde el fin de la actividad.
+@pr-60-017
+r: La resolución de concesión se corresponde con el compromiso del gasto (art. 34.2).
+r: La aprobación es previa, y el reconocimiento de la obligación es posterior.
+t: Resolución: compromiso.
+@pr-60-018
+r: La carencia o insuficiencia de crédito es causa de nulidad de la resolución de concesión (art. 36.1.b).
+r: Las otras son causas de reintegro: no justificar, no ejecutar o no difundir la financiación (art. 37).
+t: Nulidad: falta de crédito.
+@pr-60-019
+r: Si la resolución está afectada por una causa de nulidad, la Administración la declara por revisión de oficio, previo dictamen favorable del Consejo de Estado (art. 36.3, que remite a la Ley 39/2015).
+r: No basta con revocar, ni se acude a lesividad, ni se convalida lo nulo.
+t: Nulidad: revisión de oficio con dictamen favorable del Consejo de Estado.
+@pr-60-020
+r: Falsear las condiciones es causa de reintegro (art. 37.1.a), y puede haber además procedimiento sancionador (art. 36.5).
+r: No basta con anular, ni solo sancionar, ni se impugna el acto.
+t: Falseaste: devuelves y además te pueden sancionar.
+@pr-60-021
+r: El derecho a reconocer el reintegro prescribe a los cuatro años desde que venció el plazo de presentación de la justificación (art. 39.1 y 39.2.a).
+r: No son cinco años, y el cómputo no arranca en la convocatoria.
+t: 4 años desde el fin del plazo de justificar.
+@pr-60-022
+r: Exige el reintegro el órgano concedente, que aquí es el Secretario de Estado de Cultura (art. 41.1).
+r: No el Ministro, ni el de Hacienda, ni un Subdirector General.
+t: Quien concede, reclama.
+@pr-60-023
+r: El reintegro se resuelve en 12 meses desde el acuerdo de iniciación, con caducidad si se supera (art. 42.4).
+r: Es caducidad, no prescripción, y no son seis meses.
+t: Reintegro: 12 meses y caducidad.
+@pr-60-024
+r: No comunicar al concedente la obtención de otras ayudas para la misma finalidad es infracción grave (art. 57.a), aunque la suma no supere el coste.
+r: La obligación de comunicar existe siempre, haya exceso o no.
+t: Otra ayuda para lo mismo: se comunica siempre.
+@pr-60-025
+r: Las infracciones prescriben a los cuatro años desde el día en que se cometieron (art. 65.1).
+r: No hay plazos de uno ni tres años.
+t: Infracción: 4 años.
+@pr-68-010
+r: Los beneficios fiscales y los de cotización a la Seguridad Social no tienen carácter de subvención (art. 2.4.g).
+r: La PAC, la ciencia y la tecnología y el interés social sí son subvenciones.
+t: Ventaja fiscal o de cuotas: no es subvención.
+@pr-66-020
+r: El reintegro se resuelve y notifica en 12 meses desde la fecha del acuerdo de iniciación (art. 42.4).
+r: Cuatro años es la prescripción, y seis y tres meses son otros plazos.
+t: Reintegro: 12 meses.
+@pr-66-021
+r: Se pide la incorrecta. La autorización del Consejo de Ministros no implica la aprobación del gasto, que sigue correspondiendo al órgano competente (art. 10.2 y 34).
+r: A, B y C son ciertas: el gasto se aprueba, las bases se publican en el diario oficial y se aprueban antes de otorgar.
+t: Autorizar no es aprobar el gasto.
+@pr-66-022
+r: El prorrateo entre beneficiarios del importe global máximo es excepcional y solo si lo prevén las bases reguladoras (art. 22.1).
+r: No es general ni depende de lo que considere adecuado el órgano, ni es propio de las nominativas.
+t: Prorrateo: excepción, si las bases lo dicen.
+@pr-66-023
+r: La resolución del procedimiento de reintegro pone fin a la vía administrativa (art. 42.5).
+r: Se inicia siempre de oficio, no a solicitud. El plazo es de 12 meses, no 6. Y cabe recurso contencioso, no de alzada.
+t: Reintegro: de oficio, 12 meses y agota la vía.
+@pr-66-024
+r: Es requisito que la entrega se realice sin contraprestación directa de los beneficiarios (art. 2.1.a).
+r: Sí se les exige cumplir obligaciones, y el fin es de utilidad pública o interés social, no privada.
+t: Subvención: sin contraprestación.
+@pr-66-025
+r: La resolución de concesión conlleva el compromiso del gasto (art. 34.2).
+r: La aprobación es previa y el reconocimiento de la obligación es posterior.
+t: Resolución: compromiso.
+@pr-66-026
+r: Si vence el plazo sin notificar la resolución de concesión, se puede entender desestimada la solicitud por silencio (art. 25.5).
+r: No se estima, no caduca y no prescribe.
+t: Concesión: silencio negativo.
+@pr-66-027
+r: El interés de demora corre desde el pago de la subvención hasta la fecha en que se acuerde el reintegro (art. 37.1).
+r: No desde la concesión ni desde el inicio del procedimiento.
+t: Interés: desde que pagas hasta que se acuerda devolver.
+@pr-66-028
+r: Una ayuda social municipal para atención especializada cumple el concepto de subvención (art. 2.1) y no está en las exclusiones.
+r: Los premios sin solicitud están excluidos, y las prestaciones de la Seguridad Social y los beneficios fiscales no son subvenciones.
+t: Ayuda social de un Ayuntamiento: dentro de la LGS.

@@ -1,0 +1,269 @@
+# Subvenciones. Lote 84: of-10-005 a vo-15-007
+@of-10-005
+r: La concesión directa es la excepción a la concurrencia, y el art. 22.2.a la permite para las subvenciones previstas nominativamente en los Presupuestos Generales del Estado, de las Comunidades Autónomas o de las Entidades Locales.
+r: A es la regla general, no la excepción. C se queda corto: la ley habla de una norma con rango de ley, no inferior. D inventa una razón de interés presupuestario que no existe.
+t: Nominativa en presupuesto: directa. Rango de ley (no inferior) para las impuestas por norma.
+@of-10-006
+r: Quedan exoneradas de constituir garantía las subvenciones de importe inferior a 3.000 € (art. 42.2 del Reglamento), salvo que las bases digan otra cosa.
+r: B parece buena pero no es literal: se exoneran las entidades que por ley estén exentas de cauciones o depósitos. C y D no existen como supuestos.
+t: Bajo 3.000 €, sin garantía.
+@of-10-007
+r: Si las bases no fijan plazo, la cuenta justificativa se rinde como máximo en tres meses desde que acaba el plazo para realizar la actividad (art. 30.2).
+r: Uno, dos y seis meses son cifras distractoras.
+t: Justificar: 3 meses. Reintegro: 12 meses. Concesión: 6 meses.
+@of-10-008
+r: El procedimiento ordinario es la concurrencia competitiva (art. 22.1): se comparan las solicitudes entre sí y se prefiere a las mejores.
+r: La concesión directa, por Real Decreto o nominativa, es siempre la excepción.
+t: Ordinario = competir. Directo = excepción.
+@of-10-009
+r: Las subvenciones nominativas se canalizan mediante convenio (art. 28.1), que recoge condiciones y compromisos.
+r: Ni el contrato privado, ni el de servicios, ni la encomienda sirven: una subvención no remunera una prestación, es una entrega sin contraprestación.
+t: Nominativa más convenio, pareja fija.
+@of-10-010
+r: Se pide la que NO es contenido de la convocatoria. El art. 23.2 pide los órganos competentes para instruir y resolver, no la identificación de los empleados públicos concretos.
+r: Objeto, condiciones y finalidad, plazo de resolución y criterios de valoración sí aparecen en la lista.
+t: La convocatoria nombra órganos, nunca personas.
+@of-10-011
+r: Con carácter excepcional, los gastos de garantía bancaria son subvencionables si lo prevé la normativa reguladora (art. 31.7).
+r: Los gastos financieros, notariales, registrales y periciales solo lo son cuando están directamente relacionados con la actividad y son indispensables, no «en todo caso». Los impuestos personales sobre la renta nunca, y los indirectos recuperables tampoco.
+t: Garantía bancaria: solo si lo prevé la norma. Procedimientos judiciales: jamás.
+@of-10-012
+r: El art. 22.2.c permite la concesión directa, con carácter excepcional, cuando se acrediten razones de interés público, social, económico o humanitario que dificulten su convocatoria pública.
+r: B pide «utilidad pública», C ignora las otras dos vías (norma con rango de ley y razones excepcionales) y D inventa un régimen especial.
+t: Tres vías de concesión directa: nominativa, norma con rango de ley y razones excepcionales.
+@of-10-013
+r: El plazo máximo para resolver y notificar en concurrencia competitiva es de seis meses (art. 25.4), salvo que la norma reguladora fije otro, que nunca superará seis.
+r: Un mes, tres meses y 15 días no están en la ley.
+t: 6 meses y, si se pasa, silencio desestimatorio.
+@of-10-014
+r: En ningún caso son subvencionables los gastos de procedimientos judiciales (art. 31.7.c).
+r: Los financieros, de asesoría jurídica o financiera, notariales y registrales sí lo son cuando están directamente relacionados con la actividad y son indispensables.
+t: Pleitos, no. El resto de gastos «de papeleo», sí si son necesarios.
+@of-10-015
+r: La concurrencia competitiva compara las solicitudes según los criterios de valoración fijados previamente en las bases (art. 22.1).
+r: Las nominativas y las impuestas por una norma con rango de ley son directas, y el interés social por sí solo no obliga a competir.
+t: Si hay criterios de valoración y ranking, es concurrencia.
+@of-10-016
+r: Antes de la convocatoria o de la concesión directa se aprueba el gasto (art. 34.1).
+r: El compromiso es posterior: llega con la resolución de concesión (art. 34.2).
+t: Antes de convocar, APROBACIÓN. Al conceder, COMPROMISO.
+@of-10-017
+r: Salvo previsión en contrario, quedan exonerados de garantía las entidades que por ley estén exentas de presentar cauciones o depósitos ante las Administraciones (art. 42.2 del Reglamento).
+r: La exención por domicilio fuera de España no existe, el umbral es 3.000 € y no 5.000 y no hay exención por ser sociedad o fundación.
+t: Exentos: menos de 3.000 € y quien ya esté exento por ley.
+@of-10-018
+r: C reproduce la excepción: razones justificadas que dificulten la convocatoria pública (art. 22.2.c).
+r: A es falsa (la nominativa está permitida), B es falsa (el ordinario es la concurrencia competitiva) y D es falsa (el art. 22.1 sí permite que las bases prevean el prorrateo del importe global máximo).
+t: La concesión directa nunca es la regla.
+@of-10-019
+r: En ningún caso son subvencionables los gastos de procedimientos judiciales (art. 31.7.c).
+r: Notariales, registrales, periciales y de asesoría sí pueden serlo, si son indispensables para la actividad.
+t: Procedimientos judiciales, fuera.
+@of-10-020
+r: El compromiso del gasto se produce con la resolución de concesión (art. 34.2).
+r: La convocatoria es el momento de aprobar el gasto, la justificación es posterior y el pago es la fase de ordenación del pago.
+t: Convocatoria aprueba, resolución compromete.
+@of-10-021
+r: Se pide lo que NO se exige. Lo subvencionado puede estar ya realizado o por desarrollar (art. 2.1), así que no hace falta que la actividad esté hecha antes de conceder.
+r: Sí se exigen las bases publicadas en el BOE, el plan estratégico previo (art. 8) y la notificación de la resolución.
+t: Se puede subvencionar lo ya hecho y lo que está por hacer.
+@of-10-022
+r: La resolución de concesión conlleva el compromiso del gasto (art. 34.2).
+r: El reconocimiento de la obligación llega después, cuando hay justificación, y la aprobación es anterior.
+t: Resolución = compromiso.
+@of-10-023
+r: Solo los gastos de garantía bancaria son subvencionables con carácter excepcional si lo prevé la norma reguladora (art. 31.7).
+r: Los intereses deudores, los intereses, recargos y sanciones y los gastos de procedimientos judiciales no se subvencionan en ningún caso.
+t: Lo único que se salva es la garantía bancaria.
+@of-10-024
+r: El instrumento habitual para las subvenciones nominativas de los Presupuestos es el convenio (art. 28.1).
+r: Encomienda y encargo son técnicas de gestión entre entes públicos y el contrato implica contraprestación.
+t: Subvención sin contraprestación: convenio, no contrato.
+@of-10-025
+r: Hace falta autorización previa cuando lo concertado exceda del 20 % del importe de la subvención y ese importe sea superior a 60.000 € (art. 29.3).
+r: Las otras mezclan cifras: 25 % con 100.000 €, 18.000 € del contrato menor...
+t: 20 % y 60.000 €. Las dos condiciones a la vez.
+@of-10-026
+r: Los intereses deudores de las cuentas bancarias no son subvencionables en ningún caso (art. 31.7.a).
+r: Las otras opciones abren la puerta a pagarlos y la ley la cierra.
+t: Intereses deudores: nunca.
+@of-10-027
+r: El expediente de gasto se tramita con carácter previo a la convocatoria (art. 34.1).
+r: No depende de que lo diga la normativa reguladora, ni se puede hacer solo antes de resolver.
+t: Sin crédito aprobado, no se convoca.
+@of-10-028
+r: Si las bases no fijan plazo para realizar la actividad, los gastos deben hacerse antes de que acabe el año natural de la concesión (art. 31.1).
+r: A es falsa (la amortización exige que los bienes no se hayan comprado con subvención), C es falsa (la garantía bancaria exige previsión expresa) y D es falsa (los tributos sí lo son cuando se pagan efectivamente).
+t: Sin plazo: hasta el 31 de diciembre del año de concesión.
+@of-10-029
+r: El compromiso del gasto se produce con la resolución de concesión (art. 34.2).
+r: La convocatoria es la aprobación del gasto, y comprobar o justificar son fases posteriores.
+t: Resolución = compromiso.
+@of-10-030
+r: Antes de la convocatoria se debe aprobar el gasto (art. 34.1).
+r: El compromiso y el reconocimiento de la obligación son posteriores.
+t: Aprobar, comprometer, reconocer: en ese orden.
+@of-10-031
+r: La justificación puede ser cuenta justificativa del gasto, acreditación del gasto por módulos o presentación de estados contables (art. 30).
+r: Las demás combinan nombres que parecen creíbles (auditor, cuentas anuales, memoria) pero no son las modalidades legales.
+t: Tres modalidades: cuenta, módulos, estados contables.
+@of-10-032
+r: Las nominativas del art. 22.2.a se conceden de forma directa.
+r: No se concurre ni se subasta: el beneficiario ya está nombrado en el presupuesto.
+t: Nominativa: directa y sin competir.
+@of-11-001
+r: El procedimiento de reintegro se resuelve y notifica en 12 meses desde el acuerdo de iniciación (art. 42.4), con caducidad si se pasa.
+r: Los 6 y los 3 meses se parecen a otros plazos (concesión, justificación).
+t: Reintegro: 12 meses.
+@of-11-002
+r: Las cantidades a reintegrar son ingresos de derecho público (art. 38.1), y se cobran con las prerrogativas de la Ley General Presupuestaria.
+r: No son «pagos indebidos» ni ingresos del Tesoro como categoría legal.
+t: Reintegro = ingreso de derecho público.
+@of-11-003
+r: El derecho a liquidar el reintegro prescribe a los cuatro años desde que vence el plazo para presentar la justificación (art. 39.2.a).
+r: No es desde la convocatoria, ni desde el inicio del procedimiento, ni es imprescriptible.
+t: 4 años desde que acaba el plazo de justificar.
+@of-11-004
+r: El derecho de la Administración a reconocer o liquidar el reintegro prescribe a los cuatro años (art. 39.1).
+r: No hay prescripción de dos o tres años, y tampoco es imprescriptible.
+t: Cuatro años para reclamar el dinero, cuatro para sancionar.
+@of-11-005
+r: El control financiero corresponde a la IGAE, sin perjuicio de las competencias del Tribunal de Cuentas (art. 44.3).
+r: Ni la Subsecretaría, ni el Consejo de Estado, ni la Abogacía del Estado ejercen ese control.
+t: IGAE controla, Tribunal de Cuentas fiscaliza.
+@of-11-006
+r: Los procedimientos de reintegro tienen siempre carácter administrativo (art. 38.4).
+r: Ni sancionador (castigar), ni presupuestario ni patrimonial.
+t: Reintegro: administrativo, no sancionador.
+@of-11-007
+r: No justificar el empleo de los fondos pasado el plazo es infracción grave (art. 57.c).
+r: Impedir la entrada al local, la incomparecencia y coaccionar al personal controlador son infracciones de otro nivel: las coacciones son muy graves, y resistirse al control puede ser leve o grave según el caso.
+t: Grave: no justificar a tiempo.
+@of-11-008
+r: Tanto las infracciones como las sanciones prescriben a los cuatro años (art. 65).
+r: Distintos plazos para cada una (3 y 5 años) no existen.
+t: Todo prescribe a los 4 años.
+@of-11-009
+r: El plazo máximo del reintegro es de 12 meses desde el acuerdo de iniciación (art. 42.4).
+r: Los demás son plazos que no aparecen en este procedimiento.
+t: Reintegro: 12 meses.
+@of-11-010
+r: En el reintegro se garantiza siempre el derecho del interesado a la audiencia (art. 42.3).
+r: Alegaciones y pruebas forman parte de ella, pero la ley nombra la audiencia.
+t: Audiencia siempre.
+@of-11-011
+r: La carencia o insuficiencia de crédito es causa de nulidad (art. 36.1.b).
+r: No justificar, no adoptar el comportamiento y falsear condiciones son causas de reintegro (art. 37).
+t: Nulidad: falta de crédito. Reintegro: lo que hace el beneficiario.
+@of-11-012
+r: B es correcta: los Secretarios de Estado pueden conceder subvenciones (art. 10.1).
+r: A es falsa (reintegro: 12 meses), C es falsa (la BDNS la custodia la IGAE) y D es falsa (falsear condiciones es muy grave).
+t: Concesión: Ministros y Secretarios de Estado.
+@of-11-013
+r: La falta de justificación del empleo de los fondos pasado el plazo es infracción grave (art. 57.c).
+r: Resistirse al control financiero o no llevar contabilidad es infracción leve o grave según el caso, y las cuentas inexactas son leves.
+t: Grave: no justificar el empleo del dinero a tiempo.
+@of-11-014
+r: La fuerza mayor exime de responsabilidad por infracciones (art. 54.b), junto con la falta de capacidad de obrar y las decisiones colectivas de quien salvó su voto.
+r: Un error de derecho no es eximente por sí solo, la devolución voluntaria no borra la infracción, y quien votó a favor en una decisión colectiva sí responde.
+t: Exime: sin capacidad, fuerza mayor y haber salvado el voto.
+@vo-07-003
+r: Sin fondos de la UE, se aplican la LGS y sus normas de desarrollo, luego el resto del derecho administrativo y, en su defecto, el derecho privado (art. 5).
+r: El derecho privado va siempre al final.
+t: LGS, administrativo, privado.
+@vo-07-004
+r: Las prestaciones del Fondo de Garantía Salarial no son subvenciones (art. 2.4.f).
+r: A restringe el objetivo a uno ya realizado, B incluye prestaciones que están fuera del concepto, y C excluye los premios que se piden, que están dentro.
+t: FOGASA y Seguridad Social: fuera del concepto.
+@vo-07-007
+r: Por encima de 12 millones concede el presidente o director del organismo, con autorización previa del Consejo de Ministros (art. 10.1 y 10.2).
+r: El Consejo no concede, solo autoriza. Y el titular del Departamento no sustituye al presidente del organismo.
+t: Consejo de Ministros: autoriza, no concede.
+@vo-07-008
+r: La audiencia pública no es requisito del otorgamiento (art. 9.4).
+r: Sí lo son la competencia del órgano, el crédito adecuado y suficiente y la tramitación del procedimiento.
+t: Audiencia pública: no figura.
+@vo-07-009
+r: En el ámbito estatal las bases se aprueban por orden ministerial (art. 17.1), con informes previos.
+r: Ni real decreto, ni resolución, ni ley orgánica.
+t: Bases estatales: orden ministerial.
+@vo-07-011
+r: El convenio con una entidad colaboradora dura cuatro años y, con prórrogas, no puede pasar de seis (art. 16).
+r: Cinco o diez años no figuran. La nota de clase «4/6 años» es exactamente esta regla.
+t: 4 de vigencia y 6 con prórrogas.
+@vo-07-013
+r: El procedimiento ordinario es la concurrencia competitiva (art. 22.1).
+r: La directa, sea por real decreto o nominativa, es la excepción.
+t: Ordinario = competir.
+@vo-07-014
+r: El instrumento habitual para las subvenciones nominativas es el convenio (art. 28.1).
+r: Encomienda, encargo y contrato no encajan: la subvención no tiene contraprestación.
+t: Nominativa más convenio.
+@vo-07-015
+r: Si las bases permiten subcontratar sin fijar límite, no se puede superar el 50 % del importe de la actividad subvencionada, sumando todos los subcontratos (art. 29.2).
+r: 20, 30 y 40 son números inventados.
+t: Sin límite en las bases, 50 %.
+@vo-07-017
+r: Solo los gastos de garantía bancaria son subvencionables con carácter excepcional si lo prevé la norma reguladora (art. 31.7).
+r: Los intereses deudores, los recargos, las sanciones y los procedimientos judiciales no son subvencionables en ningún caso.
+t: Garantía bancaria, la excepción.
+@vo-07-018
+r: La resolución de concesión conlleva el compromiso del gasto (art. 34.2).
+r: La aprobación es anterior, y el reconocimiento de la obligación es posterior.
+t: Resolución = compromiso.
+@vo-07-019
+r: Antes de la convocatoria o de la concesión directa se aprueba el gasto (art. 34.1).
+r: El compromiso llega con la resolución.
+t: Aprobación antes, compromiso después.
+@vo-07-020
+r: El expediente de gasto se tramita con carácter previo a la convocatoria (art. 34.1).
+r: No es solo cuando lo diga la norma, ni solo antes de resolver, ni solo si hay cuantía adicional.
+t: Primero el dinero, luego la convocatoria.
+@vo-07-022
+r: El reintegro se resuelve en 12 meses desde el acuerdo de iniciación, con caducidad si vence (art. 42.4).
+r: Tres, seis o nueve meses no aparecen.
+t: Reintegro: 12 meses y caducidad.
+@vo-07-023
+r: El interés de demora se calcula desde el pago de la subvención hasta que se acuerde el reintegro, o hasta que el deudor ingrese si es anterior (art. 37.1).
+r: No cuenta desde la concesión, que todavía no es un pago, ni desde el inicio del procedimiento.
+t: Interés: desde que pagaste hasta que se acuerda devolver.
+@vo-07-024
+r: Infracciones y sanciones prescriben a los cuatro años, con distinto punto de partida (art. 65).
+r: No hay distintos plazos para cada una.
+t: Todo prescribe en 4 años.
+@vo-07-025
+r: La sanción pecuniaria la acuerdan e imponen los Ministros y los Secretarios de Estado de los departamentos concedentes (art. 66.1).
+r: El Ministro de Hacienda solo impone las no pecuniarias, y el Consejo de Ministros no sanciona.
+t: Pecuniaria: Ministros y Secretarios de Estado. No pecuniaria: Hacienda.
+@vo-07-026
+r: La falta de justificación del empleo de los fondos pasado el plazo es infracción grave (art. 57.c).
+r: Resistirse al control financiero, no llevar la contabilidad o presentar cuentas inexactas son otros tipos, normalmente leves o graves según el caso.
+t: Grave: no justificar a tiempo.
+@vo-15-001
+r: Es subvención la entrega que tiene por objeto fomentar una actividad de utilidad pública, interés social o una finalidad pública (art. 2.1.c).
+r: Además la entrega no tiene contraprestación directa y se sujeta a un objetivo DETERMINADO. Por eso A («indeterminado») y B (con contraprestación) fallan, y D cae con ellas.
+t: Subvención: sin contraprestación, con objetivo determinado y de interés general.
+@vo-15-002
+r: Se pide la incorrecta. El fondo que no es subvención es el de Garantía SALARIAL, no «Social» (art. 2.4.f).
+r: Las demás son exclusiones reales: la Seguridad Social, los beneficios fiscales y las ayudas de emergencia social.
+t: Lee la letra pequeña: FOGASA es Garantía Salarial.
+@vo-15-003
+r: Los premios concedidos previa solicitud del beneficiario no están excluidos (art. 4.a): se excluyen solo los que se dan sin solicitar.
+r: La ley electoral y la financiación de partidos sí están excluidas, por eso B, C y D no sirven.
+t: Con solicitud, dentro. Sin solicitud, fuera.
+@vo-15-004
+r: Se pide la incorrecta. La fiscalización previa afecta a los actos de contenido económico en general, no solo a las nominativas (art. 9.4).
+r: Competencia, crédito y aprobación del gasto sí son requisitos.
+t: La fiscalización previa no es exclusiva de las nominativas.
+@vo-15-005
+r: Por encima de 12 millones concede el Ministro, con autorización previa del Consejo de Ministros (art. 10.1 y 10.2).
+r: El Consejo de Ministros no concede, el Consejo de Estado no autoriza y el Presidente del organismo no necesita permiso del Ministro, sino del Consejo.
+t: 12 millones y Consejo de Ministros: autoriza.
+@vo-15-006
+r: Las bases estatales requieren informe previo de los servicios jurídicos y de la Intervención Delegada (art. 17.1).
+r: No se aprueban por real decreto sino por orden ministerial, no se publican en la BDNS sino en el BOE y no requieren una autorización previa del Ministro porque es él quien las aprueba.
+t: Bases: orden ministerial más dos informes.
+@vo-15-007
+r: La BDNS puede suministrar información pública sobre las sanciones firmes impuestas por infracciones muy graves (art. 20.9).
+r: La firmeza es clave, y el nivel es muy grave, no grave.
+t: BDNS publica lo muy grave y firme.

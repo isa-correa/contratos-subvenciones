@@ -1,0 +1,205 @@
+# Subvenciones. Lote 82: au-27-014 a au-29-008
+@au-27-014
+r: Es una pregunta de «correcta», así que hay que comprobar las cuatro con el art. 10. La autorización previa del Consejo de Ministros no implica aprobar el gasto: el gasto lo aprueba siempre el órgano competente.
+r: Las demás fallan: la desconcentración SÍ cabe (por real decreto en Consejo de Ministros), el umbral es 12 millones y no 10, y en el SEPE concede su presidente o director, no la Ministra.
+t: Autorizar no es aprobar el gasto. Umbral para el Consejo de Ministros: más de 12 millones.
+t: En los organismos vinculados a la AGE conceden sus Presidentes o directores, no el Ministro.
+@au-27-015
+r: Busca lo que NO es requisito. Las tres primeras son prohibiciones del art. 13 dadas la vuelta: hay que estar al corriente con Hacienda, al corriente de reintegros y sin condena por prevaricación.
+r: Tener personalidad jurídica no es obligatorio: pueden ser beneficiarias agrupaciones, comunidades de bienes y patrimonios separados sin personalidad (art. 11.3).
+t: Las prohibiciones del art. 13 son de conducta (condenas, deudas, concurso). La forma jurídica no lo es: sin personalidad también se puede ser beneficiario si las bases lo prevén.
+@au-27-016
+r: Piensa en el art. 14 como lista de deberes del beneficiario: cumplir, justificar, comprobar, conservar. Ninguno dice «no subcontrates».
+r: Al revés: el art. 29 permite subcontratar cuando la normativa reguladora lo prevea, con un tope. Por eso A no es una obligación.
+t: Subcontratar es posible, solo hay que mirar las bases (y, si callan, el tope del 50 %).
+@au-27-017
+r: Pide la afirmación incorrecta sobre las bases del art. 17. En la AGE las bases se aprueban por orden ministerial, no por real decreto.
+r: Lo demás es cierto: informe previo de servicios jurídicos e Intervención Delegada, definición del objeto y publicación en el BOE.
+t: Bases reguladoras en la AGE: ORDEN MINISTERIAL. Real Decreto es la trampa de siempre.
+@au-27-018
+r: Del art. 16.2: el convenio no puede tener una vigencia superior a cuatro años. Se puede prorrogar, pero las prórrogas no pueden sumar más que el período inicial y el total no pasa de seis años.
+r: A dice tres años (falso, son cuatro). C dice que no se prorroga (falso). D lo firma con el beneficiario (falso: es con la entidad colaboradora).
+t: Convenio con entidad colaboradora: 4 años de máximo inicial y 6 de tope total.
+t: En clase, a mano: con 2 años de convenio, prórroga de +2 o +1+1; con 3 años, +3 o +1+2 o +1+1+1.
+@au-27-019
+r: La lista de obligaciones del beneficiario (art. 14) incluye cumplir requisitos, comunicar otras subvenciones y someterse a comprobación.
+r: Entregar los fondos a los beneficiarios es de la entidad colaboradora (art. 15), porque es quien distribuye el dinero. Por eso A es la que no está.
+t: Reparto de roles: la entidad colaboradora ENTREGA los fondos, el beneficiario los RECIBE y los justifica.
+@au-27-020
+r: El art. 11 amplía el concepto de beneficiario cuando es persona jurídica: lo son también los miembros asociados que hagan la actividad por su cuenta, pero solo si lo prevén las bases.
+r: A falla por «en todo caso», C por «solo la persona jurídica» y B porque los empleados no son beneficiarios.
+t: «En todo caso» y «solo» son señales de trampa. Aquí manda lo que digan las bases reguladoras.
+@au-27-021
+r: Las agrupaciones sin personalidad, comunidades de bienes y patrimonios separados pueden ser beneficiarios si las bases lo prevén expresamente (art. 11.3).
+r: No se exige actividad comercial, domicilio fiscal en España ni constitución notarial: son requisitos inventados.
+t: Palabra clave: EXPRESAMENTE en las bases.
+@au-27-022
+r: Las agrupaciones sin personalidad deben hacer constar compromisos e importes de cada miembro, nombrar un apoderado único y no pueden disolverse hasta que prescriba el reintegro (y el procedimiento sancionador, según tus apuntes).
+r: El registro en un «Registro Nacional de Subvenciones» no aparece. Es la inventada.
+t: Agrupación sin personalidad: constar compromisos e importe por miembro, un apoderado único y no disolverse hasta que prescriba el reintegro.
+@au-27-023
+r: Art. 13: no estar incurso en prohibiciones se justifica con testimonio judicial, certificados telemáticos o transmisiones de datos, o certificación administrativa.
+r: La certificación administrativa puede sustituirse por una declaración responsable (ante autoridad o notario) si la autoridad no puede expedirla. Esa es la excepción, no la regla (B dice «únicamente declaración jurada»: demasiado).
+t: Tres vías: judicial, telemática, administrativa. «Únicamente» o «no es necesaria» son trampas.
+@au-27-024
+r: Esta pregunta es delicada. El art. 14.2 del RD 887/2006 dice que cada Departamento ministerial emite el informe anual antes del 30 de abril. Así lo dicen también tus apuntes de clase.
+r: La clave que traía el test daba el 31 de marzo, pero no coincide con el BOE ni con tus apuntes, así que se ha corregido a la opción B.
+t: Plan estratégico: 3 años, un plan por Ministerio, informe anual antes del 30 de ABRIL.
+t: Mnemotecnia: abril es el mes de las «cuentas» del plan; marzo no sale en ninguna parte del reglamento.
+@au-27-025
+r: El art. 11.3 abre la puerta a agrupaciones de personas físicas o jurídicas, comunidades de bienes y otras unidades económicas o patrimonios separados, aun sin personalidad, cuando las bases lo prevean expresamente.
+r: A, C y D limitan sin base en la ley: «exclusivamente» y «únicamente» no están en el artículo.
+t: Agrupaciones, comunidades de bienes y patrimonios separados: los tres sin personalidad, los tres solo si las bases lo dicen.
+@au-28-001
+r: «Incorrecta». Pagos antes de justificar sí existen: son los pagos anticipados (art. 34.4), que deben estar previstos en la normativa reguladora. «En ningún caso» es la trampa.
+r: Las otras tres son verdaderas: no se paga a quien no esté al corriente con Hacienda o la Seguridad Social, el gasto se aprueba antes de convocar y la resolución compromete el gasto.
+t: Pagos a cuenta: DESPUÉS de justificar un tramo. Pagos anticipados: ANTES de justificar, y hay que preverlos expresamente.
+t: Documentos contables: A (autorizar, antes de convocar), D (disponer, al conceder), OK (reconocer y pagar).
+@au-28-002
+r: Los convenios son el instrumento habitual para canalizar las subvenciones nominativas de los Presupuestos Generales del Estado (art. 28).
+r: La concurrencia competitiva es el procedimiento ordinario, no el de las nominativas; y claro que existen subvenciones nominativas (son una forma de concesión directa).
+t: Nominativa: se concede directamente y se canaliza por convenio.
+@au-28-003
+r: El beneficiario puede subcontratar total o parcialmente la actividad, pero solo cuando la normativa reguladora lo prevea (art. 29.2).
+r: B y D limitan sin base («solo parcialmente», «solo totalmente») y C lo prohíbe siempre.
+t: Subcontratar: permitido si lo prevén las bases, con tope del 50 % si no dicen otra cosa.
+@au-28-004
+r: Del art. 22.3: no se puede conceder más cuantía que la fijada en la convocatoria.
+r: Las demás fallan: la concesión directa está permitida, la propuesta la formula un órgano colegiado (no «o unipersonal») y el prorrateo sí cabe, excepcionalmente, si lo prevén las bases.
+t: Concurrencia competitiva: propuesta por un órgano COLEGIADO, a través del instructor. La cuantía nunca supera la convocatoria.
+@au-28-005
+r: La concesión directa se admite por razones excepcionales de interés público, social, económico o humanitario que dificulten la convocatoria pública (art. 22.2.c).
+r: No vale una decisión libre del Consejo de Ministros ni lo que digan las bases de una convocatoria, porque si hay convocatoria ya no es directa.
+t: Las tres directas: nominativas, impuestas por ley y excepcionales. Solo la tercera lleva la palabra «excepcional».
+@au-28-006
+r: El procedimiento ordinario es la concurrencia competitiva (art. 22.1). Por eso A es falsa.
+r: B es falsa: el reintegro se resuelve en 12 meses, no tres. D es falsa: las prestaciones del Fondo de Garantía Salarial no son subvenciones (art. 2.3).
+t: Ordinario = concurrencia competitiva. Directo = excepción.
+@au-28-007
+r: Antes de la propuesta de resolución de concesión, el beneficiario acredita estar al corriente con Hacienda y la Seguridad Social (art. 14.1.e).
+r: B es falsa: otras subvenciones se comunican cuando se obtienen, no solo al justificar. C y D son falsas: procedimientos judiciales e intereses deudores nunca son subvencionables.
+t: Cuándo se acredita estar al corriente: ANTES de la propuesta de resolución, no al pagar.
+@au-28-008
+r: Salvo que las bases digan otra cosa, es gasto realizado el efectivamente pagado antes de que finalice el período de justificación (art. 31.2).
+r: El período de ejecución, el año natural de la solicitud y el período de ejecución determinado son momentos distintos.
+t: Gasto realizado = PAGADO (no solo contraído) antes del fin del período de justificación.
+@au-28-009
+r: Las propuestas de resolución, provisional y definitiva, no crean ningún derecho al beneficiario propuesto mientras no se notifique la resolución de concesión (art. 24.6).
+r: A es falsa porque se puede prescindir de la audiencia cuando solo se tienen en cuenta las alegaciones y pruebas de los interesados. B y C son falsas: el procedimiento se inicia siempre de oficio, no a solicitud.
+t: Propuesta no es concesión: derechos solo desde que se NOTIFICA la resolución.
+@au-28-010
+r: La concurrencia competitiva es el procedimiento ordinario (art. 22.1), no el simplificado ni el excepcional.
+r: D describe a la concesión directa excepcional, que es la que exige acreditar razones de interés público.
+t: Concurrencia competitiva: ordinario, comparar y puntuar. Directa excepcional: justificar razones.
+@au-28-011
+r: Plazo de 6 meses, salvo que una ley fije otro mayor o lo prevea la normativa europea (art. 25.4). Contado desde la publicación de la convocatoria.
+r: Las opciones de tres meses son distractores, y «en ningún caso» elimina las excepciones que la ley sí contempla.
+t: 6 meses para resolver la concesión, 12 meses para resolver el reintegro.
+@au-28-012
+r: Subsanar la solicitud: plazo máximo e improrrogable de 10 días (art. 23.5), y si no se hace se tiene por desistido, previa resolución.
+r: No confundas con los 15 días de la declaración responsable (se requiere la documentación en plazo no superior a 15 días, art. 23.4).
+t: 10 días para subsanar. 15 días, como mucho, para documentar la declaración responsable.
+@au-28-013
+r: La iniciación de oficio en concurrencia competitiva se hace siempre mediante convocatoria aprobada por el órgano competente (art. 23.2).
+r: Las bases reguladoras son anteriores, la resolución es el final y el plan estratégico es la planificación previa.
+t: Convocatoria: se publica en la BDNS y su extracto en el BOE. Siempre de oficio.
+@au-28-014
+r: Solo se puede subcontratar si la normativa reguladora lo prevé (art. 29.2). No es libre por defecto.
+r: B inventa un 20 % general y C dice que nunca se puede subcontratar la totalidad, pero la ley dice «total o parcialmente».
+t: Subcontratación: regla negativa («solo si las bases lo prevén»), no positiva.
+@au-28-015
+r: Si las bases no fijan porcentaje, el tope es el 50 % del importe de la actividad subvencionada (art. 29.2).
+r: El 20 % y los 60.000 € son otra cosa: el umbral a partir del cual se necesita contrato escrito y autorización previa.
+t: 50 % de tope; 20 % más 60.000 € para contrato escrito y autorización. No los mezcles.
+@au-28-016
+r: Antes de la convocatoria o de la concesión directa se aprueba el gasto (art. 34.1). El compromiso llega con la resolución de concesión y el reconocimiento con el pago.
+r: Es el orden presupuestario: autorizar, disponer, reconocer.
+t: A-D-OK: aprobar el gasto (A) antes de convocar, comprometerlo (D) al conceder, reconocer la obligación (OK) al pagar.
+@au-28-017
+r: Los gastos financieros solo son subvencionables si están directamente relacionados con la actividad, son indispensables y las bases lo prevén (art. 31.7). Si no, no.
+r: Los materiales, el personal y el arrendamiento del local ligado a la actividad responden a la naturaleza de la actividad y son subvencionables.
+t: Los gastos «extra» (financieros, asesoría, notariales, periciales, de administración, garantía bancaria) solo entran si las bases lo permiten.
+@au-28-018
+r: La convocatoria se publica en la BDNS y un extracto en el BOE (art. 23.2). No se publica íntegra en el BOE.
+r: Los 12 millones y los 60.000 euros no tienen que ver con la publicación.
+t: BDNS la convocatoria entera, BOE solo el extracto.
+@au-28-019
+r: Si el gasto supera la cuantía del contrato menor (40.000 € obras; 15.000 € suministros y servicios), el beneficiario pide como mínimo tres ofertas, antes de contraer el compromiso (art. 31.3).
+r: No hay que pedir autorización ni comunicarlo, ni está prohibido el gasto: es una cautela de mercado.
+t: Umbrales de las tres ofertas: los del contrato menor de la LCSP. Excepciones: no hay mercado suficiente o gasto anterior a la subvención.
+@au-28-020
+r: Nunca son subvencionables: intereses deudores, intereses, recargos y sanciones, procedimientos judiciales, impuestos indirectos recuperables y el IRPF personal (art. 31.8).
+r: B, C y D son gastos que pueden serlo si las bases lo prevén (asesoría, periciales y administración específicos).
+t: Mnemotecnia de lo que nunca vale: deudas, castigos, juicios, IVA deducible y renta personal.
+@au-28-021
+r: El prorrateo entre beneficiarios es excepcional y solo si las bases reguladoras lo prevén (art. 22.1).
+r: No lo decide el instructor a su criterio y no está limitado a las nominativas.
+t: Prorrateo: excepcional + previsto en bases.
+@au-28-022
+r: Las normas especiales de la concesión directa excepcional se aprueban por real decreto del Gobierno, a propuesta del Ministro competente y previo informe del Ministerio de Hacienda (art. 28.2).
+r: Una orden ministerial o un simple acuerdo del Consejo de Ministros no basta.
+t: Directa excepcional: Real Decreto del Gobierno + propuesta del Ministro + informe de Hacienda.
+@au-28-023
+r: El real decreto debe contener como mínimo el objeto (con su carácter singular), el régimen jurídico, los beneficiarios y modalidades de ayuda, y el procedimiento de concesión y justificación (art. 28.3).
+r: No es solo importe y fecha, ni lleva el régimen sancionador.
+t: Contenido del RD de concesión directa: objeto, régimen, beneficiarios y procedimiento con justificación.
+@au-28-024
+r: «No es correcta»: los contratistas quedan obligados solo ante el beneficiario, y es el beneficiario quien asume la total responsabilidad frente a la Administración (art. 29.5).
+r: Las demás son ciertas: prohibidos los incursos en el art. 13, no cuenta como subcontratación lo que el beneficiario contrata para ejecutar por sí mismo, y no se puede fraccionar.
+t: Subcontratación: el que responde ante la Administración es siempre el BENEFICIARIO.
+@au-28-025
+r: Prohibido subcontratar con personas incursas en las prohibiciones del art. 13 (art. 29.7.a).
+r: A es medio cierta pero la prohibición es con quienes hayan percibido subvenciones PARA ESA MISMA actividad; B no prohíbe a cualquier solicitante, solo a los no concedidos de la misma convocatoria; y C lo permite con autorización.
+t: Lista de prohibidos para subcontratar: incursos en el art. 13, ya subvencionados por esa actividad, intermediarios que cobran porcentaje y no concedidos de la misma convocatoria. Vinculados, solo con autorización expresa y sin sobrecoste.
+@au-28-026
+r: La prohibición de la que habla el art. 29.4 es fraccionar un contrato para rebajar su cuantía y eludir requisitos.
+r: Subcontratar con personas jurídicas, empresas públicas o asesores contables no está prohibido como tal.
+t: Fraccionar = trampa clásica en subvenciones y en contratos.
+@au-28-027
+r: La rendición de la cuenta justificativa es un acto obligatorio del beneficiario o de la entidad colaboradora (art. 30.2).
+r: B la limita al beneficiario y C y D inventan plazo y forma que no son la regla.
+t: Rendir cuentas es obligatorio para beneficiarios Y entidades colaboradoras.
+@au-28-028
+r: El plazo de presentación lo fijan las bases reguladoras. Solo a falta de previsión rige el máximo de tres meses desde que acaba el plazo para realizar la actividad (art. 30.2).
+r: Por eso D («3 meses en todo caso») es falsa: hay que mirar primero las bases.
+t: Bases primero, 3 meses después.
+@au-28-029
+r: Evaluadas las solicitudes, el instructor formula una propuesta provisional motivada, la notifica y da 10 días de alegaciones (art. 24.4).
+r: No hay resolución directa ni propuesta sin alegaciones, salvo la excepción de prescindir de la audiencia.
+t: Provisional: motivada, notificada, 10 días de alegaciones. Definitiva: se notifica para que se acepte.
+@au-28-030
+r: Si el importe de la propuesta provisional es inferior al solicitado y las bases lo prevén, se puede instar la reformulación (art. 27.1) para ajustar compromisos a la subvención otorgable.
+r: No es siempre, ni solo en la directa, ni después de la resolución definitiva.
+t: Reformulación: solo en concurrencia, solo si las bases lo prevén y solo si te dan menos de lo pedido.
+@au-29-001
+r: Declarada la nulidad o anulación, hay que devolver lo percibido (art. 36.4).
+r: Es lógico: si el acto de concesión no vale, el dinero cobrado no tiene causa.
+t: Nulidad o anulación: se devuelve el dinero. Si hay causa de reintegro del art. 37, no se va por revisión de oficio.
+@au-29-002
+r: Interés de demora: interés legal del dinero incrementado en un 25 %, salvo que la Ley de Presupuestos fije otro (art. 38.2).
+r: Las demás cifras (30, 50, 75) son distractores.
+t: Interés legal + 25 %.
+@au-29-003
+r: El derecho de la Administración a reconocer o liquidar el reintegro prescribe a los cuatro años (art. 39.1).
+r: Se cuentan desde que vence el plazo para justificar (o desde la concesión si la subvención es por situación, o desde el fin de la condición mantenida).
+t: El 4 manda en reintegro, infracciones, sanciones y convenio.
+@au-29-004
+r: Doce meses desde la fecha del acuerdo de iniciación (art. 42.4), no desde la notificación.
+r: Es el matiz que separa C y D: cuenta desde el acuerdo, no desde que te lo notifican.
+t: Reintegro: 12 meses desde el ACUERDO. Concesión: 6 meses desde la PUBLICACIÓN de la convocatoria.
+@au-29-005
+r: Muy grave es no aplicar el dinero a la finalidad de la subvención (art. 58.b).
+r: A y C son leves (cuenta tardía; obstrucción sin más), y D es grave (no justificar pasado el plazo).
+t: Cuanto más se desvía el dinero o más se impide verificarlo, más grave.
+@au-29-006
+r: El interés de demora corre desde el pago de la subvención hasta que se acuerda el reintegro, o hasta que el deudor ingresa si es anterior (art. 37.1).
+r: No desde la concesión: hasta que no hay dinero cobrado no hay mora.
+t: Intereses: desde el PAGO.
+@au-29-007
+r: Grave: no suministrar la información a la BDNS las administraciones obligadas (art. 57.f).
+r: B es muy grave (falsear condiciones). C y D son leves (conservar justificantes y presentar cuentas inexactas).
+t: Las leves son de papeles; las graves, de comunicación y justificación; las muy graves, de engaño o desvío.
+@au-29-008
+r: El plazo máximo para resolver el reintegro es de 12 meses desde el acuerdo de iniciación (art. 42.4).
+r: Las otras son falsas: siempre se inicia de oficio, se rige por la Ley 39/2015 y la resolución pone fin a la vía administrativa, pero cabe recurso contencioso.
+t: Reintegro: de oficio, 12 meses y fin de la vía administrativa.
