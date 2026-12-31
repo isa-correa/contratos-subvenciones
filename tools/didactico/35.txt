@@ -1,0 +1,46 @@
+# Lote 35: diálogo competitivo y asociación para la innovación, arts. 170 a 181 (reescrito a mano)
+@au-16-018
+r: Se pide la INCORRECTA. Pregúntate quién decide al final. La mesa especial del diálogo dirige el diálogo y propone, pero adjudica el órgano de contratación.
+r: Las otras tres son ciertas: solicitud de participación abierta a cualquiera, mismos supuestos que la negociación, y primas para los participantes.
+t: Regla general de toda la ley: la mesa propone, el órgano adjudica. Si una opción dice que la mesa adjudica, es falsa.
+@au-16-019
+r: Se pide la INCORRECTA. La asociación para la innovación sirve para desarrollar y luego comprar, pero la compra no es obligatoria: al terminar I+D el órgano analiza los resultados y decide.
+r: Las demás son ciertas: el PCAP define la necesidad, no se negocian mínimos ni criterios y se puede limitar el número de candidatos.
+t: Desarrollar no obliga a comprar. Palabras trampa: «deberá adquirir».
+@au-16-020
+r: Si la asociación lleva a prestaciones sucesivas, solo se puede adquirir durante un máximo de cuatro años.
+t: Asociación para la innovación: cuatro años. Acuerdo marco: cuatro años. Mismo número, para recordar.
+@vo-05-038
+r: El negociado sin anuncio se tramita con las normas de la licitación con negociación, menos la publicidad previa, que es justo lo que no hay.
+r: Y se negocia: aunque solo participe uno, hay que negociar con él. Los requisitos mínimos no se negocian.
+t: Negociado sin publicidad = licitación con negociación menos el anuncio.
+@vo-05-040
+r: En el diálogo competitivo hay anuncio de licitación y cualquier empresa interesada puede presentar solicitud de participación.
+r: Descarta las que dicen que la mesa adjudica (adjudica el órgano) o que las primas son obligatorias (son facultativas, «podrá»).
+t: Diálogo: anuncio, solicitud abierta a cualquiera, mesa especial que dialoga y órgano que adjudica.
+@vo-05-042
+r: Se pide la INCORRECTA. El diálogo competitivo siempre va precedido de anuncio de licitación: es la opción falsa la que dice lo contrario.
+r: Las otras describen bien el procedimiento: fases sucesivas para reducir soluciones, la mesa dirige el diálogo y se puede limitar el número de invitados.
+t: Con anuncio: negociación, diálogo, restringido y abierto. Sin anuncio: solo el negociado sin publicidad.
+@vo-05-043
+r: Desarrollar productos, obras o servicios innovadores y comprarlos después es la finalidad exacta de la asociación para la innovación.
+r: El diálogo competitivo busca la mejor solución para una necesidad compleja, pero no incluye desarrollar y comprar lo desarrollado.
+t: Asociación para la innovación = I+D y compra posterior.
+@vo-05-044
+r: Se pide la que NO es característica. La resolución de la asociación o la reducción de candidatos no da derecho a indemnización.
+r: Las demás son ciertas: fases sucesivas, el PCAP define la necesidad y se puede limitar candidatos.
+t: Terminar una fase no cuesta indemnización. Es riesgo del juego de innovar.
+@vo-05-045
+r: Si la adquisición conlleva prestaciones sucesivas, la asociación solo puede durar cuatro años (art. 179.3).
+t: Cuatro años.
+@vo-12-021
+r: Se pide la INCORRECTA. Cuando se limita el número de invitados al diálogo, el mínimo de candidatos es tres, no cinco.
+r: Cinco es el mínimo del restringido. No lo trasplantes al diálogo.
+t: Mínimos: restringido 5, diálogo 3, negociación 3.
+@vo-12-022
+r: En el diálogo competitivo, el mínimo de candidatos capacitados es tres.
+t: Tres. Restringido, cinco.
+@vo-12-023
+r: Se pide la INCORRECTA. En la asociación para la innovación no se negocian los requisitos mínimos ni los criterios de adjudicación.
+r: Es la regla de toda negociación en la LCSP: lo mínimo y los criterios no se tocan.
+t: Negociar nunca toca los mínimos ni los criterios de adjudicación.

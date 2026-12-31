@@ -1,0 +1,73 @@
+# Lote 33: plazos de presentación, apertura y adjudicación, arts. 156 a 158 (reescrito a mano)
+@pr-36-008
+r: Pregúntate cuántos criterios hay. Con un solo criterio, el precio, solo hay que comparar números: es una evaluación rápida, y por eso el plazo es corto, 15 días.
+r: Con varios criterios habría que puntuar calidad y juicios de valor, y eso lleva dos meses (art. 158.2). Aquí no hace falta.
+r: Fíjate desde cuándo cuenta: desde el día siguiente a la apertura de las proposiciones, no desde que acaba el plazo de presentación. Eso descarta las opciones 1 y 3.
+t: Más criterios, más tiempo: 15 días si solo hay precio, 2 meses si hay varios. Y siempre desde la apertura.
+@pr-36-009
+r: Aquí hay pluralidad de criterios. Hay que valorar calidad, fórmulas y a veces juicios de valor, y eso necesita más tiempo: dos meses.
+r: Es el plazo por defecto «salvo que el pliego diga otro». Y cuenta desde la apertura de proposiciones, no desde el final del plazo de presentación.
+t: Un criterio, 15 días; varios, 2 meses; desde la apertura. Si el pliego fija otro plazo, manda el pliego.
+@pr-38-002
+r: Primero mira si es SARA: las obras del Museo del Prado las licita la AGE y, si el valor llega a 5.404.000, es SARA. El enunciado pide el plazo mínimo del art. 156.2.
+r: En el abierto SARA el plazo mínimo es 35 días desde el envío del anuncio. Los 26 días son del no SARA en obras, y 15 del no SARA en servicios y suministros.
+t: Escalera de plazos del abierto: 35 SARA, 26 obras no SARA, 15 servicios y suministros no SARA. A mayor contrato, más plazo.
+@pr-38-003
+r: Repasa las reducciones del 156.3: si aceptas ofertas por medios electrónicos, puedes restar cinco días. Esa es la opción buena.
+r: El anuncio previo permite reducir, pero solo si se publicó con la antelación y en las condiciones que exige la ley, no «en todo caso». La urgencia no deja fijar «cualquier plazo»: lo reduce a la mitad.
+r: Y un contrato SARA sí puede reducirse: no hay ninguna regla que lo prohíba.
+t: Reducciones del 156: electrónica resta 5, anuncio previo y urgencia reducen también el plazo. Ojo: no se acumulan.
+@pr-38-004
+r: En obras con varios criterios hay que separar lo que se evalúa con juicio de valor de lo que se evalúa con fórmula. Por eso son dos sobres, no uno y no tres.
+r: El primero lleva la documentación de requisitos previos. El segundo lleva la proposición (oferta económica y lo evaluable por fórmula).
+t: Dos sobres: requisitos previos y proposición. Tres sobres solo aparecen cuando separas juicio de valor.
+@pr-38-005
+r: Plazo máximo para abrir proposiciones tras acabar el plazo de presentación: veinte días, en obras (art. 157.3). No es 10, ni 15, ni dos meses.
+r: Distingue tres plazos que se parecen: abrir (20 días), adjudicar con precio único (15 días) y adjudicar con varios criterios (2 meses).
+t: Línea del tiempo del abierto: presentar, abrir (20 días como máximo), adjudicar (15 días o 2 meses).
+@pr-38-006
+r: Sin medios electrónicos, la apertura de la oferta económica se hace en acto público, porque es lo que se compara entre licitadores y debe ver todo el mundo.
+r: El sobre de requisitos previos se abre en sesión interna de la mesa, no en público.
+t: Lo que se abre en público es el precio. Los requisitos previos, no.
+@pr-38-007
+r: Con el precio como único criterio, la adjudicación de las obras tiene que recaer en quince días desde el siguiente a la apertura.
+r: Las opciones de dos meses son de varios criterios. Las que cuentan desde el final del plazo de presentación fallan por el punto de partida.
+t: Un criterio, 15 días; varios, 2 meses. Siempre desde la apertura.
+@pr-53-021
+r: Cálculo en cadena: obras no SARA, plazo normal de 26 días (156.6). El expediente va por urgencia, así que el plazo se reduce a la mitad (119.2.b).
+r: La mitad de 26 es 13. Fíjate en que primero decides el plazo normal y luego aplicas la reducción.
+t: Urgencia divide por dos el plazo normal: 26 pasa a 13.
+@pr-53-022
+r: Tramitación ordinaria de obras: apertura en 20 días (157.3) y adjudicación en 15 días si es precio único (158.1).
+r: Son días naturales, porque la ley no dice «hábiles» (DA 12.ª). Descarta las opciones con días hábiles o con dos meses.
+t: Regla de la ley: si no dice hábiles, son naturales. Abrir 20 y adjudicar 15 (con precio único).
+@pr-61-004
+r: Obras no SARA: el plazo mínimo es de 26 días naturales (156.6). El plazo cuenta desde el día siguiente a la publicación, es decir, desde el martes 3 de febrero.
+r: Veintiséis días naturales desde el 3 de febrero terminan el sábado 28 de febrero. Pero cuando el último día cae en sábado, domingo o festivo, pasa al primer día hábil siguiente: el lunes 2 de marzo.
+t: Cómo contar: sumas días naturales empezando el día siguiente, y si el final cae en fin de semana, pasa al lunes.
+@pr-61-005
+r: En obras con pluralidad de criterios hay dos sobres: requisitos previos y proposición. No hay un sobre por cada criterio.
+t: Dos sobres o archivos: requisitos previos y proposición.
+@pr-61-007
+r: El plazo máximo para abrir las proposiciones tras acabar el plazo de presentación es de veinte días en obras (157.3).
+r: No son hábiles: la ley dice «veinte días» a secas y la regla general son naturales.
+t: Abrir en 20 días. Adjudicar en 15 o 2 meses.
+@pr-61-008
+r: En las obras de adecuación hay varios criterios. El plazo para adjudicar es de dos meses desde la apertura (158.2), no 15 días.
+r: El plazo de 15 días es solo para el precio como único criterio.
+t: Varios criterios, dos meses.
+@pr-65-008
+r: Con el precio como único criterio, el plazo máximo de adjudicación es de quince días desde el siguiente a la apertura de las proposiciones.
+r: Descarta 5, 10 y 30 días: ninguno existe en el art. 158.
+t: Un criterio, 15 días. Desde la apertura.
+@pr-66-052
+r: Abierto no SARA: servicios, 15 días. Suministros, también 15, no 20. Obras, 26, no 30. Concesión de obras, no 35, que es de SARA.
+r: Solo una opción casa cada tipo con su plazo: servicios con quince días.
+t: Plazos no SARA: servicios y suministros 15, obras 26. SARA 35.
+@pr-66-057
+r: El art. 158.2 dice que los dos meses valen para varios criterios y también cuando el único criterio es el coste del ciclo de vida: calcular el ciclo de vida lleva más tiempo que comparar precios.
+r: Quince días es solo para el precio como único criterio. Y cuenta desde la apertura, no desde la publicación.
+t: Un criterio de precio puro, 15 días. Ciclo de vida o varios criterios, 2 meses.
+@pr-67-014
+r: En la sustitución de ventanas hay varios criterios, así que el plazo para adjudicar es de dos meses desde la apertura de proposiciones.
+t: Dos meses para varios criterios. Un mes y tres meses no existen en el 158.

@@ -1,0 +1,211 @@
+{
+ "au-16-010": {
+  "razona": [
+   "Se pide el que NO es un supuesto del art. 167. Piensa en el motivo que une a los supuestos: se negocia cuando la Administración no sabe del todo qué pedir o no ha recibido ofertas válidas.",
+   "Innovación, especificaciones imprecisas y ofertas irregulares o inaceptables sí encajan. «No poder fijar un valor estimado a precios de mercado» no está en la lista."
+  ],
+  "truco": [
+   "Regla para razonar el 167: se negocia porque lo que pides es confuso (innovador, a medida, mal definido) o porque lo ordinario ha fallado (ofertas irregulares). Si el supuesto no es ninguno de estos, no es del 167."
+  ]
+ },
+ "au-16-011": {
+  "razona": [
+   "Los aspectos que se negocian los fija el pliego de cláusulas administrativas particulares, porque es el que ordena el procedimiento y los criterios.",
+   "El de prescripciones técnicas dice cómo ha de ser la prestación, y el general no es de este contrato. Las proposiciones son lo que se negocia, no donde se fija qué se negocia."
+  ],
+  "truco": [
+   "Qué se negocia lo dice el PCAP. Cómo es la prestación lo dice el PPT."
+  ]
+ },
+ "au-16-012": {
+  "razona": [
+   "En la negociación se piden ofertas, siempre que sea posible, a un mínimo de tres empresas (art. 169.2).",
+   "Cinco es el mínimo del restringido, que es otro procedimiento: no los mezcles."
+  ],
+  "truco": [
+   "Restringido, cinco invitados; negociado, tres ofertas. Dedos de una mano frente a un trío."
+  ]
+ },
+ "au-16-015": {
+  "razona": [
+   "Sin anuncio solo se adjudica en los supuestos del art. 168. Uno de ellos es comprar en mercados organizados o bolsas de materias primas.",
+   "Las otras tres opciones (innovación, trabajo previo de diseño, especificaciones imprecisas) son supuestos del 167, es decir, de negociación CON anuncio."
+  ],
+  "truco": [
+   "Para separar 167 y 168: el 167 negocia con anuncio porque no sabes qué pedir; el 168 negocia sin anuncio porque no tiene sentido anunciar (exclusivo, urgente, bolsa, secreto)."
+  ]
+ },
+ "au-16-016": {
+  "razona": [
+   "Se pide el que NO permite el negociado sin anuncio. Tres opciones sí: secreto o reservado, fabricación solo para investigación y falta de competencia por razones técnicas.",
+   "Los servicios sociales personalísimos no figuran en el art. 168, así que no valen para negociar sin anuncio."
+  ],
+  "truco": [
+   "Sin anuncio cuando no hay competencia o no hay tiempo: exclusivo, urgente, secreto, bolsa, investigación."
+  ]
+ },
+ "au-16-017": {
+  "razona": [
+   "En la licitación con negociación sí hay anuncio de licitación. Los requisitos mínimos y los criterios de adjudicación no se negocian.",
+   "Lo que se negocia son los aspectos económicos y técnicos que el pliego deja abiertos. La opción buena es la que dice que los requisitos mínimos no se negocian."
+  ],
+  "truco": [
+   "Se negocia lo abierto, nunca los mínimos ni los criterios de adjudicación."
+  ]
+ },
+ "of-05-012": {
+  "razona": [
+   "Se pide el que NO es supuesto del 167. «Servicios intelectuales de especial complejidad» es la excusa que se asocia con el restringido, no con la negociación.",
+   "Las otras tres sí son del 167: trabajo previo de diseño, ofertas irregulares o inaceptables y especificaciones imprecisas."
+  ],
+  "truco": [
+   "Servicios intelectuales de especial complejidad es adecuado para el restringido (art. 160), no es supuesto del 167."
+  ]
+ },
+ "of-05-015": {
+  "razona": [
+   "Si no puedes definir con precisión las especificaciones técnicas, la ley te deja dos caminos con anuncio: licitación con negociación o diálogo competitivo.",
+   "Sin publicidad (negociado sin anuncio) no, porque aquí no hay causa de urgencia ni exclusividad."
+  ],
+  "truco": [
+   "Especificaciones imprecisas: negociación o diálogo. Dos procedimientos para el mismo problema."
+  ]
+ },
+ "vo-05-033": {
+  "razona": [
+   "El restringido solo filtra la entrada: se solicita participar y se selecciona. Después, la adjudicación sigue las reglas del abierto."
+  ],
+  "truco": [
+   "Restringido es un abierto con filtro. Adjudica como el abierto."
+  ]
+ },
+ "vo-05-034": {
+  "razona": [
+   "Característica clave de los procedimientos con negociación: salvo las circunstancias excepcionales del art. 168, se publica anuncio de licitación.",
+   "La adjudicación ordinaria no se hace por negociación: lo ordinario es abierto o restringido. Y los aspectos a negociar los fija el PCAP, no el de prescripciones técnicas."
+  ],
+  "truco": [
+   "Negociación con anuncio, salvo el supuesto del 168. Lo ordinario es abierto o restringido."
+  ]
+ },
+ "vo-05-035": {
+  "razona": [
+   "Se pide el que NO es del 167. El que no es: servicios intelectuales de especial complejidad, que es propio del restringido."
+  ],
+  "truco": [
+   "Intelectual complejo, restringido. Innovación, diseño previo y ofertas fallidas, negociación."
+  ]
+ },
+ "vo-05-036": {
+  "razona": [
+   "Se pide el que NO es del negociado sin anuncio. Los supuestos del 168 son: secreto, bolsa de materias primas y suministro en condiciones especialmente ventajosas.",
+   "«Proyecto o soluciones innovadoras» es del 167, con anuncio."
+  ],
+  "truco": [
+   "Innovación = con anuncio (167). Bolsa, secreto y ocasión = sin anuncio (168)."
+  ]
+ },
+ "vo-05-037": {
+  "razona": [
+   "Tres empresas, siempre que sea posible, en el negociado (169.2)."
+  ],
+  "truco": [
+   "Restringido 5, negociado 3."
+  ]
+ },
+ "vo-05-039": {
+  "razona": [
+   "Se puede negociar sin anuncio cuando los productos se fabrican solo para fines de investigación, experimentación, estudio o desarrollo, y no para producción en serie.",
+   "Servicios intelectuales complejos, proyecto innovador y no poder adjudicar sin negociación previa son supuestos del 167 (con anuncio)."
+  ],
+  "truco": [
+   "168 sin anuncio: investigación, exclusividad, urgencia, secreto, bolsa. 167 con anuncio: innovar, diseñar, no saber qué pedir."
+  ]
+ },
+ "vo-05-041": {
+  "razona": [
+   "Cuando no puedes fijar las especificaciones técnicas de unas obras, el art. 167.d te da licitación con negociación y diálogo competitivo."
+  ],
+  "truco": [
+   "Imprecisión: negociación o diálogo. No restringido ni simplificado."
+  ]
+ },
+ "vo-12-015": {
+  "razona": [
+   "Todas son correctas. En el restringido está prohibida la negociación de los términos del contrato, es adecuado para servicios intelectuales complejos y solo presentan proposición los invitados tras su solicitud."
+  ],
+  "truco": [
+   "Restringido: se pide participar, te invitan, ofertas sin negociación."
+  ]
+ },
+ "vo-12-016": {
+  "razona": [
+   "En el restringido no SARA, el plazo de solicitudes tiene un mínimo de quince días, no un máximo. Un mínimo es el tiempo que como poco debes dar.",
+   "Treinta días es el de SARA."
+  ],
+  "truco": [
+   "30-15-15: solicitud SARA 30, urgencia 15, no SARA 15. Siempre «como mínimo»."
+  ]
+ },
+ "vo-12-017": {
+  "razona": [
+   "Mínimo cinco invitados: «no podrá ser inferior a 5». No es máximo de tres ni de cinco."
+  ],
+  "truco": [
+   "Cinco como suelo, no como techo."
+  ]
+ },
+ "vo-12-018": {
+  "razona": [
+   "Procedimiento con negociación: la adjudicación recae en el licitador elegido tras negociar con uno o varios, con anuncio de licitación.",
+   "El resto de opciones describen el abierto (proposición directa), el restringido (solicitud) y la asociación para la innovación."
+  ],
+  "truco": [
+   "Negociación: negociar con los licitadores elegidos y adjudicar al elegido."
+  ]
+ },
+ "vo-12-019": {
+  "razona": [
+   "Se pide el que NO es del 167. Ser secreto o reservado es un supuesto del 168 (sin anuncio), no del 167."
+  ],
+  "truco": [
+   "Secreto o reservado: 168. El 167 es innovar o negociar por circunstancias del contrato."
+  ]
+ },
+ "vo-12-020": {
+  "razona": [
+   "En la negociación no se negocian los requisitos mínimos ni los criterios de adjudicación (169.5). Es la opción que dice «ni».",
+   "Descarta las opciones que dicen que se negocian los mínimos."
+  ],
+  "truco": [
+   "Negociar es ajustar lo que falta, no cambiar los mínimos ni cómo se puntúa."
+  ]
+ },
+ "pr-37-001": {
+  "razona": [
+   "Se pide la INCORRECTA. La falsa dice que cualquier empresa solvente presenta proposición directamente: eso es el abierto.",
+   "En el restringido se solicita participar, no se presenta oferta sin ser invitado."
+  ],
+  "truco": [
+   "Restringido: solicitud primero, oferta solo si te invitan."
+  ]
+ },
+ "pr-37-002": {
+  "razona": [
+   "Mínimo cinco, así que el número no podrá ser inferior a cinco. Ojo con la redacción negativa: «no podrá ser...».",
+   "«Superior a veinte» sí podría darse si el pliego lo fija, y «inferior a tres» es una trampa: lo que te prohíbe es bajar de cinco."
+  ],
+  "truco": [
+   "Cinco como suelo."
+  ]
+ },
+ "pr-37-003": {
+  "razona": [
+   "Servicios de 180.000 de un ministerio: es AGE y supera 140.000, así que es SARA. Plazo de solicitudes en SARA: 30 días.",
+   "Treinta y cinco es el del abierto SARA, no el del restringido."
+  ],
+  "truco": [
+   "Restringido SARA: solicitud 30 y proposiciones 30 (en no SARA, 15 y 10)."
+  ]
+ }
+}
