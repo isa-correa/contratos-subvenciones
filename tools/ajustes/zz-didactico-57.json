@@ -1,0 +1,268 @@
+{
+ "pr-38-001": {
+  "razona": [
+   "Obras SARA (por valor): el anuncio se publica en el perfil de contratante, en el BOE y en el DOUE."
+  ],
+  "truco": [
+   "SARA: perfil, BOE y DOUE."
+  ]
+ },
+ "pr-39-002": {
+  "razona": [
+   "16.457 con IVA son 13.600 sin IVA (divide por 1,21). Es un suministro inferior a 15.000: contrato menor.",
+   "Cifra justa: «inferior a 15.000», y 13.600 lo es. Pero con IVA, 16.457 engañaría."
+  ],
+  "truco": [
+   "Compara siempre sin IVA."
+  ]
+ },
+ "pr-40-005": {
+  "razona": [
+   "Servicio de 70.000 por un año prorrogable por otro: el valor estimado es 140.000 (incluye la prórroga).",
+   "Cifra justa: el simplificado es «inferior a 140.000»: 140.000 justos NO entra, así que va por abierto ordinario."
+  ],
+  "truco": [
+   "Cuenta la prórroga antes de elegir procedimiento."
+  ]
+ },
+ "pr-49-006": {
+  "razona": [
+   "Los precios de las unidades nuevas los fija la Administración, previa audiencia del contratista (art. 242.2)."
+  ],
+  "truco": [
+   "Fija la Administración, oyendo al contratista."
+  ]
+ },
+ "pr-49-007": {
+  "razona": [
+   "Si el contratista no acepta los precios fijados, el órgano puede contratar las unidades con otro empresario o resolver el contrato (art. 211).",
+   "No puede imponerle los precios a la fuerza."
+  ],
+  "truco": [
+   "Sin acuerdo, resolver."
+  ]
+ },
+ "pr-49-008": {
+  "razona": [
+   "La supresión de unidades de obra por modificación no da derecho a indemnización al contratista."
+  ],
+  "truco": [
+   "Suprimir no se indemniza."
+  ]
+ },
+ "pr-49-009": {
+  "razona": [
+   "Al medir unidades que quedarán ocultas, se comunica a la Intervención con cinco días de antelación para que pueda asistir si quiere.",
+   "Es una facultad de la Intervención, no una obligación."
+  ],
+  "truco": [
+   "Cinco días, asistir si quiere."
+  ]
+ },
+ "pr-49-010": {
+  "razona": [
+   "Hay que tramitar el expediente de modificación tanto si está prevista en los pliegos como si no."
+  ],
+  "truco": [
+   "Modificar siempre tiene expediente."
+  ]
+ },
+ "pr-49-011": {
+  "razona": [
+   "Se pide lo que NO forma parte de la tramitación. No se exige informe favorable de la mesa de contratación.",
+   "Sí: redacción y aprobación técnica, audiencia del contratista y redactor (mínimo tres días) y aprobación del expediente."
+  ],
+  "truco": [
+   "La mesa no interviene en modificaciones."
+  ]
+ },
+ "pr-49-012": {
+  "razona": [
+   "Un exceso de mediciones de 40.000 sobre 1.000.000 es el 4 %. No supera el 10 %: no es modificación.",
+   "Cifra justa: «no superior al 10 %»: el 10 % exacto tampoco lo es."
+  ],
+  "truco": [
+   "Excesos de medición: hasta el 10 %, sin modificar."
+  ]
+ },
+ "pr-49-013": {
+  "razona": [
+   "Sustituir unidades sin subir el precio global ni afectar a más del 3 % del presupuesto primitivo no es modificación."
+  ],
+  "truco": [
+   "10 % para excesos, 3 % para sustituciones."
+  ]
+ },
+ "pr-50-002": {
+  "razona": [
+   "Si pasa el plazo sin corregir defectos, se puede dar un nuevo plazo improrrogable o declarar resuelto el contrato."
+  ],
+  "truco": [
+   "Dos salidas: otra oportunidad o resolver."
+  ]
+ },
+ "pr-50-003": {
+  "razona": [
+   "La certificación final se aprueba en tres meses desde la recepción."
+  ],
+  "truco": [
+   "Tres meses desde la recepción."
+  ]
+ },
+ "pr-50-004": {
+  "razona": [
+   "Los pliegos pueden ampliar a cinco meses si el valor estimado supera 12.000.000 y la liquidación es especialmente compleja.",
+   "Cifra justa: «supere» 12 millones: 12.000.000 justos no basta."
+  ],
+  "truco": [
+   "Más de 12 millones y complejo: cinco meses."
+  ]
+ },
+ "pr-50-005": {
+  "razona": [
+   "El plazo de garantía de obras cuenta desde la recepción de conformidad y no puede ser inferior a un año."
+  ],
+  "truco": [
+   "Garantía desde la recepción. Un año mínimo."
+  ]
+ },
+ "pr-50-006": {
+  "razona": [
+   "Se pide la INCORRECTA. El contratista no queda exonerado de responsabilidad por vicios ocultos: responde quince años.",
+   "Sí se devuelve la garantía, se liquida y se abonan los pagos pendientes."
+  ],
+  "truco": [
+   "Vicios ocultos: quince años."
+  ]
+ },
+ "pr-50-008": {
+  "razona": [
+   "Se pide lo que NO cuenta desde la recepción: el plazo para abonar las obligaciones pendientes tras la liquidación.",
+   "Sí cuentan desde la recepción: certificación final, plazo de garantía y responsabilidad por vicios ocultos."
+  ],
+  "truco": [
+   "La recepción abre cuatro plazos; el pago final, no."
+  ]
+ },
+ "pr-53-027": {
+  "razona": [
+   "Un exceso de 32.000 no obliga a modificar: no supera el 10 % del precio inicial."
+  ],
+  "truco": [
+   "Hasta 10 %, sin modificación."
+  ]
+ },
+ "pr-53-028": {
+  "razona": [
+   "La certificación final se aprueba en tres meses desde la recepción. Si el último día cae en inhábil, pasa al siguiente hábil."
+  ],
+  "truco": [
+   "Tres meses; domingo, pasa al lunes."
+  ]
+ },
+ "pr-53-029": {
+  "razona": [
+   "El plazo mínimo de garantía de las obras es de un año, contado desde la recepción de conformidad."
+  ],
+  "truco": [
+   "Año desde la recepción."
+  ]
+ },
+ "pr-62-031": {
+  "razona": [
+   "La medición parcial de unidades ocultas se comunica a la Intervención con cinco días de antelación."
+  ],
+  "truco": [
+   "Cinco días."
+  ]
+ },
+ "pr-62-032": {
+  "razona": [
+   "Los excesos de medición no son modificación mientras no superen el 10 % del precio inicial."
+  ],
+  "truco": [
+   "10 %."
+  ]
+ },
+ "pr-62-033": {
+  "razona": [
+   "Las nuevas unidades las fija la Administración, previa audiencia del contratista."
+  ],
+  "truco": [
+   "Audiencia, pero decide la Administración."
+  ]
+ },
+ "pr-62-034": {
+  "razona": [
+   "Certificación final: tres meses desde la recepción."
+  ],
+  "truco": [
+   "Tres meses."
+  ]
+ },
+ "pr-62-035": {
+  "razona": [
+   "Si el valor estimado supera 12 millones y la liquidación es compleja, se puede ampliar hasta cinco meses."
+  ],
+  "truco": [
+   "3 meses normales, 5 meses en grandes."
+  ]
+ },
+ "pr-62-036": {
+  "razona": [
+   "El plazo de garantía en obras no puede ser inferior a un año.",
+   "Cifra justa: «no inferior a un año»: un año exacto vale."
+  ],
+  "truco": [
+   "Año."
+  ]
+ },
+ "pr-64-001": {
+  "razona": [
+   "Valor estimado: 10.000 más la modificación prevista del 20 % (2.000) son 12.000. El IVA no cuenta."
+  ],
+  "truco": [
+   "Valor estimado: base más modificaciones y opciones, sin IVA."
+  ]
+ },
+ "pr-64-002": {
+  "razona": [
+   "Dos años iniciales más tres prórrogas de un año son cinco años. Si 50.000 cubren los dos primeros, a 25.000 por año salen 125.000."
+  ],
+  "truco": [
+   "Cuenta todos los años posibles."
+  ]
+ },
+ "pr-64-003": {
+  "razona": [
+   "Valor estimado: 80.000 más el 15 % de modificación (12.000) son 92.000. El IVA se quita."
+  ],
+  "truco": [
+   "Parte siempre de la base sin IVA."
+  ]
+ },
+ "pr-64-004": {
+  "razona": [
+   "60.000 por 18 meses son 3.333 al mes. Con 6 meses de prórroga, 24 meses: 80.000."
+  ],
+  "truco": [
+   "Prórroga: añade proporcionalmente."
+  ]
+ },
+ "pr-64-005": {
+  "razona": [
+   "Valor estimado: 1.000.000 más el 12 % de modificación (120.000) son 1.120.000."
+  ],
+  "truco": [
+   "Base más modificación, sin IVA."
+  ]
+ },
+ "pr-64-006": {
+  "razona": [
+   "En el diálogo competitivo el valor estimado incluye las primas o compensaciones a los participantes: 500.000 más las primas previstas son 520.000."
+  ],
+  "truco": [
+   "Primas dentro del valor estimado."
+  ]
+ }
+}

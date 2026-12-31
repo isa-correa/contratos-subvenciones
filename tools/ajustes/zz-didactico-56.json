@@ -1,0 +1,247 @@
+{
+ "pr-21-025": {
+  "razona": [
+   "La garantía provisional no es la regla: solo se puede exigir excepcionalmente, por motivos de interés público justificados en el expediente.",
+   "No está suprimida, y tampoco es obligatoria en todos los procedimientos."
+  ],
+  "truco": [
+   "Provisional: la excepción, no la regla."
+  ]
+ },
+ "pr-21-026": {
+  "razona": [
+   "La garantía provisional responde del mantenimiento de las ofertas hasta la perfección del contrato.",
+   "Perfeccionar es formalizar (en la mayoría de los contratos), no solo adjudicar."
+  ],
+  "truco": [
+   "Provisional: hasta la perfección. Perfeccionar = formalizar."
+  ]
+ },
+ "pr-21-027": {
+  "razona": [
+   "La garantía provisional puede llegar como máximo al 3 % del PBL sin IVA: 3 % de 50.000 son 1.500.",
+   "«Podrá alcanzar como máximo»: es un tope, no una cifra obligada. Y se calcula sin IVA, no con IVA."
+  ],
+  "truco": [
+   "3 % del PBL sin IVA, y es un máximo."
+  ]
+ },
+ "pr-21-028": {
+  "razona": [
+   "Con lotes, la garantía provisional se calcula sobre el PBL de los lotes a los que se licita: 100.000 más 10.000 son 110.000.",
+   "3 % de 110.000 son 3.300."
+  ],
+  "truco": [
+   "Provisional por lote: suma solo los tuyos."
+  ]
+ },
+ "pr-21-029": {
+  "razona": [
+   "Provisional máxima: 3 % de 100.000 son 3.000. Definitiva: 5 % de 80.000 (precio final sin IVA) son 4.000.",
+   "La provisional se puede aplicar a la definitiva: faltan 4.000 menos 3.000, es decir, 1.000."
+  ],
+  "truco": [
+   "Provisional más lo que falte."
+  ]
+ },
+ "pr-21-032": {
+  "razona": [
+   "Una vez perfeccionado el contrato, la provisional se devuelve inmediatamente."
+  ],
+  "truco": [
+   "Perfeccionado: devuelta ya."
+  ]
+ },
+ "pr-22-012": {
+  "razona": [
+   "Máximo del 3 % del PBL sin IVA. Si el PBL es 100.000, son 3.000."
+  ],
+  "truco": [
+   "3 % del PBL."
+  ]
+ },
+ "pr-22-013": {
+  "razona": [
+   "La provisional se presta como las demás garantías: efectivo, valores, aval o seguro de caución."
+  ],
+  "truco": [
+   "Efectivo, valores, aval, caución."
+  ]
+ },
+ "pr-22-014": {
+  "razona": [
+   "La provisional responde del mantenimiento de las ofertas hasta la perfección del contrato (no solo hasta la adjudicación)."
+  ],
+  "truco": [
+   "Provisional: hasta perfeccionar."
+  ]
+ },
+ "pr-24-022": {
+  "razona": [
+   "En suministros y servicios, el recurso especial exige valor estimado superior a 100.000. No varía por ser de una Comunidad Autónoma.",
+   "Cifra justa: «superior a», así que 100.000 justos NO."
+  ],
+  "truco": [
+   "Recurso: 100.000. SARA: 140.000 o 216.000."
+  ]
+ },
+ "pr-25-007": {
+  "razona": [
+   "El anuncio de un contrato recurrible se impugna por recurso especial, no por recursos ordinarios (art. 44.5)."
+  ],
+  "truco": [
+   "Si cabe recurso especial, excluye los ordinarios."
+  ]
+ },
+ "pr-25-009": {
+  "razona": [
+   "Al interponerse el recurso especial contra la adjudicación se suspende automáticamente la tramitación (art. 53).",
+   "No hace falta que sea SARA: basta superar los 100.000."
+  ],
+  "truco": [
+   "Recurso contra adjudicación = suspensión automática."
+  ]
+ },
+ "pr-27-003": {
+  "razona": [
+   "Los pliegos que establecen las condiciones de la contratación son recurribles (art. 44.2.a).",
+   "No lo es la emergencia. Y los umbrales son 100.000 en servicios y suministros y 3.000.000 en concesiones, no 80.000 ni 2 millones."
+  ],
+  "truco": [
+   "Pliegos: siempre recurribles (si pasan el umbral)."
+  ]
+ },
+ "pr-27-007": {
+  "razona": [
+   "Suministros: recurso especial con valor estimado superior a 100.000. No hay umbrales distintos por entidad."
+  ],
+  "truco": [
+   "100.000, para todos."
+  ]
+ },
+ "pr-27-013": {
+  "razona": [
+   "El recurso especial es potestativo: nunca es preceptivo como paso previo al contencioso."
+  ],
+  "truco": [
+   "Potestativo, no obligatorio."
+  ]
+ },
+ "pr-27-024": {
+  "razona": [
+   "Las concesiones de obras o de servicios son recurribles si su valor estimado supera los 3 millones. En obras, el umbral también es de más de 3 millones, no 2."
+  ],
+  "truco": [
+   "Obras y concesiones: más de 3 millones."
+  ]
+ },
+ "pr-28-007": {
+  "razona": [
+   "Provisional máxima: 3 % del PBL. Para 90.000, el PBL sería 3.000.000."
+  ],
+  "truco": [
+   "Divide entre 0,03 para volver al PBL."
+  ]
+ },
+ "pr-28-008": {
+  "razona": [
+   "El adjudicatario puede aplicar la provisional a la definitiva.",
+   "No es obligatorio que sea en efectivo o valores y no se devuelve inmediatamente al adjudicatario."
+  ],
+  "truco": [
+   "La provisional se convierte en parte de la definitiva."
+  ]
+ },
+ "pr-28-014": {
+  "razona": [
+   "Sí se puede recurrir la inadmisión: no es un mero trámite. Se cumplen los requisitos del art. 44, incluidos tipo y valor del contrato."
+  ],
+  "truco": [
+   "Excluir o inadmitir se recurre."
+  ]
+ },
+ "pr-35-002": {
+  "razona": [
+   "La garantía provisional solo se exige en el abierto ordinario. En el simplificado y en el supersimplificado no se pide."
+  ],
+  "truco": [
+   "Provisional, solo en el abierto ordinario."
+  ]
+ },
+ "pr-53-003": {
+  "razona": [
+   "La exclusión de una oferta es un acto recurrible por recurso especial, en quince días hábiles."
+  ],
+  "truco": [
+   "Exclusión: recurso especial, 15 hábiles."
+  ]
+ },
+ "pr-61-002": {
+  "razona": [
+   "Para impugnar los pliegos en vía administrativa en un contrato no recurrible por especial, el recurso es de alzada en un mes.",
+   "La alzada se cuenta en meses (no en días hábiles)."
+  ],
+  "truco": [
+   "Alzada: un mes. Especial: 15 hábiles."
+  ]
+ },
+ "pr-61-018": {
+  "razona": [
+   "Sí cabe recurso especial contra la exclusión de una oferta, mediante escrito en quince días hábiles."
+  ],
+  "truco": [
+   "Exclusión: recurso especial."
+  ]
+ },
+ "pr-61-021": {
+  "razona": [
+   "En el procedimiento abierto simplificado no se puede exigir garantía provisional."
+  ],
+  "truco": [
+   "Simplificado: sin provisional."
+  ]
+ },
+ "pr-66-067": {
+  "razona": [
+   "Un contrato de servicios de 140.000 supera los 100.000, así que cabe recurso especial. La urgencia no lo impide; la emergencia sí.",
+   "Cifra justa: 100.000 justos NO, 140.000 sí."
+  ],
+  "truco": [
+   "Urgencia sí, emergencia no."
+  ]
+ },
+ "pr-67-015": {
+  "razona": [
+   "Para impugnar la adjudicación del contrato por una puntuación incorrecta cabe recurso, y al interponerlo, en ese caso, el recurso es ordinario y no suspende la ejecución."
+  ],
+  "truco": [
+   "Sin recurso especial, sin suspensión automática."
+  ]
+ },
+ "pr-67-020": {
+  "razona": [
+   "El anuncio de licitación es recurrible por recurso especial si el contrato supera los 100.000."
+  ],
+  "truco": [
+   "Anuncio recurrible."
+  ]
+ },
+ "pr-68-014": {
+  "razona": [
+   "Garantía provisional: no más del 3 % del PBL.",
+   "Cifra justa: «no podrá ser superior»: 3 % exacto vale."
+  ],
+  "truco": [
+   "3 % del PBL."
+  ]
+ },
+ "pr-68-025": {
+  "razona": [
+   "Los pliegos de servicios son recurribles si superan 100.000.",
+   "Obras: más de 3 millones. Suministro: más de 100.000, no 50.000."
+  ],
+  "truco": [
+   "Servicios y suministros: 100.000. Obras: 3 millones."
+  ]
+ }
+}
