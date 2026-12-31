@@ -1,0 +1,104 @@
+# Lote 80: modificaciones, suspensión, capacidad, solvencia, clasificación y pliegos (reescrito a mano)
+@pr-44-001
+r: Se pide la INCORRECTA. Toda modificación se publica en el perfil de contratante, esté prevista o no en los pliegos.
+t: Modificar: siempre publicar.
+@vo-01-001
+r: Los plazos por días en el contrato se cuentan como naturales, así que no se excluyen los inhábiles.
+t: Contratos: días naturales, salvo que se diga hábiles.
+@vo-01-011
+r: Se califican por la sección 1.ª del Capítulo 2.º: obras, concesión de obras, concesión de servicios, suministro y servicios.
+t: Cinco tipos.
+@vo-02-010
+r: La invalidez por causas civiles se sujeta a los requisitos y plazos de acción del ordenamiento civil.
+t: Civil: plazos civiles.
+@vo-02-017
+r: En la AGE resuelve el recurso especial el Tribunal Administrativo Central de Recursos Contractuales.
+t: AGE: el Tribunal Central.
+@vo-06-021
+r: La modificación es obligatoria para el contratista si no excede del 20 % del precio inicial, IVA excluido.
+r: Cifra justa: «no exceda»: el 20 % justo sí es obligatorio.
+t: 20 % sin IVA.
+@vo-06-022
+r: Si se suspende el contrato, se extiende un acta, de oficio o a solicitud del contratista, con las circunstancias de la suspensión.
+t: Acta: de oficio o a petición.
+@vo-06-023
+r: Si se suspende un contrato, el derecho a reclamar prescribe en un año desde que el contratista recibe la orden de reanudar.
+t: Un año.
+@vo-08-004
+r: Un contrato es oneroso si el contratista obtiene algún beneficio económico, directo o indirecto.
+t: Oneroso: beneficio económico.
+@vo-08-010
+r: En un contrato mixto de obras, suministros o servicios, mandan las normas de la prestación principal.
+t: Mixto: manda la principal.
+@vo-08-014
+r: Son SARA los contratos subvencionados de forma directa en más del 50 % por poderes adjudicadores.
+r: Cifra justa: «más del 50 %»: el 50 % justo no basta.
+t: Directa, más de la mitad.
+@vo-09-007
+r: Forma parte del Tribunal, con voz pero sin voto, el Secretario General.
+t: Secretario: sin voto.
+@vo-09-016
+r: El pliego puede exigir a empresas no comunitarias adjudicatarias de obras que abran sucursal en España, con apoderados, e inscrita en el Registro Mercantil.
+t: Obras, sucursal en España.
+@vo-09-017
+r: Las uniones temporales pueden contratar sin escritura pública hasta que se les adjudique el contrato.
+t: UTE: escritura tras adjudicar.
+@vo-09-018
+r: Retirar justificadamente la proposición no es prohibición. Lo es retirarla indebidamente.
+t: Retirar con motivo: no prohíbe.
+@vo-09-019
+r: Cuando la sentencia penal firme fija la duración de la prohibición, rige la que ella dice.
+t: Manda la sentencia.
+@vo-09-020
+r: El empresario puede basarse en la solvencia y medios de otras entidades, sea cual sea el vínculo, si demuestra que dispondrá de ellos.
+t: Solvencia prestada, si se prueba.
+@vo-09-021
+r: La clasificación es indispensable en obras con valor estimado igual o superior a 500.000.
+r: Cifra justa: «igual o superior»: 500.000 justos sí. Y es el valor estimado, no el precio.
+t: Obras: 500.000.
+@vo-09-022
+r: Para conservar la clasificación se justifica cada año la solvencia económica y financiera.
+t: Económica: anual.
+@vo-09-023
+r: Los acuerdos de las Comisiones Clasificadoras se inscriben de oficio en el Registro Oficial de Licitadores y Empresas Clasificadas.
+t: De oficio.
+@vo-10-001
+r: La capacidad de obrar de empresarios de fuera de la UE y del EEE se acredita con informe de la Misión Diplomática Permanente de España en su Estado.
+t: Fuera de la UE: informe diplomático.
+@vo-10-002
+r: Entre los medios de solvencia económica figura el patrimonio neto al cierre del último ejercicio, igual o superior al exigido en el anuncio.
+t: Patrimonio neto.
+@vo-10-003
+r: La inscripción en el Registro de Licitadores autonómico acredita las mismas circunstancias frente a los órganos de contratación de la Comunidad Autónoma.
+t: Registro autonómico: efecto autonómico.
+@vo-10-004
+r: En obras, la solvencia técnica acredita la buena ejecución de obras de los últimos cinco años.
+t: Obras: cinco años.
+@vo-10-005
+r: En suministros la solvencia técnica puede acreditarse con muestras, descripciones y fotografías de los productos.
+t: Suministro: muestras y fotos.
+@vo-10-006
+r: Indicar la parte del contrato que se pretende subcontratar es medio de solvencia técnica en servicios (art. 90.1.i).
+t: Subcontratar: se indica.
+@vo-11-010
+r: Los pliegos de prescripciones técnicas generales los aprueba el Consejo de Ministros, previo informe de la Junta Consultiva, a propuesta del ministro.
+t: Generales: Consejo de Ministros.
+@vo-11-011
+r: Los pliegos de prescripciones técnicas particulares los aprueba el órgano de contratación antes de autorizar el gasto o con él, y siempre antes de licitar.
+t: Particulares: el órgano.
+@vo-13-005
+r: Si hay demora en el cumplimiento total por culpa del contratista, la Administración opta entre resolver o imponer penalidades diarias de 0,60 por 1.000 euros del precio, IVA excluido.
+t: Demora total: resolver o 0,60.
+@vo-13-009
+r: Se pide la INCORRECTA. Las condiciones especiales se indican en el anuncio de licitación y en los pliegos, no en el anuncio de información previa.
+t: Anuncio de licitación y pliegos.
+@vo-13-010
+r: Si el pliego prevé la modificación, se puede modificar hasta un máximo del 20 % del precio inicial.
+r: Cifra justa: hasta el 20 % incluido.
+t: Previstas: 20 %.
+@vo-13-012
+r: El derecho a reclamar tras una suspensión prescribe en un año desde la orden de reanudar. Prescribe, no caduca.
+t: Un año, prescribe.
+@vo-13-017
+r: Se pide la INCORRECTA. Los subcontratistas quedan obligados solo ante el contratista principal, no ante la Administración.
+t: Subcontratista: solo ante el contratista.

@@ -1,0 +1,270 @@
+{
+ "pr-44-001": {
+  "razona": [
+   "Se pide la INCORRECTA. Toda modificación se publica en el perfil de contratante, esté prevista o no en los pliegos."
+  ],
+  "truco": [
+   "Modificar: siempre publicar."
+  ]
+ },
+ "vo-01-001": {
+  "razona": [
+   "Los plazos por días en el contrato se cuentan como naturales, así que no se excluyen los inhábiles."
+  ],
+  "truco": [
+   "Contratos: días naturales, salvo que se diga hábiles."
+  ]
+ },
+ "vo-01-011": {
+  "razona": [
+   "Se califican por la sección 1.ª del Capítulo 2.º: obras, concesión de obras, concesión de servicios, suministro y servicios."
+  ],
+  "truco": [
+   "Cinco tipos."
+  ]
+ },
+ "vo-02-010": {
+  "razona": [
+   "La invalidez por causas civiles se sujeta a los requisitos y plazos de acción del ordenamiento civil."
+  ],
+  "truco": [
+   "Civil: plazos civiles."
+  ]
+ },
+ "vo-02-017": {
+  "razona": [
+   "En la AGE resuelve el recurso especial el Tribunal Administrativo Central de Recursos Contractuales."
+  ],
+  "truco": [
+   "AGE: el Tribunal Central."
+  ]
+ },
+ "vo-06-021": {
+  "razona": [
+   "La modificación es obligatoria para el contratista si no excede del 20 % del precio inicial, IVA excluido.",
+   "Cifra justa: «no exceda»: el 20 % justo sí es obligatorio."
+  ],
+  "truco": [
+   "20 % sin IVA."
+  ]
+ },
+ "vo-06-022": {
+  "razona": [
+   "Si se suspende el contrato, se extiende un acta, de oficio o a solicitud del contratista, con las circunstancias de la suspensión."
+  ],
+  "truco": [
+   "Acta: de oficio o a petición."
+  ]
+ },
+ "vo-06-023": {
+  "razona": [
+   "Si se suspende un contrato, el derecho a reclamar prescribe en un año desde que el contratista recibe la orden de reanudar."
+  ],
+  "truco": [
+   "Un año."
+  ]
+ },
+ "vo-08-004": {
+  "razona": [
+   "Un contrato es oneroso si el contratista obtiene algún beneficio económico, directo o indirecto."
+  ],
+  "truco": [
+   "Oneroso: beneficio económico."
+  ]
+ },
+ "vo-08-010": {
+  "razona": [
+   "En un contrato mixto de obras, suministros o servicios, mandan las normas de la prestación principal."
+  ],
+  "truco": [
+   "Mixto: manda la principal."
+  ]
+ },
+ "vo-08-014": {
+  "razona": [
+   "Son SARA los contratos subvencionados de forma directa en más del 50 % por poderes adjudicadores.",
+   "Cifra justa: «más del 50 %»: el 50 % justo no basta."
+  ],
+  "truco": [
+   "Directa, más de la mitad."
+  ]
+ },
+ "vo-09-007": {
+  "razona": [
+   "Forma parte del Tribunal, con voz pero sin voto, el Secretario General."
+  ],
+  "truco": [
+   "Secretario: sin voto."
+  ]
+ },
+ "vo-09-016": {
+  "razona": [
+   "El pliego puede exigir a empresas no comunitarias adjudicatarias de obras que abran sucursal en España, con apoderados, e inscrita en el Registro Mercantil."
+  ],
+  "truco": [
+   "Obras, sucursal en España."
+  ]
+ },
+ "vo-09-017": {
+  "razona": [
+   "Las uniones temporales pueden contratar sin escritura pública hasta que se les adjudique el contrato."
+  ],
+  "truco": [
+   "UTE: escritura tras adjudicar."
+  ]
+ },
+ "vo-09-018": {
+  "razona": [
+   "Retirar justificadamente la proposición no es prohibición. Lo es retirarla indebidamente."
+  ],
+  "truco": [
+   "Retirar con motivo: no prohíbe."
+  ]
+ },
+ "vo-09-019": {
+  "razona": [
+   "Cuando la sentencia penal firme fija la duración de la prohibición, rige la que ella dice."
+  ],
+  "truco": [
+   "Manda la sentencia."
+  ]
+ },
+ "vo-09-020": {
+  "razona": [
+   "El empresario puede basarse en la solvencia y medios de otras entidades, sea cual sea el vínculo, si demuestra que dispondrá de ellos."
+  ],
+  "truco": [
+   "Solvencia prestada, si se prueba."
+  ]
+ },
+ "vo-09-021": {
+  "razona": [
+   "La clasificación es indispensable en obras con valor estimado igual o superior a 500.000.",
+   "Cifra justa: «igual o superior»: 500.000 justos sí. Y es el valor estimado, no el precio."
+  ],
+  "truco": [
+   "Obras: 500.000."
+  ]
+ },
+ "vo-09-022": {
+  "razona": [
+   "Para conservar la clasificación se justifica cada año la solvencia económica y financiera."
+  ],
+  "truco": [
+   "Económica: anual."
+  ]
+ },
+ "vo-09-023": {
+  "razona": [
+   "Los acuerdos de las Comisiones Clasificadoras se inscriben de oficio en el Registro Oficial de Licitadores y Empresas Clasificadas."
+  ],
+  "truco": [
+   "De oficio."
+  ]
+ },
+ "vo-10-001": {
+  "razona": [
+   "La capacidad de obrar de empresarios de fuera de la UE y del EEE se acredita con informe de la Misión Diplomática Permanente de España en su Estado."
+  ],
+  "truco": [
+   "Fuera de la UE: informe diplomático."
+  ]
+ },
+ "vo-10-002": {
+  "razona": [
+   "Entre los medios de solvencia económica figura el patrimonio neto al cierre del último ejercicio, igual o superior al exigido en el anuncio."
+  ],
+  "truco": [
+   "Patrimonio neto."
+  ]
+ },
+ "vo-10-003": {
+  "razona": [
+   "La inscripción en el Registro de Licitadores autonómico acredita las mismas circunstancias frente a los órganos de contratación de la Comunidad Autónoma."
+  ],
+  "truco": [
+   "Registro autonómico: efecto autonómico."
+  ]
+ },
+ "vo-10-004": {
+  "razona": [
+   "En obras, la solvencia técnica acredita la buena ejecución de obras de los últimos cinco años."
+  ],
+  "truco": [
+   "Obras: cinco años."
+  ]
+ },
+ "vo-10-005": {
+  "razona": [
+   "En suministros la solvencia técnica puede acreditarse con muestras, descripciones y fotografías de los productos."
+  ],
+  "truco": [
+   "Suministro: muestras y fotos."
+  ]
+ },
+ "vo-10-006": {
+  "razona": [
+   "Indicar la parte del contrato que se pretende subcontratar es medio de solvencia técnica en servicios (art. 90.1.i)."
+  ],
+  "truco": [
+   "Subcontratar: se indica."
+  ]
+ },
+ "vo-11-010": {
+  "razona": [
+   "Los pliegos de prescripciones técnicas generales los aprueba el Consejo de Ministros, previo informe de la Junta Consultiva, a propuesta del ministro."
+  ],
+  "truco": [
+   "Generales: Consejo de Ministros."
+  ]
+ },
+ "vo-11-011": {
+  "razona": [
+   "Los pliegos de prescripciones técnicas particulares los aprueba el órgano de contratación antes de autorizar el gasto o con él, y siempre antes de licitar."
+  ],
+  "truco": [
+   "Particulares: el órgano."
+  ]
+ },
+ "vo-13-005": {
+  "razona": [
+   "Si hay demora en el cumplimiento total por culpa del contratista, la Administración opta entre resolver o imponer penalidades diarias de 0,60 por 1.000 euros del precio, IVA excluido."
+  ],
+  "truco": [
+   "Demora total: resolver o 0,60."
+  ]
+ },
+ "vo-13-009": {
+  "razona": [
+   "Se pide la INCORRECTA. Las condiciones especiales se indican en el anuncio de licitación y en los pliegos, no en el anuncio de información previa."
+  ],
+  "truco": [
+   "Anuncio de licitación y pliegos."
+  ]
+ },
+ "vo-13-010": {
+  "razona": [
+   "Si el pliego prevé la modificación, se puede modificar hasta un máximo del 20 % del precio inicial.",
+   "Cifra justa: hasta el 20 % incluido."
+  ],
+  "truco": [
+   "Previstas: 20 %."
+  ]
+ },
+ "vo-13-012": {
+  "razona": [
+   "El derecho a reclamar tras una suspensión prescribe en un año desde la orden de reanudar. Prescribe, no caduca."
+  ],
+  "truco": [
+   "Un año, prescribe."
+  ]
+ },
+ "vo-13-017": {
+  "razona": [
+   "Se pide la INCORRECTA. Los subcontratistas quedan obligados solo ante el contratista principal, no ante la Administración."
+  ],
+  "truco": [
+   "Subcontratista: solo ante el contratista."
+  ]
+ }
+}
