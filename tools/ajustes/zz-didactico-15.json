@@ -1,0 +1,137 @@
+{
+ "au-11-001": {
+  "razona": [
+   "Cláusulas contrarias al pliego general: informe previo de la Junta Consultiva de Contratación Pública del Estado.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "au-11-004": {
+  "razona": [
+   "Antes del gasto o con él, y antes de licitar.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "au-11-005": {
+  "razona": [
+   "El informe de la Junta Consultiva solo se pide cuando el PCAP contradice los pliegos generales, ni siempre ni nunca.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "au-11-006": {
+  "razona": [
+   "Los PCAP se aprueban antes de la licitación. Los aprueba el órgano de contratación, no cualquier órgano que lo solicite, y no los sustituyen los técnicos.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "au-11-007": {
+  "razona": [
+   "Consejo de Ministros con dictamen del Consejo de Estado, a propuesta del Ministro de Hacienda.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Truco del profe: pliegos generales (PCAG) los aprueba el Consejo de Ministros con dictamen del Consejo de Estado, porque valen para todos los contratos. Los particulares (PCAP) los aprueba el órgano de contratación, porque son de este contrato. Regla: cuanto más general, más arriba se aprueba."
+  ]
+ },
+ "au-11-008": {
+  "razona": [
+   "Sin licitación, los pliegos se aprueban antes de la adjudicación.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "au-11-010": {
+  "razona": [
+   "Se pueden corregir errores de hecho y aritméticos, además del material. Cualquier otro cambio obliga a retrotraer.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "of-04-004": {
+  "razona": [
+   "Previamente al gasto o conjuntamente. Cuidado con las opciones que excluyen una de las dos.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "of-04-006": {
+  "razona": [
+   "Pliegos generales: Consejo de Ministros con dictamen del Consejo de Estado. El órgano de contratación aprueba los particulares.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Truco del profe: pliegos generales (PCAG) los aprueba el Consejo de Ministros con dictamen del Consejo de Estado, porque valen para todos los contratos. Los particulares (PCAP) los aprueba el órgano de contratación, porque son de este contrato. Regla: cuanto más general, más arriba se aprueba."
+  ]
+ },
+ "vo-04-016": {
+  "razona": [
+   "Previamente a la autorización del gasto o conjuntamente. Y sí antes de licitar.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "vo-04-017": {
+  "razona": [
+   "Consejo de Ministros, a iniciativa de los Ministerios y a propuesta de Hacienda, previo dictamen del Consejo de Estado.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Truco del profe: pliegos generales (PCAG) los aprueba el Consejo de Ministros con dictamen del Consejo de Estado, porque valen para todos los contratos. Los particulares (PCAP) los aprueba el órgano de contratación, porque son de este contrato. Regla: cuanto más general, más arriba se aprueba."
+  ]
+ },
+ "vo-04-018": {
+  "razona": [
+   "Una vez aprobados, solo por error material, de hecho o aritmético. Cualquier otro cambio retrotrae las actuaciones.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "vo-11-007": {
+  "razona": [
+   "Aprueba el Consejo de Ministros, no el órgano de contratación.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Truco del profe: pliegos generales (PCAG) los aprueba el Consejo de Ministros con dictamen del Consejo de Estado, porque valen para todos los contratos. Los particulares (PCAP) los aprueba el órgano de contratación, porque son de este contrato. Regla: cuanto más general, más arriba se aprueba."
+  ]
+ },
+ "vo-11-008": {
+  "razona": [
+   "Antes de la autorización del gasto, no de la retención de crédito, y antes de licitar.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ },
+ "vo-11-009": {
+  "razona": [
+   "Estipulaciones contrarias al pliego general: informa previamente la Junta Consultiva de Contratación Pública del Estado.",
+   "Distingue primero si hablan de pliegos generales o particulares, luego de quién aprueba o de cuándo."
+  ],
+  "truco": [
+   "Línea del tiempo del PCAP: se aprueba antes de la autorización del gasto o con ella, y siempre antes de licitar (si no hay licitación, antes de adjudicar). Una vez aprobado, solo se corrige por error material, de hecho o aritmético. Si propone algo contrario al PCAG, informa antes la Junta Consultiva."
+  ]
+ }
+}
