@@ -1,0 +1,74 @@
+# Lote 45: duración y prórroga, art. 29 (reescrito a mano)
+@pr-14-004
+r: La prórroga es correcta según la LCSP: la duración total, con prórrogas, respeta el límite del art. 29. Recuerda que es la suma lo que se compara con el máximo, no la prórroga sola.
+t: Se suma todo: inicial más prórrogas contra el tope.
+@pr-14-005
+r: La prórroga prevista en el contrato obliga solo al contratista; la Administración decide si la aplica. Es potestativa para quien contrata y obligatoria para quien ejecuta.
+t: Prórroga: la Administración elige, el contratista obedece.
+@pr-14-006
+r: Para que obligue al contratista hay que preavisarle con dos meses de antelación a la finalización del contrato (salvo que el pliego fije más).
+r: Cifra justa: «al menos dos meses», así que avisar justo con dos meses vale.
+t: Preaviso: dos meses, y no hay prórroga tácita.
+@pr-14-015
+r: Las concesiones de servicios y obras pueden durar más del tope de 5 años si lo justifica la recuperación de inversiones. La duración se ajusta a eso.
+r: No es una cifra fija automática: tiene que justificarse.
+t: Más años, solo con inversión que recuperar.
+@pr-22-017
+r: Si no da tiempo a formalizar el nuevo contrato por causa imprevisible y hay interés público, se puede prorrogar el actual hasta que empiece el nuevo, con máximo de nueve meses.
+r: Cifra justa: «máximo de nueve meses» incluye los nueve completos.
+t: Prórroga puente: hasta nueve meses.
+@pr-22-022
+r: Arrendamiento con opción de compra de terminales: máximo cinco años, prórrogas incluidas. Es un suministro de prestación sucesiva.
+r: Cifra justa: cinco años justos valen, y las prórrogas ya cuentan dentro.
+t: Cinco años en total. No «prorrogable por otros cinco».
+@pr-22-030
+r: La duración máxima del contrato de la fundación es de diez años (servicios sanitarios, art. 29.6).
+t: Servicios sanitarios: diez años.
+@pr-24-006
+r: Concesión de servicios sanitarios con obras: hasta cuarenta años, incluidas prórrogas. La obra es lo que alarga.
+r: Sin obras, solo diez años. Con obras, hasta cuarenta.
+t: Con obras, 40. Sin obras, 10.
+@pr-24-007
+r: Los contratos de suministros y servicios sucesivos duran como máximo cinco años, incluyendo las prórrogas.
+r: Cifra justa: cinco justos valen.
+t: Cinco años con todo incluido.
+@pr-24-019
+r: Las concesiones de obras duran como máximo cuarenta años, prórrogas incluidas.
+t: Obras, 40.
+@pr-25-010
+r: La prórroga nunca puede ser tácita: tiene que acordarla expresamente el órgano de contratación.
+r: Preaviso: dos meses (no tres) y es obligatoria para el empresario, no potestativa.
+t: Prórroga: expresa, nunca tácita.
+@pr-27-014
+r: Concesión de servicios sanitarios sin obras: máximo diez años.
+t: Sin obras, diez años.
+@pr-27-023
+r: La prórroga es obligatoria para el contratista sin preaviso cuando el contrato dura menos de dos meses.
+r: Cifra justa: «inferior a dos meses» deja fuera los dos justos: con dos meses justos sí hace falta preaviso.
+t: Menos de dos meses, sin preaviso.
+@pr-38-020
+r: Un contrato solo es menor si dura menos de un año sin prórroga y cumple las cifras. Si no se cumplen los requisitos legales, no puede tramitarse como menor.
+t: Menor: sin prórroga y por debajo de la cifra.
+@pr-39-003
+r: Servicio de 10.000 con prórroga prevista: no puede ser menor porque admite prórroga (los menores no se prorrogan).
+r: El abierto simplificado sumario sirve para este caso de valor bajo.
+t: Prórroga prevista, adiós al menor.
+@pr-40-003
+r: Servicio de 14.000 con prórroga de 6 meses: no puede ser menor por la prórroga. Se tramita con el supersimplificado (159.6), que cabe por debajo de 60.000.
+t: Menor no se prorroga; el supersimplificado sí.
+@pr-53-010
+r: Para que la prórroga obligue, se preavisa con al menos dos meses de antelación.
+t: Dos meses.
+@pr-61-024
+r: Preaviso de dos meses, salvo que el pliego fije uno mayor (mayor, no menor: se protege al contratista).
+t: Dos meses o más; nunca menos.
+@pr-65-007
+r: Servicios sucesivos: cinco años como máximo, incluyendo las posibles prórrogas.
+t: Cinco, con todo incluido.
+@pr-65-011
+r: La prórroga se acuerda por el órgano de contratación y es obligatoria para el empresario. No hay prórroga tácita.
+t: La decide el órgano, la obedece el empresario.
+@pr-65-019
+r: Servicio de limpieza de 18 meses: no cabe menor (más de un año). Por valor, le corresponde el abierto simplificado.
+r: Cifra justa: el menor es «inferior a un año», así que 12 meses justos tampoco.
+t: Menor: menos de un año y sin prórroga.

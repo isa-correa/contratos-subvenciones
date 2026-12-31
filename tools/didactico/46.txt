@@ -1,0 +1,84 @@
+# Lote 46: valor estimado y cálculo de garantías, arts. 101 y 107 (reescrito a mano)
+@vo-10-010
+r: El valor estimado en obras, suministros y servicios es el importe total pagadero según las estimaciones, sin IVA.
+r: La cifra de negocio es para las concesiones, no para estos tres.
+t: Valor estimado: sin IVA y con todo lo previsible dentro.
+@pr-17-002
+r: Suma todo lo que puede llegar a pagarse, sin IVA: contrato base, prórroga, modificaciones previstas y opciones.
+r: 100.000 + 100.000 (prórroga) + 20.000 + 20.000 (modificación mantenida) + 10.000 (opción) = 250.000.
+t: Valor estimado: «lo máximo que podría costar», nunca con IVA.
+@pr-18-002
+r: Obras: precio base 500.000 más la modificación prevista (50.000) y las primas (dos de 10.000). 
+r: 500.000 + 50.000 + 20.000 = 570.000, sin IVA.
+t: Suma lo que está escrito en el pliego: modificaciones, primas y opciones.
+@pr-18-004
+r: Garantía definitiva: 5 % del precio final ofertado, sin IVA. Precio final 400.000: 5 % son 20.000.
+t: Definitiva: 5 % del precio final sin IVA.
+@pr-19-001
+r: Definitiva: 5 % del precio final sin IVA (298.000). 5 % son 14.900. No uses el PBL de 300.000.
+t: Precio final, no presupuesto.
+@pr-19-003
+r: Definitiva: 5 % de 50.000 (precio final sin IVA). Son 2.500.
+r: El valor estimado y el PBL (60.000) no cuentan.
+t: Quien baja la oferta paga menos garantía.
+@pr-19-004
+r: Complementaria: hasta el 5 % del precio final sin IVA. Precio final 200.000: 10.000.
+t: Complementaria: otro 5 % encima de la definitiva.
+@pr-19-005
+r: Definitiva: 5 % del precio final sin IVA (225.000). Son 11.250.
+t: 5 % del precio final.
+@pr-20-002
+r: Cuando el precio se formula en precios unitarios, la garantía se calcula sobre el PBL sin IVA, no sobre el precio final. 5 % de 150.000 son 7.500.
+t: Precios unitarios, base PBL sin IVA.
+@pr-20-003
+r: En casos especiales la garantía total puede llegar al 10 % del precio final sin IVA: definitiva (5 %) más complementaria (5 %). 10 % de 170.000 son 17.000.
+t: Total máximo: 5 % más 5 %, el 10 %.
+@pr-20-004
+r: 5 % del precio final sin IVA (100.000): 5.000.
+t: 5 % del precio final.
+@pr-21-018
+r: Se pide lo que NO cuenta en el valor estimado: el IVA.
+r: Sí cuentan las prórrogas, las modificaciones previstas y cualquier opción.
+t: El IVA nunca forma parte del valor estimado.
+@pr-21-019
+r: En las concesiones de obras el valor estimado es el importe neto de la cifra de negocios que generará la concesionaria durante la vigencia del contrato, sin IVA.
+t: Concesiones: cifra de negocios. El resto: importe total.
+@pr-21-030
+r: Se pide la INCORRECTA. Se puede eximir de garantía definitiva justificadamente, salvo en las concesiones: la excepción que se enuncia está al revés o mal dicha.
+r: Las demás son ciertas: la constituye quien tiene la mejor oferta, responde de formalizar y con precios unitarios se calcula sobre el PBL.
+t: Garantía definitiva: la regla es exigirla; la excepción, justificarla.
+@pr-21-034
+r: Complementaria máxima: 5 % del precio final sin IVA. 96.800 con IVA son 80.000 sin IVA (dividir por 1,21). 5 % de 80.000 son 4.000.
+r: Trampa: calcular sobre 96.800 da 4.840.
+t: Quita primero el IVA (divide por 1,21), luego aplica el porcentaje.
+@pr-22-007
+r: Definitiva: 5 % del precio final sin IVA (3.600.000): 180.000.
+t: 5 % sin IVA.
+@pr-25-004
+r: El valor estimado incluye la prórroga prevista de un año. No incluye IVA, garantías ni el precio final de adjudicación.
+t: Lo previsto cuenta; lo que depende de la oferta, no.
+@pr-25-008
+r: Definitiva: 5 % del precio final sin IVA (50.000): 2.500.
+t: 5 % del precio ofertado.
+@pr-25-014
+r: Con precios unitarios, la definitiva se calcula sobre el presupuesto base de licitación sin IVA (5 %).
+r: La falsa es decir que se presenta antes de la adjudicación por todos los licitadores: solo la presenta el que tiene la mejor oferta, y después.
+t: Garantía definitiva, solo para el mejor.
+@pr-27-020
+r: Con precios unitarios, la garantía se fija sobre el presupuesto base de licitación, sin IVA.
+t: Unitarios: PBL sin IVA.
+@pr-27-022
+r: En casos especiales, el PCAP puede exigir una complementaria de hasta el 5 % del precio final ofertado, sin IVA.
+r: Cifra justa: «hasta un 5 %» incluye el 5 % exacto.
+t: Complementaria: hasta 5 %.
+@pr-28-004
+r: Valor estimado 3.300.000 y PBL 3.000.000 sin IVA: la diferencia son 300.000 que se explica por una modificación prevista en el pliego.
+r: El IVA no cuenta, y las garantías tampoco.
+t: Valor estimado mayor que PBL = hay modificaciones u opciones previstas.
+@pr-28-022
+r: Definitiva: 5 % del precio final sin IVA. 2.700.000 por 5 % son 135.000.
+t: 5 % del precio final.
+@pr-28-023
+r: Si te ejecutan penalidades contra la garantía, tienes que reponerla o ampliarla en quince días.
+r: No se extingue automáticamente con la recepción y no puedes eximirte salvo justificación.
+t: Penalizado, repón en 15 días.
