@@ -1,0 +1,193 @@
+{
+ "au-06-003": {
+  "razona": [
+   "Una UTE se forma para licitar, no antes. No hace falta escritura pública para presentar oferta: solo hay que formalizarla si resulta adjudicataria.",
+   "Descarta «antes de licitar» o «antes de acabar el plazo»: eso sería exigir el trámite a quien aún no sabe si ganará."
+  ],
+  "truco": [
+   "La UTE paga la escritura solo si gana. Antes, basta el compromiso."
+  ]
+ },
+ "au-06-004": {
+  "razona": [
+   "La prohibición del art. 71.1.c incluye haber solicitado la declaración de concurso voluntario (o ser declarado insolvente), salvo convenio.",
+   "Las otras no son prohibición: una condena por «cualquier delito» (la ley pide delitos concretos), no llegar a un volumen de negocio (eso es solvencia) y no cumplir la cuota de empleo de las empresas de más de 50 trabajadores (la opción dice 25)."
+  ],
+  "truco": [
+   "Prohibición es un defecto de la persona (concurso, condena, deuda con Hacienda), no un requisito de solvencia."
+  ]
+ },
+ "au-06-011": {
+  "razona": [
+   "La prohibición del art. 71.1.d es no estar al corriente de obligaciones tributarias o con la Seguridad Social. Es la única de las cuatro.",
+   "«Tener varios contratos» con un órgano no es prohibición de contratar, y «haber sido imputada» no equivale a condena firme."
+  ],
+  "truco": [
+   "Hacienda y Seguridad Social al día: sin eso no se contrata."
+  ]
+ },
+ "au-06-012": {
+  "razona": [
+   "En obras, las facultades del responsable del contrato las ejerce el director facultativo (art. 62.2). Jefe de obra, encargado y jefe de equipo son del contratista."
+  ],
+  "truco": [
+   "En obras manda el director facultativo; en lo demás, el responsable del contrato."
+  ]
+ },
+ "au-06-013": {
+  "razona": [
+   "Los contratos menores se publican al menos trimestralmente (63.4). Anual y semestral no cumplen."
+  ],
+  "truco": [
+   "Trimestral, cada tres meses, y es un mínimo."
+  ]
+ },
+ "au-06-014": {
+  "razona": [
+   "Se pide la INCORRECTA. La información del perfil permanece accesible durante un periodo no inferior a cinco años, no tres.",
+   "Las demás son ciertas: se difunde exclusivamente por Internet, su finalidad es la transparencia y el acceso se indica en los pliegos."
+  ],
+  "truco": [
+   "Cinco años de permanencia en el perfil."
+  ]
+ },
+ "au-06-015": {
+  "razona": [
+   "En el perfil de contratante se publica el objeto detallado del contrato, su duración y el presupuesto base de licitación, entre otros.",
+   "Los menores se publican, pero con un régimen propio (trimestral). El informe de insuficiencia de medios es de servicios, no de suministros."
+  ],
+  "truco": [
+   "Perfil: lo que identifica el contrato (objeto, duración, PBL, adjudicatario)."
+  ]
+ },
+ "au-06-016": {
+  "razona": [
+   "El responsable del contrato supervisa su ejecución y adopta decisiones e instrucciones para asegurar su correcta realización.",
+   "Delegar y aprobar modelos de pliegos son tareas del órgano de contratación, no del responsable."
+  ],
+  "truco": [
+   "Responsable del contrato: supervisa y dicta instrucciones durante la ejecución."
+  ]
+ },
+ "au-06-017": {
+  "razona": [
+   "El responsable del contrato puede ser una persona física o jurídica, vinculada a la entidad contratante o ajena a ella.",
+   "Las opciones que exigen que sea solo jurídica o solo vinculada limitan lo que la ley permite."
+  ],
+  "truco": [
+   "Responsable: física o jurídica, propio o externo. Sin limitación."
+  ]
+ },
+ "au-06-018": {
+  "razona": [
+   "Se pide la INCORRECTA. El acceso al perfil de contratante es libre, sin identificación previa.",
+   "Las otras son ciertas: se publican los procedimientos anulados, la formalización de encargos a medios propios de más de 50.000 euros y puede incluir cualquier dato de la actividad contractual."
+  ],
+  "truco": [
+   "Perfil: acceso libre y sin identificación."
+  ]
+ },
+ "au-06-021": {
+  "razona": [
+   "Empresas de la UE o del EEE tienen capacidad para contratar si están habilitadas en su Estado para realizar la prestación.",
+   "No se les pide reciprocidad ni que no haya empresa española habilitada."
+  ],
+  "truco": [
+   "UE y EEE: valen si están habilitadas en su país de origen."
+  ]
+ },
+ "au-06-022": {
+  "razona": [
+   "Se pide la INCORRECTA. Para presentar oferta no hace falta que la UTE esté constituida en escritura pública; basta con el compromiso.",
+   "Las demás son ciertas: responden solidariamente, la duración coincide con la del contrato y los cambios de composición están regulados."
+  ],
+  "truco": [
+   "Escritura solo si adjudica."
+  ]
+ },
+ "of-02-006": {
+  "razona": [
+   "Las personas jurídicas solo pueden ser adjudicatarias de contratos cuyas prestaciones estén comprendidas en sus fines, objeto o ámbito de actividad según sus estatutos."
+  ],
+  "truco": [
+   "Una sociedad no puede contratar fuera de su objeto social."
+  ]
+ },
+ "of-02-012": {
+  "razona": [
+   "Información de menores: al menos trimestralmente."
+  ],
+  "truco": [
+   "Trimestral y mínimo."
+  ]
+ },
+ "vo-02-021": {
+  "razona": [
+   "El responsable puede ser una persona física o jurídica, vinculada a la entidad contratante o ajena. Eso descarta las otras redacciones.",
+   "En obras las facultades del responsable las ejerce el director facultativo."
+  ],
+  "truco": [
+   "Responsable: física o jurídica, interno o externo."
+  ]
+ },
+ "vo-02-022": {
+  "razona": [
+   "Los órganos de contratación difunden su perfil exclusivamente a través de Internet. El acceso es libre.",
+   "Descarta «requerirá identificación previa», «toda la información permanecerá accesible» (son cinco años) y la periodicidad equivocada de los menores."
+  ],
+  "truco": [
+   "Perfil: Internet, libre y cinco años."
+  ]
+ },
+ "vo-02-023": {
+  "razona": [
+   "Se pide lo que NO forma parte del contenido mínimo de los menores: el informe que motiva la necesidad del contrato.",
+   "Sí se publican objeto, duración e identidad del adjudicatario, ordenados por adjudicatario."
+  ],
+  "truco": [
+   "Se publica quién, qué y cuánto; no el expediente interno."
+  ]
+ },
+ "vo-02-024": {
+  "razona": [
+   "Los encargos a medios propios personificados se publican en el perfil cuando su importe supera 50.000 euros.",
+   "No es cierto que no puedan prorrogarse ni que tengan tope de dos años."
+  ],
+  "truco": [
+   "Encargos: más de 50.000 sin IVA, a publicar."
+  ]
+ },
+ "vo-02-025": {
+  "razona": [
+   "Las personas jurídicas solo adjudican contratos de prestaciones comprendidas en sus fines o su objeto estatutario."
+  ],
+  "truco": [
+   "Objeto social, límite de lo que contratas."
+  ]
+ },
+ "vo-02-026": {
+  "razona": [
+   "Las UTE pueden contratar sin escritura pública hasta que se les adjudique. Si ganan, hay que formalizarla."
+  ],
+  "truco": [
+   "Escritura, solo si adjudican."
+  ]
+ },
+ "vo-02-027": {
+  "razona": [
+   "El PCAP puede exigir a una empresa de un Estado no comunitario adjudicataria de obras que abra sucursal en España con apoderados.",
+   "Las otras fallan: los nacionales de la UE sí acreditan clasificación en ciertas condiciones, y vigilar un contrato no puede adjudicarse al propio adjudicatario."
+  ],
+  "truco": [
+   "Empresas no comunitarias adjudicatarias de obras: sucursal en España."
+  ]
+ },
+ "vo-02-028": {
+  "razona": [
+   "Es prohibición de contratar no estar al corriente de las obligaciones tributarias o con la Seguridad Social (71.1.d)."
+  ],
+  "truco": [
+   "Hacienda y Seguridad Social al día."
+  ]
+ }
+}

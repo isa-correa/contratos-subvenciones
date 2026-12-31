@@ -1,0 +1,156 @@
+{
+ "au-09-006": {
+  "razona": [
+   "Se pide la INCORRECTA. La definitiva responde de formalizar en plazo, de penalidades, de la correcta ejecución y de la incautación en los casos de resolución culpable.",
+   "La opción falsa dice «suspensión del contrato». La incautación es por resolución culpable, no por suspensión."
+  ],
+  "truco": [
+   "La garantía definitiva cubre fallos del contratista (no formalizar, penalidades, ejecutar mal, resolución culpable). La suspensión no es un fallo suyo."
+  ]
+ },
+ "au-09-007": {
+  "razona": [
+   "¿Qué garantía cubre no formalizar el contrato a tiempo? La definitiva, porque la provisional ya cumplió su función cuando se eligió al adjudicatario.",
+   "«Inicial» e «intermedia» no existen como garantías en la ley."
+  ],
+  "truco": [
+   "Provisional, antes de adjudicar. Definitiva, desde adjudicar hasta el fin de la garantía. Complementaria, extra sobre la definitiva."
+  ]
+ },
+ "au-09-013": {
+  "razona": [
+   "Las formas de la definitiva son efectivo, valores de deuda pública, aval y seguro de caución. De las cuatro opciones, solo el seguro de caución está en la lista.",
+   "El seguro de responsabilidad civil es otra cosa (solvencia), el cheque no vale y los valores sí pueden ser de Deuda Pública."
+  ],
+  "truco": [
+   "Efectivo, valores, aval y seguro de caución. «Caución» es la palabra que reconoces."
+  ]
+ },
+ "au-09-014": {
+  "razona": [
+   "Después de que te requieran como mejor oferta, tienes diez días hábiles para acreditar la garantía definitiva, contados desde el día siguiente al requerimiento.",
+   "Hábiles porque es un plazo que hace avanzar el procedimiento. Cinco días es el plazo de adjudicar, y los quince, el de reponer."
+  ],
+  "truco": [
+   "Plazos del 150: 10 días hábiles para documentación y garantía, 5 días hábiles para adjudicar."
+  ]
+ },
+ "au-09-015": {
+  "razona": [
+   "Si te ejecutan la garantía por penalidades, tienes que reponerla o ampliarla en quince días desde que se ejecuta.",
+   "Son quince, no diez ni cinco. Y no son hábiles porque la ley dice «quince días» a secas."
+  ],
+  "truco": [
+   "Reponer o ampliar: 15 días. Reajustar por modificación: 15 días. El mismo número en los dos."
+  ]
+ },
+ "au-09-016": {
+  "razona": [
+   "Cuando termina el plazo de garantía, la Administración tiene dos meses para adoptar y notificar la devolución. El plazo cuenta desde el fin del plazo de garantía."
+  ],
+  "truco": [
+   "Dos meses desde el fin del plazo de garantía, no desde el fin del contrato."
+  ]
+ },
+ "au-09-017": {
+  "razona": [
+   "En recepción parcial puedes pedir la devolución de la parte proporcional solo si el PCAP lo autoriza expresamente. No es automático.",
+   "El PCAP manda en lo administrativo (garantías); el de prescripciones técnicas, en lo técnico."
+  ],
+  "truco": [
+   "Si lo dice el PCAP, sí. Si no lo dice, no. Nunca «en todo caso»."
+  ]
+ },
+ "au-14-005": {
+  "razona": [
+   "Con la mejor oferta, diez días hábiles desde el siguiente al requerimiento para acreditar la garantía definitiva. Cuenta desde el requerimiento, no desde la adjudicación."
+  ],
+  "truco": [
+   "Cuenta desde el requerimiento. 10 días hábiles."
+  ]
+ },
+ "of-03-012": {
+  "razona": [
+   "Se pide la que NO es forma válida. Un título de propiedad de inmuebles no vale como garantía. Sí valen efectivo, valores de Deuda Pública, aval y seguro de caución."
+  ],
+  "truco": [
+   "La garantía tiene que poder ejecutarse con rapidez: dinero, deuda pública, banco o aseguradora. Un inmueble no."
+  ]
+ },
+ "vo-03-025": {
+  "razona": [
+   "Si cambia el precio por una modificación, hay que reajustar la garantía en quince días desde la notificación del acuerdo de modificación."
+  ],
+  "truco": [
+   "Quince días desde la notificación."
+  ]
+ },
+ "vo-03-026": {
+  "razona": [
+   "Dos meses para adoptar y notificar la devolución, contados desde el fin del plazo de garantía.",
+   "Las opciones de uno o tres meses fallan por la cifra, y la que cuenta desde otro hito falla por el punto de partida."
+  ],
+  "truco": [
+   "Dos meses desde el fin del plazo de garantía."
+  ]
+ },
+ "vo-03-027": {
+  "razona": [
+   "Se pide la que NO es forma válida: el título de propiedad de un inmueble. Efectivo, aval y seguro de caución sí."
+  ],
+  "truco": [
+   "Efectivo, valores, aval, caución. Nada de inmuebles."
+  ]
+ },
+ "vo-10-016": {
+  "razona": [
+   "Devolución: dos meses desde que acaba el plazo de garantía."
+  ],
+  "truco": [
+   "Dos meses desde el fin del plazo de garantía."
+  ]
+ },
+ "vo-10-017": {
+  "razona": [
+   "Para una obra de valor estimado inferior a 1.000.000, el plazo de devolución se reduce a seis meses. Es una rebaja de la regla general."
+  ],
+  "truco": [
+   "Obras pequeñas, plazo de garantía más corto: seis meses."
+  ]
+ },
+ "vo-10-019": {
+  "razona": [
+   "Se pide la INCORRECTA. La tarjeta de crédito no es forma admitida. Los valores «en todo caso» de Deuda Pública también sería una trampa, pero la clave marca la tarjeta."
+  ],
+  "truco": [
+   "Tarjeta, cheque y pagaré: no valen."
+  ]
+ },
+ "pr-18-004": {
+  "razona": [
+   "La definitiva es el 5 % del precio final ofertado, sin IVA. El precio final es de 400.000.",
+   "5 % de 400.000 son 20.000. No uses el PBL ni el valor estimado."
+  ],
+  "truco": [
+   "Definitiva: 5 % del precio final, no del PBL."
+  ]
+ },
+ "pr-19-001": {
+  "razona": [
+   "Definitiva igual a 5 % del precio final sin IVA. El adjudicatario ofreció 298.000 (no el PBL de 300.000).",
+   "5 % de 298.000 son 14.900. La trampa es calcular sobre 300.000 y obtener 15.000."
+  ],
+  "truco": [
+   "Precio final, no presupuesto. Quien baja la oferta paga menos garantía."
+  ]
+ },
+ "pr-19-002": {
+  "razona": [
+   "La provisional es como máximo el 3 % del presupuesto base de licitación sin IVA. El PBL es 190.000.",
+   "3 % de 190.000 son 5.700. No se calcula sobre el valor estimado (210.000) ni sobre la oferta (182.000)."
+  ],
+  "truco": [
+   "Provisional sobre el PBL, definitiva sobre el precio final."
+  ]
+ }
+}
