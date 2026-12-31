@@ -1,0 +1,90 @@
+# Lote 53: suministros, servicios y órganos de contratación estatales, arts. 307 a 326 (reescrito a mano)
+@au-23-009
+r: Si se resuelve un suministro por suspender su inicio más de cuatro meses por causa de la Administración, el contratista solo cobra el 3 % del precio de adjudicación, IVA excluido.
+r: Cifra justa: «superior a cuatro meses»: con cuatro meses justos aún no se puede resolver.
+t: 3 % antes de empezar, 6 % una vez empezado. Siempre sin IVA.
+@au-23-010
+r: Desistir antes de iniciar el suministro: el contratista cobra el 3 % del precio, IVA excluido.
+t: Antes de empezar, 3.
+@au-23-011
+r: Desistir con el suministro ya empezado: el contratista cobra el 6 % del precio de los suministros dejados de realizar, como beneficio industrial.
+t: Con obra empezada, el doble: 6.
+@au-23-015
+r: En servicios, es causa de resolución el desistimiento antes de iniciar, o la suspensión de la iniciación por más de cuatro meses, salvo que el pliego señale otro menor.
+r: Cifra justa: «superior a cuatro meses»: cuatro justos no.
+t: Antes de iniciar: 4 meses. Ya iniciado: 8 meses.
+@au-23-016
+r: Con el servicio ya iniciado, la causa es el desistimiento o la suspensión por más de ocho meses acordada por el órgano.
+r: Cifra justa: «superior a ocho meses»: ocho justos no.
+t: Iniciado: 8 meses.
+@au-23-017
+r: Si se desiste antes de iniciar el servicio por causa de la Administración, el contratista solo cobra el 3 % del precio, IVA excluido.
+t: Antes de empezar, 3 %.
+@au-23-018
+r: Se pide la que NO es causa. «Más de tres meses» no existe: son cuatro (antes de iniciar) u ocho (iniciado).
+t: 4 y 8, nunca 3.
+@au-24-001
+r: Son órganos de contratación de la AGE los Ministros y los Secretarios de Estado.
+r: Los Subsecretarios no figuran.
+t: Ministros y Secretarios de Estado.
+@au-24-002
+r: Si varios órganos del ministerio se ven afectados por un contrato de suministro o servicios, lo celebra el Ministro, salvo que lo atribuya a la Junta de Contratación.
+t: Lo que afecta a varios, al Ministro.
+@au-24-003
+r: Se necesita autorización del Consejo de Ministros en contratos de valor estimado igual o superior a 12 millones.
+r: Cifra justa: «igual o superior», así que 12.000.000 justos SÍ la exige.
+t: 12 millones, inclusive.
+@au-24-004
+r: También hace falta autorización en contratos con arrendamiento financiero cuyo número de anualidades supere cuatro años.
+r: Cifra justa: «supere cuatro años»: con cuatro justos no hace falta.
+t: Más de cuatro anualidades.
+@au-24-005
+r: La mesa de contratación se compone de un Presidente, vocales (los que se determinen reglamentariamente) y un Secretario.
+t: Presidente, vocales y secretario.
+@au-24-006
+r: Se pide la INCORRECTA. En los negociados sin publicidad la mesa es potestativa, no obligatoria (salvo imperiosa urgencia).
+t: Negociado sin anuncio, mesa opcional.
+@au-24-008
+r: Las mesas son órganos de asistencia técnica especializada: asesoran y proponen, no deciden.
+t: La mesa propone, el órgano adjudica.
+@au-24-009
+r: Entre los vocales debe haber un funcionario con asesoramiento jurídico del órgano y un interventor.
+r: El personal eventual no puede formar parte de las mesas.
+t: Jurídico e interventor, siempre.
+@au-24-010
+r: Hace falta autorización del Consejo de Ministros en contratos con arrendamiento financiero o con opción de compra cuando las anualidades superen cuatro años.
+r: Los otros supuestos son ciertos en parte pero con cifras distintas.
+t: Más de 4 anualidades.
+@au-24-011
+r: El órgano de contratación del sistema estatal de contratación centralizada es el Ministerio de Hacienda, a través de la Junta de Contratación Centralizada.
+t: Hacienda actúa con su junta.
+@au-24-012
+r: Se pide el que NO es órgano de contratación estatal: el Consejo de Ministros autoriza, no contrata.
+r: Sí contratan los Secretarios de Estado, los Presidentes o Directores de organismos autónomos y los Directores generales de las Entidades Gestoras.
+t: El Consejo de Ministros autoriza; los demás contratan.
+@au-24-013
+r: Se pide la INCORRECTA. La aprobación del expediente y del gasto es posterior a la autorización del Consejo de Ministros, no previa.
+t: Primero Consejo de Ministros, después expediente y gasto.
+@au-24-014
+r: El Consejo de Ministros puede reclamar discrecionalmente el conocimiento y autorización de cualquier contrato.
+r: No implica por sí aprobar el gasto ni el expediente.
+t: Autoriza, no aprueba.
+@au-24-015
+r: Informe preceptivo y vinculante del Ministerio de Hacienda en concesiones de obras con valor estimado igual o superior a 12 millones.
+r: Cifra justa: 12.000.000 justos ya entra.
+t: 12 millones.
+@of-07-001
+r: Un organismo autónomo con un contrato de 18.000.000: supera 12 millones, así que necesita autorización previa del Consejo de Ministros.
+t: Más de 12, Consejo.
+@of-07-009
+r: Con desistimiento tras iniciar el suministro, el contratista cobra el 6 % del precio de los suministros dejados de realizar.
+t: Iniciado: 6.
+@of-07-015
+r: Suspensión de la iniciación más de cuatro meses: 3 % del precio de adjudicación, IVA excluido.
+t: Antes de empezar, 3.
+@vo-14-018
+r: Desistir antes de empezar el suministro: 3 % del precio de adjudicación, IVA excluido, por todos los conceptos.
+t: 3 % antes; 6 % después.
+@vo-14-021
+r: En servicios, el desistimiento una vez iniciada la prestación o la suspensión superior a ocho meses son causas de resolución.
+t: Iniciado: 8 meses.

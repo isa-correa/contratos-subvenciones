@@ -1,0 +1,191 @@
+{
+ "vo-06-005": {
+  "razona": [
+   "Ante un incumplimiento parcial imputable al contratista, la Administración puede elegir: resolver o imponer las penalidades que prevea el pliego.",
+   "No es obligatorio resolver ni obligatorio penalizar. Las penalidades diarias de 0,60 son para la demora, no para el incumplimiento parcial."
+  ],
+  "truco": [
+   "Parcial: resolver o penalizar. Demora: penalidad diaria."
+  ]
+ },
+ "vo-06-006": {
+  "razona": [
+   "El total de las penalidades por incumplir compromisos o condiciones especiales de ejecución no puede superar el 50 % del precio, IVA excluido.",
+   "Cifra justa: «no podrá superar el 50 %»: el 50 % exacto vale."
+  ],
+  "truco": [
+   "10 % cada una, 50 % todas. Siempre sin IVA."
+  ]
+ },
+ "vo-06-020": {
+  "razona": [
+   "Una modificación es sustancial cuando resulta un contrato de naturaleza materialmente diferente al celebrado inicialmente (art. 205.2.c).",
+   "No depende de que el contratista se oponga ni de que no estuviera en el pliego."
+  ],
+  "truco": [
+   "Sustancial: cambia la naturaleza del contrato."
+  ]
+ },
+ "vo-13-004": {
+  "razona": [
+   "Las penalidades por incumplimiento defectuoso: cada una no más del 10 % del precio, IVA excluido, y el total no más del 50 %."
+  ],
+  "truco": [
+   "10 por cada una, 50 en total."
+  ]
+ },
+ "vo-13-011": {
+  "razona": [
+   "Una modificación no prevista es sustancial si supera el 15 % del precio inicial en obras (sin IVA).",
+   "Cifra justa: «exceda del 15 %»: el 15 % exacto NO es sustancial."
+  ],
+  "truco": [
+   "No sustancial en obras: hasta el 15 %. En el resto, hasta el 10 %."
+  ]
+ },
+ "pr-43-006": {
+  "razona": [
+   "Cada penalidad llega al 10 % del precio (60.000 sobre 600.000) y el total al 50 % (300.000).",
+   "Son importes sin IVA, y no hay penalidad ilimitada."
+  ],
+  "truco": [
+   "10 % por penalidad, 50 % por total."
+  ]
+ },
+ "pr-43-007": {
+  "razona": [
+   "Con un incumplimiento parcial imputable, la Administración puede resolver, o penalizar si el pliego lo previó.",
+   "No está obligada a resolver, y las penalidades solo valen si están en el PCAP."
+  ],
+  "truco": [
+   "Penalizar exige pliego."
+  ]
+ },
+ "pr-43-016": {
+  "razona": [
+   "Antes de empezar las obras, el contratista puede cobrar abonos a cuenta por operaciones preparatorias (maquinaria, acopios) en las condiciones del pliego, asegurados con garantía."
+  ],
+  "truco": [
+   "Abono a cuenta: pliego y garantía."
+  ]
+ },
+ "pr-43-017": {
+  "razona": [
+   "La Administración dispone de 30 días desde la prestación del servicio para aprobar la conformidad. Es el plazo de «checar» lo hecho, no el de la factura."
+  ],
+  "truco": [
+   "Conformidad: 30 días desde la prestación."
+  ]
+ },
+ "pr-43-018": {
+  "razona": [
+   "El plazo de pago de 30 días se cuenta desde la aprobación del documento de conformidad."
+  ],
+  "truco": [
+   "Conformidad, y luego 30 días para pagar."
+  ]
+ },
+ "pr-43-019": {
+  "razona": [
+   "Si la demora en el pago supera seis meses, el contratista puede resolver el contrato. Si supera cuatro meses, puede suspender la ejecución.",
+   "Cifra justa: «superior a seis meses»: seis justos NO permite resolver."
+  ],
+  "truco": [
+   "Suspender: más de 4. Resolver: más de 6."
+  ]
+ },
+ "pr-43-020": {
+  "razona": [
+   "Los abonos a cuenta no se pueden embargar para pagar salarios, cuotas, subcontratistas ni suministradores. Sí para indemnizaciones a terceros por daños."
+  ],
+  "truco": [
+   "Se protege a trabajadores y proveedores, no a terceros perjudicados."
+  ]
+ },
+ "pr-44-003": {
+  "razona": [
+   "Se pide lo que NO justifica una modificación no prevista. El mutuo acuerdo no basta por sí solo: necesita causa legal.",
+   "Sí justifican: obras o suministros adicionales, circunstancias imprevisibles y la modificación no sustancial."
+  ],
+  "truco": [
+   "Hace falta causa legal, no basta querer."
+  ]
+ },
+ "pr-44-004": {
+  "razona": [
+   "Añadir suministros que no se pueden obtener de otro contratista por razones técnicas permite modificar hasta el 50 % del precio inicial, IVA excluido.",
+   "Cifra justa: «no exceda del 50 %»: el 50 % exacto vale."
+  ],
+  "truco": [
+   "Adicionales: 50 %."
+  ]
+ },
+ "pr-44-005": {
+  "razona": [
+   "Se pide lo que NO es requisito del 205.2.b (circunstancias imprevisibles). No se exige que el cambio de contratista sea imposible: eso es del 205.2.a.",
+   "Sí son requisitos: imprevisibilidad para una Administración diligente, que no altere la naturaleza global y que no supere el 50 %."
+  ],
+  "truco": [
+   "205.2.a: adicionales y sin cambio de contratista. 205.2.b: imprevisibles."
+  ]
+ },
+ "pr-44-006": {
+  "razona": [
+   "Modificación no sustancial en obras: hasta el 15 % del precio inicial, IVA excluido."
+  ],
+  "truco": [
+   "Obras, 15 %."
+  ]
+ },
+ "pr-44-007": {
+  "razona": [
+   "En servicios, la modificación no sustancial llega al 10 %."
+  ],
+  "truco": [
+   "Resto de contratos, 10 %."
+  ]
+ },
+ "pr-44-008": {
+  "razona": [
+   "Obras adicionales de 200.000 sobre 1.000.000 son el 20 %: dentro del 50 % y, como no excede del 20 %, obligatoria para el contratista.",
+   "Cifra justa: «no exceda del 20 %»: el 20 % exacto SÍ obliga."
+  ],
+  "truco": [
+   "Hasta 20 %, obligatoria. Entre 20 y 50 %, con conformidad."
+  ]
+ },
+ "pr-44-009": {
+  "razona": [
+   "60.000 sobre 100.000 son el 60 %. Supera el 50 %, que es el límite para las circunstancias imprevisibles."
+  ],
+  "truco": [
+   "Imprevisible: 50 % máximo."
+  ]
+ },
+ "pr-44-010": {
+  "razona": [
+   "30.000 más 50.000 ya acordados son 80.000 sobre 200.000: el 40 %. No pasa el 50 %, pero supera el 20 %, así que no es obligatoria.",
+   "Necesita la conformidad escrita del contratista."
+  ],
+  "truco": [
+   "Suma modificaciones: pasa de 20 %, pide permiso."
+  ]
+ },
+ "pr-45-005": {
+  "razona": [
+   "El contrato se cumple cuando el contratista realiza la totalidad de la prestación según el contrato y a satisfacción de la Administración."
+  ],
+  "truco": [
+   "Cumplir es entregar bien, no solo entregar."
+  ]
+ },
+ "pr-45-006": {
+  "razona": [
+   "Tras entregar los bienes, la Administración debe determinar la conformidad dentro del mes siguiente.",
+   "Cifra justa: «dentro del mes siguiente»."
+  ],
+  "truco": [
+   "Suministros: un mes para la conformidad."
+  ]
+ }
+}

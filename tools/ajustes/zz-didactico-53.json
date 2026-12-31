@@ -1,0 +1,221 @@
+{
+ "au-23-009": {
+  "razona": [
+   "Si se resuelve un suministro por suspender su inicio más de cuatro meses por causa de la Administración, el contratista solo cobra el 3 % del precio de adjudicación, IVA excluido.",
+   "Cifra justa: «superior a cuatro meses»: con cuatro meses justos aún no se puede resolver."
+  ],
+  "truco": [
+   "3 % antes de empezar, 6 % una vez empezado. Siempre sin IVA."
+  ]
+ },
+ "au-23-010": {
+  "razona": [
+   "Desistir antes de iniciar el suministro: el contratista cobra el 3 % del precio, IVA excluido."
+  ],
+  "truco": [
+   "Antes de empezar, 3."
+  ]
+ },
+ "au-23-011": {
+  "razona": [
+   "Desistir con el suministro ya empezado: el contratista cobra el 6 % del precio de los suministros dejados de realizar, como beneficio industrial."
+  ],
+  "truco": [
+   "Con obra empezada, el doble: 6."
+  ]
+ },
+ "au-23-015": {
+  "razona": [
+   "En servicios, es causa de resolución el desistimiento antes de iniciar, o la suspensión de la iniciación por más de cuatro meses, salvo que el pliego señale otro menor.",
+   "Cifra justa: «superior a cuatro meses»: cuatro justos no."
+  ],
+  "truco": [
+   "Antes de iniciar: 4 meses. Ya iniciado: 8 meses."
+  ]
+ },
+ "au-23-016": {
+  "razona": [
+   "Con el servicio ya iniciado, la causa es el desistimiento o la suspensión por más de ocho meses acordada por el órgano.",
+   "Cifra justa: «superior a ocho meses»: ocho justos no."
+  ],
+  "truco": [
+   "Iniciado: 8 meses."
+  ]
+ },
+ "au-23-017": {
+  "razona": [
+   "Si se desiste antes de iniciar el servicio por causa de la Administración, el contratista solo cobra el 3 % del precio, IVA excluido."
+  ],
+  "truco": [
+   "Antes de empezar, 3 %."
+  ]
+ },
+ "au-23-018": {
+  "razona": [
+   "Se pide la que NO es causa. «Más de tres meses» no existe: son cuatro (antes de iniciar) u ocho (iniciado)."
+  ],
+  "truco": [
+   "4 y 8, nunca 3."
+  ]
+ },
+ "au-24-001": {
+  "razona": [
+   "Son órganos de contratación de la AGE los Ministros y los Secretarios de Estado.",
+   "Los Subsecretarios no figuran."
+  ],
+  "truco": [
+   "Ministros y Secretarios de Estado."
+  ]
+ },
+ "au-24-002": {
+  "razona": [
+   "Si varios órganos del ministerio se ven afectados por un contrato de suministro o servicios, lo celebra el Ministro, salvo que lo atribuya a la Junta de Contratación."
+  ],
+  "truco": [
+   "Lo que afecta a varios, al Ministro."
+  ]
+ },
+ "au-24-003": {
+  "razona": [
+   "Se necesita autorización del Consejo de Ministros en contratos de valor estimado igual o superior a 12 millones.",
+   "Cifra justa: «igual o superior», así que 12.000.000 justos SÍ la exige."
+  ],
+  "truco": [
+   "12 millones, inclusive."
+  ]
+ },
+ "au-24-004": {
+  "razona": [
+   "También hace falta autorización en contratos con arrendamiento financiero cuyo número de anualidades supere cuatro años.",
+   "Cifra justa: «supere cuatro años»: con cuatro justos no hace falta."
+  ],
+  "truco": [
+   "Más de cuatro anualidades."
+  ]
+ },
+ "au-24-005": {
+  "razona": [
+   "La mesa de contratación se compone de un Presidente, vocales (los que se determinen reglamentariamente) y un Secretario."
+  ],
+  "truco": [
+   "Presidente, vocales y secretario."
+  ]
+ },
+ "au-24-006": {
+  "razona": [
+   "Se pide la INCORRECTA. En los negociados sin publicidad la mesa es potestativa, no obligatoria (salvo imperiosa urgencia)."
+  ],
+  "truco": [
+   "Negociado sin anuncio, mesa opcional."
+  ]
+ },
+ "au-24-008": {
+  "razona": [
+   "Las mesas son órganos de asistencia técnica especializada: asesoran y proponen, no deciden."
+  ],
+  "truco": [
+   "La mesa propone, el órgano adjudica."
+  ]
+ },
+ "au-24-009": {
+  "razona": [
+   "Entre los vocales debe haber un funcionario con asesoramiento jurídico del órgano y un interventor.",
+   "El personal eventual no puede formar parte de las mesas."
+  ],
+  "truco": [
+   "Jurídico e interventor, siempre."
+  ]
+ },
+ "au-24-010": {
+  "razona": [
+   "Hace falta autorización del Consejo de Ministros en contratos con arrendamiento financiero o con opción de compra cuando las anualidades superen cuatro años.",
+   "Los otros supuestos son ciertos en parte pero con cifras distintas."
+  ],
+  "truco": [
+   "Más de 4 anualidades."
+  ]
+ },
+ "au-24-011": {
+  "razona": [
+   "El órgano de contratación del sistema estatal de contratación centralizada es el Ministerio de Hacienda, a través de la Junta de Contratación Centralizada."
+  ],
+  "truco": [
+   "Hacienda actúa con su junta."
+  ]
+ },
+ "au-24-012": {
+  "razona": [
+   "Se pide el que NO es órgano de contratación estatal: el Consejo de Ministros autoriza, no contrata.",
+   "Sí contratan los Secretarios de Estado, los Presidentes o Directores de organismos autónomos y los Directores generales de las Entidades Gestoras."
+  ],
+  "truco": [
+   "El Consejo de Ministros autoriza; los demás contratan."
+  ]
+ },
+ "au-24-013": {
+  "razona": [
+   "Se pide la INCORRECTA. La aprobación del expediente y del gasto es posterior a la autorización del Consejo de Ministros, no previa."
+  ],
+  "truco": [
+   "Primero Consejo de Ministros, después expediente y gasto."
+  ]
+ },
+ "au-24-014": {
+  "razona": [
+   "El Consejo de Ministros puede reclamar discrecionalmente el conocimiento y autorización de cualquier contrato.",
+   "No implica por sí aprobar el gasto ni el expediente."
+  ],
+  "truco": [
+   "Autoriza, no aprueba."
+  ]
+ },
+ "au-24-015": {
+  "razona": [
+   "Informe preceptivo y vinculante del Ministerio de Hacienda en concesiones de obras con valor estimado igual o superior a 12 millones.",
+   "Cifra justa: 12.000.000 justos ya entra."
+  ],
+  "truco": [
+   "12 millones."
+  ]
+ },
+ "of-07-001": {
+  "razona": [
+   "Un organismo autónomo con un contrato de 18.000.000: supera 12 millones, así que necesita autorización previa del Consejo de Ministros."
+  ],
+  "truco": [
+   "Más de 12, Consejo."
+  ]
+ },
+ "of-07-009": {
+  "razona": [
+   "Con desistimiento tras iniciar el suministro, el contratista cobra el 6 % del precio de los suministros dejados de realizar."
+  ],
+  "truco": [
+   "Iniciado: 6."
+  ]
+ },
+ "of-07-015": {
+  "razona": [
+   "Suspensión de la iniciación más de cuatro meses: 3 % del precio de adjudicación, IVA excluido."
+  ],
+  "truco": [
+   "Antes de empezar, 3."
+  ]
+ },
+ "vo-14-018": {
+  "razona": [
+   "Desistir antes de empezar el suministro: 3 % del precio de adjudicación, IVA excluido, por todos los conceptos."
+  ],
+  "truco": [
+   "3 % antes; 6 % después."
+  ]
+ },
+ "vo-14-021": {
+  "razona": [
+   "En servicios, el desistimiento una vez iniciada la prestación o la suspensión superior a ocho meses son causas de resolución."
+  ],
+  "truco": [
+   "Iniciado: 8 meses."
+  ]
+ }
+}
