@@ -1,0 +1,73 @@
+# Lote 19: clasificación (77), adjudicación (131) y recepción de obras (243)
+@au-06-002
+r: Clasificación de obras desde 500.000, y solo en obras.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Clasificación (art. 77): solo obras, desde 500.000 de valor estimado, y es indispensable. En servicios no es exigible (el pliego puede pedirla y sustituye a la solvencia) y en suministros la ley no la contempla. Regla: la clasificación es el carnet de las obras grandes.
+@au-06-005
+r: En suministros la ley no contempla clasificación.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Clasificación (art. 77): solo obras, desde 500.000 de valor estimado, y es indispensable. En servicios no es exigible (el pliego puede pedirla y sustituye a la solvencia) y en suministros la ley no la contempla. Regla: la clasificación es el carnet de las obras grandes.
+@au-06-009
+r: Obras desde 500.000, no servicios ni suministros.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Clasificación (art. 77): solo obras, desde 500.000 de valor estimado, y es indispensable. En servicios no es exigible (el pliego puede pedirla y sustituye a la solvencia) y en suministros la ley no la contempla. Regla: la clasificación es el carnet de las obras grandes.
+@au-06-019
+r: La cifra es 500.000, no 200.000 ni 300.000.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Clasificación (art. 77): solo obras, desde 500.000 de valor estimado, y es indispensable. En servicios no es exigible (el pliego puede pedirla y sustituye a la solvencia) y en suministros la ley no la contempla. Regla: la clasificación es el carnet de las obras grandes.
+@au-12-002
+r: Abierto y restringido: los ordinarios.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Adjudicación (art. 131): ordinariamente por abierto o restringido, con pluralidad de criterios basada en calidad-precio. Los menores se adjudican directamente. La asistencia sanitaria de urgencia por debajo de 30.000 no aplica las reglas de preparación y adjudicación. Regla: lo habitual es abierto o restringido, y lo negociado o el diálogo es la excepción.
+@au-12-004
+r: La lista incluye abierto, restringido, negociados, diálogo y asociación para la innovación. Subasta y concurso ya no existen como procedimientos.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Adjudicación (art. 131): ordinariamente por abierto o restringido, con pluralidad de criterios basada en calidad-precio. Los menores se adjudican directamente. La asistencia sanitaria de urgencia por debajo de 30.000 no aplica las reglas de preparación y adjudicación. Regla: lo habitual es abierto o restringido, y lo negociado o el diálogo es la excepción.
+@au-12-008
+r: Los menores se adjudican directamente al empresario con capacidad y habilitación.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Adjudicación (art. 131): ordinariamente por abierto o restringido, con pluralidad de criterios basada en calidad-precio. Los menores se adjudican directamente. La asistencia sanitaria de urgencia por debajo de 30.000 no aplica las reglas de preparación y adjudicación. Regla: lo habitual es abierto o restringido, y lo negociado o el diálogo es la excepción.
+@au-12-009
+r: En asistencia sanitaria de urgencia inferior a 30.000 no se aplican las reglas de preparación y adjudicación, pero sí las de efectos y extinción.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Adjudicación (art. 131): ordinariamente por abierto o restringido, con pluralidad de criterios basada en calidad-precio. Los menores se adjudican directamente. La asistencia sanitaria de urgencia por debajo de 30.000 no aplica las reglas de preparación y adjudicación. Regla: lo habitual es abierto o restringido, y lo negociado o el diálogo es la excepción.
+@au-12-017
+r: Pluralidad de criterios: mejor relación calidad-precio.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Adjudicación (art. 131): ordinariamente por abierto o restringido, con pluralidad de criterios basada en calidad-precio. Los menores se adjudican directamente. La asistencia sanitaria de urgencia por debajo de 30.000 no aplica las reglas de preparación y adjudicación. Regla: lo habitual es abierto o restringido, y lo negociado o el diálogo es la excepción.
+@au-21-009
+r: Concurren los tres: facultativo de la Administración, director de obra y contratista.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Recepción de obras (art. 243): concurren el facultativo de la Administración, el director de obra y el contratista (con su facultativo si quiere). Si está bien, acta y arranca el plazo de garantía (un año salvo casos especiales); la garantía definitiva se devuelve al acabar ese plazo. La certificación final, en tres meses desde la recepción. Si no está bien, el director da instrucciones y plazo para remediar, y no se resuelve en todo caso.
+@au-21-010
+r: Certificación final: tres meses desde la recepción.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Recepción de obras (art. 243): concurren el facultativo de la Administración, el director de obra y el contratista (con su facultativo si quiere). Si está bien, acta y arranca el plazo de garantía (un año salvo casos especiales); la garantía definitiva se devuelve al acabar ese plazo. La certificación final, en tres meses desde la recepción. Si no está bien, el director da instrucciones y plazo para remediar, y no se resuelve en todo caso.
+@au-21-011
+r: Se pide la falsa: la garantía definitiva no se devuelve al recibir, sino al acabar el plazo de garantía.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Recepción de obras (art. 243): concurren el facultativo de la Administración, el director de obra y el contratista (con su facultativo si quiere). Si está bien, acta y arranca el plazo de garantía (un año salvo casos especiales); la garantía definitiva se devuelve al acabar ese plazo. La certificación final, en tres meses desde la recepción. Si no está bien, el director da instrucciones y plazo para remediar, y no se resuelve en todo caso.
+@au-21-012
+r: Se pide la falsa: no se resuelve en todo caso, se da plazo para remediar.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Recepción de obras (art. 243): concurren el facultativo de la Administración, el director de obra y el contratista (con su facultativo si quiere). Si está bien, acta y arranca el plazo de garantía (un año salvo casos especiales); la garantía definitiva se devuelve al acabar ese plazo. La certificación final, en tres meses desde la recepción. Si no está bien, el director da instrucciones y plazo para remediar, y no se resuelve en todo caso.
+@au-21-013
+r: Garantía de obras: un año, salvo casos especiales.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Recepción de obras (art. 243): concurren el facultativo de la Administración, el director de obra y el contratista (con su facultativo si quiere). Si está bien, acta y arranca el plazo de garantía (un año salvo casos especiales); la garantía definitiva se devuelve al acabar ese plazo. La certificación final, en tres meses desde la recepción. Si no está bien, el director da instrucciones y plazo para remediar, y no se resuelve en todo caso.
+@of-02-011
+r: En servicios no es exigible la clasificación.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Clasificación (art. 77): solo obras, desde 500.000 de valor estimado, y es indispensable. En servicios no es exigible (el pliego puede pedirla y sustituye a la solvencia) y en suministros la ley no la contempla. Regla: la clasificación es el carnet de las obras grandes.
+@of-02-013
+r: Obras desde 500.000.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Clasificación (art. 77): solo obras, desde 500.000 de valor estimado, y es indispensable. En servicios no es exigible (el pliego puede pedirla y sustituye a la solvencia) y en suministros la ley no la contempla. Regla: la clasificación es el carnet de las obras grandes.
+@of-02-021
+r: Obras desde 500.000. Suministros no tienen clasificación.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Clasificación (art. 77): solo obras, desde 500.000 de valor estimado, y es indispensable. En servicios no es exigible (el pliego puede pedirla y sustituye a la solvencia) y en suministros la ley no la contempla. Regla: la clasificación es el carnet de las obras grandes.
+@of-03-001
+r: 760.000 supera 500.000: la obra exige clasificación.
+r: Fíjate en el tipo de contrato y en la cifra: la clasificación y la recepción solo juegan en obras.
+t: Clasificación (art. 77): solo obras, desde 500.000 de valor estimado, y es indispensable. En servicios no es exigible (el pliego puede pedirla y sustituye a la solvencia) y en suministros la ley no la contempla. Regla: la clasificación es el carnet de las obras grandes.
