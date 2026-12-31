@@ -1,0 +1,53 @@
+# Lote 74: riesgo y ventura, prerrogativas, penalidades, retrasos y asociación para la innovación (reescrito a mano)
+@au-17-014
+r: La ejecución del contrato corre a riesgo y ventura del contratista, salvo lo previsto para el contrato de obras.
+t: Riesgo y ventura: tuyo, contratista.
+@au-17-018
+r: Regla general: a riesgo y ventura del contratista, sin perjuicio de lo previsto para el contrato de obras.
+t: Contratista, con excepción en obras.
+@pr-37-010
+r: Se pide lo que NO es característica. Tras la fase de investigación, el órgano puede adquirir los suministros resultantes, pero no está obligado.
+t: Innovación: adquirir es opción.
+@pr-43-001
+r: Se pide lo que NO es prerrogativa. El órgano interpreta el contrato y resuelve dudas de su cumplimiento, pero no «completa» sus cláusulas.
+t: Interpretar sí; completar, no.
+@pr-43-012
+r: Se pide la INCORRECTA. Las penalidades se descuentan primero de los pagos al contratista, y solo se hacen efectivas sobre la garantía si no pueden deducirse.
+t: Se descuentan del pago; garantía, última.
+@pr-43-013
+r: Si el retraso no es culpa del contratista y ofrece cumplir, se le da un plazo al menos igual al tiempo perdido, salvo que pida uno menor.
+t: Plazo igual al perdido, o menor si lo pide él.
+@pr-69-009
+r: La Administración solo responde de daños a terceros causados como consecuencia inmediata y directa de una orden suya.
+t: Orden inmediata y directa: responde la Administración.
+@vo-06-002
+r: Los acuerdos del órgano de contratación en ejecución ponen fin a la vía administrativa y son inmediatamente ejecutivos.
+t: Fin de vía y ejecutivos.
+@vo-06-003
+r: El dictamen del Consejo de Estado es preceptivo en interpretación, nulidad y resolución cuando hay oposición del contratista.
+t: Oposición: dictamen.
+@vo-06-010
+r: Las penalidades por incumplimiento parcial las impone el órgano de contratación.
+t: Penaliza el órgano.
+@vo-06-011
+r: Retraso no imputable al contratista que ofrece cumplir: plazo al menos igual al tiempo perdido, salvo que pida uno menor.
+t: Igual al perdido, o menor si lo pide.
+@vo-06-012
+r: Indemnizar a terceros por la ejecución es obligación del contratista, en todo caso, salvo las excepciones que corresponden a la Administración.
+t: Contratista, como regla.
+@vo-12-024
+r: En asociación para la innovación SARA, las solicitudes de participación tienen un plazo mínimo de treinta días desde el envío del anuncio.
+t: SARA: treinta días.
+@vo-13-001
+r: Los efectos de los contratos administrativos se rigen por las normas del art. 25.2 y por los pliegos administrativos y técnicos.
+t: Efectos: normas administrativas más pliegos.
+@vo-13-002
+r: Se pide lo que NO es prerrogativa. No hay un derecho general a inspeccionar las instalaciones del contratista.
+t: Interpretar, modificar, suspender, sí.
+@vo-13-003
+r: El dictamen es preceptivo en modificaciones no previstas que superen el 20 % del precio inicial en contratos de 6.000.000 o más.
+r: Cifra justa: 6.000.000 justos ya cuenta («igual o superior»).
+t: 20 % y 6 millones.
+@vo-13-006
+r: El tercero puede requerir al órgano de contratación dentro del año siguiente al hecho para que informe de quién responde.
+t: Un año.

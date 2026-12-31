@@ -1,0 +1,98 @@
+# Lote 75: resolución, cumplimiento, racionalización, sistema dinámico, centralización y cesión (reescrito a mano)
+@pr-46-003
+r: El retraso injustificado sobre el plan de trabajos es causa de resolución si supera un tercio del plazo inicial del contrato, prórrogas incluidas. Dos años más una de prórroga son 36 meses: un tercio son 12.
+r: Cifra justa: «superior a un tercio»: doce justos no basta.
+t: Un tercio de todo, prórrogas incluidas.
+@pr-46-007
+r: Si se resuelve por incumplimiento del contratista, se incauta la garantía definitiva y además indemniza los daños que excedan su importe.
+t: Garantía y exceso.
+@pr-47-001
+r: Se pide lo que NO es sistema de racionalización. La subasta electrónica es una fase del procedimiento, no un sistema.
+r: Los sistemas son acuerdos marco, sistemas dinámicos y centrales de contratación.
+t: Racionalización: marco, dinámico, central.
+@pr-47-009
+r: En un sistema dinámico, cualquier empresa interesada puede incorporarse durante todo su período de vigencia.
+t: Dinámico: abierto siempre.
+@pr-47-010
+r: Para un contrato específico en un sistema dinámico hay que invitar a todas las empresas admitidas, con plazo mínimo de diez días.
+t: Invitar a todas, diez días.
+@pr-47-015
+r: Los equipos de tratamiento de la información no declarados de contratación centralizada los adquiere el órgano de contratación del sistema estatal.
+t: Informática: sistema estatal.
+@pr-49-003
+r: Las instrucciones verbales de la dirección facultativa deben ratificarse por escrito en el más breve plazo para ser vinculantes.
+t: Verbal: ratificar pronto.
+@pr-62-011
+r: La Administración tiene un mes para la recepción o conformidad, salvo que el pliego fije otro plazo.
+t: Un mes.
+@pr-62-012
+r: La responsabilidad del contratista se extingue al pasar el plazo de garantía sin objeciones.
+t: Garantía sin objeciones.
+@pr-62-013
+r: Un suministro se entiende cumplido cuando el contratista ha realizado toda la prestación según el contrato y a satisfacción de la Administración.
+t: Cumplido: toda la prestación y a satisfacción.
+@pr-63-007
+r: El contrato se entiende cumplido con el acto formal y positivo de recepción: 19 de mayo de 2026.
+r: No cuenta la entrega ni el fin de garantía.
+t: Cumplido: recepción formal.
+@pr-63-008
+r: En obras de 18 meses, el retraso sobre el plan de trabajos es causa de resolución si supera un tercio: seis meses.
+r: Cifra justa: «superior a un tercio»: seis justos no basta.
+t: Un tercio del plazo.
+@pr-65-024
+r: Pasados quince años desde la recepción sin daños, se extingue toda responsabilidad del contratista.
+t: Quince años.
+@pr-66-056
+r: El informe de supervisión es preceptivo si el presupuesto base de licitación es igual o superior a 500.000, IVA excluido.
+r: Cifra justa: «igual o superior»: 500.000 justos sí. Y es el PBL, no el valor estimado.
+t: Supervisión: PBL de 500.000.
+@pr-67-018
+r: El órgano de contratación del sistema estatal de contratación centralizada, que adjudica, es la Junta de Contratación Centralizada.
+t: Centralizada.
+@pr-69-008
+r: Durante las obras y hasta el fin del plazo de garantía, el contratista responde de los defectos de construcción.
+t: Obras y garantía: contratista responde.
+@vo-06-027
+r: Si se resuelve por incumplimiento culpable, se incauta la garantía y además se indemniza el exceso.
+t: Garantía, y el exceso.
+@vo-06-028
+r: Los expedientes de resolución se instruyen y resuelven en ocho meses.
+t: Ocho.
+@vo-06-035
+r: La duración de los contratos basados es independiente de la del acuerdo marco.
+t: Basados: duración propia.
+@vo-06-036
+r: Los sistemas dinámicos permanecen abiertos durante su vigencia a cualquier empresa interesada que cumpla los criterios.
+t: Siempre abierto.
+@vo-06-037
+r: Cada contrato específico en un sistema dinámico debe licitarse.
+t: Cada específico se licita.
+@vo-06-038
+r: La declaración de contratación centralizada corresponde al Ministro de Hacienda.
+t: Hacienda declara.
+@vo-06-039
+r: El órgano de contratación del sistema estatal es la Junta de Contratación Centralizada.
+t: Centralizada.
+@vo-06-040
+r: Para fijar las condiciones de contratos futuros durante un período se celebran acuerdos marco.
+t: Marco: reglas futuras.
+@vo-13-015
+r: Los expedientes de resolución duran como máximo ocho meses.
+t: Ocho.
+@vo-13-016
+r: La cesión exige que el cedente haya ejecutado al menos el 20 % del importe del contrato.
+r: Cifra justa: «al menos el 20 %»: el 20 % justo sirve.
+t: Cesión: 20 %.
+@vo-13-018
+r: El cesionario debe tener capacidad para contratar con la Administración.
+r: La escritura pública es entre cedente y cesionario, no con el órgano de contratación.
+t: Cesionario capaz.
+@vo-13-019
+r: Se pide la INCORRECTA. El acuerdo marco dura como máximo cuatro años, no cinco, salvo casos excepcionales.
+t: Marco: cuatro años.
+@vo-13-020
+r: Se pide la INCORRECTA. El sistema dinámico no tiene duración ilimitada: su duración está limitada y fijada en los pliegos.
+t: Dinámico: duración limitada.
+@vo-13-021
+r: Declara la contratación centralizada el Ministro de Hacienda, no el Ministerio ni el Consejo de Ministros.
+t: Ministro de Hacienda.
