@@ -1,65 +1,49 @@
 # Lote 20: servicios (17), penalidades (193) y modificación (205)
 @au-02-014
 r: Autoridad inherente a los poderes públicos: ni servicios ni concesión de servicios.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Contrato de servicios (art. 17): prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos, ni como servicios ni como concesión (art. 284). Regla: lo que es mando público no se contrata.
 @au-02-015
 r: Resultado distinto de obra o suministro, y vale aunque el contratista aporte medios materiales.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Contrato de servicios (art. 17): prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos, ni como servicios ni como concesión (art. 284). Regla: lo que es mando público no se contrata.
 @vo-01-018
 r: Si implica autoridad inherente a los poderes públicos, no puede ser contrato de servicios.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Contrato de servicios (art. 17): prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos, ni como servicios ni como concesión (art. 284). Regla: lo que es mando público no se contrata.
 @au-17-008
 r: 0,60 por cada 1.000 euros, sin IVA.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Demora (art. 193): penalidad diaria 0,60 por cada 1.000 euros del precio, IVA excluido. Si la demora es imputable al contratista, la Administración puede optar entre resolver o imponer penalidades, sin intimación previa. Cada vez que las penalidades llegan a un múltiplo del 5 % del precio (IVA excluido), puede resolver o seguir. Nemotecnia: 0,60 por mil, 5 % de múltiplo, siempre sin IVA.
 @au-17-009
 r: Múltiplo del 5 % sin IVA.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Demora (art. 193): penalidad diaria 0,60 por cada 1.000 euros del precio, IVA excluido. Si la demora es imputable al contratista, la Administración puede optar entre resolver o imponer penalidades, sin intimación previa. Cada vez que las penalidades llegan a un múltiplo del 5 % del precio (IVA excluido), puede resolver o seguir. Nemotecnia: 0,60 por mil, 5 % de múltiplo, siempre sin IVA.
 @au-17-025
 r: Se pueden prever en el PCAP penalidades distintas de las legales. La mora no exige intimación previa.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Demora (art. 193): penalidad diaria 0,60 por cada 1.000 euros del precio, IVA excluido. Si la demora es imputable al contratista, la Administración puede optar entre resolver o imponer penalidades, sin intimación previa. Cada vez que las penalidades llegan a un múltiplo del 5 % del precio (IVA excluido), puede resolver o seguir. Nemotecnia: 0,60 por mil, 5 % de múltiplo, siempre sin IVA.
 @of-06-007
 r: Opción entre resolver o penalidades, sin intimación previa.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Demora (art. 193): penalidad diaria 0,60 por cada 1.000 euros del precio, IVA excluido. Si la demora es imputable al contratista, la Administración puede optar entre resolver o imponer penalidades, sin intimación previa. Cada vez que las penalidades llegan a un múltiplo del 5 % del precio (IVA excluido), puede resolver o seguir. Nemotecnia: 0,60 por mil, 5 % de múltiplo, siempre sin IVA.
 @of-06-013
 r: Múltiplo del 5 %, sin IVA.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Demora (art. 193): penalidad diaria 0,60 por cada 1.000 euros del precio, IVA excluido. Si la demora es imputable al contratista, la Administración puede optar entre resolver o imponer penalidades, sin intimación previa. Cada vez que las penalidades llegan a un múltiplo del 5 % del precio (IVA excluido), puede resolver o seguir. Nemotecnia: 0,60 por mil, 5 % de múltiplo, siempre sin IVA.
 @of-06-016
 r: 0,60 por mil.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Demora (art. 193): penalidad diaria 0,60 por cada 1.000 euros del precio, IVA excluido. Si la demora es imputable al contratista, la Administración puede optar entre resolver o imponer penalidades, sin intimación previa. Cada vez que las penalidades llegan a un múltiplo del 5 % del precio (IVA excluido), puede resolver o seguir. Nemotecnia: 0,60 por mil, 5 % de múltiplo, siempre sin IVA.
 @vo-06-007
 r: Opción entre resolver o penalizar, siempre que la demora sea imputable al contratista.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Demora (art. 193): penalidad diaria 0,60 por cada 1.000 euros del precio, IVA excluido. Si la demora es imputable al contratista, la Administración puede optar entre resolver o imponer penalidades, sin intimación previa. Cada vez que las penalidades llegan a un múltiplo del 5 % del precio (IVA excluido), puede resolver o seguir. Nemotecnia: 0,60 por mil, 5 % de múltiplo, siempre sin IVA.
 @vo-06-008
 r: 5 % sin IVA.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Demora (art. 193): penalidad diaria 0,60 por cada 1.000 euros del precio, IVA excluido. Si la demora es imputable al contratista, la Administración puede optar entre resolver o imponer penalidades, sin intimación previa. Cada vez que las penalidades llegan a un múltiplo del 5 % del precio (IVA excluido), puede resolver o seguir. Nemotecnia: 0,60 por mil, 5 % de múltiplo, siempre sin IVA.
 @vo-06-009
 r: Resolución o penalidades diarias.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Demora (art. 193): penalidad diaria 0,60 por cada 1.000 euros del precio, IVA excluido. Si la demora es imputable al contratista, la Administración puede optar entre resolver o imponer penalidades, sin intimación previa. Cada vez que las penalidades llegan a un múltiplo del 5 % del precio (IVA excluido), puede resolver o seguir. Nemotecnia: 0,60 por mil, 5 % de múltiplo, siempre sin IVA.
 @au-18-021
 r: Prestaciones adicionales: hasta el 50 % del precio inicial, sin IVA.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Modificación no prevista (art. 205): solo por circunstancias sobrevenidas que una Administración diligente no pudo prever, que no altere la naturaleza global y con límites (prestaciones adicionales hasta el 50 % del precio inicial, IVA excluido). Es sustancial si cambia el contrato de forma materialmente distinta. Regla: lo imprevisible justifica, lo previsible debió ir en el pliego.
 @of-06-005
 r: Circunstancias sobrevenidas que una Administración diligente no hubiera podido prever.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Modificación no prevista (art. 205): solo por circunstancias sobrevenidas que una Administración diligente no pudo prever, que no altere la naturaleza global y con límites (prestaciones adicionales hasta el 50 % del precio inicial, IVA excluido). Es sustancial si cambia el contrato de forma materialmente distinta. Regla: lo imprevisible justifica, lo previsible debió ir en el pliego.
 @of-06-014
 r: Se pide la falsa: la ley exige circunstancias imprevisibles, no previsibles.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Modificación no prevista (art. 205): solo por circunstancias sobrevenidas que una Administración diligente no pudo prever, que no altere la naturaleza global y con límites (prestaciones adicionales hasta el 50 % del precio inicial, IVA excluido). Es sustancial si cambia el contrato de forma materialmente distinta. Regla: lo imprevisible justifica, lo previsible debió ir en el pliego.
 @vo-06-019
 r: Se pide la falsa: se exige imprevisibilidad.
-r: Identifica la regla en juego y descarta las opciones que cambien cifra, IVA o requisito.
 t: Modificación no prevista (art. 205): solo por circunstancias sobrevenidas que una Administración diligente no pudo prever, que no altere la naturaleza global y con límites (prestaciones adicionales hasta el 50 % del precio inicial, IVA excluido). Es sustancial si cambia el contrato de forma materialmente distinta. Regla: lo imprevisible justifica, lo previsible debió ir en el pliego.

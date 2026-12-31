@@ -1,77 +1,58 @@
 # Lote 21: emergencia (120), anuncio (135) y resolución (211)
 @au-10-008
 r: En emergencia no hay obligación de tramitar expediente ni cumplir los requisitos formales.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que vaya más allá del remedio inmediato se contrata por tramitación ordinaria. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar; sin expediente.
 @au-10-011
 r: El único régimen sin obligación de tramitar expediente es la emergencia.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que vaya más allá del remedio inmediato se contrata por tramitación ordinaria. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar; sin expediente.
 @au-10-022
 r: Se da cuenta al Consejo de Ministros en 30 días, no al Congreso.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que vaya más allá del remedio inmediato se contrata por tramitación ordinaria. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar; sin expediente.
 @au-10-023
 r: Inicio de la ejecución: un mes como máximo.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que vaya más allá del remedio inmediato se contrata por tramitación ordinaria. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar; sin expediente.
 @au-10-025
 r: Si se pasa del mes, esas prestaciones van por procedimiento ordinario.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que vaya más allá del remedio inmediato se contrata por tramitación ordinaria. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar; sin expediente.
 @of-04-008
 r: Un mes.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que vaya más allá del remedio inmediato se contrata por tramitación ordinaria. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar; sin expediente.
 @of-04-009
 r: Consejo de Ministros, 30 días.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que vaya más allá del remedio inmediato se contrata por tramitación ordinaria. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar; sin expediente.
 @of-04-023
 r: Lo que no tiene carácter de emergencia se contrata por tramitación ordinaria.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que vaya más allá del remedio inmediato se contrata por tramitación ordinaria. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar; sin expediente.
 @vo-04-013
 r: Un mes.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que vaya más allá del remedio inmediato se contrata por tramitación ordinaria. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar; sin expediente.
 @au-12-001
 r: El DOUE se añade solo si el contrato es SARA.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Anuncio de licitación (art. 135): perfil de contratante siempre; el BOE solo para la AGE y su sector público estatal; el DOUE solo si el contrato es de regulación armonizada. Para decidir: ¿quién contrata y supera el umbral SARA? Suministro de 150.000 de un ministerio = perfil, BOE y DOUE.
 @au-12-005
 r: DOUE solo en regulación armonizada.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Anuncio de licitación (art. 135): perfil de contratante siempre; el BOE solo para la AGE y su sector público estatal; el DOUE solo si el contrato es de regulación armonizada. Para decidir: ¿quién contrata y supera el umbral SARA? Suministro de 150.000 de un ministerio = perfil, BOE y DOUE.
 @au-12-010
 r: 150.000 de suministro supera 140.000, es SARA: perfil, BOE y DOUE.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Anuncio de licitación (art. 135): perfil de contratante siempre; el BOE solo para la AGE y su sector público estatal; el DOUE solo si el contrato es de regulación armonizada. Para decidir: ¿quién contrata y supera el umbral SARA? Suministro de 150.000 de un ministerio = perfil, BOE y DOUE.
 @au-12-011
 r: Obra de 1.500.000 no llega a 5.404.000: perfil y BOE, y DOUE solo voluntario.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Anuncio de licitación (art. 135): perfil de contratante siempre; el BOE solo para la AGE y su sector público estatal; el DOUE solo si el contrato es de regulación armonizada. Para decidir: ¿quién contrata y supera el umbral SARA? Suministro de 150.000 de un ministerio = perfil, BOE y DOUE.
 @au-12-012
 r: Para toda Administración Pública la publicación obligatoria es el perfil de contratante.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Anuncio de licitación (art. 135): perfil de contratante siempre; el BOE solo para la AGE y su sector público estatal; el DOUE solo si el contrato es de regulación armonizada. Para decidir: ¿quién contrata y supera el umbral SARA? Suministro de 150.000 de un ministerio = perfil, BOE y DOUE.
 @au-18-006
 r: Se pide la falsa: el concurso o la insolvencia causan resolución en cualquier procedimiento, no solo en uno.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Resolución (art. 211): son causa el mutuo acuerdo, la demora del contratista, el concurso o insolvencia en cualquier procedimiento, la muerte o incapacidad del contratista individual y el impago de salarios. No lo es la fusión o escisión por sí sola. Si concurren varias causas con efectos distintos, vale la que apareció primero. Retraso sobre el plan de trabajos: más de un tercio del plazo.
 @au-18-007
 r: El impago de salarios a los trabajadores de la ejecución es causa de resolución.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Resolución (art. 211): son causa el mutuo acuerdo, la demora del contratista, el concurso o insolvencia en cualquier procedimiento, la muerte o incapacidad del contratista individual y el impago de salarios. No lo es la fusión o escisión por sí sola. Si concurren varias causas con efectos distintos, vale la que apareció primero. Retraso sobre el plan de trabajos: más de un tercio del plazo.
 @au-18-008
 r: Se atiende a la causa que apareció antes en el tiempo.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Resolución (art. 211): son causa el mutuo acuerdo, la demora del contratista, el concurso o insolvencia en cualquier procedimiento, la muerte o incapacidad del contratista individual y el impago de salarios. No lo es la fusión o escisión por sí sola. Si concurren varias causas con efectos distintos, vale la que apareció primero. Retraso sobre el plan de trabajos: más de un tercio del plazo.
 @au-18-024
 r: Se pide la falsa: el retraso sobre el plan de trabajos es de más de un tercio del plazo, no la cifra que dice la opción.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Resolución (art. 211): son causa el mutuo acuerdo, la demora del contratista, el concurso o insolvencia en cualquier procedimiento, la muerte o incapacidad del contratista individual y el impago de salarios. No lo es la fusión o escisión por sí sola. Si concurren varias causas con efectos distintos, vale la que apareció primero. Retraso sobre el plan de trabajos: más de un tercio del plazo.
 @of-06-004
 r: Se pide la falsa: la fusión o escisión no es causa de resolución.
-r: Identifica la figura y recuerda cuál es la regla; descarta lo que mezcle urgente con emergencia o añada requisitos que no existen.
 t: Resolución (art. 211): son causa el mutuo acuerdo, la demora del contratista, el concurso o insolvencia en cualquier procedimiento, la muerte o incapacidad del contratista individual y el impago de salarios. No lo es la fusión o escisión por sí sola. Si concurren varias causas con efectos distintos, vale la que apareció primero. Retraso sobre el plan de trabajos: más de un tercio del plazo.

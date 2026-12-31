@@ -28,7 +28,8 @@
  },
  "au-16-004": {
   "razona": [
-   "Solicitud de participación en SARA: 30 días desde el envío del anuncio."
+   "Solicitud de participación en SARA: 30 días desde el envío del anuncio.",
+   "Por qué 30: en SARA el anuncio llega a toda Europa y las empresas necesitan tiempo para decidir si se presentan. Más alcance, más plazo."
   ],
   "truco": [
    "Mnemotecnia del profe 30-15-15: solicitud 30 en SARA, 15 si hay urgencia, 15 en no SARA. Solo la urgencia rebaja la solicitud."
@@ -36,7 +37,8 @@
  },
  "au-16-005": {
   "razona": [
-   "No SARA y solicitud de participación: 15 días desde la publicación del anuncio."
+   "No SARA y solicitud de participación: 15 días desde la publicación del anuncio.",
+   "Por qué 15: en un contrato no SARA el mercado es más pequeño y el plazo se acorta a la mitad respecto a SARA."
   ],
   "truco": [
    "30-15-15: el último 15 es no SARA. Para la solicitud el anuncio previo no sirve de rebaja."
@@ -44,7 +46,8 @@
  },
  "au-16-006": {
   "razona": [
-   "A cuántos invitar como mínimo: 5. Es una cifra para que haya competencia real."
+   "A cuántos invitar como mínimo: 5. Es una cifra para que haya competencia real.",
+   "Por qué 5: si invitaras a menos, el restringido no filtraría, simplemente elegiría. Con cinco hay competencia real."
   ],
   "truco": [
    "Restringido: 5 invitados mínimo. Piensa en una mano, cinco dedos."
@@ -70,7 +73,8 @@
  },
  "au-16-009": {
   "razona": [
-   "Tras seleccionar a los invitados, se adjudica como en el abierto. Es la remisión del art. 165."
+   "Tras seleccionar a los invitados, se adjudica como en el abierto. Es la remisión del art. 165.",
+   "Por qué se parece al abierto: el filtro del restringido es solo para entrar. Una vez invitados, valen las mismas reglas de valorar y adjudicar."
   ],
   "truco": [
    "Restringido es un abierto con filtro: lo que cambia es la entrada, no la adjudicación."
@@ -78,7 +82,8 @@
  },
  "au-16-014": {
   "razona": [
-   "Solicitar participación y luego ser seleccionado: eso es restringido. El abierto no tiene solicitud y el diálogo y el negociado negocian."
+   "Solicitar participación y luego ser seleccionado: eso es restringido. El abierto no tiene solicitud y el diálogo y el negociado negocian.",
+   "Para no fallar: ¿hay solicitud y luego invitación, sin negociar? Eso es restringido. Si negocian, es negociado o diálogo."
   ],
   "truco": [
    "Solicitud de participación = restringido o procedimientos con negociación. Sin negociación y con solicitud, restringido."
@@ -95,7 +100,8 @@
  },
  "au-21-002": {
   "razona": [
-   "Desistimiento antes de empezar: indemnización del 3 % del precio de adjudicación, sin IVA."
+   "Desistimiento antes de empezar: indemnización del 3 % del precio de adjudicación, sin IVA.",
+   "Por qué el 3 %: aún no se ha empezado, así que el daño al contratista es menor que con la obra en marcha (6 %) pero mayor que por un simple retraso del replanteo (2 %)."
   ],
   "truco": [
    "Regla 2-3-6 del profe: 2 % por demora en el replanteo, 3 % por problemas antes de empezar, 6 % por problemas con la obra ya empezada (pero solo sobre lo que falta)."
@@ -112,7 +118,8 @@
  },
  "au-21-016": {
   "razona": [
-   "Demora injustificada en el replanteo: el contratista cobra el 2 % del precio de adjudicación, sin IVA."
+   "Demora injustificada en el replanteo: el contratista cobra el 2 % del precio de adjudicación, sin IVA.",
+   "Por qué el 2 %: es lo primero que ocurre y el contratista todavía no ha invertido casi nada."
   ],
   "truco": [
    "2-3-6: el 2 es el pequeño porque es lo primero que pasa."
@@ -120,7 +127,8 @@
  },
  "au-21-017": {
   "razona": [
-   "Desistir antes de empezar o suspender el inicio más de cuatro meses: 3 %, sin IVA."
+   "Desistir antes de empezar o suspender el inicio más de cuatro meses: 3 %, sin IVA.",
+   "Por qué el 3 %: ha preparado la obra pero no ha empezado. Ojo al detalle de «más de cuatro meses» de suspensión."
   ],
   "truco": [
    "2-3-6: el 3 es antes de empezar."
@@ -137,7 +145,8 @@
  },
  "au-25-005": {
   "razona": [
-   "Remisión al Tribunal de Cuentas: dentro de los tres meses siguientes a la formalización."
+   "Remisión al Tribunal de Cuentas: dentro de los tres meses siguientes a la formalización.",
+   "Por qué tres meses: es el tiempo para que el órgano remita la copia certificada tras formalizar. Fíjate en que cuenta desde la formalización, no desde la adjudicación."
   ],
   "truco": [
    "3 meses y tres cifras: 600, 450 y 150."
@@ -145,7 +154,8 @@
  },
  "au-25-011": {
   "razona": [
-   "Mira cada cifra. 600.000 es para obras, concesiones de obras, concesiones de servicios y acuerdos marco. Servicios y especiales, 150.000."
+   "Mira cada cifra. 600.000 es para obras, concesiones de obras, concesiones de servicios y acuerdos marco. Servicios y especiales, 150.000.",
+   "Por qué 600: obras y concesiones son los contratos gordos. Reparte: 600 gordos, 450 suministros, 150 servicios."
   ],
   "truco": [
    "Truco del profe: 600 para los gordos (obras y concesiones), 450 en medio (suministros) y 150 para servicios. Y 450 + 150 = 600."
@@ -153,7 +163,8 @@
  },
  "au-25-012": {
   "razona": [
-   "Servicios y administrativos especiales: 150.000. Las otras opciones ponen suministro en 150 y obras en 450, que son errores de reparto."
+   "Servicios y administrativos especiales: 150.000. Las otras opciones ponen suministro en 150 y obras en 450, que son errores de reparto.",
+   "Descarta por reparto: si una opción pone suministro en 150 o servicios en 450, ya está mal. 450 más 150 suman 600, y así no mezclas."
   ],
   "truco": [
    "600 gordos, 450 suministros, 150 servicios. Las cifras usan «exceda de»: 150.000 justos no se remite."
@@ -161,7 +172,8 @@
  },
  "of-07-016": {
   "razona": [
-   "Demora injustificada en el replanteo: 2 % del precio de adjudicación, IVA excluido."
+   "Demora injustificada en el replanteo: 2 % del precio de adjudicación, IVA excluido.",
+   "Por qué el 2 %: la demora injustificada del replanteo es el escalón más bajo de la escalera 2-3-6."
   ],
   "truco": [
    "2 por demora al replantear, 3 antes de empezar, 6 con la obra en marcha."
@@ -169,7 +181,8 @@
  },
  "vo-05-028": {
   "razona": [
-   "Restringido: cualquier empresa interesada presenta solicitud de participación. Las otras opciones son del abierto o del negociado."
+   "Restringido: cualquier empresa interesada presenta solicitud de participación. Las otras opciones son del abierto o del negociado.",
+   "Para no fallar: el restringido empieza con solicitud y solo presenta proposición quien ha sido invitado."
   ],
   "truco": [
    "Solicitud igual a restringido. Proposición directa igual a abierto."
@@ -177,7 +190,8 @@
  },
  "vo-05-029": {
   "razona": [
-   "Se pide la falsa. La falsa dice que cualquier empresa solvente presenta proposición directa: eso es el abierto."
+   "Se pide la falsa. La falsa dice que cualquier empresa solvente presenta proposición directa: eso es el abierto.",
+   "Para no fallar: lo que NO es restringido es lo propio del abierto, la proposición directa de cualquier empresa."
   ],
   "truco": [
    "En el restringido nadie presenta proposición sin que le inviten."
@@ -185,7 +199,8 @@
  },
  "vo-05-030": {
   "razona": [
-   "No SARA y solicitud: 15 días desde la publicación del anuncio."
+   "No SARA y solicitud: 15 días desde la publicación del anuncio.",
+   "Por qué 15: no SARA, mitad que en SARA (30 menos 15)."
   ],
   "truco": [
    "30-15-15, el último 15."
@@ -193,7 +208,8 @@
  },
  "vo-05-031": {
   "razona": [
-   "Mínimo de invitados: 5."
+   "Mínimo de invitados: 5.",
+   "Por qué 5: con cinco invitados mínimo el restringido sigue siendo competitivo."
   ],
   "truco": [
    "Cinco invitados mínimo en el restringido."
@@ -201,7 +217,8 @@
  },
  "vo-05-032": {
   "razona": [
-   "Proposiciones en restringido SARA: 30 días, desde la invitación."
+   "Proposiciones en restringido SARA: 30 días, desde la invitación.",
+   "Por qué 30 y no 35: el 35 es del abierto SARA. El restringido SARA tiene 30 de solicitud y 30 de proposición (30-10-10 es el no SARA)."
   ],
   "truco": [
    "30-10-10 para proposiciones. Si dices 35, estás pensando en el abierto SARA."

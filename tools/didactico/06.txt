@@ -13,12 +13,15 @@ r: Pedir participar puede cualquiera. La selección viene después.
 t: Pregunta de fase: ¿quién solicita? Cualquiera. ¿Quién ofrece? Los seleccionados.
 @au-16-004
 r: Solicitud de participación en SARA: 30 días desde el envío del anuncio.
+r: Por qué 30: en SARA el anuncio llega a toda Europa y las empresas necesitan tiempo para decidir si se presentan. Más alcance, más plazo.
 t: Mnemotecnia del profe 30-15-15: solicitud 30 en SARA, 15 si hay urgencia, 15 en no SARA. Solo la urgencia rebaja la solicitud.
 @au-16-005
 r: No SARA y solicitud de participación: 15 días desde la publicación del anuncio.
+r: Por qué 15: en un contrato no SARA el mercado es más pequeño y el plazo se acorta a la mitad respecto a SARA.
 t: 30-15-15: el último 15 es no SARA. Para la solicitud el anuncio previo no sirve de rebaja.
 @au-16-006
 r: A cuántos invitar como mínimo: 5. Es una cifra para que haya competencia real.
+r: Por qué 5: si invitaras a menos, el restringido no filtraría, simplemente elegiría. Con cinco hay competencia real.
 t: Restringido: 5 invitados mínimo. Piensa en una mano, cinco dedos.
 @au-16-007
 r: Proposiciones en restringido SARA: 30 días desde el envío de la invitación escrita, no desde el anuncio.
@@ -30,9 +33,11 @@ r: Los 15 son de la solicitud, no de la proposición.
 t: 30-10-10: proposición, 30 en SARA, 10 con urgencia o no SARA. Solicitud 30-15-15.
 @au-16-009
 r: Tras seleccionar a los invitados, se adjudica como en el abierto. Es la remisión del art. 165.
+r: Por qué se parece al abierto: el filtro del restringido es solo para entrar. Una vez invitados, valen las mismas reglas de valorar y adjudicar.
 t: Restringido es un abierto con filtro: lo que cambia es la entrada, no la adjudicación.
 @au-16-014
 r: Solicitar participación y luego ser seleccionado: eso es restringido. El abierto no tiene solicitud y el diálogo y el negociado negocian.
+r: Para no fallar: ¿hay solicitud y luego invitación, sin negociar? Eso es restringido. Si negocian, es negociado o diálogo.
 t: Solicitud de participación = restringido o procedimientos con negociación. Sin negociación y con solicitud, restringido.
 @au-21-001
 r: Pide la que NO es causa. Recuerda el patrón de la obra: tres umbrales de tiempo y un desistimiento. Suspender las obras ya empezadas lleva ocho meses, no seis.
@@ -40,6 +45,7 @@ r: Las otras son causas de resolución de verdad.
 t: En obras, suspender la iniciación son 4 meses y suspender las obras empezadas son 8. Nunca 6.
 @au-21-002
 r: Desistimiento antes de empezar: indemnización del 3 % del precio de adjudicación, sin IVA.
+r: Por qué el 3 %: aún no se ha empezado, así que el daño al contratista es menor que con la obra en marcha (6 %) pero mayor que por un simple retraso del replanteo (2 %).
 t: Regla 2-3-6 del profe: 2 % por demora en el replanteo, 3 % por problemas antes de empezar, 6 % por problemas con la obra ya empezada (pero solo sobre lo que falta).
 @au-21-015
 r: Se pide una causa específica de resolución de obras. El desistimiento lo es.
@@ -47,9 +53,11 @@ r: Las otras mezclan «justificada» con «injustificada» y cambian los meses (
 t: «Demora injustificada» resuelve; «justificada» no.
 @au-21-016
 r: Demora injustificada en el replanteo: el contratista cobra el 2 % del precio de adjudicación, sin IVA.
+r: Por qué el 2 %: es lo primero que ocurre y el contratista todavía no ha invertido casi nada.
 t: 2-3-6: el 2 es el pequeño porque es lo primero que pasa.
 @au-21-017
 r: Desistir antes de empezar o suspender el inicio más de cuatro meses: 3 %, sin IVA.
+r: Por qué el 3 %: ha preparado la obra pero no ha empezado. Ojo al detalle de «más de cuatro meses» de suspensión.
 t: 2-3-6: el 3 es antes de empezar.
 @au-21-018
 r: Con la obra empezada: ocho meses de suspensión y 6 % del precio de las obras dejadas de realizar.
@@ -57,28 +65,37 @@ r: El 6 % no es del contrato entero: lo ejecutado se paga aparte.
 t: El 6 % tiene truco: solo sobre lo que falta por hacer. Ejemplo: obra de 1.000.000 con 600.000 ejecutados, se pagan los 600.000 y el 6 % de 400.000.
 @au-25-005
 r: Remisión al Tribunal de Cuentas: dentro de los tres meses siguientes a la formalización.
+r: Por qué tres meses: es el tiempo para que el órgano remita la copia certificada tras formalizar. Fíjate en que cuenta desde la formalización, no desde la adjudicación.
 t: 3 meses y tres cifras: 600, 450 y 150.
 @au-25-011
 r: Mira cada cifra. 600.000 es para obras, concesiones de obras, concesiones de servicios y acuerdos marco. Servicios y especiales, 150.000.
+r: Por qué 600: obras y concesiones son los contratos gordos. Reparte: 600 gordos, 450 suministros, 150 servicios.
 t: Truco del profe: 600 para los gordos (obras y concesiones), 450 en medio (suministros) y 150 para servicios. Y 450 + 150 = 600.
 @au-25-012
 r: Servicios y administrativos especiales: 150.000. Las otras opciones ponen suministro en 150 y obras en 450, que son errores de reparto.
+r: Descarta por reparto: si una opción pone suministro en 150 o servicios en 450, ya está mal. 450 más 150 suman 600, y así no mezclas.
 t: 600 gordos, 450 suministros, 150 servicios. Las cifras usan «exceda de»: 150.000 justos no se remite.
 @of-07-016
 r: Demora injustificada en el replanteo: 2 % del precio de adjudicación, IVA excluido.
+r: Por qué el 2 %: la demora injustificada del replanteo es el escalón más bajo de la escalera 2-3-6.
 t: 2 por demora al replantear, 3 antes de empezar, 6 con la obra en marcha.
 @vo-05-028
 r: Restringido: cualquier empresa interesada presenta solicitud de participación. Las otras opciones son del abierto o del negociado.
+r: Para no fallar: el restringido empieza con solicitud y solo presenta proposición quien ha sido invitado.
 t: Solicitud igual a restringido. Proposición directa igual a abierto.
 @vo-05-029
 r: Se pide la falsa. La falsa dice que cualquier empresa solvente presenta proposición directa: eso es el abierto.
+r: Para no fallar: lo que NO es restringido es lo propio del abierto, la proposición directa de cualquier empresa.
 t: En el restringido nadie presenta proposición sin que le inviten.
 @vo-05-030
 r: No SARA y solicitud: 15 días desde la publicación del anuncio.
+r: Por qué 15: no SARA, mitad que en SARA (30 menos 15).
 t: 30-15-15, el último 15.
 @vo-05-031
 r: Mínimo de invitados: 5.
+r: Por qué 5: con cinco invitados mínimo el restringido sigue siendo competitivo.
 t: Cinco invitados mínimo en el restringido.
 @vo-05-032
 r: Proposiciones en restringido SARA: 30 días, desde la invitación.
+r: Por qué 30 y no 35: el 35 es del abierto SARA. El restringido SARA tiene 30 de solicitud y 30 de proposición (30-10-10 es el no SARA).
 t: 30-10-10 para proposiciones. Si dices 35, estás pensando en el abierto SARA.

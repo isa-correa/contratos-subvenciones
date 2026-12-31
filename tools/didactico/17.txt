@@ -1,81 +1,61 @@
 # Lote 17: privados (25), umbral obras (20) y lotes (99)
 @au-03-001
 r: Revistas, publicaciones periódicas y bases de datos: privado. Ni servicios ni obras de ingeniería civil.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Contratos privados de la Administración (25.1.a): los que tienen sabor artístico o de biblioteca, es decir espectáculos y creación artística (1.º) y suscripción a revistas, publicaciones periódicas y bases de datos (2.º). Nemotecnia: lo que compras para leer o para ver es privado. Los de obras y servicios normales son administrativos.
 @au-03-003
 r: Obras, concesión de obras y concesión de servicios por encima de 5.404.000: es lo que dice la opción buena.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
 @au-03-005
 r: La suscripción a revistas es contrato privado.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Contratos privados de la Administración (25.1.a): los que tienen sabor artístico o de biblioteca, es decir espectáculos y creación artística (1.º) y suscripción a revistas, publicaciones periódicas y bases de datos (2.º). Nemotecnia: lo que compras para leer o para ver es privado. Los de obras y servicios normales son administrativos.
 @au-03-009
 r: Privado, aunque lo haga una Administración.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Contratos privados de la Administración (25.1.a): los que tienen sabor artístico o de biblioteca, es decir espectáculos y creación artística (1.º) y suscripción a revistas, publicaciones periódicas y bases de datos (2.º). Nemotecnia: lo que compras para leer o para ver es privado. Los de obras y servicios normales son administrativos.
 @au-03-010
 r: Espectáculos y creación artística: contratos privados.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Contratos privados de la Administración (25.1.a): los que tienen sabor artístico o de biblioteca, es decir espectáculos y creación artística (1.º) y suscripción a revistas, publicaciones periódicas y bases de datos (2.º). Nemotecnia: lo que compras para leer o para ver es privado. Los de obras y servicios normales son administrativos.
 @au-03-012
 r: 5.404.000 para obras y concesiones.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
 @au-08-010
 r: Se pide la falsa: el objeto NO tiene que cerrarse a una solución única, puede definirse por necesidades o funcionalidades.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @au-08-011
 r: Lotes: se prevén siempre que la naturaleza lo permita. Lo excepcional y lo que se justifica es no dividir.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @au-08-012
 r: Puede limitar el número de lotes por licitador, no está obligado.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @au-08-016
 r: Procedimiento y publicidad por el valor acumulado del conjunto de lotes.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @of-01-008
 r: 5.404.000.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
 @of-01-019
 r: Suscripción a bases de datos: privado.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Contratos privados de la Administración (25.1.a): los que tienen sabor artístico o de biblioteca, es decir espectáculos y creación artística (1.º) y suscripción a revistas, publicaciones periódicas y bases de datos (2.º). Nemotecnia: lo que compras para leer o para ver es privado. Los de obras y servicios normales son administrativos.
 @of-03-003
 r: Cada lote es un contrato, salvo ofertas integradoras, que forman un único contrato.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @of-03-009
 r: Se motiva la NO división en lotes.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @of-03-014
 r: El objeto tiene que ser determinado.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @vo-01-027
 r: Bases de datos: contrato privado.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Contratos privados de la Administración (25.1.a): los que tienen sabor artístico o de biblioteca, es decir espectáculos y creación artística (1.º) y suscripción a revistas, publicaciones periódicas y bases de datos (2.º). Nemotecnia: lo que compras para leer o para ver es privado. Los de obras y servicios normales son administrativos.
 @vo-03-010
 r: Determinado. No se puede fraccionar para bajar cuantía ni cerrar a solución única.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @vo-03-011
 r: Se motiva la no división en lotes.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @vo-03-012
 r: Cada lote es un contrato, salvo ofertas integradoras.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Lotes (art. 99): el objeto debe ser determinado, no se fracciona para bajar la cuantía y no se cierra a una solución única. Dividir en lotes es la regla (si la naturaleza lo permite) y lo que se motiva es NO dividir. Si hay lotes, cada uno es un contrato (salvo ofertas integradoras) y las normas de procedimiento y publicidad se miden por el valor acumulado del conjunto.
 @vo-08-011
 r: Obras y concesiones de obras y servicios, desde 5.404.000.
-r: Identifica el tema (naturaleza, umbral o lotes) y descarta las opciones que cambien la cifra o conviertan lo excepcional en regla.
 t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.

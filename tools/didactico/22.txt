@@ -1,29 +1,22 @@
 # Lote 22: emergencia y resolución, remate
 @vo-04-014
 r: Solo la emergencia exime de tramitar expediente.
-r: Identifica la figura y descarta lo que mezcle urgente con emergencia.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que no sea remedio inmediato se contrata por tramitación ordinaria. Sin crédito, se dota después. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar. Acelerar por interés público es urgencia, no emergencia.
 @vo-04-015
 r: Sin crédito adecuado y suficiente, se dota después de adoptar el acuerdo. El inicio es en un mes, no en 30 días hábiles ni naturales.
-r: Identifica la figura y descarta lo que mezcle urgente con emergencia.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que no sea remedio inmediato se contrata por tramitación ordinaria. Sin crédito, se dota después. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar. Acelerar por interés público es urgencia, no emergencia.
 @vo-11-006
 r: Un mes, tal cual, no 15 ni 30 días.
-r: Identifica la figura y descarta lo que mezcle urgente con emergencia.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que no sea remedio inmediato se contrata por tramitación ordinaria. Sin crédito, se dota después. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar. Acelerar por interés público es urgencia, no emergencia.
 @pr-23-012
 r: Se pide la falsa: acelerar la adjudicación por interés público es urgencia.
-r: Identifica la figura y descarta lo que mezcle urgente con emergencia.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que no sea remedio inmediato se contrata por tramitación ordinaria. Sin crédito, se dota después. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar. Acelerar por interés público es urgencia, no emergencia.
 @pr-23-013
 r: Riada y riesgo de derrumbe: emergencia. Se ejecuta sin expediente y se da cuenta después.
-r: Identifica la figura y descarta lo que mezcle urgente con emergencia.
 t: Emergencia (art. 120): se actúa sin expediente ni requisitos formales, se da cuenta al Consejo de Ministros en 30 días (en la AGE), la ejecución empieza como máximo en un mes y lo que no sea remedio inmediato se contrata por tramitación ordinaria. Sin crédito, se dota después. Nemotecnia: emergencia = 1 mes para empezar y 30 días para avisar. Acelerar por interés público es urgencia, no emergencia.
 @vo-06-029
 r: Más de un tercio del plazo inicial incluidas las prórrogas.
-r: Identifica la figura y descarta lo que mezcle urgente con emergencia.
 t: Resolución (art. 211): causas típicas: mutuo acuerdo (letra c), retraso sobre el plan de trabajos de más de un tercio del plazo inicial con prórrogas (d), demora del contratista, concurso o insolvencia en cualquier procedimiento y impago de salarios. No lo es cualquier incumplimiento accesorio ni la demora de la Administración en cualquier plazo.
 @vo-13-014
 r: Mutuo acuerdo: letra c del art. 211.1.
-r: Identifica la figura y descarta lo que mezcle urgente con emergencia.
 t: Resolución (art. 211): causas típicas: mutuo acuerdo (letra c), retraso sobre el plan de trabajos de más de un tercio del plazo inicial con prórrogas (d), demora del contratista, concurso o insolvencia en cualquier procedimiento y impago de salarios. No lo es cualquier incumplimiento accesorio ni la demora de la Administración en cualquier plazo.
