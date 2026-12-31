@@ -16,14 +16,14 @@ t: EPE: privado. OA, CCAA y Ministerio: administrativo.
 r: Los privados de las Administraciones se rigen por el derecho privado en efectos, modificación y extinción.
 t: Efectos, modificación y extinción: privado.
 @vo-10-007
-r: Puede no dividirse en lotes cuando hay motivos válidos justificados; la excepción de 99.3 aplica a la concesión de obras.
-t: Concesión de obras: sin lotes si se justifica.
+r: Como regla, el órgano puede no dividir en lotes si lo justifica en el expediente. La excepción es la concesión de obras: ahí no cabe esa vía por motivos válidos.
+t: Concesión de obras: la excepción a la excepción.
 @vo-10-008
 r: Se pide la INCORRECTA. Sí se puede limitar el número de lotes que se adjudican a cada licitador.
 r: Es cierto que el objeto debe ser determinado y que no se fracciona para eludir requisitos.
 t: Lotes: se puede limitar los que ganas.
 @pr-03-010
-r: RENFE-Operadora es una entidad pública empresarial: no es poder adjudicador a efectos de SARA en este caso. Por eso la respuesta es «No».
+r: RENFE-Operadora es una entidad pública empresarial sin carácter de poder adjudicador, así que sus contratos no son de regulación armonizada aunque el valor supere 5.404.000. La respuesta es «No».
 t: SARA exige poder adjudicador.
 @pr-04-003
 r: Una entidad pública empresarial no es Administración: contrato de obras privado, dentro de la LCSP.
@@ -57,7 +57,7 @@ r: Servicio de 195.000 del Ayuntamiento de Madrid: es Administración, así que 
 r: No es SARA porque 195.000 no llega a 216.000 (umbral para entes locales). Cifra justa: «igual o superior a 216.000».
 t: Entes locales: umbral 216.000.
 @pr-14-010
-r: Servicio de valor estimado inferior al umbral SARA pero superior a 100.000: no es SARA y sí admite recurso especial.
+r: Un servicio que no llega a 140.000 no es de regulación armonizada, pero si supera 100.000 sí admite recurso especial.
 r: Cifra justa: recurso especial pide «superior a 100.000»; SARA pide «igual o superior» a la cifra.
 t: Dos umbrales distintos: SARA y recurso.
 @pr-14-020

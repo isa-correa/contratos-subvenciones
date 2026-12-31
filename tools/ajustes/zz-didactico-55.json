@@ -42,10 +42,10 @@
  },
  "vo-10-007": {
   "razona": [
-   "Puede no dividirse en lotes cuando hay motivos válidos justificados; la excepción de 99.3 aplica a la concesión de obras."
+   "Como regla, el órgano puede no dividir en lotes si lo justifica en el expediente. La excepción es la concesión de obras: ahí no cabe esa vía por motivos válidos."
   ],
   "truco": [
-   "Concesión de obras: sin lotes si se justifica."
+   "Concesión de obras: la excepción a la excepción."
   ]
  },
  "vo-10-008": {
@@ -59,7 +59,7 @@
  },
  "pr-03-010": {
   "razona": [
-   "RENFE-Operadora es una entidad pública empresarial: no es poder adjudicador a efectos de SARA en este caso. Por eso la respuesta es «No»."
+   "RENFE-Operadora es una entidad pública empresarial sin carácter de poder adjudicador, así que sus contratos no son de regulación armonizada aunque el valor supere 5.404.000. La respuesta es «No»."
   ],
   "truco": [
    "SARA exige poder adjudicador."
@@ -148,7 +148,7 @@
  },
  "pr-14-010": {
   "razona": [
-   "Servicio de valor estimado inferior al umbral SARA pero superior a 100.000: no es SARA y sí admite recurso especial.",
+   "Un servicio que no llega a 140.000 no es de regulación armonizada, pero si supera 100.000 sí admite recurso especial.",
    "Cifra justa: recurso especial pide «superior a 100.000»; SARA pide «igual o superior» a la cifra."
   ],
   "truco": [
