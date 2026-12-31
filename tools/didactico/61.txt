@@ -26,9 +26,9 @@ t: Responde ella; después repite contra quien redactó.
 r: El tercero tiene un año para reclamar a la Administración, y el requerimiento interrumpe el plazo.
 t: Un año, y el requerimiento lo interrumpe.
 @pr-45-001
-r: Suspender exige levantar un acta antes de comenzar la suspensión. El acta consigna las circunstancias y la situación de hecho.
-r: Sí cabe extenderla de oficio o a petición del contratista.
-t: Sin acta no hay suspensión.
+r: Se pide la INCORRECTA. El art. 208 no condiciona el inicio de la suspensión a que se extienda el acta.
+r: Sí es cierto que el acta se extiende de oficio o a petición del contratista, consigna las circunstancias y solo se indemnizan los periodos documentados.
+t: El acta documenta la suspensión, no la condiciona.
 @pr-45-002
 r: El derecho a reclamar prescribe en un año desde que se recibe la orden de reanudar: 7 de octubre de 2026 más un año es 7 de octubre de 2027.
 t: Un año desde la orden de reanudar.

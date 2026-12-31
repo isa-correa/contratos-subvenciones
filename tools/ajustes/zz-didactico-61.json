@@ -67,11 +67,11 @@
  },
  "pr-45-001": {
   "razona": [
-   "Suspender exige levantar un acta antes de comenzar la suspensión. El acta consigna las circunstancias y la situación de hecho.",
-   "Sí cabe extenderla de oficio o a petición del contratista."
+   "Se pide la INCORRECTA. El art. 208 no condiciona el inicio de la suspensión a que se extienda el acta.",
+   "Sí es cierto que el acta se extiende de oficio o a petición del contratista, consigna las circunstancias y solo se indemnizan los periodos documentados."
   ],
   "truco": [
-   "Sin acta no hay suspensión."
+   "El acta documenta la suspensión, no la condiciona."
   ]
  },
  "pr-45-002": {

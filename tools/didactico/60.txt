@@ -87,9 +87,9 @@ t: Tres años de volumen.
 r: Los encargos a medios propios se publican en el perfil si superan 50.000, IVA excluido.
 t: Más de 50.000, sin IVA.
 @pr-25-003
-r: Se pide lo que no hay que publicar. La justificación del procedimiento de adjudicación no figura entre lo que se publica en el perfil.
+r: Se pide lo que no hay que publicar. La justificación del procedimiento solo se publica si no es abierto ni restringido, y aquí es abierto.
 r: Sí se publican la memoria justificativa, el informe de insuficiencia de medios y el anuncio.
-t: Se publica lo oficial; no justificaciones internas.
+t: Abierto o restringido: no hace falta justificar el procedimiento.
 @pr-25-005
 r: Se pide lo que NO es solvencia en servicios. Las muestras, descripciones y fotografías son de suministros.
 t: Muestras: suministros.

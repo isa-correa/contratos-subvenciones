@@ -213,11 +213,11 @@
  },
  "pr-25-003": {
   "razona": [
-   "Se pide lo que no hay que publicar. La justificación del procedimiento de adjudicación no figura entre lo que se publica en el perfil.",
+   "Se pide lo que no hay que publicar. La justificación del procedimiento solo se publica si no es abierto ni restringido, y aquí es abierto.",
    "Sí se publican la memoria justificativa, el informe de insuficiencia de medios y el anuncio."
   ],
   "truco": [
-   "Se publica lo oficial; no justificaciones internas."
+   "Abierto o restringido: no hace falta justificar el procedimiento."
   ]
  },
  "pr-25-005": {
