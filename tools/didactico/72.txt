@@ -1,0 +1,121 @@
+# Lote 72: consultas, garantías, expediente, anuncios, publicidad y recursos de la Ley 39 (reescrito a mano)
+@au-10-001
+r: En las consultas preliminares, el órgano no puede revelar a otros participantes las soluciones propuestas por cada uno.
+r: Participar no impide intervenir después, y los resultados no son obligatorios para los pliegos.
+t: Consulta: secreto entre participantes.
+@pr-21-031
+r: La garantía definitiva se devuelve en dos meses desde que acaba el plazo de garantía: del 15 de septiembre al 15 de noviembre.
+t: Dos meses desde fin de garantía.
+@pr-21-033
+r: Para reponer o ampliar la garantía, o reajustarla por modificación, el contratista tiene quince días en ambos casos.
+t: Reponer, ampliar, reajustar: 15 días.
+@pr-21-035
+r: Las garantías se prestan en efectivo, valores, aval o seguro de caución. Las acciones de sociedades cotizadas no figuran.
+t: Efectivo, valores de deuda, aval, seguro.
+@pr-23-001
+r: Participar en la consulta preliminar no impide intervenir luego en la licitación.
+t: Consultar no excluye.
+@pr-23-005
+r: Se pide la INCORRECTA. La aprobación del expediente abre el procedimiento de adjudicación, pero el plazo de proposiciones lo abre el anuncio de licitación.
+t: Aprobar expediente no es publicar.
+@pr-23-006
+r: Con tramitación anticipada, el expediente puede llegar hasta la formalización aunque la ejecución empiece en el ejercicio siguiente.
+t: Anticipada: hasta formalizar.
+@pr-23-014
+r: El pliego de cláusulas administrativas generales de la AGE lo aprueba el Consejo de Ministros, a propuesta de Hacienda y previo dictamen del Consejo de Estado.
+t: Generales administrativas: Consejo de Ministros con dictamen.
+@pr-25-002
+r: Se puede adjudicar y formalizar en 2026 un contrato cuya ejecución empiece en 2027.
+t: Anticipada: adjudicar y formalizar antes.
+@pr-26-002
+r: Se pide lo que NO es procedimiento. La subasta electrónica es un proceso repetitivo dentro de otros procedimientos, no un procedimiento de adjudicación.
+t: Subasta: fase, no procedimiento.
+@pr-26-003
+r: Un servicio de 14.500 es contrato menor (inferior a 15.000): se adjudica directamente.
+r: Cifra justa: inferior a 15.000, 15.000 justos NO es menor en servicios.
+t: Menor: servicios inferior a 15.000.
+@pr-26-004
+r: En asistencia sanitaria de urgencia, la LCSP no se aplica a la preparación ni adjudicación si el valor es inferior a 30.000.
+r: Cifra justa: 30.000 justos NO entra en la excepción.
+t: Urgencia sanitaria: menos de 30.000.
+@pr-26-005
+r: El anuncio de información previa permite reducir el plazo en contratos armonizados con procedimiento restringido (art. 164).
+t: Previo: reduce plazo en restringido.
+@pr-26-006
+r: El anuncio de información previa se publica, a elección del órgano, en el DOUE o en el perfil de contratante.
+t: A elegir.
+@pr-26-011
+r: Los plazos de presentación los fijan los órganos de contratación respetando los mínimos legales.
+t: Mínimos, no máximos.
+@pr-27-017
+r: La Administración tiene preferencia sobre cualquier otro acreedor para hacer efectivas las garantías, sean provisionales o definitivas.
+t: Preferencia total.
+@pr-27-029
+r: En emergencia, la ejecución debe empezar como máximo un mes después del acuerdo que declara la emergencia.
+t: Un mes desde el acuerdo.
+@pr-28-009
+r: Se pide la INCORRECTA. Los pliegos particulares sí pueden contener estipulaciones contrarias a los generales, con informe previo de la Junta Consultiva.
+t: Contra el pliego general: informe previo.
+@pr-28-010
+r: Una Administración del Estado, contrato no SARA: perfil y BOE.
+t: AGE no SARA: perfil y BOE.
+@pr-28-012
+r: Si el pliego exige garantía provisional, el licitador aporta el documento acreditativo de haberla constituido.
+t: Provisional con la oferta.
+@pr-41-007
+r: En el abierto simplificado, incluso el abreviado, no se prescinde del expediente de contratación.
+t: Expediente siempre.
+@pr-61-001
+r: Obras de una Administración del Estado sin ser SARA: anuncio en perfil y BOE.
+t: AGE no SARA: perfil y BOE.
+@pr-61-011
+r: La garantía definitiva es el 5 % del precio final, sin IVA: 5 % de 1.700.000 son 85.000.
+t: 5 % del precio de adjudicación.
+@pr-65-003
+r: La garantía definitiva es el 5 % del precio de adjudicación, sin IVA: 5 % de 180.000 son 9.000.
+t: 5 % sin IVA.
+@pr-67-008
+r: La resolución del Subsecretario no agota la vía: cabe alzada ante quien dictó el acto o ante el competente para resolverla.
+t: Alzada, a elegir ante quién.
+@pr-67-009
+r: Si un órgano de la misma Administración no es competente, no inadmite: remite directamente el recurso al competente y avisa al interesado.
+t: Remite, no inadmite.
+@pr-67-010
+r: El recurso de alzada se resuelve y notifica en un máximo de tres meses.
+t: Alzada: tres meses.
+@pr-67-030
+r: Revisar de oficio un acto del máximo órgano rector de un organismo lo hace el titular del departamento o de la Secretaría de Estado de la que depende.
+t: Revisa quien ejerce la tutela.
+@pr-69-006
+r: La garantía definitiva es el 5 % del precio ofertado, sin IVA: 5 % de 298.000 son 14.900.
+t: 5 % del precio.
+@pr-69-020
+r: La resolución de un subdirector no agota la vía: cabe recurso de alzada ante su superior jerárquico.
+t: No agota la vía: alzada.
+@pr-69-021
+r: El recurso de alzada tiene un mes desde el día siguiente. Si vence en domingo, pasa al lunes siguiente.
+t: Fin de mes en domingo: lunes.
+@pr-69-022
+r: Resuelve la alzada el superior jerárquico, el Subsecretario.
+t: Alzada: el superior.
+@vo-04-026
+r: Se pide la INCORRECTA. El acceso electrónico a los pliegos es libre, directo, completo y gratuito, no limitado.
+t: Libre, directo, completo y gratuito.
+@vo-04-027
+r: Cada licitador no puede presentar más de una proposición.
+t: Una.
+@vo-04-028
+r: Capacidad, solvencia y ausencia de prohibiciones deben concurrir en la fecha final de ofertas y subsistir hasta la perfección.
+t: Final de ofertas hasta perfección.
+@vo-11-001
+r: En las consultas preliminares, el órgano no revela a los participantes las soluciones de los demás.
+t: Consulta: secreto.
+@vo-11-012
+r: Si se piden características medioambientales o sociales, se puede exigir una etiqueta específica como medio de prueba.
+t: Etiqueta.
+@vo-11-014
+r: El anuncio de información previa es una opción del órgano en los contratos armonizados.
+t: Voluntario y SARA.
+@vo-11-016
+r: Si hay defectos subsanables en la documentación, se concede un plazo de tres días.
+t: Subsanar: tres días.

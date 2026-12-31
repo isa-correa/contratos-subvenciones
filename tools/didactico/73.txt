@@ -1,0 +1,89 @@
+# Lote 73: desempate, criterios, restringido, negociación, diálogo, desistimiento y publicidad (reescrito a mano)
+@pr-26-025
+r: Sin previsión en pliegos, el primer criterio de desempate es el mayor porcentaje de trabajadores con discapacidad o en exclusión social.
+t: Primero discapacidad. Luego mujeres, temporales y sorteo.
+@pr-28-019
+r: Si no se pueden ponderar los criterios, se enumeran por orden decreciente de importancia.
+r: No es obligatorio un comité de expertos ni que las fórmulas se valoren antes.
+t: Sin ponderar: orden decreciente.
+@pr-28-020
+r: Los criterios evaluables por fórmulas pueden ser económicos o cualitativos.
+t: Fórmula: económico o cualitativo.
+@pr-37-004
+r: En restringido no SARA, el plazo para presentar proposiciones es de al menos diez días desde la invitación.
+t: Restringido no SARA: diez.
+@pr-37-005
+r: En el restringido se aplican, en lo demás, las normas del procedimiento abierto.
+t: Restringido: abierto menos solicitudes.
+@pr-37-006
+r: La licitación con negociación procede cuando la prestación incluye un proyecto o soluciones innovadoras.
+t: Innovación: licitación con negociación.
+@pr-37-007
+r: Que el contrato sea secreto o reservado, o requiera medidas de seguridad especiales, habilita el negociado sin publicidad.
+t: Secreto: negociado sin publicidad.
+@pr-37-008
+r: Se pide la INCORRECTA. No se negocian las ofertas definitivas.
+r: Sí es cierto que hay mínimo de tres candidatos y que requisitos mínimos y criterios no se negocian.
+t: Final: no se negocia.
+@pr-37-009
+r: Se pide lo FALSO. La oferta final no puede basarse en las soluciones de otros: se basa en la solución propia.
+t: Diálogo: oferta final sobre lo tuyo.
+@pr-53-001
+r: Con un solo licitador, es anormal la oferta que baja más de 25 puntos del PBL. 200.000 por 75 % son 150.000, y la oferta de 148.000 está por debajo.
+r: Cifra justa: «más de 25 unidades»: 150.000 justos no sería anormal.
+t: PBL menos 25 por ciento.
+@pr-53-002
+r: Una oferta en presunción de anormalidad se puede excluir tras seguir el procedimiento del art. 149.
+t: Sin trámite no se excluye.
+@pr-61-014
+r: Obras de la Administración del Estado sin ser SARA: formalización en perfil y BOE.
+t: No SARA: perfil y BOE.
+@pr-65-010
+r: Si no se formaliza por causa del adjudicatario, penalidad del 3 % del PBL sin IVA, que se hace efectiva primero contra la garantía definitiva.
+t: 3 % del PBL, contra la definitiva.
+@pr-66-066
+r: Se acude al negociado sin publicidad cuando no hay competencia por razones técnicas.
+r: Innovación y servicios intelectuales complejos van a negociación con publicidad.
+t: Sin competencia: negociado sin publicidad.
+@vo-04-029
+r: Las variantes se toman en cuenta si los pliegos las prevén y hay criterios distintos del precio.
+t: Variantes: pliego y criterios distintos del precio.
+@vo-04-034
+r: El criterio único puede ser el precio o un criterio relacionado con los costes.
+t: Único criterio: precio o costes.
+@vo-04-035
+r: Primer desempate: mayor porcentaje de trabajadores con discapacidad o exclusión social.
+t: Discapacidad primero.
+@vo-05-003
+r: La adjudicación se publica en el perfil en quince días naturales.
+t: 15 naturales.
+@vo-05-007
+r: El desistimiento exige una infracción no subsanable de las normas de preparación o de adjudicación.
+t: Desistir: infracción no subsanable.
+@vo-05-008
+r: La decisión de no adjudicar o celebrar el contrato se puede acordar antes de la formalización.
+t: Antes de formalizar.
+@vo-05-009
+r: La decisión de no adjudicar no impide iniciar de inmediato una licitación (si es por infracción).
+t: Se puede licitar de nuevo.
+@vo-11-017
+r: No se puede rechazar una variante solo porque, si se elige, el contrato pase de servicios a suministro o al revés.
+t: Variante: no se rechaza por cambiar de tipo.
+@vo-11-018
+r: La subasta electrónica se basa solo en precios cuando el contrato se adjudica atendiendo solo al precio.
+t: Solo precio: solo precios.
+@vo-11-020
+r: Un solo criterio puede ser el precio o un criterio basado en la rentabilidad.
+t: Precio o coste.
+@vo-11-021
+r: Sin previsión en pliegos, el primer desempate es el mayor porcentaje de trabajadores con discapacidad o exclusión.
+t: Discapacidad primero.
+@vo-12-004
+r: La adjudicación debe ser motivada, notificarse a candidatos y licitadores y publicarse en el perfil.
+t: Motivada, notificada y publicada.
+@vo-12-005
+r: La decisión de no adjudicar o el desistimiento pueden acordarse antes de la formalización.
+t: Antes de formalizar.
+@vo-12-007
+r: La formalización se publica en el perfil en no más de quince días tras el perfeccionamiento.
+t: Quince días.
