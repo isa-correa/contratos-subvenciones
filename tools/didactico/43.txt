@@ -1,0 +1,77 @@
+# Lote 43: ejecución del contrato de obras, arts. 231 a 246 (reescrito a mano)
+@au-21-003
+r: La ejecución de las obras empieza con el acta de comprobación del replanteo. Es el momento en que se firma que el terreno y el proyecto casan.
+r: «Replanteo del proyecto» es previo (antes de contratar) y se hace una vez aprobado el proyecto. No lo confundas con la comprobación, que es después de adjudicar.
+t: Comprobar el replanteo es el pistoletazo de salida de la obra. PESAR: el replanteo se hace antes y se comprueba después.
+@au-21-004
+r: Las instrucciones verbales del director de obra deben ratificarse por escrito en el más breve plazo posible para que vinculen.
+r: No hay plazo numérico (ni tres días ni diez): es «lo antes posible».
+t: Verbal, luego por escrito, sin cifra.
+@au-21-005
+r: Durante la obra y hasta que acaba el plazo de garantía, el responsable de los defectos es el contratista.
+t: La obra es suya hasta que acabe la garantía.
+@au-21-006
+r: El contratista tiene derecho a indemnización por fuerza mayor siempre que no haya actuación imprudente por su parte.
+r: No es «en todo caso» ni «en ningún caso».
+t: Fuerza mayor sí, pero sin imprudencia.
+@au-21-007
+r: Se pide lo que NO es fuerza mayor. Las ruinas por defectos de la obra ejecutada en emergencia no lo son: son culpa del que ejecuta.
+r: Sí son fuerza mayor: incendios por electricidad atmosférica, fenómenos naturales catastróficos y destrozos en robos tumultuosos.
+t: Fuerza mayor: lo que no puedes evitar. Los defectos propios, no.
+@au-21-008
+r: La Administración expide certificaciones mensuales en los diez días siguientes al mes al que correspondan.
+r: Cifra justa: diez días «siguientes», así que el décimo día aún cuenta.
+t: Certificaciones: mensual, 10 días después.
+@au-21-014
+r: Si la obra se arruina por vicios ocultos tras el plazo de garantía, el contratista responde durante quince años desde la recepción.
+t: Quince años desde la recepción, no desde la adjudicación.
+@of-07-003
+r: Quince años desde la recepción de la obra.
+t: Quince desde recibir.
+@of-07-007
+r: Las unidades de obra no previstas, si no hay acuerdo, las fija la Administración, previa audiencia del contratista.
+r: Ni decide el contratista ni se exige acuerdo: tiene audiencia, pero la Administración decide.
+t: La Administración fija el precio, oyendo antes.
+@of-07-011
+r: Tras adjudicar y antes de empezar hay que comprobar el replanteo. El replanteo del proyecto ya se hizo antes de contratar.
+t: Replanteo antes de contratar; comprobación después.
+@of-07-014
+r: El acta de comprobación se levanta en el plazo del contrato, que no puede superar un mes desde la formalización.
+r: Cifra justa: «salvo casos excepcionales, no superior a un mes», así que un mes justo vale.
+t: Un mes desde la formalización, no desde la adjudicación.
+@vo-14-004
+r: La ejecución de las obras comienza con el acta de comprobación del replanteo. No con adjudicar ni con firmar.
+t: Comprobar el replanteo arranca la obra.
+@vo-14-005
+r: Las instrucciones verbales se ratifican por escrito en el más breve plazo posible.
+t: Lo antes posible.
+@vo-14-006
+r: Las certificaciones las expide la Administración (no el contratista) mensualmente, en los diez primeros días siguientes.
+t: Las certifica la Administración. Diez días.
+@vo-14-007
+r: La certificación final se aprueba en el plazo de tres meses contados desde la recepción.
+t: Tres meses desde la recepción.
+@vo-14-008
+r: El plazo de garantía de las obras lo fija el PCAP y no puede ser inferior a un año.
+r: Cifra justa: «no inferior a un año» incluye el año exacto.
+t: Garantía de obras: mínimo un año.
+@vo-14-009
+r: Entre las causas de resolución propias de las obras figura el desistimiento. Las demás opciones tienen la cifra equivocada o no son causas.
+t: Desistimiento: causa de resolución propia de las obras.
+@pr-48-002
+r: El proyecto lo aprueba el órgano de contratación, con carácter general. La oficina de supervisión lo informa, no lo aprueba.
+t: Supervisa la oficina, aprueba el órgano.
+@pr-48-003
+r: La supervisión se hace una vez elaborado el proyecto y antes de aprobarlo. PESAR: Elaboración, Supervisión, Aprobación, Replanteo.
+t: PESAR en orden: elaborar, supervisar, aprobar, replantear.
+@pr-48-004
+r: La supervisión es preceptiva cuando el valor estimado sea igual o superior a 500.000, IVA excluido, y facultativa por debajo (salvo que afecte a estabilidad, seguridad o estanqueidad).
+r: El PBL de 592.900 con IVA son 490.000 sin IVA. Está por debajo de 500.000, así que es facultativa.
+t: Siempre quita el IVA antes de comparar con 500.000.
+@pr-48-005
+r: Se pide cuál es facultativa. Reforma sin afectar a la estructura con 480.000 sin IVA no llega a 500.000.
+r: Cifra justa: 605.000 con IVA son 500.000 sin IVA: «igual o superior», así que 500.000 justos SÍ obliga. Por eso esa opción no es la buena.
+t: Supervisión: 500.000 sin IVA, inclusive; o siempre si afecta a la estructura.
+@pr-48-006
+r: El replanteo del proyecto se hace una vez aprobado el proyecto y antes de aprobar el expediente de contratación.
+t: PESAR: replantear cierra el proyecto antes de contratar.

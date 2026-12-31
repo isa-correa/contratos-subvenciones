@@ -1,0 +1,89 @@
+# Lote 42: cesión, subcontratación y racionalización, arts. 214 a 230 (reescrito a mano)
+@au-18-014
+r: Se pide la INCORRECTA. La cesión exige autorización previa y expresa del órgano de contratación; la tácita no vale.
+r: Las demás son requisitos reales: haber ejecutado al menos el 20 % del importe, cesionario con capacidad y escritura pública.
+t: Ceder: 20 % ejecutado, autorización previa y expresa y escritura pública.
+@au-18-015
+r: El cesionario ocupa el lugar del cedente: se subroga en todos los derechos y obligaciones. Si solo heredase una parte, nadie respondería de la otra.
+t: Subrogar es ponerse en el lugar del otro, con todo.
+@au-18-016
+r: El contratista puede subcontratar parte de la prestación salvo que deba ejecutarse directamente por él. Es la regla general.
+r: No hace falta autorización previa en general; solo comunicación al órgano en los casos del art. 215.
+t: Se puede subcontratar salvo lo que haya que hacer uno mismo.
+@au-18-025
+r: La subcontratación requiere autorización expresa del órgano de contratación, entre otros casos, cuando lo exija la protección de intereses esenciales de la seguridad del Estado.
+r: Ni «solo en secretos» ni «siempre» ni «nunca»: son tres extremos y la ley es matizada.
+t: Autorización expresa: secreto, reservado y seguridad.
+@au-19-001
+r: El órgano de contratación del sistema estatal de contratación centralizada es la Junta de Contratación Centralizada.
+t: Centralizada, junta centralizada.
+@au-19-002
+r: Para racionalizar y ordenar la adjudicación, las Administraciones pueden usar acuerdos marco, sistemas dinámicos y centrales de contratación. Las tres respuestas son correctas.
+t: Tres herramientas: acuerdo marco, SDA y central de contratación.
+@au-19-003
+r: Un acuerdo marco fija las condiciones de los contratos que se adjudicarán durante un periodo. Los contratos basados se adjudican después.
+t: Marco primero, basados después.
+@au-19-004
+r: El acuerdo marco dura como máximo cuatro años, salvo casos excepcionales justificados.
+r: Cifra justa: «no podrá exceder de cuatro años», así que cuatro justos valen.
+t: Marco: cuatro años, con excepción justificada.
+@au-19-005
+r: La duración de los contratos basados es independiente de la del acuerdo marco. Pueden durar más o menos.
+t: Marco y basados: relojes distintos.
+@au-19-006
+r: Los contratos basados solo se pueden adjudicar durante la vigencia del acuerdo marco. Después ya no hay marco.
+r: Pueden durar más que el marco, pero hay que adjudicarlos mientras vive.
+t: Adjudicar mientras vive el marco; ejecutar, aunque se acabe.
+@au-19-007
+r: El SDA es un proceso totalmente electrónico, con duración limitada y determinada en los pliegos.
+t: SDA: todo electrónico y con fecha de caducidad.
+@au-19-008
+r: Declara la contratación centralizada de suministros, obras y servicios homogéneos el Ministro de Hacienda.
+t: Centralizar lo decide Hacienda.
+@au-19-009
+r: Se pide la INCORRECTA. Las centrales no celebran «pactos privados». Actúan adquiriendo, adjudicando contratos y celebrando acuerdos marco y SDA.
+t: Central de compras: compra y adjudica.
+@au-19-010
+r: Se pide la INCORRECTA. «Adjudicación directa de contratos administrativos» no es sistema de racionalización: lo son los acuerdos marco, los SDA y la centralización.
+t: Racionalizar nunca es adjudicar a dedo.
+@au-19-011
+r: Se pide la INCORRECTA. El acuerdo marco dura cuatro años, pero con excepciones justificadas. «Sin excepción» es falso.
+t: Cuatro años, salvo excepción.
+@au-19-012
+r: Es correcto que la duración de los contratos basados es independiente de la del acuerdo marco.
+r: No es cierto que solo puedan celebrarse por centrales, ni que con una sola empresa deba haber licitación previa.
+t: Basados: duración propia.
+@au-19-013
+r: Se pide la INCORRECTA. El SDA tiene duración limitada, no ilimitada.
+r: Sí es totalmente electrónico, de objetos de uso corriente, y cualquier empresario interesado puede incorporarse durante su vigencia.
+t: SDA: electrónico y limitado.
+@au-19-014
+r: La Junta de Contratación Centralizada está adscrita a la Dirección General de Racionalización y Centralización de la Contratación.
+t: Junta dentro de la Dirección General.
+@au-19-015
+r: El órgano del sistema estatal puede adquirir equipos informáticos aun cuando no hayan sido declarados de adquisición centralizada.
+t: Informática: competencia propia de la Junta.
+@of-06-017
+r: En un servicio declarado de contratación centralizada, el órgano de contratación es la Junta de Contratación Centralizada.
+t: Centralizada, junta centralizada.
+@of-06-020
+r: Para ceder, el cedente debe tener ejecutado al menos el 20 % del importe del contrato o haber transcurrido un quinto del plazo.
+r: Cifra justa: «al menos 20 %»: el 20 % exacto basta.
+t: Ceder: una quinta parte.
+@vo-06-030
+r: Se pide lo que NO es requisito. No hace falta que pasen dos años desde la formalización.
+r: Sí son requisitos: autorización previa y expresa, cesionario con capacidad y escritura pública.
+t: Ceder exige 20 %, autorización, capacidad y escritura. No hay plazo mínimo de años.
+@vo-06-031
+r: Para ceder un contrato de obras, el cedente debe tener ejecutado al menos el 20 % del importe, o haber transcurrido la quinta parte del plazo.
+t: Veinte por ciento o quinta parte del plazo.
+@vo-06-032
+r: En contratos secretos o reservados, los subcontratos requieren siempre autorización expresa del órgano de contratación.
+t: Secreto, subcontrato autorizado.
+@vo-06-033
+r: Se pide lo que NO es sistema de racionalización. La subasta electrónica es una fase de un procedimiento, no un sistema de racionalización.
+r: Sí lo son los acuerdos marco, los SDA y las centrales de contratación.
+t: Racionalización: marco, SDA y centrales.
+@vo-06-034
+r: Acuerdo marco: cuatro años como máximo, con excepción justificada.
+t: Cuatro años.

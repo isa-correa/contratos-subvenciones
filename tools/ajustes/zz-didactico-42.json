@@ -1,0 +1,220 @@
+{
+ "au-18-014": {
+  "razona": [
+   "Se pide la INCORRECTA. La cesión exige autorización previa y expresa del órgano de contratación; la tácita no vale.",
+   "Las demás son requisitos reales: haber ejecutado al menos el 20 % del importe, cesionario con capacidad y escritura pública."
+  ],
+  "truco": [
+   "Ceder: 20 % ejecutado, autorización previa y expresa y escritura pública."
+  ]
+ },
+ "au-18-015": {
+  "razona": [
+   "El cesionario ocupa el lugar del cedente: se subroga en todos los derechos y obligaciones. Si solo heredase una parte, nadie respondería de la otra."
+  ],
+  "truco": [
+   "Subrogar es ponerse en el lugar del otro, con todo."
+  ]
+ },
+ "au-18-016": {
+  "razona": [
+   "El contratista puede subcontratar parte de la prestación salvo que deba ejecutarse directamente por él. Es la regla general.",
+   "No hace falta autorización previa en general; solo comunicación al órgano en los casos del art. 215."
+  ],
+  "truco": [
+   "Se puede subcontratar salvo lo que haya que hacer uno mismo."
+  ]
+ },
+ "au-18-025": {
+  "razona": [
+   "La subcontratación requiere autorización expresa del órgano de contratación, entre otros casos, cuando lo exija la protección de intereses esenciales de la seguridad del Estado.",
+   "Ni «solo en secretos» ni «siempre» ni «nunca»: son tres extremos y la ley es matizada."
+  ],
+  "truco": [
+   "Autorización expresa: secreto, reservado y seguridad."
+  ]
+ },
+ "au-19-001": {
+  "razona": [
+   "El órgano de contratación del sistema estatal de contratación centralizada es la Junta de Contratación Centralizada."
+  ],
+  "truco": [
+   "Centralizada, junta centralizada."
+  ]
+ },
+ "au-19-002": {
+  "razona": [
+   "Para racionalizar y ordenar la adjudicación, las Administraciones pueden usar acuerdos marco, sistemas dinámicos y centrales de contratación. Las tres respuestas son correctas."
+  ],
+  "truco": [
+   "Tres herramientas: acuerdo marco, SDA y central de contratación."
+  ]
+ },
+ "au-19-003": {
+  "razona": [
+   "Un acuerdo marco fija las condiciones de los contratos que se adjudicarán durante un periodo. Los contratos basados se adjudican después."
+  ],
+  "truco": [
+   "Marco primero, basados después."
+  ]
+ },
+ "au-19-004": {
+  "razona": [
+   "El acuerdo marco dura como máximo cuatro años, salvo casos excepcionales justificados.",
+   "Cifra justa: «no podrá exceder de cuatro años», así que cuatro justos valen."
+  ],
+  "truco": [
+   "Marco: cuatro años, con excepción justificada."
+  ]
+ },
+ "au-19-005": {
+  "razona": [
+   "La duración de los contratos basados es independiente de la del acuerdo marco. Pueden durar más o menos."
+  ],
+  "truco": [
+   "Marco y basados: relojes distintos."
+  ]
+ },
+ "au-19-006": {
+  "razona": [
+   "Los contratos basados solo se pueden adjudicar durante la vigencia del acuerdo marco. Después ya no hay marco.",
+   "Pueden durar más que el marco, pero hay que adjudicarlos mientras vive."
+  ],
+  "truco": [
+   "Adjudicar mientras vive el marco; ejecutar, aunque se acabe."
+  ]
+ },
+ "au-19-007": {
+  "razona": [
+   "El SDA es un proceso totalmente electrónico, con duración limitada y determinada en los pliegos."
+  ],
+  "truco": [
+   "SDA: todo electrónico y con fecha de caducidad."
+  ]
+ },
+ "au-19-008": {
+  "razona": [
+   "Declara la contratación centralizada de suministros, obras y servicios homogéneos el Ministro de Hacienda."
+  ],
+  "truco": [
+   "Centralizar lo decide Hacienda."
+  ]
+ },
+ "au-19-009": {
+  "razona": [
+   "Se pide la INCORRECTA. Las centrales no celebran «pactos privados». Actúan adquiriendo, adjudicando contratos y celebrando acuerdos marco y SDA."
+  ],
+  "truco": [
+   "Central de compras: compra y adjudica."
+  ]
+ },
+ "au-19-010": {
+  "razona": [
+   "Se pide la INCORRECTA. «Adjudicación directa de contratos administrativos» no es sistema de racionalización: lo son los acuerdos marco, los SDA y la centralización."
+  ],
+  "truco": [
+   "Racionalizar nunca es adjudicar a dedo."
+  ]
+ },
+ "au-19-011": {
+  "razona": [
+   "Se pide la INCORRECTA. El acuerdo marco dura cuatro años, pero con excepciones justificadas. «Sin excepción» es falso."
+  ],
+  "truco": [
+   "Cuatro años, salvo excepción."
+  ]
+ },
+ "au-19-012": {
+  "razona": [
+   "Es correcto que la duración de los contratos basados es independiente de la del acuerdo marco.",
+   "No es cierto que solo puedan celebrarse por centrales, ni que con una sola empresa deba haber licitación previa."
+  ],
+  "truco": [
+   "Basados: duración propia."
+  ]
+ },
+ "au-19-013": {
+  "razona": [
+   "Se pide la INCORRECTA. El SDA tiene duración limitada, no ilimitada.",
+   "Sí es totalmente electrónico, de objetos de uso corriente, y cualquier empresario interesado puede incorporarse durante su vigencia."
+  ],
+  "truco": [
+   "SDA: electrónico y limitado."
+  ]
+ },
+ "au-19-014": {
+  "razona": [
+   "La Junta de Contratación Centralizada está adscrita a la Dirección General de Racionalización y Centralización de la Contratación."
+  ],
+  "truco": [
+   "Junta dentro de la Dirección General."
+  ]
+ },
+ "au-19-015": {
+  "razona": [
+   "El órgano del sistema estatal puede adquirir equipos informáticos aun cuando no hayan sido declarados de adquisición centralizada."
+  ],
+  "truco": [
+   "Informática: competencia propia de la Junta."
+  ]
+ },
+ "of-06-017": {
+  "razona": [
+   "En un servicio declarado de contratación centralizada, el órgano de contratación es la Junta de Contratación Centralizada."
+  ],
+  "truco": [
+   "Centralizada, junta centralizada."
+  ]
+ },
+ "of-06-020": {
+  "razona": [
+   "Para ceder, el cedente debe tener ejecutado al menos el 20 % del importe del contrato o haber transcurrido un quinto del plazo.",
+   "Cifra justa: «al menos 20 %»: el 20 % exacto basta."
+  ],
+  "truco": [
+   "Ceder: una quinta parte."
+  ]
+ },
+ "vo-06-030": {
+  "razona": [
+   "Se pide lo que NO es requisito. No hace falta que pasen dos años desde la formalización.",
+   "Sí son requisitos: autorización previa y expresa, cesionario con capacidad y escritura pública."
+  ],
+  "truco": [
+   "Ceder exige 20 %, autorización, capacidad y escritura. No hay plazo mínimo de años."
+  ]
+ },
+ "vo-06-031": {
+  "razona": [
+   "Para ceder un contrato de obras, el cedente debe tener ejecutado al menos el 20 % del importe, o haber transcurrido la quinta parte del plazo."
+  ],
+  "truco": [
+   "Veinte por ciento o quinta parte del plazo."
+  ]
+ },
+ "vo-06-032": {
+  "razona": [
+   "En contratos secretos o reservados, los subcontratos requieren siempre autorización expresa del órgano de contratación."
+  ],
+  "truco": [
+   "Secreto, subcontrato autorizado."
+  ]
+ },
+ "vo-06-033": {
+  "razona": [
+   "Se pide lo que NO es sistema de racionalización. La subasta electrónica es una fase de un procedimiento, no un sistema de racionalización.",
+   "Sí lo son los acuerdos marco, los SDA y las centrales de contratación."
+  ],
+  "truco": [
+   "Racionalización: marco, SDA y centrales."
+  ]
+ },
+ "vo-06-034": {
+  "razona": [
+   "Acuerdo marco: cuatro años como máximo, con excepción justificada."
+  ],
+  "truco": [
+   "Cuatro años."
+  ]
+ }
+}

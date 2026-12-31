@@ -1,0 +1,188 @@
+{
+ "au-21-003": {
+  "razona": [
+   "La ejecución de las obras empieza con el acta de comprobación del replanteo. Es el momento en que se firma que el terreno y el proyecto casan.",
+   "«Replanteo del proyecto» es previo (antes de contratar) y se hace una vez aprobado el proyecto. No lo confundas con la comprobación, que es después de adjudicar."
+  ],
+  "truco": [
+   "Comprobar el replanteo es el pistoletazo de salida de la obra. PESAR: el replanteo se hace antes y se comprueba después."
+  ]
+ },
+ "au-21-004": {
+  "razona": [
+   "Las instrucciones verbales del director de obra deben ratificarse por escrito en el más breve plazo posible para que vinculen.",
+   "No hay plazo numérico (ni tres días ni diez): es «lo antes posible»."
+  ],
+  "truco": [
+   "Verbal, luego por escrito, sin cifra."
+  ]
+ },
+ "au-21-005": {
+  "razona": [
+   "Durante la obra y hasta que acaba el plazo de garantía, el responsable de los defectos es el contratista."
+  ],
+  "truco": [
+   "La obra es suya hasta que acabe la garantía."
+  ]
+ },
+ "au-21-006": {
+  "razona": [
+   "El contratista tiene derecho a indemnización por fuerza mayor siempre que no haya actuación imprudente por su parte.",
+   "No es «en todo caso» ni «en ningún caso»."
+  ],
+  "truco": [
+   "Fuerza mayor sí, pero sin imprudencia."
+  ]
+ },
+ "au-21-007": {
+  "razona": [
+   "Se pide lo que NO es fuerza mayor. Las ruinas por defectos de la obra ejecutada en emergencia no lo son: son culpa del que ejecuta.",
+   "Sí son fuerza mayor: incendios por electricidad atmosférica, fenómenos naturales catastróficos y destrozos en robos tumultuosos."
+  ],
+  "truco": [
+   "Fuerza mayor: lo que no puedes evitar. Los defectos propios, no."
+  ]
+ },
+ "au-21-008": {
+  "razona": [
+   "La Administración expide certificaciones mensuales en los diez días siguientes al mes al que correspondan.",
+   "Cifra justa: diez días «siguientes», así que el décimo día aún cuenta."
+  ],
+  "truco": [
+   "Certificaciones: mensual, 10 días después."
+  ]
+ },
+ "au-21-014": {
+  "razona": [
+   "Si la obra se arruina por vicios ocultos tras el plazo de garantía, el contratista responde durante quince años desde la recepción."
+  ],
+  "truco": [
+   "Quince años desde la recepción, no desde la adjudicación."
+  ]
+ },
+ "of-07-003": {
+  "razona": [
+   "Quince años desde la recepción de la obra."
+  ],
+  "truco": [
+   "Quince desde recibir."
+  ]
+ },
+ "of-07-007": {
+  "razona": [
+   "Las unidades de obra no previstas, si no hay acuerdo, las fija la Administración, previa audiencia del contratista.",
+   "Ni decide el contratista ni se exige acuerdo: tiene audiencia, pero la Administración decide."
+  ],
+  "truco": [
+   "La Administración fija el precio, oyendo antes."
+  ]
+ },
+ "of-07-011": {
+  "razona": [
+   "Tras adjudicar y antes de empezar hay que comprobar el replanteo. El replanteo del proyecto ya se hizo antes de contratar."
+  ],
+  "truco": [
+   "Replanteo antes de contratar; comprobación después."
+  ]
+ },
+ "of-07-014": {
+  "razona": [
+   "El acta de comprobación se levanta en el plazo del contrato, que no puede superar un mes desde la formalización.",
+   "Cifra justa: «salvo casos excepcionales, no superior a un mes», así que un mes justo vale."
+  ],
+  "truco": [
+   "Un mes desde la formalización, no desde la adjudicación."
+  ]
+ },
+ "vo-14-004": {
+  "razona": [
+   "La ejecución de las obras comienza con el acta de comprobación del replanteo. No con adjudicar ni con firmar."
+  ],
+  "truco": [
+   "Comprobar el replanteo arranca la obra."
+  ]
+ },
+ "vo-14-005": {
+  "razona": [
+   "Las instrucciones verbales se ratifican por escrito en el más breve plazo posible."
+  ],
+  "truco": [
+   "Lo antes posible."
+  ]
+ },
+ "vo-14-006": {
+  "razona": [
+   "Las certificaciones las expide la Administración (no el contratista) mensualmente, en los diez primeros días siguientes."
+  ],
+  "truco": [
+   "Las certifica la Administración. Diez días."
+  ]
+ },
+ "vo-14-007": {
+  "razona": [
+   "La certificación final se aprueba en el plazo de tres meses contados desde la recepción."
+  ],
+  "truco": [
+   "Tres meses desde la recepción."
+  ]
+ },
+ "vo-14-008": {
+  "razona": [
+   "El plazo de garantía de las obras lo fija el PCAP y no puede ser inferior a un año.",
+   "Cifra justa: «no inferior a un año» incluye el año exacto."
+  ],
+  "truco": [
+   "Garantía de obras: mínimo un año."
+  ]
+ },
+ "vo-14-009": {
+  "razona": [
+   "Entre las causas de resolución propias de las obras figura el desistimiento. Las demás opciones tienen la cifra equivocada o no son causas."
+  ],
+  "truco": [
+   "Desistimiento: causa de resolución propia de las obras."
+  ]
+ },
+ "pr-48-002": {
+  "razona": [
+   "El proyecto lo aprueba el órgano de contratación, con carácter general. La oficina de supervisión lo informa, no lo aprueba."
+  ],
+  "truco": [
+   "Supervisa la oficina, aprueba el órgano."
+  ]
+ },
+ "pr-48-003": {
+  "razona": [
+   "La supervisión se hace una vez elaborado el proyecto y antes de aprobarlo. PESAR: Elaboración, Supervisión, Aprobación, Replanteo."
+  ],
+  "truco": [
+   "PESAR en orden: elaborar, supervisar, aprobar, replantear."
+  ]
+ },
+ "pr-48-004": {
+  "razona": [
+   "La supervisión es preceptiva cuando el valor estimado sea igual o superior a 500.000, IVA excluido, y facultativa por debajo (salvo que afecte a estabilidad, seguridad o estanqueidad).",
+   "El PBL de 592.900 con IVA son 490.000 sin IVA. Está por debajo de 500.000, así que es facultativa."
+  ],
+  "truco": [
+   "Siempre quita el IVA antes de comparar con 500.000."
+  ]
+ },
+ "pr-48-005": {
+  "razona": [
+   "Se pide cuál es facultativa. Reforma sin afectar a la estructura con 480.000 sin IVA no llega a 500.000.",
+   "Cifra justa: 605.000 con IVA son 500.000 sin IVA: «igual o superior», así que 500.000 justos SÍ obliga. Por eso esa opción no es la buena."
+  ],
+  "truco": [
+   "Supervisión: 500.000 sin IVA, inclusive; o siempre si afecta a la estructura."
+  ]
+ },
+ "pr-48-006": {
+  "razona": [
+   "El replanteo del proyecto se hace una vez aprobado el proyecto y antes de aprobar el expediente de contratación."
+  ],
+  "truco": [
+   "PESAR: replantear cierra el proyecto antes de contratar."
+  ]
+ }
+}
