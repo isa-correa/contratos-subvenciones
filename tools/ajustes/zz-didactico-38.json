@@ -1,0 +1,285 @@
+{
+ "au-06-001": {
+  "razona": [
+   "Piensa en qué cambia más deprisa: el dinero de la empresa cambia cada año y su experiencia técnica no. Por eso la económica se justifica cada año y la técnica cada tres.",
+   "Las opciones con dos años o con el orden cambiado fallan por la cifra o por el orden."
+  ],
+  "truco": [
+   "Económica, cada año; técnica, cada tres. Lo que se mueve rápido (el dinero) se revisa antes."
+  ]
+ },
+ "au-06-006": {
+  "razona": [
+   "La clasificación se hace en función de la solvencia de la empresa, no de su liquidez ni de su rentabilidad. Es la forma de «certificar» la solvencia de una vez."
+  ],
+  "truco": [
+   "Clasificar = acreditar solvencia por adelantado."
+  ]
+ },
+ "au-06-007": {
+  "razona": [
+   "La clasificación tiene vigencia indefinida mientras se mantengan las condiciones, y lo que caduca es la justificación periódica (anual y trienal).",
+   "Descarta las opciones con dos, tres o cinco años: son las trampas de confundir vigencia con justificación."
+  ],
+  "truco": [
+   "Vigencia indefinida, pero hay que revalidar cada año y cada tres."
+  ]
+ },
+ "au-06-008": {
+  "razona": [
+   "Con eficacia general frente a todos los órganos de contratación acuerdan la clasificación las Comisiones Clasificadoras de la Junta Consultiva y los órganos equivalentes de las CCAA. Las respuestas a y b juntas son la correcta."
+  ],
+  "truco": [
+   "Clasifican la Junta Consultiva y sus equivalentes autonómicos."
+  ]
+ },
+ "au-06-010": {
+  "razona": [
+   "Para conservar la clasificación: anualmente la económica y financiera, y cada tres años la técnica y profesional. La opción buena es la que dice «anualmente» para la económica."
+  ],
+  "truco": [
+   "Económica, un año; técnica, tres años."
+  ]
+ },
+ "au-06-023": {
+  "razona": [
+   "Para acreditar solvencia puedes apoyarte en la solvencia y medios de otras entidades (art. 75), así que no está prohibido «en ningún caso».",
+   "Las opciones con «salvo en contratos de…» añaden excepciones que el artículo no tiene en esa forma."
+  ],
+  "truco": [
+   "La solvencia se puede «prestar»: basarse en otra entidad vale."
+  ]
+ },
+ "au-06-024": {
+  "razona": [
+   "En un contrato de obras de 1.000.000, la clasificación es exigible (supera 500.000). No se exige a empresarios de Estados signatarios del Acuerdo sobre el EEE... según la clave de esta pregunta; los de la UE solo si hay integración de medios.",
+   "Cifra justa: la clasificación en obras es «igual o superior a 500.000», así que 500.000 justos ya la exigen. Aquí 1.000.000 la supera de sobra."
+  ],
+  "truco": [
+   "Clasificación: obras, desde 500.000 inclusive. Con empresas extranjeras, fíjate en el Estado de origen."
+  ]
+ },
+ "au-06-025": {
+  "razona": [
+   "Para fijar cuantía y objeto, los contratos se dividen en grupos generales y subgrupos, y dentro de estos, por categorías. El orden es de lo más grande a lo más pequeño: grupo, subgrupo y categoría."
+  ],
+  "truco": [
+   "Grupo, subgrupo y categoría: como país, región y ciudad."
+  ]
+ },
+ "au-07-001": {
+  "razona": [
+   "Solvencia técnica en obras: obras ejecutadas en los cinco últimos años, con certificados de buena ejecución.",
+   "Cifra justa: «en el curso de los cinco últimos años» incluye el año cinco, así que una obra de hace cinco años justos aún vale."
+  ],
+  "truco": [
+   "Obras, cinco años; suministros y servicios, tres. Las obras tardan más, y por eso miras más atrás."
+  ]
+ },
+ "au-07-002": {
+  "razona": [
+   "Se pide el medio NO válido. En servicios, la relación de servicios realizados abarca como máximo los tres últimos años, no cinco. Los cinco años son de obras."
+  ],
+  "truco": [
+   "Obras 5 años, servicios y suministros 3 años."
+  ]
+ },
+ "au-07-003": {
+  "razona": [
+   "Para probar que no estás incurso en prohibiciones, vale el testimonio judicial o la certificación administrativa. También puede hacerse por declaración responsable en los casos que prevé la ley, pero no «en todo caso»."
+  ],
+  "truco": [
+   "Prohibiciones: testimonio judicial o certificación administrativa."
+  ]
+ },
+ "au-07-004": {
+  "razona": [
+   "Los empresarios de la UE acreditan la capacidad de obrar por su inscripción en el registro de su Estado, según su legislación.",
+   "No hace falta informe de la misión diplomática: eso es para empresas de terceros Estados."
+  ],
+  "truco": [
+   "UE: su registro nacional. Fuera de la UE: informe de la Misión Diplomática."
+  ]
+ },
+ "au-07-005": {
+  "razona": [
+   "En obras, la solvencia económica y financiera puede acreditarse con un seguro de responsabilidad civil cuando sea apropiado.",
+   "Relación de obras, plantilla y gestión medioambiental son medios de solvencia TÉCNICA, no económica."
+  ],
+  "truco": [
+   "Económica: dinero, volumen de negocio y seguros. Técnica: obras, personal y medios."
+  ]
+ },
+ "au-07-006": {
+  "razona": [
+   "En suministros, la relación de principales suministros abarca como máximo los tres últimos años."
+  ],
+  "truco": [
+   "Suministros y servicios, tres años. Obras, cinco."
+  ]
+ },
+ "au-07-007": {
+  "razona": [
+   "En suministros, las muestras, descripciones y fotografías de los productos son un medio de solvencia técnica.",
+   "La plantilla y la subcontratación son de servicios."
+  ],
+  "truco": [
+   "Suministro: enseñas el producto."
+  ]
+ },
+ "au-07-008": {
+  "razona": [
+   "Se pide el que NO es medio válido. Falla la opción que habla de la plantilla media de los CINCO últimos años: la ley dice tres."
+  ],
+  "truco": [
+   "Plantilla y directivos: tres años."
+  ]
+ },
+ "au-07-009": {
+  "razona": [
+   "Para contratos distintos de obras, servicios y suministros, la solvencia técnica se acredita con los medios de los contratos de servicios."
+  ],
+  "truco": [
+   "Lo no tipificado se trata como servicios."
+  ]
+ },
+ "au-07-010": {
+  "razona": [
+   "La indicación del personal técnico participante en el contrato vale para obras, servicios y suministros. Por eso son correctas todas."
+  ],
+  "truco": [
+   "Personal técnico: sirve en los tres."
+  ]
+ },
+ "au-07-011": {
+  "razona": [
+   "Los títulos académicos y profesionales del empresario y directivos (si no son criterio de adjudicación) son medio de solvencia técnica en obras y servicios."
+  ],
+  "truco": [
+   "Títulos: obras y servicios. En suministros no."
+  ]
+ },
+ "au-07-012": {
+  "razona": [
+   "La descripción de instalaciones técnicas y medidas de calidad vale en suministros y servicios, no en obras."
+  ],
+  "truco": [
+   "Instalaciones y medios de estudio: suministros y servicios."
+  ]
+ },
+ "au-07-013": {
+  "razona": [
+   "La indicación de la parte que se subcontrata es medio de solvencia técnica solo en servicios."
+  ],
+  "truco": [
+   "Subcontratar: servicios."
+  ]
+ },
+ "au-25-009": {
+  "razona": [
+   "Las Comisiones Clasificadoras de la Junta Consultiva adoptan los acuerdos de clasificación con eficacia general."
+  ],
+  "truco": [
+   "Clasifica la Junta Consultiva, no un ministerio."
+  ]
+ },
+ "of-02-004": {
+  "razona": [
+   "La vigencia de la clasificación es indefinida mientras se mantengan las condiciones. Lo que se revisa es la justificación."
+  ],
+  "truco": [
+   "Vigencia indefinida."
+  ]
+ },
+ "of-02-025": {
+  "razona": [
+   "La solvencia técnica y profesional se justifica cada tres años; la económica, cada año."
+  ],
+  "truco": [
+   "Técnica, cada tres años."
+  ]
+ },
+ "of-03-004": {
+  "razona": [
+   "En suministros, la descripción de las instalaciones técnicas y de las medidas de calidad es un medio de solvencia técnica.",
+   "La plantilla es de servicios y las medidas medioambientales no son de suministros."
+  ],
+  "truco": [
+   "Suministro: producto e instalaciones."
+  ]
+ },
+ "of-03-005": {
+  "razona": [
+   "La persona jurídica acredita su capacidad de obrar con la escritura o documento de constitución, estatutos o acta fundacional, inscritos en el registro."
+  ],
+  "truco": [
+   "Persona jurídica: papeles de constitución. Ni actas del consejo ni declaraciones del presidente."
+  ]
+ },
+ "of-03-006": {
+  "razona": [
+   "Se pide la FALSA. En obras, la relación de obras abarca cinco años, no tres. La plantilla, en cambio, sí son tres años."
+  ],
+  "truco": [
+   "Obras, cinco años. Plantilla, tres."
+  ]
+ },
+ "of-03-011": {
+  "razona": [
+   "La persona jurídica española acredita su capacidad de obrar con la escritura o documento de constitución, inscrita en el Registro Mercantil.",
+   "La clasificación y el volumen de negocio son solvencia, no capacidad."
+  ],
+  "truco": [
+   "Capacidad = quién eres. Solvencia = qué puedes hacer."
+  ]
+ },
+ "vo-02-031": {
+  "razona": [
+   "Los requisitos mínimos de solvencia se indican en el anuncio de licitación y se especifican en el pliego. No se dan a conocer después."
+  ],
+  "truco": [
+   "Los requisitos se dicen antes de licitar."
+  ]
+ },
+ "vo-02-032": {
+  "razona": [
+   "En obras, la clasificación es exigible cuando el valor estimado es igual o superior a 500.000. Es el valor estimado, no el presupuesto de licitación.",
+   "Cifra justa: «igual o superior» significa que 500.000 justos ya exige clasificación."
+  ],
+  "truco": [
+   "Clasificación: valor estimado, desde 500.000 inclusive."
+  ]
+ },
+ "vo-02-033": {
+  "razona": [
+   "En servicios no es exigible la clasificación. Es voluntaria, y sirve para acreditar solvencia."
+  ],
+  "truco": [
+   "Clasificación obligatoria: solo en obras."
+  ]
+ },
+ "vo-02-034": {
+  "razona": [
+   "La clasificación tiene vigencia indefinida mientras se mantengan las condiciones. Las opciones con años mezclan vigencia con justificación."
+  ],
+  "truco": [
+   "Vigencia indefinida."
+  ]
+ },
+ "vo-02-035": {
+  "razona": [
+   "La clasificación se hace en función de la solvencia de la empresa. No se declara por sentencia y vale para todos los órganos."
+  ],
+  "truco": [
+   "Clasificación: por solvencia y para todos."
+  ]
+ },
+ "vo-02-036": {
+  "razona": [
+   "Los acuerdos de las Comisiones Clasificadoras de la Junta Consultiva tienen eficacia general frente a todos los órganos de contratación y se inscriben en el Registro Oficial."
+  ],
+  "truco": [
+   "Eficacia general: vale en toda la Administración."
+  ]
+ }
+}
