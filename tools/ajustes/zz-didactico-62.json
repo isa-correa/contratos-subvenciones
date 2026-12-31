@@ -1,0 +1,253 @@
+{
+ "au-01-005": {
+  "razona": [
+   "Los plazos de la Ley 9/2017 son naturales por defecto (DA 12.ª). Solo son hábiles si la ley lo dice expresamente."
+  ],
+  "truco": [
+   "Por defecto, naturales. Hábiles solo si lo pone."
+  ]
+ },
+ "au-02-002": {
+  "razona": [
+   "El art. 12 lista cinco tipos: obras, concesión de obras, concesión de servicios, suministro y servicios.",
+   "La «gestión de servicio público» ya no existe como tipo: la sustituye la concesión de servicios."
+  ],
+  "truco": [
+   "Cinco tipos; gestión de servicio público ya no."
+  ]
+ },
+ "au-02-007": {
+  "razona": [
+   "Los típicos son obras, concesión de obras, concesión de servicios, suministro y servicios. La compraventa no es un tipo regulado: se encaja en suministro o es contrato privado."
+  ],
+  "truco": [
+   "Compraventa: sin tipo propio."
+  ]
+ },
+ "au-02-011": {
+  "razona": [
+   "Cinco tipos en el art. 12: obras, concesión de obras, concesión de servicios, suministro y servicios.",
+   "«Mixtos» no es un tipo más: es una combinación de los anteriores."
+  ],
+  "truco": [
+   "5 tipos: O, CO, CS, S, S."
+  ]
+ },
+ "au-14-012": {
+  "razona": [
+   "Si la oferta parece anormalmente baja, el órgano solo puede excluirla tras seguir el procedimiento del art. 149 (pedir justificación al licitador)."
+  ],
+  "truco": [
+   "Sin trámite, no se excluye."
+  ]
+ },
+ "au-14-015": {
+  "razona": [
+   "Identificar las ofertas en presunción de anormalidad corresponde a la mesa de contratación o, en su defecto, al órgano de contratación."
+  ],
+  "truco": [
+   "Primero la mesa, si no hay mesa, el órgano."
+  ]
+ },
+ "of-05-010": {
+  "razona": [
+   "Aunque haya un solo licitador, su oferta puede estar en presunción de anormalidad. Entonces se le requiere, con plazo suficiente, para que justifique y desglose el bajo precio.",
+   "Con un único licitador, se presume anormal la que baja más de 25 puntos del PBL."
+  ],
+  "truco": [
+   "Anormal: primero se pide justificación, luego se decide."
+  ]
+ },
+ "pr-12-001": {
+  "razona": [
+   "Los plazos son naturales (DA 12.ª). Si el último día es inhábil, se prorroga al primer día hábil siguiente."
+  ],
+  "truco": [
+   "Natural; si cae en inhábil, se pasa al siguiente hábil."
+  ]
+ },
+ "pr-23-010": {
+  "razona": [
+   "Celeridad por razones de interés público, sin catástrofe: es tramitación urgente (art. 119.1). La emergencia exige un acontecimiento catastrófico."
+  ],
+  "truco": [
+   "Necesidad inaplazable: urgente. Catástrofe: emergencia."
+  ]
+ },
+ "pr-23-011": {
+  "razona": [
+   "Se pide lo que NO es especialidad de la urgencia. Los quince días hábiles de espera antes de formalizar se mantienen: la reducción a la mitad no los alcanza.",
+   "Sí son especialidades: preferencia de despacho, cinco días para informes y ejecución en un mes."
+  ],
+  "truco": [
+   "Urgencia: informes en 5 días, ejecución en 1 mes. Los 15 hábiles de espera, no se tocan."
+  ]
+ },
+ "pr-23-015": {
+  "razona": [
+   "El pliego de cláusulas administrativas particulares lo aprueba el órgano de contratación, antes de la autorización del gasto o junto con ella."
+  ],
+  "truco": [
+   "Pliego antes del gasto, o a la vez."
+  ]
+ },
+ "pr-23-016": {
+  "razona": [
+   "Un error en el pliego durante la licitación se corrige modificando el pliego sin retroacción de actuaciones, ampliando plazo si hace falta."
+  ],
+  "truco": [
+   "Error de pliego: se corrige y se sigue."
+  ]
+ },
+ "pr-23-017": {
+  "razona": [
+   "Si el contratista trata datos personales por cuenta del responsable, la obligación es esencial y su incumplimiento causa de resolución (art. 122.2)."
+  ],
+  "truco": [
+   "Datos personales: esencial y resolutoria."
+  ]
+ },
+ "pr-23-018": {
+  "razona": [
+   "Una cláusula contraria al pliego general es admisible si antes informa la Junta Consultiva de Contratación Pública del Estado."
+  ],
+  "truco": [
+   "Contra el pliego general: informe previo de la Junta Consultiva."
+  ]
+ },
+ "pr-24-014": {
+  "razona": [
+   "Los plazos son naturales, salvo que la ley indique que son hábiles (DA 12.ª)."
+  ],
+  "truco": [
+   "Naturales por defecto."
+  ]
+ },
+ "pr-25-016": {
+  "razona": [
+   "En la tramitación urgente, los órganos que intervienen disponen de cinco días para emitir informes.",
+   "La ejecución empieza en un mes desde la formalización, no 30 días. Y la formalización sí es necesaria: no vale la emergencia."
+  ],
+  "truco": [
+   "Urgencia: 5 días para informar."
+  ]
+ },
+ "pr-27-030": {
+  "razona": [
+   "Los pliegos de cláusulas administrativas particulares se aprueban antes de la autorización del gasto o junto con ella."
+  ],
+  "truco": [
+   "Pliego antes del gasto, o a la vez."
+  ]
+ },
+ "pr-28-005": {
+  "razona": [
+   "La urgencia se justifica por una necesidad inaplazable que exige acelerar la adjudicación. Catástrofe y defensa nacional son emergencia."
+  ],
+  "truco": [
+   "Urgente: necesidad inaplazable. Emergencia: catástrofe o peligro grave."
+  ]
+ },
+ "pr-28-006": {
+  "razona": [
+   "En la tramitación urgente, cinco días para informar, prorrogables hasta diez por causa justificada."
+  ],
+  "truco": [
+   "5 días, ampliables a 10."
+  ]
+ },
+ "pr-28-025": {
+  "razona": [
+   "Con tramitación urgente, la ejecución empieza como máximo en un mes desde la formalización.",
+   "Cifra justa: «no podrá exceder de un mes»: el día exacto, un mes después, aún sirve."
+  ],
+  "truco": [
+   "Urgencia: ejecución en un mes."
+  ]
+ },
+ "pr-29-001": {
+  "razona": [
+   "Con un único licitador y el precio como único criterio, se presume anormal la oferta que baje más de 25 puntos sobre el PBL: por debajo de 75.000.",
+   "Cifra justa: «más de 25 unidades»: bajar justo 25 puntos, 75.000, no es anormal."
+  ],
+  "truco": [
+   "Un licitador: 25 puntos bajo el PBL."
+  ]
+ },
+ "pr-29-002": {
+  "razona": [
+   "Los pliegos fijan parámetros objetivos para identificar ofertas anormales, referidos a la oferta en su conjunto.",
+   "Los plazos de justificación no son de diez días hábiles, y la garantía complementaria no es automática."
+  ],
+  "truco": [
+   "Parámetros objetivos, sobre el conjunto."
+  ]
+ },
+ "pr-29-012": {
+  "razona": [
+   "Valor estimado de 115.000 de un suministro: no es SARA (no llega a 140.000). La formalización va al perfil y al BOE, no al DOUE.",
+   "Cifra justa: 140.000 justos ya es SARA y llevaría DOUE."
+  ],
+  "truco": [
+   "SARA: DOUE. Resto: perfil y BOE."
+  ]
+ },
+ "pr-29-013": {
+  "razona": [
+   "La formalización se publica en el perfil como máximo a los quince días naturales del perfeccionamiento del contrato."
+  ],
+  "truco": [
+   "Naturales por defecto: 15."
+  ]
+ },
+ "pr-29-014": {
+  "razona": [
+   "Si decides no celebrar el contrato por razones de interés público, no puedes licitar su objeto otra vez mientras subsistan esas razones."
+  ],
+  "truco": [
+   "No celebrar por interés público: bloquea la repetición."
+  ]
+ },
+ "pr-29-015": {
+  "razona": [
+   "Se pide la INCORRECTA. Tras desistir por una infracción no subsanable, sí puedes iniciar de inmediato una nueva licitación.",
+   "Sí es cierto que hay que justificarlo, notificarlo y compensar a los licitadores."
+  ],
+  "truco": [
+   "Desistir por infracción: se puede licitar de nuevo ya."
+  ]
+ },
+ "pr-30-008": {
+  "razona": [
+   "Obras de 1.200.000, abierto, no SARA: 26 días. Con urgencia, la mitad: 13."
+  ],
+  "truco": [
+   "Urgencia: mitad del plazo."
+  ]
+ },
+ "pr-31-001": {
+  "razona": [
+   "Servicio de 120.000: no SARA, plazo normal de 15 días. Con urgencia, la mitad: 8 días.",
+   "Cifra justa: 120.000 está por debajo de 140.000 y de 216.000."
+  ],
+  "truco": [
+   "15 entre 2: 8."
+  ]
+ },
+ "pr-31-008": {
+  "razona": [
+   "Concesión de servicios de 2.000.000: no llega a 5.404.000, plazo de 26 días. Con urgencia: 13."
+  ],
+  "truco": [
+   "26 entre 2: 13."
+  ]
+ },
+ "pr-38-014": {
+  "razona": [
+   "Contrato de obras armonizado de un organismo autónomo estatal: el anuncio de formalización va al perfil, al BOE y al DOUE."
+  ],
+  "truco": [
+   "SARA: perfil, BOE y DOUE."
+  ]
+ }
+}

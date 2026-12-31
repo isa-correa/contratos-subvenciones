@@ -1,0 +1,95 @@
+# Lote 63: DEUC, perfección, TACRC, concesión de servicios, expediente, publicidad de licitación (reescrito a mano)
+@au-12-014
+r: Capacidad, solvencia y ausencia de prohibiciones deben concurrir en la fecha final de presentación de ofertas y subsistir hasta la perfección del contrato.
+t: Final de ofertas, hasta perfección. Mejor que «inicial» o «adjudicación».
+@au-12-020
+r: En el abierto, la declaración responsable sigue el formulario del Documento Europeo Único de Contratación (DEUC).
+t: DEUC: europeo, único, contratación.
+@au-23-012
+r: En ningún caso se puede contratar personal por contrato de servicios, tampoco en los menores por cuantía.
+t: Personal por servicios: nunca, ni en menores.
+@au-23-013
+r: Se pide la INCORRECTA. La entidad no puede instrumentar la contratación de personal a través del contrato de servicios.
+t: Personal: no, por servicios.
+@of-02-003
+r: El recurso especial en la AGE lo resuelve el Tribunal Administrativo Central de Recursos Contractuales (TACRC).
+t: AGE: TACRC.
+@pr-12-010
+r: Se pide la INCORRECTA. La concesión de servicios no puede tener por objeto servicios que impliquen ejercicio de autoridad: ni siquiera excepcionalmente.
+r: Es cierto que solo la celebran poderes adjudicadores y que el concesionario asume el riesgo operacional.
+t: Autoridad pública: nunca se concede.
+@pr-13-017
+r: Se pide la INCORRECTA. El TACRC está adscrito al Ministerio de Hacienda, no al de Justicia.
+t: TACRC: Hacienda.
+@pr-13-018
+r: Se pide la INCORRECTA. No es obligatorio que todos los vocales sean licenciados en Derecho: lo exige el presidente.
+r: Sí: nombrados por el Gobierno a propuesta de Hacienda y Justicia, por seis años sin prórroga.
+t: Presidente: Derecho. Vocales: no todos.
+@pr-14-008
+r: Los contratos basados en un acuerdo marco se perfeccionan con la adjudicación (art. 36.3).
+t: Basados: perfección en adjudicación.
+@pr-14-014
+r: Explotar una cafetería con riesgo para el contratista es una concesión de servicios (art. 15).
+t: Explotas, arriesgas: concesión.
+@pr-22-016
+r: Los contratos de poderes adjudicadores se perfeccionan con la formalización en documento administrativo (art. 36.1).
+t: Regla: formalización. Excepción: basados y específicos, adjudicación.
+@pr-22-024
+r: Gestionar y explotar un servicio asumiendo el riesgo operacional es una concesión de servicios.
+t: Concesión de servicios.
+@pr-22-025
+r: La concesión de servicios la celebran solo los entes que son poderes adjudicadores.
+t: Poder adjudicador.
+@pr-22-031
+r: La contraprestación es el derecho a explotar el servicio, que puede ir acompañado del derecho a un precio.
+t: Explotar, y a veces precio.
+@pr-23-002
+r: El expediente se inicia motivando la necesidad del contrato.
+t: Primero, necesidad.
+@pr-23-003
+r: El documento descriptivo es del diálogo competitivo, no del abierto. En el abierto hay pliegos.
+t: Descriptivo: diálogo competitivo.
+@pr-23-004
+r: En un contrato con lotes y valor estimado de 500.000 deben justificarse las condiciones especiales de ejecución. La división en lotes y el informe de insuficiencia de medios no son la respuesta correcta aquí.
+t: Justifica criterios y condiciones especiales.
+@pr-24-002
+r: En la concesión de servicios, el derecho de explotación implica la transferencia del riesgo operacional al concesionario.
+t: Explotar es asumir el riesgo.
+@pr-24-015
+r: Los contratos basados en un acuerdo marco se perfeccionan con su adjudicación.
+t: Basados: adjudicación.
+@pr-24-028
+r: Los vocales del TACRC tienen nombramiento de seis años, sin prórroga.
+t: Seis, sin prórroga.
+@pr-25-012
+r: Este contrato es basado en un acuerdo marco y se perfecciona con su adjudicación.
+t: Basados: adjudicación.
+@pr-26-007
+r: AGE, abierto, valor estimado de 70.000: no es SARA. Anuncio en perfil y BOE.
+t: AGE no SARA: perfil y BOE.
+@pr-26-008
+r: Una Comunidad Autónoma, 170.000: por debajo de 216.000 no es SARA. Solo perfil de contratante.
+r: Cifra justa: «igual o superior a 216.000» sería SARA.
+t: Autonómico o local no SARA: solo perfil.
+@pr-26-009
+r: Servicio de un OOAA estatal con 140.000: SARA (igual o superior a 140.000). Anuncio en perfil, BOE y DOUE.
+r: Cifra justa: 140.000 justos SÍ entra.
+t: AGE y 140.000 o más: tres sitios.
+@pr-26-010
+r: Obras de 5.500.000 de un Ayuntamiento: SARA (por encima de 5.404.000). Se publica en perfil y DOUE, no en BOE porque no es AGE.
+t: SARA no AGE: perfil y DOUE.
+@pr-26-014
+r: En el abierto, la oferta lleva una declaración responsable con el formulario del DEUC.
+t: DEUC con la oferta.
+@pr-26-015
+r: Los requisitos concurren al final del plazo de presentación de ofertas y subsisten hasta la perfección del contrato.
+t: Final de ofertas, perfección.
+@pr-27-018
+r: Los contratos basados en acuerdo marco y los específicos en sistema dinámico se perfeccionan con su adjudicación.
+t: Basados y específicos: adjudicación.
+@pr-27-025
+r: En los basados en un acuerdo marco con nueva licitación, los pliegos se sustituyen por el documento de licitación.
+t: Documento de licitación: en el marco.
+@pr-27-026
+r: En el expediente de servicios hay que justificar la insuficiencia de medios (art. 116.4.f).
+t: Servicios: insuficiencia de medios.
