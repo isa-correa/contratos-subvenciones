@@ -1,0 +1,213 @@
+{
+ "au-11-003": {
+  "razona": [
+   "Las prescripciones técnicas solo pueden citar una fabricación, procedencia o procedimiento de forma excepcional, si no es posible describir el objeto con precisión, y con la mención «o equivalente»."
+  ],
+  "truco": [
+   "Marca: excepción, y «o equivalente»."
+  ]
+ },
+ "au-11-009": {
+  "razona": [
+   "Los pliegos de prescripciones técnicas particulares los aprueba el órgano de contratación."
+  ],
+  "truco": [
+   "Particulares: órgano. Generales: Consejo de Ministros."
+  ]
+ },
+ "au-12-016": {
+  "razona": [
+   "La subasta electrónica no es un procedimiento, sino una fase: puede desarrollarse en varias fases sucesivas.",
+   "Se puede basar en precios o en nuevos valores de otros elementos, no solo en precios."
+  ],
+  "truco": [
+   "Subasta: fase electrónica repetible."
+  ]
+ },
+ "au-22-007": {
+  "razona": [
+   "La Administración concede los servicios de su titularidad o competencia que se puedan explotar económicamente por particulares."
+  ],
+  "truco": [
+   "Concesión: titularidad pública y explotable."
+  ]
+ },
+ "au-22-008": {
+  "razona": [
+   "Los servicios que implican autoridad inherente a los poderes públicos no se conceden en ningún caso."
+  ],
+  "truco": [
+   "Autoridad pública: nunca."
+  ]
+ },
+ "au-22-009": {
+  "razona": [
+   "El estudio de viabilidad es vinculante solo si concluye que el proyecto es inviable."
+  ],
+  "truco": [
+   "Inviable: obliga. Viable: no obliga."
+  ]
+ },
+ "au-22-011": {
+  "razona": [
+   "Se pide lo que NO es causa. El rescate es causa de resolución cuando la Administración asume el servicio por gestión directa, no por gestión indirecta."
+  ],
+  "truco": [
+   "Rescate: para gestionar directamente."
+  ]
+ },
+ "au-22-012": {
+  "razona": [
+   "En la concesión de servicios, la demora de la Administración en la contraprestación es causa de resolución si supera seis meses.",
+   "Cifra justa: «superior a seis meses»: seis justos no basta."
+  ],
+  "truco": [
+   "Seis meses."
+  ]
+ },
+ "au-23-001": {
+  "razona": [
+   "En el arrendamiento, el mantenimiento del objeto corre a cargo del arrendador o empresario."
+  ],
+  "truco": [
+   "El arrendador mantiene."
+  ]
+ },
+ "of-04-015": {
+  "razona": [
+   "Los pliegos de prescripciones técnicas generales de la AGE los aprueba el Consejo de Ministros, previo informe de la Junta Consultiva y a propuesta del ministro competente."
+  ],
+  "truco": [
+   "Generales: Consejo de Ministros."
+  ]
+ },
+ "of-07-004": {
+  "razona": [
+   "El estudio de viabilidad precede al expediente en la concesión de servicios."
+  ],
+  "truco": [
+   "Concesión de servicios: estudio previo."
+  ]
+ },
+ "pr-23-019": {
+  "razona": [
+   "Los pliegos de prescripciones técnicas generales los aprueba el Consejo de Ministros, previo informe de la Junta Consultiva."
+  ],
+  "truco": [
+   "Generales: Consejo de Ministros."
+  ]
+ },
+ "pr-23-020": {
+  "razona": [
+   "Citar una marca solo se admite si no es posible describir el objeto con precisión, y con «o equivalente»."
+  ],
+  "truco": [
+   "Marca solo si no se puede describir."
+  ]
+ },
+ "pr-26-017": {
+  "razona": [
+   "La subasta electrónica solo puede celebrarse si todos los criterios de adjudicación son evaluables mediante fórmulas."
+  ],
+  "truco": [
+   "Subasta: todo por fórmula."
+  ]
+ },
+ "pr-29-006": {
+  "razona": [
+   "La adjudicación se publica en el perfil en quince días, que son naturales por defecto."
+  ],
+  "truco": [
+   "15 naturales."
+  ]
+ },
+ "pr-38-011": {
+  "razona": [
+   "La adjudicación se publica en el perfil de contratante dentro de quince días."
+  ],
+  "truco": [
+   "Publicar adjudicación: 15 días."
+  ]
+ },
+ "pr-43-004": {
+  "razona": [
+   "Para reclamaciones del contratista contra la Administración por incumplimiento, el dictamen del Consejo de Estado es preceptivo desde 50.000 euros.",
+   "Cifra justa: «50.000 euros o más»: 50.000 justos sí."
+  ],
+  "truco": [
+   "Dictamen en reclamaciones: 50.000."
+  ]
+ },
+ "pr-51-001": {
+  "razona": [
+   "El mantenimiento de lo arrendado corresponde al arrendador, haya o no canon específico."
+  ],
+  "truco": [
+   "Arrendador, siempre."
+  ]
+ },
+ "pr-51-002": {
+  "razona": [
+   "En los contratos de fabricación se aplican normas del de obras, salvo publicidad y procedimiento de adjudicación, que siguen las del suministro."
+  ],
+  "truco": [
+   "Fabricación: obras en ejecución, suministro en licitación."
+  ]
+ },
+ "pr-53-008": {
+  "razona": [
+   "El pliego del contrato de fabricación puede aplicar normas de obras, salvo las de publicidad y procedimiento de adjudicación."
+  ],
+  "truco": [
+   "Obras, salvo publicidad y adjudicación."
+  ]
+ },
+ "pr-62-043": {
+  "razona": [
+   "Se pide lo que NO es causa. Una demora de cuatro meses no resuelve: la concesión de servicios exige más de seis."
+  ],
+  "truco": [
+   "Demora en contraprestación: más de seis meses."
+  ]
+ },
+ "pr-62-044": {
+  "razona": [
+   "En los arrendamientos de bienes muebles, el mantenimiento lo asume el arrendador o empresario."
+  ],
+  "truco": [
+   "Arrendador."
+  ]
+ },
+ "pr-62-047": {
+  "razona": [
+   "En los contratos de fabricación se aplican las normas de obras, salvo publicidad y procedimiento de adjudicación, que son los del suministro."
+  ],
+  "truco": [
+   "Adjudicas como suministro."
+  ]
+ },
+ "vo-04-019": {
+  "razona": [
+   "Los pliegos técnicos generales de la AGE los aprueba el Consejo de Ministros, previo informe de la Junta Consultiva y a propuesta del ministro competente."
+  ],
+  "truco": [
+   "Generales: Consejo de Ministros."
+  ]
+ },
+ "vo-04-020": {
+  "razona": [
+   "Solo se cita una fabricación concreta si no es posible describir bien el objeto, y con «o equivalente»."
+  ],
+  "truco": [
+   "Marca: excepción."
+  ]
+ },
+ "vo-04-021": {
+  "razona": [
+   "Los pliegos de prescripciones técnicas particulares los aprueba el órgano de contratación antes de autorizar el gasto o junto con ella."
+  ],
+  "truco": [
+   "Antes del gasto, o a la vez."
+  ]
+ }
+}

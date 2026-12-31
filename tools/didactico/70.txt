@@ -1,0 +1,121 @@
+# Lote 70: capacidad, UTE, prohibiciones, lotes, precio, revisión de precios y valor estimado (reescrito a mano)
+@pr-13-023
+r: En los contratos de obras, las facultades del responsable del contrato las ejerce el director facultativo.
+r: Designar responsable es obligatorio (salvo excepciones), puede ser persona física o jurídica, y no contrata en nombre de la entidad.
+t: Obras: el responsable es el director facultativo.
+@pr-13-027
+r: Una persona jurídica solo puede adjudicarse contratos cuyas prestaciones entren en sus fines o su ámbito de actividad según sus estatutos. No hay excepciones.
+t: Objeto social: sin excepción.
+@pr-13-028
+r: Una empresa de fuera de la UE debe acreditar con informe que su Estado admite empresas españolas en forma sustancialmente análoga.
+t: Reciprocidad.
+@pr-13-029
+r: Se pide la INCORRECTA. No hay que formalizar la UTE en escritura para licitar: solo si se adjudica el contrato a su favor.
+t: UTE: escritura solo si gana.
+@pr-13-032
+r: Si la sentencia penal no fija la duración, la prohibición dura hasta cinco años. En los demás casos, hasta tres.
+t: Sentencia penal: cinco. Resto: tres.
+@pr-21-001
+r: Capacidad de obrar: las empresas de la UE y del EEE no necesitan informe de la Misión Diplomática. Solo la japonesa.
+t: Informe diplomático: solo fuera de UE y EEE.
+@pr-21-003
+r: Los documentos de solvencia los determina el órgano de contratación de entre los de los arts. 87 a 91.
+r: Cifra justa: la clasificación solo es obligatoria en obras (500.000 o más), no en servicios.
+t: Órgano de contratación elige.
+@pr-21-004
+r: Se pueden admitir otros medios de prueba si el contrato no es SARA. Una AAI (no AGE) tiene umbral de 216.000, y 200.000 no llega.
+r: Cifra justa: 216.000 justos ya sería SARA.
+t: Umbral AGE 140.000. Resto 216.000.
+@pr-21-013
+r: Con dos lotes, las normas de procedimiento y publicidad se aplican según el valor total: 300.000.
+t: Lotes: se suma todo para el procedimiento. Solvencia y garantía, por lote.
+@pr-21-014
+r: Si se admite oferta a más de un lote, no se puede limitar el número de lotes adjudicables sin limitar antes los que puede ofertar.
+t: Límite de ofertas, no de adjudicación.
+@pr-21-016
+r: Aunque haya motivos para no dividir en lotes, esa decisión no cabe en la concesión de obras.
+t: Concesión de obras: lotes obligatorios en ese supuesto.
+@pr-21-022
+r: Se pide la INCORRECTA. No se acuerda pago aplazado porque la ejecución empiece antes de saber el precio: el pago aplazado se admite en arrendamiento financiero o con opción de compra.
+t: Pago aplazado: arrendamiento financiero.
+@pr-21-023
+r: En la revisión periódica y predeterminada, la fórmula es invariable durante la vigencia del contrato.
+t: Fórmula fija.
+@pr-21-024
+r: En concesión de servicios, la revisión puede aplicarse transcurrido un año desde la formalización, sin necesidad de haber ejecutado el 20 %.
+t: Concesión de servicios: un año.
+@pr-22-006
+r: La UTE solo necesita escritura pública si se le adjudica el contrato.
+t: Escritura: si gana.
+@pr-22-008
+r: Se pide la INCORRECTA. La UTE dura, al menos, lo que el contrato hasta su extinción: no se extingue por terminar la ejecución.
+r: Sí son ciertos la solidaridad, el representante único y la exclusión si cambia la composición.
+t: UTE: al menos tanto como el contrato.
+@pr-22-027
+r: En contratos de este tipo hay que prever lotes, salvo motivos válidos justificados en el expediente.
+t: Lotes, salvo justificación.
+@pr-22-028
+r: Revisión de precios en concesiones: tras un año, sin necesidad de ejecutar el 20 %.
+t: Un año, no el 20 %.
+@pr-22-035
+r: El pago aplazado se admite en el arrendamiento financiero o con opción de compra (el contrato de Loterías es de arrendamiento con opción de compra).
+t: Aplazado: arrendamiento con opción.
+@pr-24-016
+r: Una UTE solo formaliza su constitución en escritura cuando se le adjudica el contrato.
+t: UTE: escritura, si ganas.
+@pr-24-023
+r: Las personas jurídicas solo adjudican contratos de su objeto social.
+t: Objeto social.
+@pr-24-024
+r: El responsable del contrato supervisa la ejecución y adopta las decisiones necesarias para la correcta realización de la prestación.
+t: Responsable: supervisa y decide en ejecución.
+@pr-24-027
+r: La clasificación tiene vigencia indefinida mientras se mantengan las condiciones en que se concedió.
+t: Clasificación: indefinida, si se mantienen condiciones.
+@pr-24-029
+r: Si la sentencia penal no fija la duración de la prohibición, no puede exceder de cinco años desde la condena.
+t: Cinco.
+@pr-27-005
+r: En las obras, el responsable del contrato es el director facultativo.
+t: Director facultativo.
+@pr-27-016
+r: Los documentos de solvencia los determina el órgano de contratación.
+t: Órgano, no mesa.
+@pr-27-021
+r: Una persona jurídica española acredita su capacidad con la escritura o documento de constitución inscrito en el registro público que corresponda.
+t: Capacidad: escritura inscrita.
+@pr-28-024
+r: En la revisión de precios quedan excluidos el primer 20 % ejecutado y lo ejecutado durante el primer año desde la formalización.
+r: Cifra justa: es el primer 20 % y el primer año, ambos.
+t: 20 % y un año.
+@pr-61-006
+r: La clasificación obtenida en una Comunidad Autónoma tiene eficacia general frente a todos los órganos de contratación.
+t: Clasificación autonómica: vale en toda España.
+@pr-64-007
+r: Con precios unitarios, valor estimado sin IVA incluyendo opciones: 160.000 entre 200 son 800 euros; 40 equipos más son 32.000. Total 192.000.
+t: Unitario por cantidad. Las opciones suman.
+@pr-64-008
+r: Con IVA, 121.000 son 100.000 sin IVA. Con una prórroga de un año más, el valor estimado es 200.000.
+t: Quita el IVA y suma las prórrogas.
+@pr-64-009
+r: El plazo de garantía no multiplica el valor estimado: 10.000.000. Solo cuentan prórrogas, opciones, primas y modificaciones previstas.
+t: Garantía no suma.
+@pr-64-010
+r: En concesión de obras el máximo es 40 años. 600.000 anuales por 40 años son 24.000.000.
+r: Cifra justa: máximo de 40 años, el tope incluido.
+t: Concesión de obras: 40 años por cifra anual.
+@pr-65-005
+r: El valor estimado de 70.000 es el importe sin IVA y con las prórrogas.
+t: VE: sin IVA, con prórrogas.
+@pr-65-006
+r: Las personas jurídicas solo pueden adjudicarse contratos de su objeto social.
+t: Objeto social.
+@pr-66-068
+r: Si la sentencia penal no fija duración, la prohibición no puede exceder de cinco años desde la condena.
+t: Cinco.
+@pr-67-001
+r: Para requerimientos de documentos con especial dificultad, el plazo es de diez días, ampliable hasta cinco más.
+t: Diez más cinco.
+@pr-67-002
+r: Si no subsana, se le tendrá por desistido de su petición.
+t: No subsana: desistido.

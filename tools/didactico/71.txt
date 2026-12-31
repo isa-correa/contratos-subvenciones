@@ -1,0 +1,82 @@
+# Lote 71: pliegos técnicos, subasta electrónica, concesión de servicios, arrendamiento y fabricación (reescrito a mano)
+@au-11-003
+r: Las prescripciones técnicas solo pueden citar una fabricación, procedencia o procedimiento de forma excepcional, si no es posible describir el objeto con precisión, y con la mención «o equivalente».
+t: Marca: excepción, y «o equivalente».
+@au-11-009
+r: Los pliegos de prescripciones técnicas particulares los aprueba el órgano de contratación.
+t: Particulares: órgano. Generales: Consejo de Ministros.
+@au-12-016
+r: La subasta electrónica no es un procedimiento, sino una fase: puede desarrollarse en varias fases sucesivas.
+r: Se puede basar en precios o en nuevos valores de otros elementos, no solo en precios.
+t: Subasta: fase electrónica repetible.
+@au-22-007
+r: La Administración concede los servicios de su titularidad o competencia que se puedan explotar económicamente por particulares.
+t: Concesión: titularidad pública y explotable.
+@au-22-008
+r: Los servicios que implican autoridad inherente a los poderes públicos no se conceden en ningún caso.
+t: Autoridad pública: nunca.
+@au-22-009
+r: El estudio de viabilidad es vinculante solo si concluye que el proyecto es inviable.
+t: Inviable: obliga. Viable: no obliga.
+@au-22-011
+r: Se pide lo que NO es causa. El rescate es causa de resolución cuando la Administración asume el servicio por gestión directa, no por gestión indirecta.
+t: Rescate: para gestionar directamente.
+@au-22-012
+r: En la concesión de servicios, la demora de la Administración en la contraprestación es causa de resolución si supera seis meses.
+r: Cifra justa: «superior a seis meses»: seis justos no basta.
+t: Seis meses.
+@au-23-001
+r: En el arrendamiento, el mantenimiento del objeto corre a cargo del arrendador o empresario.
+t: El arrendador mantiene.
+@of-04-015
+r: Los pliegos de prescripciones técnicas generales de la AGE los aprueba el Consejo de Ministros, previo informe de la Junta Consultiva y a propuesta del ministro competente.
+t: Generales: Consejo de Ministros.
+@of-07-004
+r: El estudio de viabilidad precede al expediente en la concesión de servicios.
+t: Concesión de servicios: estudio previo.
+@pr-23-019
+r: Los pliegos de prescripciones técnicas generales los aprueba el Consejo de Ministros, previo informe de la Junta Consultiva.
+t: Generales: Consejo de Ministros.
+@pr-23-020
+r: Citar una marca solo se admite si no es posible describir el objeto con precisión, y con «o equivalente».
+t: Marca solo si no se puede describir.
+@pr-26-017
+r: La subasta electrónica solo puede celebrarse si todos los criterios de adjudicación son evaluables mediante fórmulas.
+t: Subasta: todo por fórmula.
+@pr-29-006
+r: La adjudicación se publica en el perfil en quince días, que son naturales por defecto.
+t: 15 naturales.
+@pr-38-011
+r: La adjudicación se publica en el perfil de contratante dentro de quince días.
+t: Publicar adjudicación: 15 días.
+@pr-43-004
+r: Para reclamaciones del contratista contra la Administración por incumplimiento, el dictamen del Consejo de Estado es preceptivo desde 50.000 euros.
+r: Cifra justa: «50.000 euros o más»: 50.000 justos sí.
+t: Dictamen en reclamaciones: 50.000.
+@pr-51-001
+r: El mantenimiento de lo arrendado corresponde al arrendador, haya o no canon específico.
+t: Arrendador, siempre.
+@pr-51-002
+r: En los contratos de fabricación se aplican normas del de obras, salvo publicidad y procedimiento de adjudicación, que siguen las del suministro.
+t: Fabricación: obras en ejecución, suministro en licitación.
+@pr-53-008
+r: El pliego del contrato de fabricación puede aplicar normas de obras, salvo las de publicidad y procedimiento de adjudicación.
+t: Obras, salvo publicidad y adjudicación.
+@pr-62-043
+r: Se pide lo que NO es causa. Una demora de cuatro meses no resuelve: la concesión de servicios exige más de seis.
+t: Demora en contraprestación: más de seis meses.
+@pr-62-044
+r: En los arrendamientos de bienes muebles, el mantenimiento lo asume el arrendador o empresario.
+t: Arrendador.
+@pr-62-047
+r: En los contratos de fabricación se aplican las normas de obras, salvo publicidad y procedimiento de adjudicación, que son los del suministro.
+t: Adjudicas como suministro.
+@vo-04-019
+r: Los pliegos técnicos generales de la AGE los aprueba el Consejo de Ministros, previo informe de la Junta Consultiva y a propuesta del ministro competente.
+t: Generales: Consejo de Ministros.
+@vo-04-020
+r: Solo se cita una fabricación concreta si no es posible describir bien el objeto, y con «o equivalente».
+t: Marca: excepción.
+@vo-04-021
+r: Los pliegos de prescripciones técnicas particulares los aprueba el órgano de contratación antes de autorizar el gasto o junto con ella.
+t: Antes del gasto, o a la vez.
