@@ -1,0 +1,92 @@
+# Lote 64: variantes, criterios, suministro, jurisdicción, contrato mixto y obra (reescrito a mano)
+@au-12-015
+r: Una variante no puede rechazarse solo porque, de elegirse, el contrato pase a ser de servicios en vez de suministro (o al revés).
+r: Las variantes no se limitan a suministros y servicios, ni al precio como único criterio. Se indican en el anuncio de licitación, no en el de adjudicación.
+t: Variante: no se rechaza por cambiar de tipo de contrato.
+@au-12-019
+r: Las variantes solo se toman en cuenta si los pliegos las prevén y la adjudicación usa criterios distintos del precio.
+t: Solo precio: no hay variantes.
+@au-23-002
+r: El contratista entrega los bienes en el tiempo y lugar fijados en el contrato, y según prescripciones técnicas y cláusulas administrativas.
+t: Entrega: lo que dice el contrato.
+@au-23-003
+r: El adjudicatario no se indemniza por pérdidas o averías antes de entregar, salvo que la Administración hubiera incurrido en mora al recibirlos.
+t: Pérdida antes de entrega: la soportas tú, salvo mora de la Administración.
+@au-23-004
+r: Si la recepción formal es posterior a la entrega, la Administración custodia los bienes durante ese intervalo.
+t: Entregado y no recibido: custodia de la Administración.
+@au-23-005
+r: Recibidos los perecederos, la Administración responde de su gestión, uso o caducidad, sin perjuicio de la responsabilidad del suministrador por vicios ocultos.
+t: Recibido: tuyo; vicios ocultos: del proveedor.
+@au-23-006
+r: Entregar y transportar al lugar convenido corre a cargo del contratista, salvo pacto en contrario.
+t: Entrega y transporte: del contratista, salvo pacto.
+@of-07-002
+r: Los gastos de entrega y transporte corren a cargo del contratista, salvo pacto en contrario.
+t: Contratista, salvo pacto.
+@of-07-012
+r: Los gastos de entrega y transporte son del contratista, salvo pacto en contrario.
+t: Del contratista.
+@pr-12-007
+r: Pueden contratarse separadamente partes de una obra completa susceptibles de utilización independiente (art. 13.3).
+r: Contratar juntos proyecto y obra no es mixto: es un supuesto especial. Y obra tiene por objeto bien inmueble, no mueble.
+t: Obra: partes independientes, contratos separados.
+@pr-12-019
+r: Una fundación del sector público es poder adjudicador sin ser Administración. Su adjudicación va al contencioso y su extinción al orden civil.
+t: Adjudicación al contencioso; extinción de poder adjudicador que no es Administración al civil.
+@pr-13-001
+r: Los contratos pueden incluir los pactos que se quieran con el límite del interés público, el ordenamiento y los principios de buena administración.
+r: El principio de igualdad en la asunción de riesgos no es uno de esos límites.
+t: Límites: interés público, ordenamiento y buena administración.
+@pr-13-002
+r: Se pide lo que NO se exige. No hay requisito de que la diferencia entre valores no pase del 20 %.
+r: Sí se exige que sean distintas clases, vinculadas y con complementariedad como unidad funcional.
+t: En el mixto no hay umbral del 20 %.
+@pr-14-007
+r: Contrato de arrendamiento de mobiliario de una Administración: contencioso-administrativo para adjudicación y efectos.
+t: Contrato administrativo: todo al contencioso.
+@pr-14-017
+r: Ejecutar accesos al recinto es obra. No hay explotación ni riesgo operacional que la haga concesión.
+t: Hacer físicamente: obra.
+@pr-21-020
+r: Los gastos generales de estructura entran tanto en el PBL como en el valor estimado.
+r: El IVA solo entra en el PBL. Las prórrogas y modificaciones previstas solo cuentan en el valor estimado.
+t: PBL y VE comparten costes. El IVA es del PBL; prórrogas y modificaciones, del VE.
+@pr-21-021
+r: El precio de adjudicación puede ser igual o inferior al PBL, nunca superior.
+r: Cifra justa: igual al PBL sí cabe.
+t: Adjudicar: ≤ PBL.
+@pr-22-005
+r: Sin otros conceptos, el valor estimado (sin IVA) es 4.000.000 y el PBL con IVA, 4.840.000 (21 %).
+t: PBL lleva IVA. VE no.
+@pr-22-021
+r: Loterías (entidad pública empresarial) es poder adjudicador sin ser Administración: la adjudicación va al contencioso y la extinción al orden civil.
+t: Adjudicación: contencioso. Extinción de privados: civil.
+@pr-24-018
+r: Los efectos y la extinción de contratos de entes que no son poderes adjudicadores son del orden civil.
+t: No poder adjudicador: civil.
+@pr-24-020
+r: Se pide lo incorrecto. La obra tiene por objeto un bien inmueble, no un bien mueble.
+t: Obra: inmueble.
+@pr-25-020
+r: La preparación y adjudicación de un contrato privado de una Administración van al contencioso-administrativo.
+t: Preparación y adjudicación: contencioso.
+@pr-26-016
+r: Con variantes autorizadas, no se puede rechazar una variante solo porque su elección lleve a un contrato de servicios en lugar de suministro.
+t: Variante: no se rechaza por cambiar de tipo.
+@pr-26-019
+r: La mejor relación calidad-precio se evalúa con criterios económicos y cualitativos.
+t: Economía y calidad.
+@pr-26-021
+r: Reducir el plazo de entrega es un criterio cualitativo evaluable por fórmula (2 puntos por día, con tope).
+t: Fórmula matemática: automático.
+@pr-26-022
+r: Valorar diseño, armonía y estética exige un juicio, así que es cualitativo sujeto a juicio de valor.
+t: Opinión técnica: juicio de valor.
+@pr-26-024
+r: Si por razones objetivas no se pueden ponderar los criterios, se enumeran por orden decreciente de importancia.
+r: No son ciertas las otras: el 51 % de juicio de valor no es la regla general, las fórmulas no se valoran antes, y el comité de tres expertos no se exige en todo caso.
+t: Sin ponderar: orden decreciente.
+@pr-27-002
+r: El orden civil conoce de los efectos y la extinción de los contratos de entidades que no son poderes adjudicadores.
+t: No poder adjudicador: civil.

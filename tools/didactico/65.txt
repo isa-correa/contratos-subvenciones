@@ -1,0 +1,75 @@
+# Lote 65: criterios, medidas cautelares, prohibiciones, sistema dinámico, plazos de suministros armonizados (reescrito a mano)
+@au-05-020
+r: El órgano que resuelve el recurso especial decide sobre las medidas cautelares solicitadas, de forma motivada, en cinco días hábiles.
+r: Sí cabe contra contratos administrativos especiales, también con urgencia, y el presidente del TACRC no tiene 5 años.
+t: Cautelares: cinco hábiles.
+@pr-13-019
+r: Pides suspensión cautelar con el recurso: el órgano decide de forma motivada en cinco días hábiles.
+t: Cinco hábiles.
+@pr-13-031
+r: Cuota del 2 % de discapacidad y plan de igualdad se exigen a partir de 50 trabajadores.
+r: Cifra justa: «50 o más»: con 50 justos ya se exige.
+t: 50 trabajadores: ambas.
+@pr-14-016
+r: En una concesión, el concesionario cobra de los ingresos del servicio asumiendo el riesgo operacional de demanda, de suministro o ambos.
+t: Cobrar de la explotación: asumir riesgo.
+@pr-26-020
+r: Los criterios cualitativos pueden valorarse con fórmulas o con juicio de valor.
+r: Los económicos son siempre por fórmula, nunca por juicio de valor.
+t: Cualitativo: fórmula o juicio. Económico: fórmula.
+@pr-26-023
+r: Con un único criterio, puedes usar el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida.
+t: Único criterio: precio o coste.
+@pr-27-010
+r: En la concesión de obras, el riesgo operacional abarca el de demanda o el de suministro, o ambos.
+t: Concesionario: riesgo.
+@pr-27-012
+r: Haber solicitado la declaración de concurso voluntario es prohibición de contratar.
+r: No lo es cualquier delito, y la falta de formalización imputable a la Administración no es del contratista.
+t: Concurso voluntario solicitado: prohibición.
+@pr-28-015
+r: La interposición del recurso especial no suspende automáticamente. Solo cabe pedir la suspensión como medida cautelar.
+r: Distinto es el efecto que sí produce el recurso contra la adjudicación.
+t: Recurso especial: sin suspensión automática.
+@pr-28-021
+r: Con un único criterio puede usarse el precio o un criterio relacionado con los costes, como el ciclo de vida. No vale cualquiera.
+t: Único criterio: precio o costes.
+@pr-30-007
+r: Suministro de 180.000 de un OOAA estatal: es SARA (igual o superior a 140.000). Plazo de 35 días, menos 5 por presentación electrónica: 30.
+r: Cifra justa: 140.000 justos entra.
+t: SARA: 35 menos 5 si es electrónico.
+@pr-33-001
+r: Suministro de 130.000 de un Ministerio: no es SARA (inferior a 140.000). Plazo normal 15 días; con urgencia la mitad: 8.
+r: Cifra justa: 140.000 sí sería SARA.
+t: No SARA: 15, y urgente 8.
+@pr-36-002
+r: Suministro de 280.000 de un Ministerio: SARA (por encima de 140.000). Plazo 35 días menos 5 por electrónico: 30.
+t: SARA y electrónico: 30.
+@pr-47-007
+r: Un sistema dinámico de adquisición sirve para obras, servicios y suministros de uso corriente y generalmente disponibles en el mercado.
+t: Usos corrientes: sistema dinámico.
+@pr-47-008
+r: La duración del sistema dinámico está limitada y determinada en los pliegos. La ley no fija un plazo máximo.
+t: Lo marca el pliego.
+@pr-61-019
+r: La interposición del recurso especial no suspende el procedimiento. Solo puede pedirse la suspensión como medida cautelar.
+t: Recurso: no suspende por sí solo.
+@pr-65-015
+r: Un sistema dinámico es totalmente electrónico, de duración limitada y fijada en los pliegos, y abierto durante toda su vigencia.
+t: Abierto hasta su fin.
+@pr-66-053
+r: El umbral SARA de suministros para una Comunidad Autónoma es 216.000, igual o superior.
+r: Cifra justa: 216.000 justos entra. 140.000 solo para la AGE.
+t: Autonomía y local: 216.000.
+@pr-67-006
+r: Sin plazo propio, el máximo para resolver es tres meses desde que la solicitud entra en el registro de la AGE: del 16 de septiembre al 16 de diciembre.
+t: Tres meses de fecha a fecha.
+@pr-67-023
+r: Doña Amalia acudió por un asunto propio, no como empleada pública, así que podía elegir entre papel y electrónico.
+t: Particular: elige. Empleado en su condición: electrónico.
+@pr-69-012
+r: El representante solo está obligado si lo está el representado, y una persona física no lo está.
+t: Representante: sigue al representado.
+@pr-69-019
+r: Los empleados públicos están obligados a relacionarse electrónicamente en lo que hagan por razón de su condición de empleado.
+t: Empleado, electrónico.

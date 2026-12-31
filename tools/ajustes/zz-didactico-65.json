@@ -1,0 +1,186 @@
+{
+ "au-05-020": {
+  "razona": [
+   "El órgano que resuelve el recurso especial decide sobre las medidas cautelares solicitadas, de forma motivada, en cinco días hábiles.",
+   "Sí cabe contra contratos administrativos especiales, también con urgencia, y el presidente del TACRC no tiene 5 años."
+  ],
+  "truco": [
+   "Cautelares: cinco hábiles."
+  ]
+ },
+ "pr-13-019": {
+  "razona": [
+   "Pides suspensión cautelar con el recurso: el órgano decide de forma motivada en cinco días hábiles."
+  ],
+  "truco": [
+   "Cinco hábiles."
+  ]
+ },
+ "pr-13-031": {
+  "razona": [
+   "Cuota del 2 % de discapacidad y plan de igualdad se exigen a partir de 50 trabajadores.",
+   "Cifra justa: «50 o más»: con 50 justos ya se exige."
+  ],
+  "truco": [
+   "50 trabajadores: ambas."
+  ]
+ },
+ "pr-14-016": {
+  "razona": [
+   "En una concesión, el concesionario cobra de los ingresos del servicio asumiendo el riesgo operacional de demanda, de suministro o ambos."
+  ],
+  "truco": [
+   "Cobrar de la explotación: asumir riesgo."
+  ]
+ },
+ "pr-26-020": {
+  "razona": [
+   "Los criterios cualitativos pueden valorarse con fórmulas o con juicio de valor.",
+   "Los económicos son siempre por fórmula, nunca por juicio de valor."
+  ],
+  "truco": [
+   "Cualitativo: fórmula o juicio. Económico: fórmula."
+  ]
+ },
+ "pr-26-023": {
+  "razona": [
+   "Con un único criterio, puedes usar el precio o un criterio basado en la rentabilidad, como el coste del ciclo de vida."
+  ],
+  "truco": [
+   "Único criterio: precio o coste."
+  ]
+ },
+ "pr-27-010": {
+  "razona": [
+   "En la concesión de obras, el riesgo operacional abarca el de demanda o el de suministro, o ambos."
+  ],
+  "truco": [
+   "Concesionario: riesgo."
+  ]
+ },
+ "pr-27-012": {
+  "razona": [
+   "Haber solicitado la declaración de concurso voluntario es prohibición de contratar.",
+   "No lo es cualquier delito, y la falta de formalización imputable a la Administración no es del contratista."
+  ],
+  "truco": [
+   "Concurso voluntario solicitado: prohibición."
+  ]
+ },
+ "pr-28-015": {
+  "razona": [
+   "La interposición del recurso especial no suspende automáticamente. Solo cabe pedir la suspensión como medida cautelar.",
+   "Distinto es el efecto que sí produce el recurso contra la adjudicación."
+  ],
+  "truco": [
+   "Recurso especial: sin suspensión automática."
+  ]
+ },
+ "pr-28-021": {
+  "razona": [
+   "Con un único criterio puede usarse el precio o un criterio relacionado con los costes, como el ciclo de vida. No vale cualquiera."
+  ],
+  "truco": [
+   "Único criterio: precio o costes."
+  ]
+ },
+ "pr-30-007": {
+  "razona": [
+   "Suministro de 180.000 de un OOAA estatal: es SARA (igual o superior a 140.000). Plazo de 35 días, menos 5 por presentación electrónica: 30.",
+   "Cifra justa: 140.000 justos entra."
+  ],
+  "truco": [
+   "SARA: 35 menos 5 si es electrónico."
+  ]
+ },
+ "pr-33-001": {
+  "razona": [
+   "Suministro de 130.000 de un Ministerio: no es SARA (inferior a 140.000). Plazo normal 15 días; con urgencia la mitad: 8.",
+   "Cifra justa: 140.000 sí sería SARA."
+  ],
+  "truco": [
+   "No SARA: 15, y urgente 8."
+  ]
+ },
+ "pr-36-002": {
+  "razona": [
+   "Suministro de 280.000 de un Ministerio: SARA (por encima de 140.000). Plazo 35 días menos 5 por electrónico: 30."
+  ],
+  "truco": [
+   "SARA y electrónico: 30."
+  ]
+ },
+ "pr-47-007": {
+  "razona": [
+   "Un sistema dinámico de adquisición sirve para obras, servicios y suministros de uso corriente y generalmente disponibles en el mercado."
+  ],
+  "truco": [
+   "Usos corrientes: sistema dinámico."
+  ]
+ },
+ "pr-47-008": {
+  "razona": [
+   "La duración del sistema dinámico está limitada y determinada en los pliegos. La ley no fija un plazo máximo."
+  ],
+  "truco": [
+   "Lo marca el pliego."
+  ]
+ },
+ "pr-61-019": {
+  "razona": [
+   "La interposición del recurso especial no suspende el procedimiento. Solo puede pedirse la suspensión como medida cautelar."
+  ],
+  "truco": [
+   "Recurso: no suspende por sí solo."
+  ]
+ },
+ "pr-65-015": {
+  "razona": [
+   "Un sistema dinámico es totalmente electrónico, de duración limitada y fijada en los pliegos, y abierto durante toda su vigencia."
+  ],
+  "truco": [
+   "Abierto hasta su fin."
+  ]
+ },
+ "pr-66-053": {
+  "razona": [
+   "El umbral SARA de suministros para una Comunidad Autónoma es 216.000, igual o superior.",
+   "Cifra justa: 216.000 justos entra. 140.000 solo para la AGE."
+  ],
+  "truco": [
+   "Autonomía y local: 216.000."
+  ]
+ },
+ "pr-67-006": {
+  "razona": [
+   "Sin plazo propio, el máximo para resolver es tres meses desde que la solicitud entra en el registro de la AGE: del 16 de septiembre al 16 de diciembre."
+  ],
+  "truco": [
+   "Tres meses de fecha a fecha."
+  ]
+ },
+ "pr-67-023": {
+  "razona": [
+   "Doña Amalia acudió por un asunto propio, no como empleada pública, así que podía elegir entre papel y electrónico."
+  ],
+  "truco": [
+   "Particular: elige. Empleado en su condición: electrónico."
+  ]
+ },
+ "pr-69-012": {
+  "razona": [
+   "El representante solo está obligado si lo está el representado, y una persona física no lo está."
+  ],
+  "truco": [
+   "Representante: sigue al representado."
+  ]
+ },
+ "pr-69-019": {
+  "razona": [
+   "Los empleados públicos están obligados a relacionarse electrónicamente en lo que hagan por razón de su condición de empleado."
+  ],
+  "truco": [
+   "Empleado, electrónico."
+  ]
+ }
+}

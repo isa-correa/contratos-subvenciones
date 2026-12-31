@@ -1,0 +1,233 @@
+{
+ "au-12-015": {
+  "razona": [
+   "Una variante no puede rechazarse solo porque, de elegirse, el contrato pase a ser de servicios en vez de suministro (o al revés).",
+   "Las variantes no se limitan a suministros y servicios, ni al precio como único criterio. Se indican en el anuncio de licitación, no en el de adjudicación."
+  ],
+  "truco": [
+   "Variante: no se rechaza por cambiar de tipo de contrato."
+  ]
+ },
+ "au-12-019": {
+  "razona": [
+   "Las variantes solo se toman en cuenta si los pliegos las prevén y la adjudicación usa criterios distintos del precio."
+  ],
+  "truco": [
+   "Solo precio: no hay variantes."
+  ]
+ },
+ "au-23-002": {
+  "razona": [
+   "El contratista entrega los bienes en el tiempo y lugar fijados en el contrato, y según prescripciones técnicas y cláusulas administrativas."
+  ],
+  "truco": [
+   "Entrega: lo que dice el contrato."
+  ]
+ },
+ "au-23-003": {
+  "razona": [
+   "El adjudicatario no se indemniza por pérdidas o averías antes de entregar, salvo que la Administración hubiera incurrido en mora al recibirlos."
+  ],
+  "truco": [
+   "Pérdida antes de entrega: la soportas tú, salvo mora de la Administración."
+  ]
+ },
+ "au-23-004": {
+  "razona": [
+   "Si la recepción formal es posterior a la entrega, la Administración custodia los bienes durante ese intervalo."
+  ],
+  "truco": [
+   "Entregado y no recibido: custodia de la Administración."
+  ]
+ },
+ "au-23-005": {
+  "razona": [
+   "Recibidos los perecederos, la Administración responde de su gestión, uso o caducidad, sin perjuicio de la responsabilidad del suministrador por vicios ocultos."
+  ],
+  "truco": [
+   "Recibido: tuyo; vicios ocultos: del proveedor."
+  ]
+ },
+ "au-23-006": {
+  "razona": [
+   "Entregar y transportar al lugar convenido corre a cargo del contratista, salvo pacto en contrario."
+  ],
+  "truco": [
+   "Entrega y transporte: del contratista, salvo pacto."
+  ]
+ },
+ "of-07-002": {
+  "razona": [
+   "Los gastos de entrega y transporte corren a cargo del contratista, salvo pacto en contrario."
+  ],
+  "truco": [
+   "Contratista, salvo pacto."
+  ]
+ },
+ "of-07-012": {
+  "razona": [
+   "Los gastos de entrega y transporte son del contratista, salvo pacto en contrario."
+  ],
+  "truco": [
+   "Del contratista."
+  ]
+ },
+ "pr-12-007": {
+  "razona": [
+   "Pueden contratarse separadamente partes de una obra completa susceptibles de utilización independiente (art. 13.3).",
+   "Contratar juntos proyecto y obra no es mixto: es un supuesto especial. Y obra tiene por objeto bien inmueble, no mueble."
+  ],
+  "truco": [
+   "Obra: partes independientes, contratos separados."
+  ]
+ },
+ "pr-12-019": {
+  "razona": [
+   "Una fundación del sector público es poder adjudicador sin ser Administración. Su adjudicación va al contencioso y su extinción al orden civil."
+  ],
+  "truco": [
+   "Adjudicación al contencioso; extinción de poder adjudicador que no es Administración al civil."
+  ]
+ },
+ "pr-13-001": {
+  "razona": [
+   "Los contratos pueden incluir los pactos que se quieran con el límite del interés público, el ordenamiento y los principios de buena administración.",
+   "El principio de igualdad en la asunción de riesgos no es uno de esos límites."
+  ],
+  "truco": [
+   "Límites: interés público, ordenamiento y buena administración."
+  ]
+ },
+ "pr-13-002": {
+  "razona": [
+   "Se pide lo que NO se exige. No hay requisito de que la diferencia entre valores no pase del 20 %.",
+   "Sí se exige que sean distintas clases, vinculadas y con complementariedad como unidad funcional."
+  ],
+  "truco": [
+   "En el mixto no hay umbral del 20 %."
+  ]
+ },
+ "pr-14-007": {
+  "razona": [
+   "Contrato de arrendamiento de mobiliario de una Administración: contencioso-administrativo para adjudicación y efectos."
+  ],
+  "truco": [
+   "Contrato administrativo: todo al contencioso."
+  ]
+ },
+ "pr-14-017": {
+  "razona": [
+   "Ejecutar accesos al recinto es obra. No hay explotación ni riesgo operacional que la haga concesión."
+  ],
+  "truco": [
+   "Hacer físicamente: obra."
+  ]
+ },
+ "pr-21-020": {
+  "razona": [
+   "Los gastos generales de estructura entran tanto en el PBL como en el valor estimado.",
+   "El IVA solo entra en el PBL. Las prórrogas y modificaciones previstas solo cuentan en el valor estimado."
+  ],
+  "truco": [
+   "PBL y VE comparten costes. El IVA es del PBL; prórrogas y modificaciones, del VE."
+  ]
+ },
+ "pr-21-021": {
+  "razona": [
+   "El precio de adjudicación puede ser igual o inferior al PBL, nunca superior.",
+   "Cifra justa: igual al PBL sí cabe."
+  ],
+  "truco": [
+   "Adjudicar: ≤ PBL."
+  ]
+ },
+ "pr-22-005": {
+  "razona": [
+   "Sin otros conceptos, el valor estimado (sin IVA) es 4.000.000 y el PBL con IVA, 4.840.000 (21 %)."
+  ],
+  "truco": [
+   "PBL lleva IVA. VE no."
+  ]
+ },
+ "pr-22-021": {
+  "razona": [
+   "Loterías (entidad pública empresarial) es poder adjudicador sin ser Administración: la adjudicación va al contencioso y la extinción al orden civil."
+  ],
+  "truco": [
+   "Adjudicación: contencioso. Extinción de privados: civil."
+  ]
+ },
+ "pr-24-018": {
+  "razona": [
+   "Los efectos y la extinción de contratos de entes que no son poderes adjudicadores son del orden civil."
+  ],
+  "truco": [
+   "No poder adjudicador: civil."
+  ]
+ },
+ "pr-24-020": {
+  "razona": [
+   "Se pide lo incorrecto. La obra tiene por objeto un bien inmueble, no un bien mueble."
+  ],
+  "truco": [
+   "Obra: inmueble."
+  ]
+ },
+ "pr-25-020": {
+  "razona": [
+   "La preparación y adjudicación de un contrato privado de una Administración van al contencioso-administrativo."
+  ],
+  "truco": [
+   "Preparación y adjudicación: contencioso."
+  ]
+ },
+ "pr-26-016": {
+  "razona": [
+   "Con variantes autorizadas, no se puede rechazar una variante solo porque su elección lleve a un contrato de servicios en lugar de suministro."
+  ],
+  "truco": [
+   "Variante: no se rechaza por cambiar de tipo."
+  ]
+ },
+ "pr-26-019": {
+  "razona": [
+   "La mejor relación calidad-precio se evalúa con criterios económicos y cualitativos."
+  ],
+  "truco": [
+   "Economía y calidad."
+  ]
+ },
+ "pr-26-021": {
+  "razona": [
+   "Reducir el plazo de entrega es un criterio cualitativo evaluable por fórmula (2 puntos por día, con tope)."
+  ],
+  "truco": [
+   "Fórmula matemática: automático."
+  ]
+ },
+ "pr-26-022": {
+  "razona": [
+   "Valorar diseño, armonía y estética exige un juicio, así que es cualitativo sujeto a juicio de valor."
+  ],
+  "truco": [
+   "Opinión técnica: juicio de valor."
+  ]
+ },
+ "pr-26-024": {
+  "razona": [
+   "Si por razones objetivas no se pueden ponderar los criterios, se enumeran por orden decreciente de importancia.",
+   "No son ciertas las otras: el 51 % de juicio de valor no es la regla general, las fórmulas no se valoran antes, y el comité de tres expertos no se exige en todo caso."
+  ],
+  "truco": [
+   "Sin ponderar: orden decreciente."
+  ]
+ },
+ "pr-27-002": {
+  "razona": [
+   "El orden civil conoce de los efectos y la extinción de los contratos de entidades que no son poderes adjudicadores."
+  ],
+  "truco": [
+   "No poder adjudicador: civil."
+  ]
+ }
+}
