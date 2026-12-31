@@ -1,0 +1,31 @@
+# Lote 44: concesión de obras, arts. 247 a 267 (reescrito a mano)
+@au-22-001
+r: El estudio de viabilidad va antes de decidir construir y explotar en concesión. Sirve para decidir si compensa; no tendría sentido hacerlo después.
+t: Primero se estudia, después se decide.
+@au-22-002
+r: El estudio de viabilidad se somete a información pública durante un mes, prorrogable por idéntico plazo (otro mes), según su complejidad.
+r: Cifra justa: «un mes» incluye el mes entero; la prórroga es otro mes completo, no la mitad.
+t: Un mes más otro mes.
+@au-22-003
+r: Lo que cobra el concesionario es una tarifa, y es una prestación patrimonial de carácter público no tributario.
+r: «Precio» es de contratos de la Administración. Y no tributario: no es un impuesto ni una tasa.
+t: Concesión: tarifa, no tributaria.
+@au-22-004
+r: Las tarifas las fija el órgano en la adjudicación como máximas: el concesionario puede cobrar menos, nunca más.
+t: Máximas: techo, no suelo.
+@vo-14-010
+r: Antes de decidir construir y explotar en concesión, se acuerda un estudio de viabilidad.
+t: Concesión de obras: lo primero, estudio de viabilidad.
+@vo-14-011
+r: El secuestro o intervención es temporal y no puede exceder de tres años, incluidas las prórrogas.
+r: Cifra justa: «sin que pueda exceder de tres años»: tres justos valen, y las prórrogas ya cuentan dentro.
+t: Intervención: tres años en total.
+@pr-62-040
+r: Información pública del estudio de viabilidad: un mes, prorrogable por idéntico plazo.
+t: Un mes + un mes.
+@pr-62-041
+r: La tarifa es una prestación patrimonial de carácter público no tributario. No es una tasa ni un ingreso privado.
+t: Concesión: tarifa pública, no tributaria.
+@pr-62-042
+r: El estudio de viabilidad es el documento propio de las concesiones de obras (y de servicios). El documento descriptivo es del diálogo competitivo.
+t: Concesión, estudio de viabilidad.

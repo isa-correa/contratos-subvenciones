@@ -1,0 +1,77 @@
+{
+ "au-22-001": {
+  "razona": [
+   "El estudio de viabilidad va antes de decidir construir y explotar en concesión. Sirve para decidir si compensa; no tendría sentido hacerlo después."
+  ],
+  "truco": [
+   "Primero se estudia, después se decide."
+  ]
+ },
+ "au-22-002": {
+  "razona": [
+   "El estudio de viabilidad se somete a información pública durante un mes, prorrogable por idéntico plazo (otro mes), según su complejidad.",
+   "Cifra justa: «un mes» incluye el mes entero; la prórroga es otro mes completo, no la mitad."
+  ],
+  "truco": [
+   "Un mes más otro mes."
+  ]
+ },
+ "au-22-003": {
+  "razona": [
+   "Lo que cobra el concesionario es una tarifa, y es una prestación patrimonial de carácter público no tributario.",
+   "«Precio» es de contratos de la Administración. Y no tributario: no es un impuesto ni una tasa."
+  ],
+  "truco": [
+   "Concesión: tarifa, no tributaria."
+  ]
+ },
+ "au-22-004": {
+  "razona": [
+   "Las tarifas las fija el órgano en la adjudicación como máximas: el concesionario puede cobrar menos, nunca más."
+  ],
+  "truco": [
+   "Máximas: techo, no suelo."
+  ]
+ },
+ "vo-14-010": {
+  "razona": [
+   "Antes de decidir construir y explotar en concesión, se acuerda un estudio de viabilidad."
+  ],
+  "truco": [
+   "Concesión de obras: lo primero, estudio de viabilidad."
+  ]
+ },
+ "vo-14-011": {
+  "razona": [
+   "El secuestro o intervención es temporal y no puede exceder de tres años, incluidas las prórrogas.",
+   "Cifra justa: «sin que pueda exceder de tres años»: tres justos valen, y las prórrogas ya cuentan dentro."
+  ],
+  "truco": [
+   "Intervención: tres años en total."
+  ]
+ },
+ "pr-62-040": {
+  "razona": [
+   "Información pública del estudio de viabilidad: un mes, prorrogable por idéntico plazo."
+  ],
+  "truco": [
+   "Un mes + un mes."
+  ]
+ },
+ "pr-62-041": {
+  "razona": [
+   "La tarifa es una prestación patrimonial de carácter público no tributario. No es una tasa ni un ingreso privado."
+  ],
+  "truco": [
+   "Concesión: tarifa pública, no tributaria."
+  ]
+ },
+ "pr-62-042": {
+  "razona": [
+   "El estudio de viabilidad es el documento propio de las concesiones de obras (y de servicios). El documento descriptivo es del diálogo competitivo."
+  ],
+  "truco": [
+   "Concesión, estudio de viabilidad."
+  ]
+ }
+}
