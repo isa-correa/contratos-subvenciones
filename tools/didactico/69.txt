@@ -1,0 +1,109 @@
+# Lote 69: contratos mixtos, SARA, medios propios, forma, nulidad, recurso especial y otros (reescrito a mano)
+@au-02-012
+r: Un contrato mixto contiene prestaciones propias de otro u otros contratos de distinta clase.
+t: Mixto: mezcla de tipos.
+@au-03-007
+r: Para saber si es SARA se mira el valor estimado, no el PBL ni el precio.
+t: SARA: valor estimado.
+@au-03-013
+r: En un contrato mixto de obras, suministros o servicios, las normas de adjudicación son las de la prestación principal.
+t: Manda la principal.
+@pr-07-004
+r: Una aplicación a medida es servicio. La entidad gestora de la Seguridad Social es Administración: contrato administrativo. 165.000 supera 140.000, así que es SARA.
+r: Cifra justa: 140.000 o más es SARA para estas entidades.
+t: Gestora de la Seguridad Social: umbral 140.000.
+@pr-12-011
+r: En suministro más obra de instalación vinculados, la adjudicación se rige por la prestación principal.
+t: Principal.
+@pr-12-012
+r: Los efectos, cumplimiento y extinción de un contrato mixto se rigen por lo que digan los pliegos (art. 122.2).
+t: Mixto: efectos según el pliego.
+@pr-12-013
+r: Se pide lo que NO es requisito. El contrato SARA no tiene que ser administrativo: puede ser privado.
+t: SARA: tipo, poder adjudicador y valor.
+@pr-12-028
+r: Para fabricar con medios propios no personificados un suministro, hay que lograr una economía superior al 20 % del presupuesto.
+r: Cifra justa: «superior al 20 %»: 20 % justo no basta.
+t: Suministro y obras: 20 %.
+@pr-12-029
+r: Los servicios se prestan normalmente con medios propios, sin exigir economía.
+t: Servicios: medios propios sin cifra.
+@pr-12-030
+r: Un medio propio personificado debe hacer más del 80 % de su actividad para el ente que lo controla.
+r: Cifra justa: «más del 80 %»: justo 80 no.
+t: Más del 80 %.
+@pr-13-004
+r: En emergencia se puede contratar verbalmente. Los contratos de poderes adjudicadores se perfeccionan con la formalización.
+t: Verbal: solo emergencia.
+@pr-13-009
+r: La nulidad de un acto no preparatorio solo afecta a ese acto y a sus consecuencias, no al contrato entero.
+t: Nulidad del acto: solo el acto.
+@pr-14-002
+r: El arrendamiento de bienes inmuebles queda excluido de la LCSP (art. 9.2).
+t: Inmuebles: fuera de la LCSP.
+@pr-14-009
+r: Encomendar la limpieza a una empresa especializada es un contrato de servicios.
+t: Hacer una actividad: servicios.
+@pr-14-013
+r: Los servicios se prestan normalmente por la propia Administración con sus medios, sin exigir economía.
+t: Servicios con medios propios: sin cifra.
+@pr-22-020
+r: Sin condición de poder adjudicador no hay regulación armonizada ni recurso especial.
+t: Sin poder adjudicador, ni SARA ni recurso.
+@pr-22-032
+r: TRAGSA es medio propio si más del 80 % de su actividad es para el ente que la controla.
+t: Más del 80 %.
+@pr-24-004
+r: Las prestaciones de hacer, consistentes en desarrollar una actividad, son contratos de servicios.
+t: Hacer una actividad: servicios.
+@pr-24-025
+r: El recurso especial se entiende desestimado si pasan dos meses desde su interposición sin resolver (silencio negativo).
+t: Dos meses: desestimado.
+@pr-24-030
+r: Interpuesto el recurso especial, se suspende la tramitación solo si el acto recurrido es la adjudicación.
+r: Contra pliegos o anuncio, no se suspende.
+t: Recurso suspende solo contra la adjudicación.
+@pr-25-011
+r: Un contrato solo se celebra verbalmente en emergencia.
+t: Verbal: emergencia.
+@pr-25-017
+r: El arrendamiento de un inmueble se rige por la legislación patrimonial, no por la LCSP.
+t: Inmueble: patrimonio.
+@pr-27-004
+r: El recurso especial contra la adjudicación suspende la tramitación, salvo en los basados en un acuerdo marco.
+t: Basados: no suspende.
+@pr-28-016
+r: El recurso especial se resuelve en dos meses y, pasado ese plazo, puede entenderse desestimado.
+t: Dos meses: desestimado.
+@pr-61-020
+r: El plazo para notificar la resolución del recurso especial es de dos meses, y vencido se entiende desestimado.
+t: Dos meses.
+@pr-65-017
+r: Ante un daño grave e inmediato, la emergencia permite contratar verbalmente, incluso sin crédito suficiente.
+t: Emergencia: sin formalidades.
+@pr-65-023
+r: Medio propio personificado: más del 80 % de la actividad para su ente matriz.
+t: Más del 80 %.
+@pr-67-028
+r: Contra resoluciones de un Ministro, con una cuantía superior a 30.050 euros, conoce en única instancia la Sala de lo Contencioso de la Audiencia Nacional.
+r: Cifra justa: la cuantía es «superior a 30.050».
+t: Ministro y mucha cuantía: Audiencia Nacional.
+@pr-69-010
+r: El daño debe ser efectivo, evaluable económicamente e individualizado respecto de una persona o un grupo.
+t: Efectivo, evaluable e individualizado.
+@pr-69-018
+r: Las 23 horas de plazo se cuentan solo en horas hábiles. Desde el viernes a las 10:00 quedan 14 horas hábiles y las 9 restantes corren desde el lunes 21 a las 00:00: vence a las 9:00 del lunes 21.
+t: Horas: solo cuentan las hábiles.
+@pr-69-025
+r: Los convenios con compromisos económicos superiores a 600.000 euros se remiten al Tribunal de Cuentas dentro de los tres meses siguientes a suscribirse.
+r: Cifra justa: 900.000 supera 600.000.
+t: Convenios: más de 600.000, tres meses.
+@vo-01-021
+r: En un contrato mixto de obras, suministros o servicios, las normas de adjudicación son las de la prestación principal.
+t: Prestación principal.
+@vo-02-008
+r: La nulidad de actos que no son preparatorios solo afecta a ellos y a sus consecuencias, no a todo el contrato.
+t: Solo el acto.
+@vo-02-009
+r: Si la declaración de nulidad produce un grave trastorno al servicio público, podrá disponerse la continuación de sus efectos hasta tomar medidas urgentes.
+t: Podrá, no deberá.

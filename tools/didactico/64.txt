@@ -60,8 +60,8 @@ t: Adjudicar: ≤ PBL.
 r: Sin otros conceptos, el valor estimado (sin IVA) es 4.000.000 y el PBL con IVA, 4.840.000 (21 %).
 t: PBL lleva IVA. VE no.
 @pr-22-021
-r: Loterías (entidad pública empresarial) es poder adjudicador sin ser Administración: la adjudicación va al contencioso y la extinción al orden civil.
-t: Adjudicación: contencioso. Extinción de privados: civil.
+r: En este contrato de Loterías, la clave manda la adjudicación al contencioso-administrativo y la extinción al orden civil, que es el reparto típico de un ente que no es Administración.
+t: Adjudicación: contencioso. Extinción de contratos privados: civil.
 @pr-24-018
 r: Los efectos y la extinción de contratos de entes que no son poderes adjudicadores son del orden civil.
 t: No poder adjudicador: civil.
