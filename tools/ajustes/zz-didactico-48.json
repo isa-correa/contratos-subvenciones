@@ -1,0 +1,171 @@
+{
+ "au-08-005": {
+  "razona": [
+   "El precio puede formularse de tres maneras: precios unitarios, tanto alzado, o precios provisionales en circunstancias excepcionales. Valen las tres."
+  ],
+  "truco": [
+   "Unitarios, alzado y provisionales: todos son legales."
+  ]
+ },
+ "au-08-009": {
+  "razona": [
+   "En el precio se incluye el IVA, que se indica como partida independiente.",
+   "ITP, Sociedades y retenciones no son del precio del contrato."
+  ],
+  "truco": [
+   "Precio del contrato: IVA dentro, y a la vista."
+  ]
+ },
+ "au-08-013": {
+  "razona": [
+   "El precio es cierto y se abona en función de la prestación realmente ejecutada y de acuerdo con lo pactado. No se paga todo al principio ni todo al final."
+  ],
+  "truco": [
+   "Se paga lo hecho, según lo pactado."
+  ]
+ },
+ "au-08-014": {
+  "razona": [
+   "Cuando la naturaleza lo permita, el contrato puede incluir cláusulas de variación de precios según objetivos de plazo o rendimiento (art. 102.6). No son revisión de precios."
+  ],
+  "truco": [
+   "Variación por objetivos: primas y penalizaciones. Revisión: por costes."
+  ]
+ },
+ "au-08-015": {
+  "razona": [
+   "Con precios provisionales no cabe revisión de precios.",
+   "Las otras son falsas: sí hay garantías, sí hay límites máximos y no solo en urgencia."
+  ],
+  "truco": [
+   "Provisional, sin revisión."
+  ]
+ },
+ "au-08-017": {
+  "razona": [
+   "Se pide la INCORRECTA. Los contratos de las Administraciones prohíben el pago aplazado, salvo arrendamiento financiero, con opción de compra o autorización legal.",
+   "La opción dice que se puede aplazar por tesorería: eso es lo falso."
+  ],
+  "truco": [
+   "Pago aplazado: prohibido por regla general."
+  ]
+ },
+ "au-08-018": {
+  "razona": [
+   "Cuando proceda, el PCAP debe detallar la fórmula de revisión aplicable.",
+   "Es falso que nunca se revise o que solo la energía lo permita."
+  ],
+  "truco": [
+   "Revisión: fórmula en el PCAP."
+  ]
+ },
+ "au-08-019": {
+  "razona": [
+   "Se pide lo que NO se puede revisar. Los contratos en los que la inversión se recupere en cinco años o más están excluidos.",
+   "Cifra justa: «igual o superior a cinco años» excluye: cinco justos ya no se revisa. La opción pone tres, que no es la cifra."
+  ],
+  "truco": [
+   "Cinco años de recuperación: fuera de la revisión."
+  ]
+ },
+ "au-08-020": {
+  "razona": [
+   "En la revisión periódica se excluye el primer 20 % ejecutado y lo ejecutado en el primer año desde la formalización."
+  ],
+  "truco": [
+   "20 % y un año. Las dos condiciones a la vez."
+  ]
+ },
+ "of-03-016": {
+  "razona": [
+   "Sí se pueden revisar los costes de mano de obra en contratos distintos de obras. No se revisan costes financieros, amortizaciones ni beneficio industrial."
+  ],
+  "truco": [
+   "Revisión: costes reales (mano de obra), nunca beneficio ni financiación."
+  ]
+ },
+ "vo-03-016": {
+  "razona": [
+   "Se pide la FALSA. Sí puede preverse que el precio se pague en moneda distinta del euro (art. 102.2).",
+   "Las demás son ciertas: precio cierto, precios unitarios y IVA indicado como partida independiente."
+  ],
+  "truco": [
+   "Euro por defecto, otras monedas posibles."
+  ]
+ },
+ "vo-03-017": {
+  "razona": [
+   "La revisión empieza cuando se ejecutó el 20 % y ha pasado un año desde la formalización.",
+   "Cifra justa: «al menos en el 20 %»: el 20 % justo ya cuenta."
+  ],
+  "truco": [
+   "20 % y un año."
+  ]
+ },
+ "vo-03-018": {
+  "razona": [
+   "El PCAP detalla la fórmula de revisión, que será invariable durante la vigencia del contrato."
+  ],
+  "truco": [
+   "La fórmula la fija el pliego y no cambia."
+  ]
+ },
+ "vo-10-011": {
+  "razona": [
+   "En el precio se entiende incluido el IVA, como partida independiente.",
+   "Se puede revisar al alza y a la baja, no solo al alza, y el euro no es obligatorio."
+  ],
+  "truco": [
+   "Precio con IVA."
+  ]
+ },
+ "vo-10-012": {
+  "razona": [
+   "Se excluye el primer 20 % ejecutado y el importe ejecutado en el primer año desde la formalización."
+  ],
+  "truco": [
+   "20 % y un año."
+  ]
+ },
+ "pr-17-004": {
+  "razona": [
+   "El precio del contrato incluye el IVA: la oferta son 96.800 con IVA, y eso es el precio."
+  ],
+  "truco": [
+   "Precio del contrato con IVA. Valor estimado sin IVA."
+  ]
+ },
+ "pr-18-005": {
+  "razona": [
+   "Precio del contrato con IVA: 400.000 más el 21 % son 484.000."
+  ],
+  "truco": [
+   "Precio = oferta sin IVA por 1,21."
+  ]
+ },
+ "pr-19-002": {
+  "razona": [
+   "Garantía provisional máxima: 3 % del PBL sin IVA (190.000): 5.700.",
+   "Cifra justa: «no superior al 3 %», así que el 3 % exacto vale."
+  ],
+  "truco": [
+   "Provisional sobre el PBL, definitiva sobre el precio final."
+  ]
+ },
+ "pr-20-001": {
+  "razona": [
+   "Provisional máxima: 3 % del PBL sin IVA. PBL 400.000, así que 12.000. No uses el valor estimado."
+  ],
+  "truco": [
+   "Provisional: 3 % del PBL."
+  ]
+ },
+ "pr-20-005": {
+  "razona": [
+   "Provisional máxima: 3 % del PBL sin IVA. PBL 150.000: 4.500."
+  ],
+  "truco": [
+   "Provisional: 3 % del PBL."
+  ]
+ }
+}

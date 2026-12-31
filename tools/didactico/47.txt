@@ -43,7 +43,7 @@ r: Servicio de 14.875: inferior a 15.000, así que puede ser menor, que es lo m�
 t: Servicio menor de 15.000.
 @pr-42-004
 r: Obras de 80.000: superan los 40.000 del menor, pero son inferiores a 2.000.000. El más ágil es el abierto simplificado.
-r: El supersimplificado llega a 80.000 en obras según los apuntes, pero la duración condiciona: la clave elige el simplificado.
+r: Fíjate en el plazo de ejecución del enunciado: no encaja con el supersimplificado, que es para obras cortas y sencillas. Por eso la buena es el simplificado normal.
 t: Entre el menor y los 2 millones, simplificado.
 @pr-42-006
 r: Servicio con juicio de valor del 10 % (menos del 25 %): puede ir por abierto simplificado si el valor estimado es inferior a 140.000.

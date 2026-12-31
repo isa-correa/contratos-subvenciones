@@ -1,0 +1,179 @@
+{
+ "au-02-003": {
+  "razona": [
+   "Encomendar la gestión de un servicio público a título oneroso, cuando la retribución es la explotación, es una concesión de servicios.",
+   "«Gestión de servicios públicos» era el nombre antiguo; hoy es concesión de servicios."
+  ],
+  "truco": [
+   "Retribución por explotación = concesión."
+  ]
+ },
+ "au-02-008": {
+  "razona": [
+   "Son contratos de obras los que tienen por objeto ejecutar una obra con o sin proyecto, los trabajos del Anexo I y la realización por cualquier medio de una obra con los requisitos de la entidad. Todas las respuestas son correctas."
+  ],
+  "truco": [
+   "Obras: ejecutar, Anexo I, o realizar según lo pedido."
+  ]
+ },
+ "of-01-003": {
+  "razona": [
+   "Pueden hacer una concesión de servicios todos los poderes adjudicadores, no solo las Administraciones."
+  ],
+  "truco": [
+   "Concesión de servicios: poder adjudicador."
+  ]
+ },
+ "vo-01-012": {
+  "razona": [
+   "Se pide lo que NO es contrato de obras: la redacción del proyecto de obras es un servicio, no una obra.",
+   "Ejecutar obra con o sin proyecto sí es obra, y el Anexo I también."
+  ],
+  "truco": [
+   "Redactar el proyecto es servicio. Hacer la obra es obra."
+  ]
+ },
+ "vo-01-019": {
+  "razona": [
+   "Todos los poderes adjudicadores pueden concertar concesiones de servicios."
+  ],
+  "truco": [
+   "Poder adjudicador, no solo Administración."
+  ]
+ },
+ "vo-08-008": {
+  "razona": [
+   "En la concesión de servicios, el derecho de explotación implica transferir al concesionario el riesgo operacional."
+  ],
+  "truco": [
+   "Concesión: el riesgo es del concesionario."
+  ]
+ },
+ "vo-08-015": {
+  "razona": [
+   "La suscripción a revistas, publicaciones periódicas y bases de datos es un contrato privado, aunque lo celebre un ayuntamiento (art. 25.1.a.2.º)."
+  ],
+  "truco": [
+   "Revistas y bases de datos: privado."
+  ]
+ },
+ "pr-02-008": {
+  "razona": [
+   "Ampliar una sala es una obra: modifica o construye un inmueble."
+  ],
+  "truco": [
+   "Ampliar, construir, reformar: obras."
+  ]
+ },
+ "pr-02-010": {
+  "razona": [
+   "Instalar una bomba de calor está en el Anexo I y supone una obra de instalación."
+  ],
+  "truco": [
+   "Instalaciones fijas en el edificio: obras."
+  ]
+ },
+ "pr-02-012": {
+  "razona": [
+   "Instalar un ascensor es una obra de instalación (Anexo I), no un suministro."
+  ],
+  "truco": [
+   "Si queda fijo en el edificio, obra."
+  ]
+ },
+ "pr-04-001": {
+  "razona": [
+   "Una suscripción a base de datos adjudicada por un ministerio es contrato privado (art. 25.1.a.2.º) incluido en la LCSP."
+  ],
+  "truco": [
+   "Suscripciones: privado."
+  ]
+ },
+ "pr-04-002": {
+  "razona": [
+   "Suministro de energía eléctrica por un OA: es un contrato administrativo, al ser una Administración Pública que contrata un suministro."
+  ],
+  "truco": [
+   "Administración que suministra, administrativo (salvo las excepciones del 25)."
+  ]
+ },
+ "pr-04-004": {
+  "razona": [
+   "Servicios de vigilancia contratados por una Comunidad Autónoma (Administración): administrativo."
+  ],
+  "truco": [
+   "Administración + servicios normales = administrativo."
+  ]
+ },
+ "pr-04-007": {
+  "razona": [
+   "Concesión de obras de un Organismo Autónomo (Administración Pública): administrativo."
+  ],
+  "truco": [
+   "OA = Administración: administrativo."
+  ]
+ },
+ "pr-04-009": {
+  "razona": [
+   "Obras de una Autoridad Administrativa Independiente (Administración): administrativo."
+  ],
+  "truco": [
+   "Obras públicas de la Administración: administrativo."
+  ]
+ },
+ "pr-06-004": {
+  "razona": [
+   "Primero el tipo: el adjudicatario cobra de los usuarios y asume el riesgo, así que es concesión de servicios.",
+   "Luego el carácter: una mutua no es Administración, así que es privado. Por último, 5.600.000 supera 5.404.000, así que es SARA.",
+   "Cifra justa: el umbral de concesiones es «igual o superior a 5.404.000»; 5.404.000 justos ya sería SARA."
+  ],
+  "truco": [
+   "Tipo, carácter, SARA: tres preguntas en orden."
+  ]
+ },
+ "pr-06-006": {
+  "razona": [
+   "Reforma de aseos: obra. Una Universidad pública es Administración, así que administrativo.",
+   "280.000 no llega a 5.404.000: no es SARA."
+  ],
+  "truco": [
+   "Obra, Administración, pocos millones: administrativo y no SARA."
+  ]
+ },
+ "pr-06-010": {
+  "razona": [
+   "Construir un edificio es obra. AEMET es Administración (agencia estatal): administrativo.",
+   "5.500.000 supera 5.404.000: SARA."
+  ],
+  "truco": [
+   "Obras SARA: desde 5.404.000 inclusive."
+  ]
+ },
+ "pr-07-002": {
+  "razona": [
+   "Rehabilitación integral: obra. Una fundación pública no es Administración: privado.",
+   "5.800.000 supera 5.404.000: SARA, porque es poder adjudicador."
+  ],
+  "truco": [
+   "Fundación pública: poder adjudicador y privado."
+  ]
+ },
+ "pr-07-007": {
+  "razona": [
+   "Gestión del complejo cobrando a los usuarios y con riesgo operacional: concesión de servicios. Ayuntamiento: administrativo.",
+   "5.600.000 supera 5.404.000: SARA."
+  ],
+  "truco": [
+   "Ayuntamiento = Administración."
+  ]
+ },
+ "pr-07-010": {
+  "razona": [
+   "Proyecto y obra: contrato de obras. Una entidad pública empresarial (ICEX) no es Administración a estos efectos: privado.",
+   "No es SARA porque no es poder adjudicador: la EPE queda fuera del art. 3.3.d. Aunque el valor sea de 6.200.000, no hay SARA."
+  ],
+  "truco": [
+   "SARA exige poder adjudicador, no solo cifra."
+  ]
+ }
+}

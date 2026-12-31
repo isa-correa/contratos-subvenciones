@@ -1,0 +1,73 @@
+# Lote 49: tipos, carácter y regulación armonizada, arts. 13 a 26 (reescrito a mano)
+@au-02-003
+r: Encomendar la gestión de un servicio público a título oneroso, cuando la retribución es la explotación, es una concesión de servicios.
+r: «Gestión de servicios públicos» era el nombre antiguo; hoy es concesión de servicios.
+t: Retribución por explotación = concesión.
+@au-02-008
+r: Son contratos de obras los que tienen por objeto ejecutar una obra con o sin proyecto, los trabajos del Anexo I y la realización por cualquier medio de una obra con los requisitos de la entidad. Todas las respuestas son correctas.
+t: Obras: ejecutar, Anexo I, o realizar según lo pedido.
+@of-01-003
+r: Pueden hacer una concesión de servicios todos los poderes adjudicadores, no solo las Administraciones.
+t: Concesión de servicios: poder adjudicador.
+@vo-01-012
+r: Se pide lo que NO es contrato de obras: la redacción del proyecto de obras es un servicio, no una obra.
+r: Ejecutar obra con o sin proyecto sí es obra, y el Anexo I también.
+t: Redactar el proyecto es servicio. Hacer la obra es obra.
+@vo-01-019
+r: Todos los poderes adjudicadores pueden concertar concesiones de servicios.
+t: Poder adjudicador, no solo Administración.
+@vo-08-008
+r: En la concesión de servicios, el derecho de explotación implica transferir al concesionario el riesgo operacional.
+t: Concesión: el riesgo es del concesionario.
+@vo-08-015
+r: La suscripción a revistas, publicaciones periódicas y bases de datos es un contrato privado, aunque lo celebre un ayuntamiento (art. 25.1.a.2.º).
+t: Revistas y bases de datos: privado.
+@pr-02-008
+r: Ampliar una sala es una obra: modifica o construye un inmueble.
+t: Ampliar, construir, reformar: obras.
+@pr-02-010
+r: Instalar una bomba de calor está en el Anexo I y supone una obra de instalación.
+t: Instalaciones fijas en el edificio: obras.
+@pr-02-012
+r: Instalar un ascensor es una obra de instalación (Anexo I), no un suministro.
+t: Si queda fijo en el edificio, obra.
+@pr-04-001
+r: Una suscripción a base de datos adjudicada por un ministerio es contrato privado (art. 25.1.a.2.º) incluido en la LCSP.
+t: Suscripciones: privado.
+@pr-04-002
+r: Suministro de energía eléctrica por un OA: es un contrato administrativo, al ser una Administración Pública que contrata un suministro.
+t: Administración que suministra, administrativo (salvo las excepciones del 25).
+@pr-04-004
+r: Servicios de vigilancia contratados por una Comunidad Autónoma (Administración): administrativo.
+t: Administración + servicios normales = administrativo.
+@pr-04-007
+r: Concesión de obras de un Organismo Autónomo (Administración Pública): administrativo.
+t: OA = Administración: administrativo.
+@pr-04-009
+r: Obras de una Autoridad Administrativa Independiente (Administración): administrativo.
+t: Obras públicas de la Administración: administrativo.
+@pr-06-004
+r: Primero el tipo: el adjudicatario cobra de los usuarios y asume el riesgo, así que es concesión de servicios.
+r: Luego el carácter: una mutua no es Administración, así que es privado. Por último, 5.600.000 supera 5.404.000, así que es SARA.
+r: Cifra justa: el umbral de concesiones es «igual o superior a 5.404.000»; 5.404.000 justos ya sería SARA.
+t: Tipo, carácter, SARA: tres preguntas en orden.
+@pr-06-006
+r: Reforma de aseos: obra. Una Universidad pública es Administración, así que administrativo.
+r: 280.000 no llega a 5.404.000: no es SARA.
+t: Obra, Administración, pocos millones: administrativo y no SARA.
+@pr-06-010
+r: Construir un edificio es obra. AEMET es Administración (agencia estatal): administrativo.
+r: 5.500.000 supera 5.404.000: SARA.
+t: Obras SARA: desde 5.404.000 inclusive.
+@pr-07-002
+r: Rehabilitación integral: obra. Una fundación pública no es Administración: privado.
+r: 5.800.000 supera 5.404.000: SARA, porque es poder adjudicador.
+t: Fundación pública: poder adjudicador y privado.
+@pr-07-007
+r: Gestión del complejo cobrando a los usuarios y con riesgo operacional: concesión de servicios. Ayuntamiento: administrativo.
+r: 5.600.000 supera 5.404.000: SARA.
+t: Ayuntamiento = Administración.
+@pr-07-010
+r: Proyecto y obra: contrato de obras. Una entidad pública empresarial (ICEX) no es Administración a estos efectos: privado.
+r: No es SARA porque no es poder adjudicador: la EPE queda fuera del art. 3.3.d. Aunque el valor sea de 6.200.000, no hay SARA.
+t: SARA exige poder adjudicador, no solo cifra.
