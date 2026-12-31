@@ -1,0 +1,312 @@
+{
+ "au-12-006": {
+  "razona": [
+   "Cada licitador presenta una sola proposición. Si presenta una sola y otra en UTE, no se admite ninguna de las suscritas por él.",
+   "No hay plazo de subsanación para elegir ni prohibición de contratar: la sanción es la inadmisión de todas."
+  ],
+  "truco": [
+   "Una proposición por licitador; con la segunda, caen las dos."
+  ]
+ },
+ "au-12-007": {
+  "razona": [
+   "Cada licitador no puede presentar más de una proposición (salvo variantes y subasta electrónica)."
+  ],
+  "truco": [
+   "Una y solo una."
+  ]
+ },
+ "au-12-013": {
+  "razona": [
+   "Se pide la INCORRECTA. Las proposiciones son secretas hasta que se licita (hasta su apertura), no hasta que se formaliza el contrato."
+  ],
+  "truco": [
+   "Secretas hasta abrirlas."
+  ]
+ },
+ "au-12-018": {
+  "razona": [
+   "Presentar proposición supone aceptar sin salvedad ni reserva todas las cláusulas de los pliegos."
+  ],
+  "truco": [
+   "Sin salvedades."
+  ]
+ },
+ "pr-26-012": {
+  "razona": [
+   "Se pide la INCORRECTA. Las proposiciones son secretas hasta su apertura, no hasta la adjudicación.",
+   "Es cierto que el IVA se indica como partida independiente y que se aceptan los pliegos sin reservas."
+  ],
+  "truco": [
+   "Secreto hasta abrir."
+  ]
+ },
+ "pr-26-013": {
+  "razona": [
+   "NOVATEC presentó dos proposiciones, una individual y otra en UTE: no se admite ninguna de las dos."
+  ],
+  "truco": [
+   "La doble presentación anula las dos."
+  ]
+ },
+ "pr-26-018": {
+  "razona": [
+   "Se puede presentar una proposición y una variante, si los pliegos admiten variantes (art. 142). Presentar dos proposiciones independientes, o una individual y otra en UTE, vulnera el art. 139.3."
+  ],
+  "truco": [
+   "Una proposición, y la variante si el pliego la admite."
+  ]
+ },
+ "pr-27-027": {
+  "razona": [
+   "Presentas una individual y otra en UTE: no se admite ninguna."
+  ],
+  "truco": [
+   "Dos proposiciones: ninguna."
+  ]
+ },
+ "pr-28-011": {
+  "razona": [
+   "Se pide la INCORRECTA. El secreto de las proposiciones no dura durante todo el proceso de valoración: se levanta con su apertura."
+  ],
+  "truco": [
+   "Secretas hasta abrir, nada más."
+  ]
+ },
+ "pr-29-003": {
+  "razona": [
+   "Se pide la INCORRECTA. La propuesta de la mesa no vincula al órgano de contratación: puede apartarse motivadamente."
+  ],
+  "truco": [
+   "La mesa propone, el órgano decide."
+  ]
+ },
+ "pr-29-004": {
+  "razona": [
+   "El requerimiento al que tiene la mejor oferta da diez días hábiles para aportar documentación y garantía definitiva."
+  ],
+  "truco": [
+   "Diez hábiles."
+  ]
+ },
+ "pr-29-005": {
+  "razona": [
+   "Recibida la documentación, el órgano adjudica en cinco días hábiles.",
+   "Cifra justa: el quinto día aún vale."
+  ],
+  "truco": [
+   "Adjudicar: cinco hábiles."
+  ]
+ },
+ "pr-29-007": {
+  "razona": [
+   "Se pide lo que NO ocurre. Si no atiende el requerimiento, se entiende que retiró su oferta y pierde el 3 % del PBL, y se pasa al siguiente. No se incauta la garantía definitiva (ni siquiera la tiene aún)."
+  ],
+  "truco": [
+   "Quien no responde: penalidad del 3 % y adiós, sin incautación."
+  ]
+ },
+ "pr-29-008": {
+  "razona": [
+   "Contrato de 70.000 (no recurrible): se formaliza dentro de 15 días hábiles desde la notificación del 1 de octubre.",
+   "Contando desde el día siguiente (2 de octubre) y saltando el 12 de octubre (festivo), el decimoquinto día hábil es el 23."
+  ],
+  "truco": [
+   "Hábiles: salta fines de semana y festivos."
+  ]
+ },
+ "pr-29-009": {
+  "razona": [
+   "Si no formaliza por causa suya, se le exige una penalidad del 3 % del presupuesto base de licitación, IVA excluido."
+  ],
+  "truco": [
+   "3 % del PBL."
+  ]
+ },
+ "pr-29-010": {
+  "razona": [
+   "Suministro de 180.000 recurrible: no se puede formalizar antes de 15 días hábiles desde la notificación del 6 de octubre.",
+   "Contando desde el 7 y saltando el festivo del 12, el decimoquinto día hábil es el 28: se formaliza a partir del 29."
+  ],
+  "truco": [
+   "Espera de 15 hábiles completos."
+  ]
+ },
+ "pr-29-011": {
+  "razona": [
+   "Se pide la INCORRECTA. No es cierto que no pueda iniciarse la ejecución antes de formalizar salvo urgencia o emergencia: la regla es que no se inicia sin formalizar, con excepciones más amplias."
+  ],
+  "truco": [
+   "Formalizar antes de ejecutar."
+  ]
+ },
+ "pr-36-010": {
+  "razona": [
+   "Con la documentación recibida, la adjudicación es en cinco días hábiles."
+  ],
+  "truco": [
+   "Cinco hábiles."
+  ]
+ },
+ "pr-38-008": {
+  "razona": [
+   "Diez días hábiles para acreditar requisitos y constituir la garantía definitiva."
+  ],
+  "truco": [
+   "Diez hábiles."
+  ]
+ },
+ "pr-38-009": {
+  "razona": [
+   "Si no cumplimenta el requerimiento, penalidad del 3 % del PBL, IVA excluido."
+  ],
+  "truco": [
+   "3 % del PBL."
+  ]
+ },
+ "pr-38-010": {
+  "razona": [
+   "Adjudica en cinco días hábiles desde recibir la documentación."
+  ],
+  "truco": [
+   "Cinco hábiles."
+  ]
+ },
+ "pr-38-012": {
+  "razona": [
+   "Si el contrato admite recurso especial, no se puede formalizar antes de quince días hábiles desde la remisión de la notificación."
+  ],
+  "truco": [
+   "Con recurso posible, esperar 15 hábiles."
+  ]
+ },
+ "pr-38-013": {
+  "razona": [
+   "Se pide lo que NO es consecuencia. La falta de formalización por culpa del adjudicatario no obliga a resolver incautando la garantía: se aplica penalidad y se adjudica al siguiente.",
+   "Sí: adjudicar al siguiente, 3 % del PBL y prohibición de contratar."
+  ],
+  "truco": [
+   "No formalizar: penalidad, siguiente y prohibición."
+  ]
+ },
+ "pr-41-004": {
+  "razona": [
+   "En el procedimiento simplificado abreviado (supersimplificado) no hace falta formalizar el contrato. No es una especialidad de todo simplificado."
+  ],
+  "truco": [
+   "Sin formalizar, solo en el supersimplificado."
+  ]
+ },
+ "pr-45-007": {
+  "razona": [
+   "Para una recepción de 50.000 sin IVA, se pide a la IGAE un representante y su asistencia es obligatoria cuando la inversión llega a la cifra legal."
+  ],
+  "truco": [
+   "Intervención en recepciones de cuantía."
+  ]
+ },
+ "pr-45-008": {
+  "razona": [
+   "Se solicita a la IGAE el representante con treinta días hábiles de antelación en España y cuarenta y cinco días hábiles en el extranjero."
+  ],
+  "truco": [
+   "30 hábiles en España, 45 fuera."
+  ]
+ },
+ "pr-45-009": {
+  "razona": [
+   "Tras recibir de conformidad, la liquidación se acuerda y se paga el saldo dentro de los treinta días siguientes."
+  ],
+  "truco": [
+   "30 días."
+  ]
+ },
+ "pr-45-010": {
+  "razona": [
+   "La responsabilidad del contratista de suministro se extingue al acabar el plazo de garantía sin objeciones."
+  ],
+  "truco": [
+   "Garantía sin objeciones, fin de la responsabilidad."
+  ]
+ },
+ "pr-47-011": {
+  "razona": [
+   "Pueden declararse de contratación centralizada suministros, obras y servicios de uso general y características homogéneas."
+  ],
+  "truco": [
+   "Obras, suministros y servicios homogéneos."
+  ]
+ },
+ "pr-47-012": {
+  "razona": [
+   "La declaración de contratación centralizada corresponde al Ministro de Hacienda."
+  ],
+  "truco": [
+   "Declara Hacienda."
+  ]
+ },
+ "pr-47-013": {
+  "razona": [
+   "Para lo declarado centralizado, la contratación por el sistema estatal es obligatoria como regla general."
+  ],
+  "truco": [
+   "Declarado, obligatorio."
+  ]
+ },
+ "pr-47-014": {
+  "razona": [
+   "El órgano de contratación del sistema estatal es la Junta de Contratación Centralizada."
+  ],
+  "truco": [
+   "Centralizada, junta centralizada."
+  ]
+ },
+ "pr-50-001": {
+  "razona": [
+   "Las obras se entienden cumplidas cuando son recibidas formalmente y de conformidad. No basta terminar materialmente."
+  ],
+  "truco": [
+   "Cumplido = recibido de conformidad."
+  ]
+ },
+ "pr-53-026": {
+  "razona": [
+   "El contrato de obras se entiende cumplido con la recepción de conformidad, que fue el 28 de diciembre."
+  ],
+  "truco": [
+   "Recepción, no terminación."
+  ]
+ },
+ "pr-61-009": {
+  "razona": [
+   "Diez días hábiles para aportar la documentación y la garantía."
+  ],
+  "truco": [
+   "Diez hábiles."
+  ]
+ },
+ "pr-61-010": {
+  "razona": [
+   "Cumplido el requerimiento, se adjudica en cinco días hábiles."
+  ],
+  "truco": [
+   "Cinco hábiles."
+  ]
+ },
+ "pr-61-012": {
+  "razona": [
+   "En un contrato no recurrible por especial, la formalización se hace dentro de los quince días hábiles siguientes a la notificación."
+  ],
+  "truco": [
+   "Sin recurso, formalizar en 15 hábiles. Con recurso, esperar 15 hábiles."
+  ]
+ },
+ "pr-61-013": {
+  "razona": [
+   "Si no formaliza por culpa suya, se le exige un 3 % del presupuesto base de licitación, sin IVA. No se resuelve ni se incauta nada."
+  ],
+  "truco": [
+   "3 % del PBL."
+  ]
+ }
+}

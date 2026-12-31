@@ -1,0 +1,114 @@
+# Lote 58: tipo y carácter del contrato, SARA y plazos de presentación (reescrito a mano)
+@pr-12-016
+r: Ministerio y organismo autónomo son Administración: contratos administrativos. La fundación y la EPE no lo son: sus contratos son privados.
+t: Administración: administrativo. Resto del sector público: privado.
+@pr-12-017
+r: Se pide el que NO es privado. Un contrato de suministro de una AAI (Administración) es administrativo.
+r: Son privados: la Fundación (no es Administración), la suscripción a revistas y el arrendamiento de inmuebles.
+t: AAI, OA y Ministerio: administrativo.
+@pr-12-018
+r: Un suministro de un Ministerio es administrativo: contencioso-administrativo para adjudicación y efectos.
+t: Administrativo: todo al contencioso.
+@pr-14-003
+r: Arrendar mobiliario es un contrato de suministro (el arrendamiento de bienes muebles se trata como suministro).
+t: Arrendar bienes muebles: suministro.
+@pr-22-002
+r: Es una obra del INAEM de valor inferior a 5.404.000, así que no es SARA.
+r: Cifra justa: SARA en obras es «igual o superior a 5.404.000»; los otros números (5.538.000 y 5.440.000) son umbrales antiguos.
+t: 5.404.000, el actual.
+@pr-22-018
+r: Arrendamiento con opción de compra de terminales: contrato de suministro.
+t: Muebles, aunque sea arrendamiento: suministro.
+@pr-24-003
+r: Son privados los contratos de servicios de creación e interpretación artística y literaria.
+r: Los servicios sociales y la compraventa de bienes muebles no están en esa lista de privados.
+t: Arte y literatura: privado.
+@pr-24-010
+r: Los contratos de una Administración podrán ser privados (en los supuestos del art. 25.1.a), pero no siempre.
+t: Administración: normalmente administrativo; a veces privado.
+@pr-24-011
+r: El suministro de energía transformada tiene calificación de contrato de suministro.
+t: Energía: suministro.
+@pr-25-001
+r: Un servicio de TURESPAÑA (organismo autónomo, Administración) es contrato administrativo.
+t: Organismo autónomo: administrativo.
+@pr-25-013
+r: Fabricar mesas con características fijadas por la entidad contratante sigue siendo suministro (16.3.c).
+t: Fabricar a medida: suministro.
+@pr-25-019
+r: La suscripción a revistas electrónicas es un contrato privado (art. 25.1.a.2.º).
+t: Suscripciones: privadas.
+@pr-27-001
+r: Los contratos de fabricación de cosas con características fijadas por la entidad son suministros.
+t: Fabricación: suministro.
+@pr-27-008
+r: Es privado el contrato cuyo objeto es la interpretación artística.
+t: Interpretación artística: privado.
+@pr-27-011
+r: Adquirir y arrendar equipos de telecomunicaciones o tratamiento de la información, con dispositivos y programas, es suministro.
+t: Equipos informáticos: suministro.
+@pr-28-002
+r: La estación intermodal es una obra: SARA si el valor estimado es igual o superior a 5.404.000. Aquí es inferior.
+r: Importa el valor estimado, no el presupuesto base de licitación.
+t: SARA se mide por el valor estimado.
+@pr-30-002
+r: Obras no SARA de 3.000.000: el plazo mínimo del abierto es de 26 días.
+t: Obras no SARA: 26.
+@pr-30-005
+r: Servicio de 180.000 de un Ayuntamiento: no llega a 216.000, así que no es SARA. Plazo mínimo: quince días.
+r: Cifra justa: el umbral SARA para entes locales es «igual o superior a 216.000»; 180.000 está por debajo.
+t: Servicios y suministros no SARA: 15.
+@pr-31-002
+r: Obras de 5.500.000 de Defensa: SARA. El anuncio previo permite reducir el plazo mínimo a 15 días.
+t: Anuncio previo: baja a 15.
+@pr-31-003
+r: Suministro de 190.000 de una fundación: no llega a 216.000, no es SARA. Mínimo: quince días.
+t: No SARA suministros: 15.
+@pr-31-006
+r: Colegio de 4.000.000 de una Comunidad: obras por debajo de 5.404.000, no SARA. Mínimo: 26 días.
+t: Obras no SARA: 26.
+@pr-31-007
+r: Servicio de 190.000 del Ministerio: es SARA (supera 140.000). Con urgencia se reduce el plazo: queda en 15 días.
+r: Cifra justa: el umbral AGE es «igual o superior a 140.000».
+t: Urgencia, plazo reducido.
+@pr-33-004
+r: Servicio no SARA de 180.000 de un Ayuntamiento por urgencia: el plazo normal es 15 días y con urgencia se reduce a la mitad, 8 días naturales.
+t: Urgencia: mitad del plazo.
+@pr-33-008
+r: Obras de 4.500.000: no SARA, 26 días naturales.
+t: Obras no SARA: 26.
+@pr-33-009
+r: Servicio SARA de Defensa con anuncio previo: plazo mínimo de 15 días naturales.
+t: Anuncio previo, 15.
+@pr-33-010
+r: Concesión de 5.400.000 por urgencia: 26 días reducido a la mitad son 13.
+r: Cifra justa: 5.400.000 no llega a 5.404.000, así que no es SARA.
+t: Urgencia: 26 entre 2 son 13.
+@pr-34-002
+r: Simplificado en servicios: valor estimado inferior a 140.000, así que el máximo es 139.999,99. Juicio de valor hasta el 25 %.
+r: Cifra justa: 140.000 justos NO. El 45 % es solo para servicios intelectuales.
+t: Menos un céntimo. 25 % de juicio de valor.
+@pr-34-006
+r: Mantenimiento por simplificado: 139.999,99 como máximo y juicio de valor hasta el 25 %.
+t: Simplificado: 139.999,99 y 25 %.
+@pr-36-003
+r: Obras de 3.500.000 por urgencia: el plazo no SARA es 26 días, que se reduce a la mitad: 13.
+t: Urgencia: 13.
+@pr-51-008
+r: Se pide lo que NO es suministro. Un programa informático desarrollado a medida es servicio.
+r: Arrendar vehículos, fabricar mobiliario y comprar equipos informáticos sí son suministros.
+t: Software a medida: servicio. Estándar: suministro.
+@pr-53-005
+r: Adquirir uniformes es un contrato de suministro.
+t: Comprar bienes: suministro.
+@pr-61-016
+r: Arrendar equipos biométricos es un suministro.
+t: Arrendar bienes: suministro.
+@pr-61-030
+r: Los servicios sociales del Anexo IV son SARA con valor estimado igual o superior a 750.000.
+r: Cifra justa: «igual o superior»: 750.000 justos ya es SARA.
+t: Anexo IV: 750.000.
+@pr-65-001
+r: Obra de 225.000: no es SARA. En obras el umbral es 5.404.000, no 140.000 ni 216.000.
+r: Ser agencia estatal no convierte en SARA un contrato por debajo del umbral.
+t: Obras: 5.404.000.

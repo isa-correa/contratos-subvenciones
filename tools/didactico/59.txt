@@ -1,0 +1,121 @@
+# Lote 59: proposiciones, requerimiento, adjudicación y formalización, arts. 139, 150 y 153; cumplimiento y centralización (reescrito a mano)
+@au-12-006
+r: Cada licitador presenta una sola proposición. Si presenta una sola y otra en UTE, no se admite ninguna de las suscritas por él.
+r: No hay plazo de subsanación para elegir ni prohibición de contratar: la sanción es la inadmisión de todas.
+t: Una proposición por licitador; con la segunda, caen las dos.
+@au-12-007
+r: Cada licitador no puede presentar más de una proposición (salvo variantes y subasta electrónica).
+t: Una y solo una.
+@au-12-013
+r: Se pide la INCORRECTA. Las proposiciones son secretas hasta que se licita (hasta su apertura), no hasta que se formaliza el contrato.
+t: Secretas hasta abrirlas.
+@au-12-018
+r: Presentar proposición supone aceptar sin salvedad ni reserva todas las cláusulas de los pliegos.
+t: Sin salvedades.
+@pr-26-012
+r: Se pide la INCORRECTA. Las proposiciones son secretas hasta su apertura, no hasta la adjudicación.
+r: Es cierto que el IVA se indica como partida independiente y que se aceptan los pliegos sin reservas.
+t: Secreto hasta abrir.
+@pr-26-013
+r: NOVATEC presentó dos proposiciones, una individual y otra en UTE: no se admite ninguna de las dos.
+t: La doble presentación anula las dos.
+@pr-26-018
+r: Se puede presentar una proposición y una variante, si los pliegos admiten variantes (art. 142). Presentar dos proposiciones independientes, o una individual y otra en UTE, vulnera el art. 139.3.
+t: Una proposición, y la variante si el pliego la admite.
+@pr-27-027
+r: Presentas una individual y otra en UTE: no se admite ninguna.
+t: Dos proposiciones: ninguna.
+@pr-28-011
+r: Se pide la INCORRECTA. El secreto de las proposiciones no dura durante todo el proceso de valoración: se levanta con su apertura.
+t: Secretas hasta abrir, nada más.
+@pr-29-003
+r: Se pide la INCORRECTA. La propuesta de la mesa no vincula al órgano de contratación: puede apartarse motivadamente.
+t: La mesa propone, el órgano decide.
+@pr-29-004
+r: El requerimiento al que tiene la mejor oferta da diez días hábiles para aportar documentación y garantía definitiva.
+t: Diez hábiles.
+@pr-29-005
+r: Recibida la documentación, el órgano adjudica en cinco días hábiles.
+r: Cifra justa: el quinto día aún vale.
+t: Adjudicar: cinco hábiles.
+@pr-29-007
+r: Se pide lo que NO ocurre. Si no atiende el requerimiento, se entiende que retiró su oferta y pierde el 3 % del PBL, y se pasa al siguiente. No se incauta la garantía definitiva (ni siquiera la tiene aún).
+t: Quien no responde: penalidad del 3 % y adiós, sin incautación.
+@pr-29-008
+r: Contrato de 70.000 (no recurrible): se formaliza dentro de 15 días hábiles desde la notificación del 1 de octubre.
+r: Contando desde el día siguiente (2 de octubre) y saltando el 12 de octubre (festivo), el decimoquinto día hábil es el 23.
+t: Hábiles: salta fines de semana y festivos.
+@pr-29-009
+r: Si no formaliza por causa suya, se le exige una penalidad del 3 % del presupuesto base de licitación, IVA excluido.
+t: 3 % del PBL.
+@pr-29-010
+r: Suministro de 180.000 recurrible: no se puede formalizar antes de 15 días hábiles desde la notificación del 6 de octubre.
+r: Contando desde el 7 y saltando el festivo del 12, el decimoquinto día hábil es el 28: se formaliza a partir del 29.
+t: Espera de 15 hábiles completos.
+@pr-29-011
+r: Se pide la INCORRECTA. No es cierto que no pueda iniciarse la ejecución antes de formalizar salvo urgencia o emergencia: la regla es que no se inicia sin formalizar, con excepciones más amplias.
+t: Formalizar antes de ejecutar.
+@pr-36-010
+r: Con la documentación recibida, la adjudicación es en cinco días hábiles.
+t: Cinco hábiles.
+@pr-38-008
+r: Diez días hábiles para acreditar requisitos y constituir la garantía definitiva.
+t: Diez hábiles.
+@pr-38-009
+r: Si no cumplimenta el requerimiento, penalidad del 3 % del PBL, IVA excluido.
+t: 3 % del PBL.
+@pr-38-010
+r: Adjudica en cinco días hábiles desde recibir la documentación.
+t: Cinco hábiles.
+@pr-38-012
+r: Si el contrato admite recurso especial, no se puede formalizar antes de quince días hábiles desde la remisión de la notificación.
+t: Con recurso posible, esperar 15 hábiles.
+@pr-38-013
+r: Se pide lo que NO es consecuencia. La falta de formalización por culpa del adjudicatario no obliga a resolver incautando la garantía: se aplica penalidad y se adjudica al siguiente.
+r: Sí: adjudicar al siguiente, 3 % del PBL y prohibición de contratar.
+t: No formalizar: penalidad, siguiente y prohibición.
+@pr-41-004
+r: En el procedimiento simplificado abreviado (supersimplificado) no hace falta formalizar el contrato. No es una especialidad de todo simplificado.
+t: Sin formalizar, solo en el supersimplificado.
+@pr-45-007
+r: Para una recepción de 50.000 sin IVA, se pide a la IGAE un representante y su asistencia es obligatoria cuando la inversión llega a la cifra legal.
+t: Intervención en recepciones de cuantía.
+@pr-45-008
+r: Se solicita a la IGAE el representante con treinta días hábiles de antelación en España y cuarenta y cinco días hábiles en el extranjero.
+t: 30 hábiles en España, 45 fuera.
+@pr-45-009
+r: Tras recibir de conformidad, la liquidación se acuerda y se paga el saldo dentro de los treinta días siguientes.
+t: 30 días.
+@pr-45-010
+r: La responsabilidad del contratista de suministro se extingue al acabar el plazo de garantía sin objeciones.
+t: Garantía sin objeciones, fin de la responsabilidad.
+@pr-47-011
+r: Pueden declararse de contratación centralizada suministros, obras y servicios de uso general y características homogéneas.
+t: Obras, suministros y servicios homogéneos.
+@pr-47-012
+r: La declaración de contratación centralizada corresponde al Ministro de Hacienda.
+t: Declara Hacienda.
+@pr-47-013
+r: Para lo declarado centralizado, la contratación por el sistema estatal es obligatoria como regla general.
+t: Declarado, obligatorio.
+@pr-47-014
+r: El órgano de contratación del sistema estatal es la Junta de Contratación Centralizada.
+t: Centralizada, junta centralizada.
+@pr-50-001
+r: Las obras se entienden cumplidas cuando son recibidas formalmente y de conformidad. No basta terminar materialmente.
+t: Cumplido = recibido de conformidad.
+@pr-53-026
+r: El contrato de obras se entiende cumplido con la recepción de conformidad, que fue el 28 de diciembre.
+t: Recepción, no terminación.
+@pr-61-009
+r: Diez días hábiles para aportar la documentación y la garantía.
+t: Diez hábiles.
+@pr-61-010
+r: Cumplido el requerimiento, se adjudica en cinco días hábiles.
+t: Cinco hábiles.
+@pr-61-012
+r: En un contrato no recurrible por especial, la formalización se hace dentro de los quince días hábiles siguientes a la notificación.
+t: Sin recurso, formalizar en 15 hábiles. Con recurso, esperar 15 hábiles.
+@pr-61-013
+r: Si no formaliza por culpa suya, se le exige un 3 % del presupuesto base de licitación, sin IVA. No se resuelve ni se incauta nada.
+t: 3 % del PBL.

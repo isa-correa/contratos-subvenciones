@@ -1,0 +1,285 @@
+{
+ "pr-12-016": {
+  "razona": [
+   "Ministerio y organismo autónomo son Administración: contratos administrativos. La fundación y la EPE no lo son: sus contratos son privados."
+  ],
+  "truco": [
+   "Administración: administrativo. Resto del sector público: privado."
+  ]
+ },
+ "pr-12-017": {
+  "razona": [
+   "Se pide el que NO es privado. Un contrato de suministro de una AAI (Administración) es administrativo.",
+   "Son privados: la Fundación (no es Administración), la suscripción a revistas y el arrendamiento de inmuebles."
+  ],
+  "truco": [
+   "AAI, OA y Ministerio: administrativo."
+  ]
+ },
+ "pr-12-018": {
+  "razona": [
+   "Un suministro de un Ministerio es administrativo: contencioso-administrativo para adjudicación y efectos."
+  ],
+  "truco": [
+   "Administrativo: todo al contencioso."
+  ]
+ },
+ "pr-14-003": {
+  "razona": [
+   "Arrendar mobiliario es un contrato de suministro (el arrendamiento de bienes muebles se trata como suministro)."
+  ],
+  "truco": [
+   "Arrendar bienes muebles: suministro."
+  ]
+ },
+ "pr-22-002": {
+  "razona": [
+   "Es una obra del INAEM de valor inferior a 5.404.000, así que no es SARA.",
+   "Cifra justa: SARA en obras es «igual o superior a 5.404.000»; los otros números (5.538.000 y 5.440.000) son umbrales antiguos."
+  ],
+  "truco": [
+   "5.404.000, el actual."
+  ]
+ },
+ "pr-22-018": {
+  "razona": [
+   "Arrendamiento con opción de compra de terminales: contrato de suministro."
+  ],
+  "truco": [
+   "Muebles, aunque sea arrendamiento: suministro."
+  ]
+ },
+ "pr-24-003": {
+  "razona": [
+   "Son privados los contratos de servicios de creación e interpretación artística y literaria.",
+   "Los servicios sociales y la compraventa de bienes muebles no están en esa lista de privados."
+  ],
+  "truco": [
+   "Arte y literatura: privado."
+  ]
+ },
+ "pr-24-010": {
+  "razona": [
+   "Los contratos de una Administración podrán ser privados (en los supuestos del art. 25.1.a), pero no siempre."
+  ],
+  "truco": [
+   "Administración: normalmente administrativo; a veces privado."
+  ]
+ },
+ "pr-24-011": {
+  "razona": [
+   "El suministro de energía transformada tiene calificación de contrato de suministro."
+  ],
+  "truco": [
+   "Energía: suministro."
+  ]
+ },
+ "pr-25-001": {
+  "razona": [
+   "Un servicio de TURESPAÑA (organismo autónomo, Administración) es contrato administrativo."
+  ],
+  "truco": [
+   "Organismo autónomo: administrativo."
+  ]
+ },
+ "pr-25-013": {
+  "razona": [
+   "Fabricar mesas con características fijadas por la entidad contratante sigue siendo suministro (16.3.c)."
+  ],
+  "truco": [
+   "Fabricar a medida: suministro."
+  ]
+ },
+ "pr-25-019": {
+  "razona": [
+   "La suscripción a revistas electrónicas es un contrato privado (art. 25.1.a.2.º)."
+  ],
+  "truco": [
+   "Suscripciones: privadas."
+  ]
+ },
+ "pr-27-001": {
+  "razona": [
+   "Los contratos de fabricación de cosas con características fijadas por la entidad son suministros."
+  ],
+  "truco": [
+   "Fabricación: suministro."
+  ]
+ },
+ "pr-27-008": {
+  "razona": [
+   "Es privado el contrato cuyo objeto es la interpretación artística."
+  ],
+  "truco": [
+   "Interpretación artística: privado."
+  ]
+ },
+ "pr-27-011": {
+  "razona": [
+   "Adquirir y arrendar equipos de telecomunicaciones o tratamiento de la información, con dispositivos y programas, es suministro."
+  ],
+  "truco": [
+   "Equipos informáticos: suministro."
+  ]
+ },
+ "pr-28-002": {
+  "razona": [
+   "La estación intermodal es una obra: SARA si el valor estimado es igual o superior a 5.404.000. Aquí es inferior.",
+   "Importa el valor estimado, no el presupuesto base de licitación."
+  ],
+  "truco": [
+   "SARA se mide por el valor estimado."
+  ]
+ },
+ "pr-30-002": {
+  "razona": [
+   "Obras no SARA de 3.000.000: el plazo mínimo del abierto es de 26 días."
+  ],
+  "truco": [
+   "Obras no SARA: 26."
+  ]
+ },
+ "pr-30-005": {
+  "razona": [
+   "Servicio de 180.000 de un Ayuntamiento: no llega a 216.000, así que no es SARA. Plazo mínimo: quince días.",
+   "Cifra justa: el umbral SARA para entes locales es «igual o superior a 216.000»; 180.000 está por debajo."
+  ],
+  "truco": [
+   "Servicios y suministros no SARA: 15."
+  ]
+ },
+ "pr-31-002": {
+  "razona": [
+   "Obras de 5.500.000 de Defensa: SARA. El anuncio previo permite reducir el plazo mínimo a 15 días."
+  ],
+  "truco": [
+   "Anuncio previo: baja a 15."
+  ]
+ },
+ "pr-31-003": {
+  "razona": [
+   "Suministro de 190.000 de una fundación: no llega a 216.000, no es SARA. Mínimo: quince días."
+  ],
+  "truco": [
+   "No SARA suministros: 15."
+  ]
+ },
+ "pr-31-006": {
+  "razona": [
+   "Colegio de 4.000.000 de una Comunidad: obras por debajo de 5.404.000, no SARA. Mínimo: 26 días."
+  ],
+  "truco": [
+   "Obras no SARA: 26."
+  ]
+ },
+ "pr-31-007": {
+  "razona": [
+   "Servicio de 190.000 del Ministerio: es SARA (supera 140.000). Con urgencia se reduce el plazo: queda en 15 días.",
+   "Cifra justa: el umbral AGE es «igual o superior a 140.000»."
+  ],
+  "truco": [
+   "Urgencia, plazo reducido."
+  ]
+ },
+ "pr-33-004": {
+  "razona": [
+   "Servicio no SARA de 180.000 de un Ayuntamiento por urgencia: el plazo normal es 15 días y con urgencia se reduce a la mitad, 8 días naturales."
+  ],
+  "truco": [
+   "Urgencia: mitad del plazo."
+  ]
+ },
+ "pr-33-008": {
+  "razona": [
+   "Obras de 4.500.000: no SARA, 26 días naturales."
+  ],
+  "truco": [
+   "Obras no SARA: 26."
+  ]
+ },
+ "pr-33-009": {
+  "razona": [
+   "Servicio SARA de Defensa con anuncio previo: plazo mínimo de 15 días naturales."
+  ],
+  "truco": [
+   "Anuncio previo, 15."
+  ]
+ },
+ "pr-33-010": {
+  "razona": [
+   "Concesión de 5.400.000 por urgencia: 26 días reducido a la mitad son 13.",
+   "Cifra justa: 5.400.000 no llega a 5.404.000, así que no es SARA."
+  ],
+  "truco": [
+   "Urgencia: 26 entre 2 son 13."
+  ]
+ },
+ "pr-34-002": {
+  "razona": [
+   "Simplificado en servicios: valor estimado inferior a 140.000, así que el máximo es 139.999,99. Juicio de valor hasta el 25 %.",
+   "Cifra justa: 140.000 justos NO. El 45 % es solo para servicios intelectuales."
+  ],
+  "truco": [
+   "Menos un céntimo. 25 % de juicio de valor."
+  ]
+ },
+ "pr-34-006": {
+  "razona": [
+   "Mantenimiento por simplificado: 139.999,99 como máximo y juicio de valor hasta el 25 %."
+  ],
+  "truco": [
+   "Simplificado: 139.999,99 y 25 %."
+  ]
+ },
+ "pr-36-003": {
+  "razona": [
+   "Obras de 3.500.000 por urgencia: el plazo no SARA es 26 días, que se reduce a la mitad: 13."
+  ],
+  "truco": [
+   "Urgencia: 13."
+  ]
+ },
+ "pr-51-008": {
+  "razona": [
+   "Se pide lo que NO es suministro. Un programa informático desarrollado a medida es servicio.",
+   "Arrendar vehículos, fabricar mobiliario y comprar equipos informáticos sí son suministros."
+  ],
+  "truco": [
+   "Software a medida: servicio. Estándar: suministro."
+  ]
+ },
+ "pr-53-005": {
+  "razona": [
+   "Adquirir uniformes es un contrato de suministro."
+  ],
+  "truco": [
+   "Comprar bienes: suministro."
+  ]
+ },
+ "pr-61-016": {
+  "razona": [
+   "Arrendar equipos biométricos es un suministro."
+  ],
+  "truco": [
+   "Arrendar bienes: suministro."
+  ]
+ },
+ "pr-61-030": {
+  "razona": [
+   "Los servicios sociales del Anexo IV son SARA con valor estimado igual o superior a 750.000.",
+   "Cifra justa: «igual o superior»: 750.000 justos ya es SARA."
+  ],
+  "truco": [
+   "Anexo IV: 750.000."
+  ]
+ },
+ "pr-65-001": {
+  "razona": [
+   "Obra de 225.000: no es SARA. En obras el umbral es 5.404.000, no 140.000 ni 216.000.",
+   "Ser agencia estatal no convierte en SARA un contrato por debajo del umbral."
+  ],
+  "truco": [
+   "Obras: 5.404.000."
+  ]
+ }
+}
