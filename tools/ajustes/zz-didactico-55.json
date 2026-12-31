@@ -1,0 +1,192 @@
+{
+ "au-03-006": {
+  "razona": [
+   "Los contratos privados de las Administraciones se rigen por el derecho público en preparación y adjudicación, y por el derecho privado en efectos, modificación y extinción."
+  ],
+  "truco": [
+   "Privado: nace público (preparar y adjudicar) y vive privado (efectos, modificar, extinguir)."
+  ]
+ },
+ "of-01-013": {
+  "razona": [
+   "Los contratos de poderes adjudicadores que no son Administración Pública son siempre privados (art. 26.1.b)."
+  ],
+  "truco": [
+   "Poder adjudicador sin ser Administración: privado."
+  ]
+ },
+ "of-01-018": {
+  "razona": [
+   "Los contratos de entes del sector público que no son poder adjudicador son privados."
+  ],
+  "truco": [
+   "Ni Administración ni poder adjudicador: privados."
+  ]
+ },
+ "vo-01-029": {
+  "razona": [
+   "Una entidad pública empresarial no es Administración, así que su contrato de obras es privado.",
+   "Un Ministerio, una Comunidad Autónoma y un Organismo Autónomo sí son Administración: sus contratos son administrativos."
+  ],
+  "truco": [
+   "EPE: privado. OA, CCAA y Ministerio: administrativo."
+  ]
+ },
+ "vo-08-016": {
+  "razona": [
+   "Los privados de las Administraciones se rigen por el derecho privado en efectos, modificación y extinción."
+  ],
+  "truco": [
+   "Efectos, modificación y extinción: privado."
+  ]
+ },
+ "vo-10-007": {
+  "razona": [
+   "Puede no dividirse en lotes cuando hay motivos válidos justificados; la excepción de 99.3 aplica a la concesión de obras."
+  ],
+  "truco": [
+   "Concesión de obras: sin lotes si se justifica."
+  ]
+ },
+ "vo-10-008": {
+  "razona": [
+   "Se pide la INCORRECTA. Sí se puede limitar el número de lotes que se adjudican a cada licitador.",
+   "Es cierto que el objeto debe ser determinado y que no se fracciona para eludir requisitos."
+  ],
+  "truco": [
+   "Lotes: se puede limitar los que ganas."
+  ]
+ },
+ "pr-03-010": {
+  "razona": [
+   "RENFE-Operadora es una entidad pública empresarial: no es poder adjudicador a efectos de SARA en este caso. Por eso la respuesta es «No»."
+  ],
+  "truco": [
+   "SARA exige poder adjudicador."
+  ]
+ },
+ "pr-04-003": {
+  "razona": [
+   "Una entidad pública empresarial no es Administración: contrato de obras privado, dentro de la LCSP."
+  ],
+  "truco": [
+   "EPE: privado."
+  ]
+ },
+ "pr-04-005": {
+  "razona": [
+   "Una Fundación Pública no es Administración: contrato privado, incluido en la LCSP."
+  ],
+  "truco": [
+   "Fundación pública: privado."
+  ]
+ },
+ "pr-04-008": {
+  "razona": [
+   "Una sociedad mercantil estatal no es Administración: contrato privado dentro de la LCSP."
+  ],
+  "truco": [
+   "Mercantil estatal: privado."
+  ]
+ },
+ "pr-05-005": {
+  "razona": [
+   "Los efectos de una suscripción a revista (contrato privado) los resuelve la jurisdicción civil."
+  ],
+  "truco": [
+   "Privado: efectos, civil."
+  ]
+ },
+ "pr-05-006": {
+  "razona": [
+   "La nulidad de la adjudicación de una mutua es de la jurisdicción contencioso-administrativa. La preparación y adjudicación son del derecho público."
+  ],
+  "truco": [
+   "Adjudicar: contencioso, aunque el contrato sea privado."
+  ]
+ },
+ "pr-05-007": {
+  "razona": [
+   "La ejecución defectuosa de un contrato administrativo de una autoridad administrativa independiente: contencioso-administrativa."
+  ],
+  "truco": [
+   "Administrativo: siempre contencioso."
+  ]
+ },
+ "pr-05-008": {
+  "razona": [
+   "La liquidación de un contrato de una sociedad mercantil estatal (privado) es de la jurisdicción civil."
+  ],
+  "truco": [
+   "Efectos del privado: civil."
+  ]
+ },
+ "pr-05-009": {
+  "razona": [
+   "El incumplimiento de un Ministerio (contrato administrativo) se discute en la jurisdicción contencioso-administrativa."
+  ],
+  "truco": [
+   "Ministerio, contencioso."
+  ]
+ },
+ "pr-05-010": {
+  "razona": [
+   "La modificación de un contrato administrativo de una Diputación: contencioso."
+  ],
+  "truco": [
+   "Administrativo: contencioso."
+  ]
+ },
+ "pr-10-003": {
+  "razona": [
+   "Servicio de 195.000 del Ayuntamiento de Madrid: es Administración, así que contrato administrativo.",
+   "No es SARA porque 195.000 no llega a 216.000 (umbral para entes locales). Cifra justa: «igual o superior a 216.000»."
+  ],
+  "truco": [
+   "Entes locales: umbral 216.000."
+  ]
+ },
+ "pr-14-010": {
+  "razona": [
+   "Servicio de valor estimado inferior al umbral SARA pero superior a 100.000: no es SARA y sí admite recurso especial.",
+   "Cifra justa: recurso especial pide «superior a 100.000»; SARA pide «igual o superior» a la cifra."
+  ],
+  "truco": [
+   "Dos umbrales distintos: SARA y recurso."
+  ]
+ },
+ "pr-14-020": {
+  "razona": [
+   "Para ser SARA, tanto la concesión de servicios (cafetería) como la obra (accesos) necesitan 5.404.000.",
+   "Cifra justa: «igual o superior»: 5.404.000 justos ya es SARA."
+  ],
+  "truco": [
+   "Obras y concesiones: 5.404.000."
+  ]
+ },
+ "pr-21-011": {
+  "razona": [
+   "El objeto de los contratos debe ser determinado, pero puede definirse sin cerrarlo a una solución única."
+  ],
+  "truco": [
+   "Determinado, no cerrado."
+  ]
+ },
+ "pr-21-012": {
+  "razona": [
+   "No se puede fraccionar un contrato para disminuir su cuantía y eludir los requisitos de publicidad o procedimiento.",
+   "Dividir en lotes para facilitar a las pymes sí se permite."
+  ],
+  "truco": [
+   "Fraccionar para eludir, nunca. Dividir para abrir, sí."
+  ]
+ },
+ "pr-21-015": {
+  "razona": [
+   "Se pide lo que NO justifica no dividir en lotes: que la división perjudique la obtención de condiciones económicas más favorables no está entre los motivos legales."
+  ],
+  "truco": [
+   "Motivos de no dividir: naturaleza, restricción de la competencia, dificultad técnica."
+  ]
+ }
+}

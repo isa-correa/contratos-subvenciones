@@ -1,0 +1,97 @@
+# Lote 54: objeto, principios y contratos excluidos, arts. 1 a 14 (reescrito a mano)
+@au-01-003
+r: La LCSP busca garantizar libertad de acceso a las licitaciones, publicidad y transparencia, no discriminación e igualdad de trato, y una utilización eficiente de los fondos. La opción completa es la que los junta.
+r: Las opciones cortas («solo eficacia y eficiencia») se quedan a medias.
+t: Libertad de acceso, publicidad, transparencia, no discriminación e igualdad. Elige la lista más larga.
+@au-01-004
+r: Se pide lo que se excluye. El arrendamiento de bienes inmuebles está excluido de la LCSP (art. 9.2).
+r: Revistas y bases de datos están incluidos, y concesiones y suministros también.
+t: Inmuebles: patrimonio. Lo demás: LCSP.
+@au-01-006
+r: Servicios de arbitraje y conciliación están excluidos (art. 11.3). Concesiones, suministros y servicios generales están incluidos.
+t: Árbitros fuera, contratos de siempre dentro.
+@au-01-008
+r: Los servicios relacionados con campañas políticas están excluidos cuando los adjudica un partido político (art. 11.5).
+t: Campañas políticas: fuera.
+@au-01-009
+r: La compraventa de propiedades incorporales está excluida, salvo las excepciones previstas. Obras, suministros y concesiones sí entran.
+t: Bienes inmuebles, incorporales y valores: patrimoniales, no LCSP.
+@au-01-010
+r: Compraventa, donación, permuta y arrendamiento sobre valores negociables: contratos privados regidos por la legislación patrimonial.
+t: Valores: privados.
+@au-01-011
+r: Todos esos negocios están excluidos: relación de servicio de funcionarios, servicio público con tarifa de uso y arbitraje. Por eso «todos los anteriores».
+t: Excluidos: funcionarios, servicios por tasa o tarifa, arbitraje.
+@au-01-014
+r: Se excluyen concesiones de dominio público, relación de servicio de los funcionarios y servicios de arbitraje. Todos los anteriores.
+t: Fuera de la LCSP: lo que no es contratar.
+@au-01-016
+r: En toda contratación pública se incorporan criterios sociales y medioambientales siempre que guarden relación con el objeto del contrato.
+r: Sin relación con el objeto no valen.
+t: Social y medioambiental, siempre con relación al objeto.
+@au-01-019
+r: Los servicios de arbitraje y conciliación son contratos excluidos del ámbito de la LCSP.
+t: Arbitraje: fuera.
+@au-02-001
+r: No se califica como contrato público la prestación de un servicio público cuya utilización por los usuarios requiere el pago de tasa o tarifa.
+r: Concesiones y servicios sí son contratos públicos.
+t: Servicio por tasa: no es contrato.
+@of-01-015
+r: Los servicios de arbitraje tramitados por las entidades locales están excluidos (art. 11.3). Obras, suministros y programas a medida entran.
+t: Arbitraje, excluido.
+@vo-01-002
+r: Los principios del art. 1.1 son libertad de acceso, publicidad, transparencia, no discriminación, igualdad y eficiencia en el uso de fondos.
+t: Elige la opción completa.
+@vo-01-003
+r: En toda contratación se incorporan criterios sociales y medioambientales siempre que guarden relación con el objeto.
+t: Social y ambiental, con relación al objeto.
+@vo-01-009
+r: Los contratos de concesión de obras están incluidos en la LCSP. Los de legislación laboral, los servicios por tarifa y las campañas políticas, no.
+t: Concesión de obras: dentro.
+@vo-01-013
+r: En la concesión de obras, el derecho de explotación implica transferir al concesionario un riesgo operacional.
+r: No cobra un precio cierto: cobra de la explotación.
+t: Concesión: riesgo del concesionario.
+@vo-01-017
+r: El riesgo operacional aparece en la concesión de obras y de servicios, no en obras, servicios ni suministros ordinarios.
+t: Riesgo operacional = concesión.
+@vo-08-001
+r: Objeto de la LCSP: libertad de acceso, publicidad, transparencia, no discriminación e igualdad.
+t: Lista completa.
+@vo-08-002
+r: Es también objeto de la ley la regulación del régimen de efectos, cumplimiento y extinción de los contratos administrativos, por sus fines institucionales de carácter público.
+t: Efectos de los administrativos: los regula la LCSP.
+@vo-08-003
+r: Criterios sociales y medioambientales, siempre que guarden relación con el objeto.
+t: Social y ambiental.
+@vo-08-006
+r: Los contratos de compraventa, donación, permuta y arrendamiento sobre inmuebles, propiedades incorporales y valores son privados y se rigen por la legislación patrimonial.
+t: Patrimonio: privados.
+@pr-02-004
+r: El arrendamiento de un inmueble está excluido de la LCSP (art. 9.2).
+t: Alquilar inmuebles: fuera.
+@pr-02-007
+r: Un arbitraje del Ministerio de Trabajo: excluido (art. 11.3).
+t: Arbitraje: fuera.
+@pr-04-006
+r: Arrendar un edificio, aunque lo haga un Ministerio, está excluido de la LCSP.
+t: Alquiler de inmuebles: excluido.
+@pr-04-010
+r: Campañas políticas contratadas por un partido: excluido del ámbito de la ley.
+t: Partido político, fuera.
+@pr-07-006
+r: Construir un aparcamiento a cambio de explotarlo, con riesgo operacional: concesión de obras. Ayuntamiento: administrativo.
+r: No SARA, porque el valor del enunciado no alcanza el umbral de 5.404.000 (cifra «igual o superior»).
+t: Obra más explotación, concesión de obras.
+@pr-12-002
+r: Se pide lo que NO es principio del art. 1.1. Los criterios sociales y medioambientales sin relación con el objeto no están en la ley.
+t: Relación con el objeto o nada.
+@pr-12-005
+r: Se pide lo que NO está excluido. La creación e interpretación artística y literaria no figura en la lista del 11.
+t: Arbitraje, funcionarios y campañas, excluidos; lo artístico, no.
+@pr-12-006
+r: La donación de valores negociables siempre es privada y se rige por la legislación patrimonial.
+t: Valores: privados.
+@pr-12-008
+r: En la concesión de obras, la contraprestación debe implicar la transferencia al concesionario de un riesgo operacional.
+t: Concesión: riesgo operacional.
