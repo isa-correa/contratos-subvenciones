@@ -1,0 +1,82 @@
+# Lote 50: preparación del contrato, presupuesto base de licitación y expediente, arts. 100, 116 a 119 (reescrito a mano)
+@au-08-001
+r: El presupuesto base de licitación es el límite máximo de gasto que el órgano puede comprometer, con IVA incluido (salvo disposición en contrario).
+r: Es un tope de gasto, así que lleva el IVA: lo que realmente puede salir de caja.
+t: PBL con IVA. Valor estimado sin IVA.
+@au-08-007
+r: El presupuesto base de licitación es el límite máximo de gasto que el órgano puede comprometer. No es lo que ofertan los licitadores.
+t: PBL: techo de gasto del órgano, no oferta.
+@au-10-009
+r: Con la tramitación anticipada, el expediente puede ultimarse incluso con la adjudicación y formalización del contrato, aunque el crédito aún no exista (condicionado a su existencia).
+t: Anticipada: llegas hasta formalizar, pero sin ejecutar.
+@au-10-017
+r: Al aprobar el expediente, el órgano dispone la apertura del procedimiento de adjudicación.
+t: Aprobar expediente = abrir la adjudicación.
+@au-10-018
+r: La resolución que aprueba el expediente implica la aprobación del gasto (no el compromiso, que viene al adjudicar).
+t: Aprobar el expediente aprueba el gasto. Adjudicar compromete el gasto.
+@au-10-024
+r: La resolución de aprobación del expediente se publica en el perfil de contratante, no en el BOE.
+t: Perfil sí; BOE no.
+@of-04-002
+r: El expediente se inicia motivando la necesidad del contrato, no con la convocatoria ni con los pliegos.
+t: Se empieza con el porqué.
+@of-04-005
+r: En la tramitación urgente el plazo de inicio de la ejecución no puede exceder de un mes desde la formalización.
+r: Cifra justa: «no podrá exceder de un mes»: un mes justo vale.
+t: Urgente: un mes para empezar.
+@of-04-014
+r: El informe de insuficiencia de medios se justifica en los contratos de servicios, no en suministros ni en obras.
+t: Insuficiencia de medios: solo servicios.
+@of-04-022
+r: La resolución que aprueba el expediente y abre la adjudicación implica la aprobación del gasto.
+t: Aprobar el expediente aprueba el gasto.
+@vo-03-013
+r: PBL: límite máximo de gasto que puede comprometer el órgano, salvo disposición en contrario con IVA incluido.
+t: Máximo y con IVA.
+@vo-04-001
+r: El informe de insuficiencia de medios se justifica en los contratos de servicios.
+t: Insuficiencia: servicios.
+@vo-04-002
+r: El expediente se inicia motivando la necesidad del contrato.
+t: Empieza la necesidad.
+@vo-04-003
+r: En el diálogo competitivo, los pliegos se sustituyen por el documento descriptivo.
+t: Diálogo, documento descriptivo.
+@vo-04-004
+r: La resolución aprobatoria implica con carácter general la aprobación del gasto.
+t: Aprobar el expediente, aprobar el gasto.
+@vo-04-005
+r: En la tramitación anticipada el expediente puede ultimarse con la adjudicación y formalización, aunque no exista aún crédito adecuado (la ejecución queda condicionada).
+t: Anticipada: formalizas antes, ejecutas después.
+@vo-04-006
+r: La fase que lleva la aprobación del gasto es la resolución que aprueba el expediente y abre la adjudicación.
+t: Aprobar expediente = aprobar gasto.
+@vo-04-010
+r: Tramitación urgente: necesidad inaplazable o adjudicación que hay que acelerar por interés público. Las otras opciones son parte de la emergencia, no de la urgencia.
+t: Urgencia: inaplazable. Emergencia: peligro o catástrofe.
+@vo-04-011
+r: Se pide lo que NO es característica de la urgencia. El plazo de inicio de la ejecución es de un mes desde la formalización, no de 30 días desde la adjudicación.
+t: Un mes desde formalizar.
+@vo-10-009
+r: PBL: límite máximo de gasto que puede comprometer el órgano, con IVA salvo disposición en contrario.
+t: Gasto, no coste. Máximo.
+@vo-11-002
+r: En los contratos basados en un acuerdo marco, los pliegos del marco regulan el procedimiento y no hay nuevos PCAP/PPT. En el diálogo competitivo los sustituye el documento descriptivo.
+t: Marco o diálogo: sin pliegos propios.
+@vo-11-003
+r: Las tres afirmaciones son ciertas: resolución motivada, publicación en perfil y apertura del procedimiento de adjudicación. Por eso «todas».
+t: Aprobar, publicar y abrir.
+@vo-11-005
+r: En los expedientes urgentes el plazo de inicio de la ejecución no puede exceder de un mes desde la formalización.
+r: No se reducen todos los plazos a la mitad (solo los que la ley dice) ni son 20 días.
+t: Urgencia: un mes.
+@pr-17-001
+r: PBL con IVA: valor sin IVA 100.000, por 1,21 son 121.000.
+t: PBL: multiplica por 1,21.
+@pr-18-003
+r: PBL de las obras: 500.000 más el 21 % de IVA son 605.000.
+t: PBL: con IVA.
+@pr-21-017
+r: Se pide la INCORRECTA. Las prórrogas no se tienen en cuenta en el PBL: sí en el valor estimado.
+t: Prórrogas, al valor estimado.

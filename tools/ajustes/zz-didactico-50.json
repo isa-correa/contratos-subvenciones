@@ -1,0 +1,213 @@
+{
+ "au-08-001": {
+  "razona": [
+   "El presupuesto base de licitación es el límite máximo de gasto que el órgano puede comprometer, con IVA incluido (salvo disposición en contrario).",
+   "Es un tope de gasto, así que lleva el IVA: lo que realmente puede salir de caja."
+  ],
+  "truco": [
+   "PBL con IVA. Valor estimado sin IVA."
+  ]
+ },
+ "au-08-007": {
+  "razona": [
+   "El presupuesto base de licitación es el límite máximo de gasto que el órgano puede comprometer. No es lo que ofertan los licitadores."
+  ],
+  "truco": [
+   "PBL: techo de gasto del órgano, no oferta."
+  ]
+ },
+ "au-10-009": {
+  "razona": [
+   "Con la tramitación anticipada, el expediente puede ultimarse incluso con la adjudicación y formalización del contrato, aunque el crédito aún no exista (condicionado a su existencia)."
+  ],
+  "truco": [
+   "Anticipada: llegas hasta formalizar, pero sin ejecutar."
+  ]
+ },
+ "au-10-017": {
+  "razona": [
+   "Al aprobar el expediente, el órgano dispone la apertura del procedimiento de adjudicación."
+  ],
+  "truco": [
+   "Aprobar expediente = abrir la adjudicación."
+  ]
+ },
+ "au-10-018": {
+  "razona": [
+   "La resolución que aprueba el expediente implica la aprobación del gasto (no el compromiso, que viene al adjudicar)."
+  ],
+  "truco": [
+   "Aprobar el expediente aprueba el gasto. Adjudicar compromete el gasto."
+  ]
+ },
+ "au-10-024": {
+  "razona": [
+   "La resolución de aprobación del expediente se publica en el perfil de contratante, no en el BOE."
+  ],
+  "truco": [
+   "Perfil sí; BOE no."
+  ]
+ },
+ "of-04-002": {
+  "razona": [
+   "El expediente se inicia motivando la necesidad del contrato, no con la convocatoria ni con los pliegos."
+  ],
+  "truco": [
+   "Se empieza con el porqué."
+  ]
+ },
+ "of-04-005": {
+  "razona": [
+   "En la tramitación urgente el plazo de inicio de la ejecución no puede exceder de un mes desde la formalización.",
+   "Cifra justa: «no podrá exceder de un mes»: un mes justo vale."
+  ],
+  "truco": [
+   "Urgente: un mes para empezar."
+  ]
+ },
+ "of-04-014": {
+  "razona": [
+   "El informe de insuficiencia de medios se justifica en los contratos de servicios, no en suministros ni en obras."
+  ],
+  "truco": [
+   "Insuficiencia de medios: solo servicios."
+  ]
+ },
+ "of-04-022": {
+  "razona": [
+   "La resolución que aprueba el expediente y abre la adjudicación implica la aprobación del gasto."
+  ],
+  "truco": [
+   "Aprobar el expediente aprueba el gasto."
+  ]
+ },
+ "vo-03-013": {
+  "razona": [
+   "PBL: límite máximo de gasto que puede comprometer el órgano, salvo disposición en contrario con IVA incluido."
+  ],
+  "truco": [
+   "Máximo y con IVA."
+  ]
+ },
+ "vo-04-001": {
+  "razona": [
+   "El informe de insuficiencia de medios se justifica en los contratos de servicios."
+  ],
+  "truco": [
+   "Insuficiencia: servicios."
+  ]
+ },
+ "vo-04-002": {
+  "razona": [
+   "El expediente se inicia motivando la necesidad del contrato."
+  ],
+  "truco": [
+   "Empieza la necesidad."
+  ]
+ },
+ "vo-04-003": {
+  "razona": [
+   "En el diálogo competitivo, los pliegos se sustituyen por el documento descriptivo."
+  ],
+  "truco": [
+   "Diálogo, documento descriptivo."
+  ]
+ },
+ "vo-04-004": {
+  "razona": [
+   "La resolución aprobatoria implica con carácter general la aprobación del gasto."
+  ],
+  "truco": [
+   "Aprobar el expediente, aprobar el gasto."
+  ]
+ },
+ "vo-04-005": {
+  "razona": [
+   "En la tramitación anticipada el expediente puede ultimarse con la adjudicación y formalización, aunque no exista aún crédito adecuado (la ejecución queda condicionada)."
+  ],
+  "truco": [
+   "Anticipada: formalizas antes, ejecutas después."
+  ]
+ },
+ "vo-04-006": {
+  "razona": [
+   "La fase que lleva la aprobación del gasto es la resolución que aprueba el expediente y abre la adjudicación."
+  ],
+  "truco": [
+   "Aprobar expediente = aprobar gasto."
+  ]
+ },
+ "vo-04-010": {
+  "razona": [
+   "Tramitación urgente: necesidad inaplazable o adjudicación que hay que acelerar por interés público. Las otras opciones son parte de la emergencia, no de la urgencia."
+  ],
+  "truco": [
+   "Urgencia: inaplazable. Emergencia: peligro o catástrofe."
+  ]
+ },
+ "vo-04-011": {
+  "razona": [
+   "Se pide lo que NO es característica de la urgencia. El plazo de inicio de la ejecución es de un mes desde la formalización, no de 30 días desde la adjudicación."
+  ],
+  "truco": [
+   "Un mes desde formalizar."
+  ]
+ },
+ "vo-10-009": {
+  "razona": [
+   "PBL: límite máximo de gasto que puede comprometer el órgano, con IVA salvo disposición en contrario."
+  ],
+  "truco": [
+   "Gasto, no coste. Máximo."
+  ]
+ },
+ "vo-11-002": {
+  "razona": [
+   "En los contratos basados en un acuerdo marco, los pliegos del marco regulan el procedimiento y no hay nuevos PCAP/PPT. En el diálogo competitivo los sustituye el documento descriptivo."
+  ],
+  "truco": [
+   "Marco o diálogo: sin pliegos propios."
+  ]
+ },
+ "vo-11-003": {
+  "razona": [
+   "Las tres afirmaciones son ciertas: resolución motivada, publicación en perfil y apertura del procedimiento de adjudicación. Por eso «todas»."
+  ],
+  "truco": [
+   "Aprobar, publicar y abrir."
+  ]
+ },
+ "vo-11-005": {
+  "razona": [
+   "En los expedientes urgentes el plazo de inicio de la ejecución no puede exceder de un mes desde la formalización.",
+   "No se reducen todos los plazos a la mitad (solo los que la ley dice) ni son 20 días."
+  ],
+  "truco": [
+   "Urgencia: un mes."
+  ]
+ },
+ "pr-17-001": {
+  "razona": [
+   "PBL con IVA: valor sin IVA 100.000, por 1,21 son 121.000."
+  ],
+  "truco": [
+   "PBL: multiplica por 1,21."
+  ]
+ },
+ "pr-18-003": {
+  "razona": [
+   "PBL de las obras: 500.000 más el 21 % de IVA son 605.000."
+  ],
+  "truco": [
+   "PBL: con IVA."
+  ]
+ },
+ "pr-21-017": {
+  "razona": [
+   "Se pide la INCORRECTA. Las prórrogas no se tienen en cuenta en el PBL: sí en el valor estimado."
+  ],
+  "truco": [
+   "Prórrogas, al valor estimado."
+  ]
+ }
+}

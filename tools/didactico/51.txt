@@ -1,0 +1,86 @@
+# Lote 51: adjudicación, criterios, publicidad y formalización, arts. 131 a 153 (reescrito a mano)
+@of-04-010
+r: La asociación para la innovación es un procedimiento de adjudicación, uno de los cinco del art. 131.2.
+t: Cinco procedimientos: abierto, restringido, negociado (con y sin anuncio), diálogo y asociación.
+@of-04-018
+r: Asistencia sanitaria en urgencia queda fuera de la preparación y adjudicación de la LCSP si el valor estimado es inferior a 30.000.
+r: Cifra justa: «inferior a 30.000»: 30.000 justos NO queda fuera.
+t: Sanitaria urgente: debajo de 30.000, sin LCSP.
+@of-04-020
+r: La adjudicación ordinaria usa una pluralidad de criterios basados en la mejor relación calidad-precio. No hay un mínimo de dos ni máximo de cinco.
+t: Varios criterios, calidad-precio.
+@of-05-005
+r: Asociación para la innovación: es un procedimiento de adjudicación.
+t: Innovación, procedimiento.
+@vo-04-022
+r: Pluralidad de criterios basada en la mejor relación calidad-precio, forma ordinaria de adjudicar.
+t: Calidad-precio.
+@vo-04-023
+r: La asociación para la innovación es un procedimiento de adjudicación.
+t: Innovación = procedimiento.
+@vo-04-024
+r: Asistencia sanitaria de urgencia con valor estimado inferior a 30.000: sin LCSP en preparación y adjudicación.
+r: Cifra justa: 30.000 justos ya aplica.
+t: Debajo de 30.000.
+@vo-04-025
+r: El anuncio de licitación se publica, con carácter general, en el perfil de contratante.
+t: El perfil siempre; BOE y DOUE, según el caso.
+@vo-04-030
+r: Procedimientos de adjudicación: abierto, restringido, con negociación (con y sin publicidad), diálogo competitivo y asociación para la innovación.
+t: Cinco familias, ninguna «subasta» ni «concurso».
+@vo-04-032
+r: La mejor relación calidad-precio se evalúa con criterios económicos y cualitativos.
+t: Calidad y precio: cualitativos y económicos.
+@vo-04-033
+r: En servicios del Anexo IV y en prestaciones intelectuales, la calidad debe valer al menos el 51 % de la puntuación.
+r: Cifra justa: «al menos el 51 %»: el 51 % justo cumple y el 50 % no.
+t: Calidad: mayoría absoluta, 51 %.
+@vo-04-036
+r: La adjudicación se hace necesariamente con una pluralidad de criterios (salvo el único criterio de costes del art. 146).
+t: Varios criterios, salvo precio único.
+@vo-05-002
+r: Una vez recibida la documentación del que tiene la mejor oferta, se adjudica en cinco días hábiles.
+r: Cifra justa: «dentro de los cinco días hábiles»: el quinto cuenta.
+t: Documentación: 10 días hábiles; adjudicar: 5 días hábiles.
+@vo-05-004
+r: Los contratos de las Administraciones se formalizan en documento administrativo que se ajuste con exactitud a las condiciones de licitación. Solo se eleva a escritura pública si lo pide el contratista.
+t: Documento administrativo; escritura a petición del contratista.
+@vo-05-005
+r: Si cabe recurso especial, la formalización no puede hacerse antes de que pasen quince días hábiles desde la notificación de la adjudicación. Es un plazo de espera, no un plazo máximo.
+r: Cifra justa: hay que esperar los quince días completos; al decimosexto ya se puede.
+t: Se espera 15 hábiles, y luego se formaliza.
+@vo-05-006
+r: Si no se formaliza por causa del adjudicatario, se le exige una penalidad del 3 % del presupuesto base de licitación, IVA excluido.
+t: 3 % del PBL sin IVA.
+@vo-10-018
+r: Para acreditar la garantía definitiva tienes diez días hábiles desde el siguiente al requerimiento.
+t: Requerir y contar desde el día siguiente.
+@vo-11-013
+r: El art. 131.4 excluye asistencia sanitaria en urgencia con valor estimado inferior a 30.000.
+t: Menos de 30.000.
+@vo-11-015
+r: Salvo los negociados sin publicidad, el anuncio se publica en el perfil de contratante.
+t: Perfil siempre, salvo negociado sin anuncio.
+@vo-11-019
+r: Se adjudica con pluralidad de criterios basada en la mejor relación calidad-precio.
+t: Calidad-precio.
+@vo-12-002
+r: Los requisitos previos se acreditan en diez días hábiles desde el siguiente al requerimiento recibido.
+t: Diez hábiles, desde el día siguiente.
+@vo-12-003
+r: El órgano adjudica dentro de los cinco días hábiles siguientes a la recepción de la documentación.
+t: Adjudicar: cinco hábiles.
+@vo-12-006
+r: Con recurso especial posible, la formalización no puede ser antes de quince días hábiles desde la notificación de la adjudicación.
+t: Espera de 15 hábiles.
+@pr-25-006
+r: Contrato no armonizado de un organismo autónomo estatal: el anuncio va al perfil de contratante y al BOE (art. 135.1).
+t: No SARA estatal: perfil y BOE.
+@pr-25-015
+r: El suministro de la AGE de 140.000 alcanza el umbral SARA (igual o superior), así que se publica en el DOUE, en el BOE y en el perfil.
+r: Cifra justa: 140.000 justos ya es SARA.
+t: SARA: DOUE, BOE y perfil.
+@pr-26-001
+r: La forma ordinaria de adjudicar es abierto o restringido.
+r: Diálogo y negociación son excepcionales.
+t: Ordinario: abierto o restringido.

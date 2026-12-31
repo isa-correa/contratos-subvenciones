@@ -1,0 +1,217 @@
+{
+ "of-04-010": {
+  "razona": [
+   "La asociación para la innovación es un procedimiento de adjudicación, uno de los cinco del art. 131.2."
+  ],
+  "truco": [
+   "Cinco procedimientos: abierto, restringido, negociado (con y sin anuncio), diálogo y asociación."
+  ]
+ },
+ "of-04-018": {
+  "razona": [
+   "Asistencia sanitaria en urgencia queda fuera de la preparación y adjudicación de la LCSP si el valor estimado es inferior a 30.000.",
+   "Cifra justa: «inferior a 30.000»: 30.000 justos NO queda fuera."
+  ],
+  "truco": [
+   "Sanitaria urgente: debajo de 30.000, sin LCSP."
+  ]
+ },
+ "of-04-020": {
+  "razona": [
+   "La adjudicación ordinaria usa una pluralidad de criterios basados en la mejor relación calidad-precio. No hay un mínimo de dos ni máximo de cinco."
+  ],
+  "truco": [
+   "Varios criterios, calidad-precio."
+  ]
+ },
+ "of-05-005": {
+  "razona": [
+   "Asociación para la innovación: es un procedimiento de adjudicación."
+  ],
+  "truco": [
+   "Innovación, procedimiento."
+  ]
+ },
+ "vo-04-022": {
+  "razona": [
+   "Pluralidad de criterios basada en la mejor relación calidad-precio, forma ordinaria de adjudicar."
+  ],
+  "truco": [
+   "Calidad-precio."
+  ]
+ },
+ "vo-04-023": {
+  "razona": [
+   "La asociación para la innovación es un procedimiento de adjudicación."
+  ],
+  "truco": [
+   "Innovación = procedimiento."
+  ]
+ },
+ "vo-04-024": {
+  "razona": [
+   "Asistencia sanitaria de urgencia con valor estimado inferior a 30.000: sin LCSP en preparación y adjudicación.",
+   "Cifra justa: 30.000 justos ya aplica."
+  ],
+  "truco": [
+   "Debajo de 30.000."
+  ]
+ },
+ "vo-04-025": {
+  "razona": [
+   "El anuncio de licitación se publica, con carácter general, en el perfil de contratante."
+  ],
+  "truco": [
+   "El perfil siempre; BOE y DOUE, según el caso."
+  ]
+ },
+ "vo-04-030": {
+  "razona": [
+   "Procedimientos de adjudicación: abierto, restringido, con negociación (con y sin publicidad), diálogo competitivo y asociación para la innovación."
+  ],
+  "truco": [
+   "Cinco familias, ninguna «subasta» ni «concurso»."
+  ]
+ },
+ "vo-04-032": {
+  "razona": [
+   "La mejor relación calidad-precio se evalúa con criterios económicos y cualitativos."
+  ],
+  "truco": [
+   "Calidad y precio: cualitativos y económicos."
+  ]
+ },
+ "vo-04-033": {
+  "razona": [
+   "En servicios del Anexo IV y en prestaciones intelectuales, la calidad debe valer al menos el 51 % de la puntuación.",
+   "Cifra justa: «al menos el 51 %»: el 51 % justo cumple y el 50 % no."
+  ],
+  "truco": [
+   "Calidad: mayoría absoluta, 51 %."
+  ]
+ },
+ "vo-04-036": {
+  "razona": [
+   "La adjudicación se hace necesariamente con una pluralidad de criterios (salvo el único criterio de costes del art. 146)."
+  ],
+  "truco": [
+   "Varios criterios, salvo precio único."
+  ]
+ },
+ "vo-05-002": {
+  "razona": [
+   "Una vez recibida la documentación del que tiene la mejor oferta, se adjudica en cinco días hábiles.",
+   "Cifra justa: «dentro de los cinco días hábiles»: el quinto cuenta."
+  ],
+  "truco": [
+   "Documentación: 10 días hábiles; adjudicar: 5 días hábiles."
+  ]
+ },
+ "vo-05-004": {
+  "razona": [
+   "Los contratos de las Administraciones se formalizan en documento administrativo que se ajuste con exactitud a las condiciones de licitación. Solo se eleva a escritura pública si lo pide el contratista."
+  ],
+  "truco": [
+   "Documento administrativo; escritura a petición del contratista."
+  ]
+ },
+ "vo-05-005": {
+  "razona": [
+   "Si cabe recurso especial, la formalización no puede hacerse antes de que pasen quince días hábiles desde la notificación de la adjudicación. Es un plazo de espera, no un plazo máximo.",
+   "Cifra justa: hay que esperar los quince días completos; al decimosexto ya se puede."
+  ],
+  "truco": [
+   "Se espera 15 hábiles, y luego se formaliza."
+  ]
+ },
+ "vo-05-006": {
+  "razona": [
+   "Si no se formaliza por causa del adjudicatario, se le exige una penalidad del 3 % del presupuesto base de licitación, IVA excluido."
+  ],
+  "truco": [
+   "3 % del PBL sin IVA."
+  ]
+ },
+ "vo-10-018": {
+  "razona": [
+   "Para acreditar la garantía definitiva tienes diez días hábiles desde el siguiente al requerimiento."
+  ],
+  "truco": [
+   "Requerir y contar desde el día siguiente."
+  ]
+ },
+ "vo-11-013": {
+  "razona": [
+   "El art. 131.4 excluye asistencia sanitaria en urgencia con valor estimado inferior a 30.000."
+  ],
+  "truco": [
+   "Menos de 30.000."
+  ]
+ },
+ "vo-11-015": {
+  "razona": [
+   "Salvo los negociados sin publicidad, el anuncio se publica en el perfil de contratante."
+  ],
+  "truco": [
+   "Perfil siempre, salvo negociado sin anuncio."
+  ]
+ },
+ "vo-11-019": {
+  "razona": [
+   "Se adjudica con pluralidad de criterios basada en la mejor relación calidad-precio."
+  ],
+  "truco": [
+   "Calidad-precio."
+  ]
+ },
+ "vo-12-002": {
+  "razona": [
+   "Los requisitos previos se acreditan en diez días hábiles desde el siguiente al requerimiento recibido."
+  ],
+  "truco": [
+   "Diez hábiles, desde el día siguiente."
+  ]
+ },
+ "vo-12-003": {
+  "razona": [
+   "El órgano adjudica dentro de los cinco días hábiles siguientes a la recepción de la documentación."
+  ],
+  "truco": [
+   "Adjudicar: cinco hábiles."
+  ]
+ },
+ "vo-12-006": {
+  "razona": [
+   "Con recurso especial posible, la formalización no puede ser antes de quince días hábiles desde la notificación de la adjudicación."
+  ],
+  "truco": [
+   "Espera de 15 hábiles."
+  ]
+ },
+ "pr-25-006": {
+  "razona": [
+   "Contrato no armonizado de un organismo autónomo estatal: el anuncio va al perfil de contratante y al BOE (art. 135.1)."
+  ],
+  "truco": [
+   "No SARA estatal: perfil y BOE."
+  ]
+ },
+ "pr-25-015": {
+  "razona": [
+   "El suministro de la AGE de 140.000 alcanza el umbral SARA (igual o superior), así que se publica en el DOUE, en el BOE y en el perfil.",
+   "Cifra justa: 140.000 justos ya es SARA."
+  ],
+  "truco": [
+   "SARA: DOUE, BOE y perfil."
+  ]
+ },
+ "pr-26-001": {
+  "razona": [
+   "La forma ordinaria de adjudicar es abierto o restringido.",
+   "Diálogo y negociación son excepcionales."
+  ],
+  "truco": [
+   "Ordinario: abierto o restringido."
+  ]
+ }
+}
