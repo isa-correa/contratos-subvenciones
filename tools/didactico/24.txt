@@ -1,0 +1,265 @@
+# Lote 24: abierto simplificado y supersimplificado, art. 159 (resto)
+@vo-12-013
+r: Obras bajo 80.000 euros pueden tramitarse por el sumario, con 10 días hábiles (art. 159.6.a).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-34-007
+r: Correcta: en obras el límite es el valor estimado igual o inferior a 2.000.000 de euros, con juicio de valor hasta el 25 % (art. 159.1).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-34-008
+r: Correcta: servicio intelectual de ingeniería: valor inferior a 140.000 euros y juicio de valor hasta el 45 % (art. 159.1).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-34-009
+r: Correcta: servicio de vigilancia de menos de 60.000 euros, sin juicio de valor (art. 159.6.c).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-34-010
+r: Correcta: el art. 159.6 excluye las prestaciones de carácter intelectual, como la arquitectura, del supersimplificado.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-001
+r: Correcta: presentar las proposiciones únicamente en el registro indicado en el anuncio es característica del simplificado (art. 159.4.c), y el supersimplificado la hereda.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-003
+r: Correcta: solo el supersimplificado exime de acreditar la solvencia (art. 159.6.b).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-004
+r: Correcta: en el simplificado el plazo para justificar la oferta anormal no puede superar los cinco días hábiles (art. 159.4), y el supersimplificado lo hereda.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-005
+r: Correcta: la valoración por servicios técnicos en no más de siete días es del simplificado, que admite juicio de valor (art. 159.4.e).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-006
+r: Correcta: solo el supersimplificado no requiere garantía definitiva (art. 159.6.f).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-007
+r: Correcta: la firma de aceptación de la resolución de adjudicación sirve para formalizar solo en el supersimplificado (art. 159.6.g).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-008
+r: Correcta: la inscripción en el registro oficial de licitadores es obligatoria en el simplificado (art. 159.4.a) y en el supersimplificado.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-009
+r: Correcta: en el simplificado el licitador con la mejor oferta tiene siete días hábiles para constituir la garantía definitiva (art. 159.4).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-010
+r: Correcta: en un servicio intelectual el juicio de valor del simplificado no puede pasar del 45 %, así que el 55 % solo cabe en el abierto ordinario.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-011
+r: Correcta: tanto el simplificado como el supersimplificado solo precisan publicación en el perfil de contratante (art. 159.2).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-35-012
+r: Correcta: único sobre y solo criterios de fórmulas es la regla del supersimplificado (art. 159.6.c).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-36-004
+r: Correcta: en el simplificado las obras tienen veinte días naturales como mínimo (art. 159.3).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-36-005
+r: Correcta: el procedimiento del art. 159.6 exige diez días hábiles como mínimo.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-36-011
+r: Correcta: no puede, porque el valor estimado de los servicios debe ser inferior a 140.000 euros y 140.000 euros ya no lo es.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-36-012
+r: Correcta: el anuncio del simplificado solo se publica en el perfil de contratante (art. 159.2).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-36-013
+r: Correcta (no es especialidad): formalizar con la firma de aceptación es del supersimplificado (art. 159.6.g), no del simplificado ordinario.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-36-014
+r: Correcta: suministro de menos de 60.000 euros y todos los criterios de fórmulas (art. 159.6).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-36-015
+r: Correcta: en el supersimplificado se exime de acreditar solvencia económica, financiera y técnica (art. 159.6.b).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-38-015
+r: Correcta: el valor estimado (50.000 más 20 % de modificaciones, 60.000 euros) es inferior a 140.000 y el juicio de valor es del 20 %, por debajo del 25 % (art. 159.1).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-38-016
+r: Es la incorrecta: hay criterios de juicio de valor, así que la oferta se presenta en dos sobres (art. 159.4.d).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-38-017
+r: Correcta: el valor estimado (50.000 más 20 % de modificaciones) son 60.000 euros, y el supersimplificado exige menos de 60.000 euros.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-38-018
+r: Correcta: en el supersimplificado todos los criterios deben ser evaluables mediante fórmulas (art. 159.6.c).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-38-019
+r: Es la incorrecta: el plazo mínimo del supersimplificado es de diez días hábiles, no de quince días (art. 159.6.a).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-39-001
+r: Correcta: servicio de menos de 140.000 euros, con precio como único criterio, admite el simplificado, que es el más ágil posible (art. 159.1).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-39-004
+r: Correcta: suministro de menos de 140.000 euros, sin juicio de valor: simplificado (art. 159.1).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-40-002
+r: Correcta: servicio de menos de 140.000 euros con un 20 % de juicio de valor (hasta el 25 %): simplificado (art. 159.1).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-40-004
+r: Correcta: suministro de menos de 60.000 euros con criterios de precio y plazo de entrega, ambos de fórmulas: supersimplificado (art. 159.6).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-41-001
+r: Correcta: la inscripción obligatoria en el registro oficial se exige a todo simplificado (art. 159.4.a), también al abreviado.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-41-002
+r: Correcta: presentar las proposiciones solo en el registro indicado es especialidad de todo simplificado (art. 159.4.c).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-41-003
+r: Correcta: no requerir garantía definitiva es solo del abreviado (art. 159.6.f).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-41-005
+r: Correcta: eximir de la solvencia es solo del abreviado (art. 159.6.b).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-41-006
+r: Correcta: la garantía provisional no procede en ningún simplificado (art. 159.4.b).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-41-008
+r: Correcta: formalizar con la firma de aceptación de la resolución es solo del abreviado (art. 159.6.g).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-41-009
+r: Correcta: los diez días hábiles son del abreviado (art. 159.6.a), con cinco días hábiles en compras corrientes.
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-41-010
+r: Correcta: el único sobre en todo caso, con criterios solo de fórmulas, es del abreviado (art. 159.6.c).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-42-002
+r: Correcta: suministro de menos de 140.000 euros con un 15 % de juicio de valor: simplificado (art. 159.1).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-42-003
+r: Correcta: suministro de menos de 60.000 euros con criterios todos de fórmulas: supersimplificado (art. 159.6).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-42-005
+r: Correcta: servicio intelectual de menos de 140.000 euros con un 35 % de juicio de valor (hasta el 45 %): simplificado (art. 159.1.b).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-42-007
+r: Correcta: suministro de menos de 140.000 euros con un 20 % de juicio de valor: cabe el simplificado (art. 159.1).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-42-008
+r: Correcta: servicio de menos de 60.000 euros con criterios de fórmulas: cabe el supersimplificado (art. 159.6).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-42-009
+r: Correcta: el valor estimado del servicio debe ser inferior a 140.000 euros (art. 159.1.a).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-42-010
+r: Correcta: los criterios de juicio de valor se valoran antes de abrir el archivo con la oferta de fórmulas (art. 159.4.f).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-53-006
+r: Correcta: el simplificado del art. 159.6 exige que todos los criterios sean evaluables mediante fórmulas (art. 159.6.c).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-53-007
+r: Correcta: diez días hábiles desde el día siguiente a la publicación del anuncio, porque los uniformes se hacen a medida y no son compra corriente (art. 159.6.a).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-53-009
+r: Correcta: en el procedimiento del art. 159.6 no se requiere garantía definitiva (art. 159.6.f).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-53-013
+r: Correcta: 80.000 euros está por debajo de 140.000 y el juicio de valor pesa 25 sobre 100, que no supera el 25 % (art. 159.1).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-53-014
+r: Correcta: el plazo mínimo es de quince días desde el siguiente a la publicación, naturales por la DA 12.ª (art. 159.3).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-53-015
+r: Correcta: con criterios de juicio de valor, la oferta se presenta en dos sobres o archivos (art. 159.4.d).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-61-015
+r: Correcta: en obras el valor estimado no puede pasar de 2.000.000 y aquí es de 2.144.784 euros (art. 159.1.a).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-61-017
+r: Correcta: el juicio de valor no puede superar el 25 % del total (art. 159.1.b).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-61-022
+r: Correcta: en el procedimiento abierto simplificado el anuncio de licitación únicamente precisa publicación en el perfil de contratante (art. 159.2).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-61-023
+r: Correcta: en el abierto simplificado se concede un plazo de siete días hábiles para presentar la garantía definitiva y los documentos (art. 159.4.f).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-61-026
+r: Es la incorrecta: el plazo mínimo son diez días hábiles, y “diez días” se entendería naturales (DA 12.ª).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-65-002
+r: Correcta: el anuncio de licitación solo se publica en el perfil de contratante del órgano de contratación (art. 159.2).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-65-004
+r: Correcta: es un servicio de 70.000 euros, por debajo del umbral armonizado, y el abierto simplificado es el más ágil; el abreviado no cabe porque se exige menos de 60.000 euros (art. 159.6).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-65-009
+r: Correcta: en el procedimiento abierto simplificado no procede la constitución de garantía provisional (art. 159.4.b).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-65-020
+r: Correcta: en el abreviado el plazo no puede ser inferior a diez días hábiles desde el siguiente a la publicación en el perfil (art. 159.6.a).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-67-012
+r: Correcta: obras de valor estimado de 70.000 euros (menos de 80.000) con criterios de fórmulas: abierto simplificado abreviado, con diez días hábiles (art. 159.6.a).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-67-013
+r: Correcta: en el abierto simplificado abreviado no hay garantía provisional ni se requiere la definitiva (arts. 159.4.b y 159.6.f).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-69-004
+r: Correcta: en obras el plazo mínimo es de veinte días desde el día siguiente a la publicación (2 de marzo): el día veinte es el 21 de marzo (art. 159.3).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
+@pr-69-005
+r: Correcta: siete días hábiles a contar desde el envío de la comunicación (art. 159.4.f).
+r: Ubica el contrato en la escalera: valor estimado, tipo de criterios y qué trámites lleva cada peldaño.
+t: Escalera del abierto: ordinario, simplificado y supersimplificado. Simplificado: obras hasta 2.000.000 y suministros y servicios por debajo de 140.000, con juicio de valor hasta el 25 % (45 % en servicios intelectuales). Supersimplificado: por debajo de 60.000 y todos los criterios por fórmula, sin juicio de valor. Plazos: 10 días hábiles el supersimplificado, 15 días naturales el simplificado (20 en obras). Regla: más dinero, más trámites; menos dinero, menos trámites (un solo sobre, anuncio solo en perfil, sin garantías).
