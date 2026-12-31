@@ -1,0 +1,1569 @@
+# Lote 25: resto de artículos con regla ya trabajada
+@au-03-002
+r: Una universidad pública, aunque sea estatal, aplica el umbral general de suministros: 216.000 euros (art. 21.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@au-03-006
+r: El art. 26.2 dice que los efectos, la modificación y la extinción de los contratos privados de las Administraciones Públicas se rigen por el derecho privado.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@au-03-008
+r: Las Comunidades Autónomas no son AGE, así que aplican el umbral general de suministros: 216.000 euros (art. 21.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@au-03-014
+r: Las Entidades Gestoras y Servicios Comunes de la Seguridad Social tienen el umbral reducido de 140.000 euros (art. 21.1.a), igual que la AGE y sus organismos autónomos.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@au-12-003
+r: Se publican, a elección del órgano de contratación, en el DOUE o en el perfil de contratante alojado en la Plataforma.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@of-01-013
+r: Los contratos de los poderes adjudicadores que no son Administración Pública son siempre privados (art. 26.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@of-01-018
+r: Los contratos de entidades del sector público que no son poder adjudicador son privados (art. 26.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@of-04-002
+r: Se inicia por el órgano de contratación motivando la necesidad del contrato (art. 116.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@of-04-005
+r: En la tramitación urgente el plazo de inicio de la ejecución no puede exceder de un mes desde la formalización (art. 119.2.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@of-04-010
+r: La asociación para la innovación es uno de los procedimientos de adjudicación (art. 131.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@of-04-014
+r: El informe de insuficiencia de medios se justifica en los contratos de servicios (art. 116.4.f).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@of-04-018
+r: Con valor estimado inferior a 30.000 euros no se aplican las reglas de preparación y adjudicación (art. 131.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@of-04-020
+r: Ordinariamente se usa una pluralidad de criterios basados en la mejor relación calidad-precio (art. 131.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@of-05-005
+r: Es uno de los procedimientos de adjudicación (art. 131.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@vo-01-023
+r: Para la AGE el umbral de suministros es 140.000 euros (art. 21.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@vo-01-029
+r: Una entidad pública empresarial no es Administración Pública, así que sus contratos son privados (art. 26.1.b y c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@vo-02-001
+r: Se perfeccionan con su formalización (art. 36.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@vo-02-002
+r: Los contratos basados en un acuerdo marco se perfeccionan con la adjudicación (art. 36.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@vo-02-004
+r: Salvo que el clausulado diga otra cosa, donde esté la sede del órgano de contratación (art. 36.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@vo-04-001
+r: El informe de insuficiencia de medios se justifica en los contratos de servicios (art. 116.4.f).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@vo-04-002
+r: Se inicia por el órgano de contratación motivando la necesidad del contrato (art. 116.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@vo-04-003
+r: En el diálogo competitivo, el documento descriptivo sustituye a los pliegos (art. 116.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@vo-04-008
+r: Menos de 40.000 euros y duración máxima de un año sin prórroga (arts. 118.1 y 29.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@vo-04-009
+r: Hace falta informe del órgano de contratación que motive la necesidad y que no se altera el objeto para eludir umbrales (art. 118.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@vo-04-010
+r: Necesidad inaplazable o adjudicación que hay que acelerar por interés público (art. 119.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@vo-04-011
+r: Es la única que no coincide con la ley. En la urgencia el inicio de ejecución no puede exceder de un mes desde la formalización (art. 119.2.c), no de treinta días.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@vo-04-022
+r: Pluralidad de criterios basados en la mejor relación calidad-precio (art. 131.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@vo-04-023
+r: Es un procedimiento de adjudicación, para casos del art. 177 (art. 131.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@vo-04-024
+r: Asistencia sanitaria de urgencia por debajo de 30.000 euros queda fuera de la preparación y adjudicación (art. 131.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@vo-04-025
+r: Con carácter general, se publica en el perfil de contratante (art. 135.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@vo-04-030
+r: Abierto, restringido, con negociación (con y sin publicidad), diálogo competitivo y asociación para la innovación (art. 131.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@vo-06-020
+r: Es sustancial si resulta un contrato de naturaleza materialmente diferente (art. 205.2.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@vo-08-009
+r: El desarrollo de programas de ordenador a medida es un contrato de servicios (art. 17).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@vo-08-012
+r: Las Entidades Gestoras de la Seguridad Social tienen umbral de 140.000 euros (art. 21.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@vo-08-015
+r: Son contratos privados, aunque los celebre una Administración (art. 25.1.a.2.º).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@vo-08-016
+r: Efectos, modificación y extinción se rigen por el derecho privado (art. 26.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@vo-09-001
+r: Los contratos de poderes adjudicadores se perfeccionan con su formalización (art. 36.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@vo-10-007
+r: En la concesión de obras no cabe no dividir en lotes por la vía de motivos válidos (art. 99.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@vo-10-008
+r: Es la incorrecta. Sí se puede limitar el número de lotes que se adjudican a cada licitador (art. 99.4.b).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@vo-10-010
+r: El importe total sin IVA, pagadero según las estimaciones (art. 101.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@vo-11-002
+r: En los contratos basados en acuerdo marco con nueva licitación, por el documento de licitación (arts. 116.3 y 221.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@vo-11-004
+r: Valor estimado inferior a 40.000 euros en obras y a 15.000 en suministros y servicios (art. 118.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@vo-11-005
+r: El inicio de la ejecución no puede exceder de un mes desde la formalización (art. 119.2.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@vo-11-013
+r: Asistencia sanitaria de urgencia con valor estimado inferior a 30.000 euros (art. 131.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@vo-11-015
+r: Salvo los negociados sin publicidad, se publica en el perfil de contratante (art. 135.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@vo-13-005
+r: Resolver o imponer penalidades diarias de 0,60 euros por cada 1.000 euros del precio, IVA excluido (art. 193.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Demora: penalidad diaria de 0,60 por mil sin IVA; la Administración opta entre resolver o penalizar sin intimación previa; múltiplos del 5 % del precio (sin IVA) dan opción a resolver.
+@vo-13-011
+r: En obras, más del 15 por ciento del precio inicial, IVA excluido (art. 205.2.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@vo-14-007
+r: Tres meses desde la recepción (art. 243.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@vo-14-008
+r: No inferior a un año, salvo casos especiales (art. 243.3).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-01-011
+r: Una agencia estatal es entidad de derecho público que no se financia con ingresos de mercado: es Administración Pública (art. 3.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-01-012
+r: Las fundaciones públicas son poder adjudicador y no Administración Pública (arts. 3.1.e y 3.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-01-013
+r: Un consorcio con personalidad jurídica propia que no se financia con ingresos de mercado es Administración Pública (art. 3.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-01-014
+r: Los fondos sin personalidad jurídica son sector público (art. 3.1.i), pero no figuran como poder adjudicador (art. 3.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-01-015
+r: Un Ministerio es la Administración General del Estado: Administración Pública (art. 3.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-02-002
+r: Los programas de ordenador desarrollados a medida son contratos de servicios (art. 17 y 16.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-02-005
+r: La redacción de un proyecto de obras es un servicio (art. 17), no una obra.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-02-009
+r: La modernización de portales web es una prestación de hacer: contrato de servicios (art. 17).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-02-013
+r: La telefonía fija y móvil es una prestación de hacer: contrato de servicios (art. 17).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-03-001
+r: Un Ministerio es AGE y su umbral en suministros es 140.000 euros: 150.000 lo supera (art. 21.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-03-003
+r: Una Universidad tiene umbral de 216.000 euros: 200.000 no lo alcanza (art. 21.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-03-004
+r: Los Servicios Comunes de la Seguridad Social tienen umbral de 140.000 euros: 150.000 lo supera (art. 21.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-03-006
+r: Una Comunidad Autónoma tiene umbral de 216.000 euros: 175.000 no lo alcanza (art. 21.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-03-007
+r: Una Mutua tiene umbral de 216.000 euros: 250.000 lo supera (art. 21.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-03-010
+r: RENFE-Operadora es una EPE sin carácter de poder adjudicador, así que sus contratos no son de regulación armonizada de la LCSP (arts. 19 y 3.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-04-001
+r: La suscripción a bases de datos es contrato privado aunque lo celebre una Administración (art. 25.1.a.2.º).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-04-002
+r: Un contrato de suministro de un Organismo Autónomo (Administración Pública) es administrativo (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-04-003
+r: Una EPE no es Administración Pública, así que sus contratos son privados (art. 26.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@pr-04-004
+r: Un contrato de servicios de una Comunidad Autónoma es administrativo (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-04-005
+r: Una fundación pública es poder adjudicador sin ser Administración Pública: sus contratos son privados (art. 26.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@pr-04-007
+r: La concesión de obras de una Administración Pública es contrato administrativo (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-04-008
+r: Una sociedad mercantil estatal no es Administración Pública: su contrato es privado, y el arrendamiento de bienes muebles está incluido como suministro (arts. 16.1 y 26.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@pr-04-009
+r: Una autoridad administrativa independiente es Administración Pública: su contrato de obras es administrativo (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-05-005
+r: Los efectos de un contrato privado, como la suscripción a una publicación, son del orden civil (art. 27.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-05-006
+r: La adjudicación de contratos de poderes adjudicadores que no son Administración Pública va al contencioso-administrativo (art. 27.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-05-007
+r: Los efectos de un contrato administrativo de una Autoridad Administrativa Independiente van al contencioso-administrativo (art. 27.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-05-008
+r: La liquidación forma parte de los efectos y la extinción de un contrato privado: orden civil (art. 27.2.a y b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-05-009
+r: El incumplimiento de un contrato administrativo del Ministerio va al contencioso-administrativo (art. 27.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-05-010
+r: La modificación de un contrato administrativo de una Diputación va al contencioso-administrativo (art. 27.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-06-002
+r: Servicios (la redacción de un proyecto lo es), administrativo (Ayuntamiento) y sujeto a regulación armonizada (230.000 supera 216.000) (arts. 17, 25.1.a y 22.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-06-007
+r: Servicios (programa a medida), administrativo (Organismo Autónomo) y no sujeto a regulación armonizada, porque 135.000 no alcanza 140.000 (arts. 17, 25.1.a y 22.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-07-003
+r: Servicios (mantenimiento), privado y no sujeto a regulación armonizada, al no ser poder adjudicador la sociedad mercantil (arts. 17, 26.1.b y 3.3.d).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-07-004
+r: Servicios (aplicación a medida), administrativo (Entidad Gestora) y sujeto a regulación armonizada, porque 165.000 supera 140.000 (arts. 17, 25.1.a y 22.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-07-009
+r: Servicios, administrativo (Junta de Andalucía) y no sujeto a regulación armonizada, porque 180.000 no alcanza 216.000 (arts. 17, 25.1.a y 22.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-09-001
+r: Correcta. Un ayuntamiento es Administración Pública y el suministro que celebra es administrativo (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-09-002
+r: Correcta. Los contratos de un poder adjudicador que no es Administración Pública son privados (art. 26.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-09-003
+r: Correcta. Un ayuntamiento es Administración Pública y su contrato de suministro es administrativo (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-09-004
+r: Correcta. Las universidades públicas son Administración Pública (art. 3.2.a) y la concesión de obras que celebran es administrativa (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-09-005
+r: Correcta. Si la sociedad es poder adjudicador sin ser Administración Pública, sus contratos son privados (art. 26.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-10-001
+r: Correcta. Si es poder adjudicador sin ser Administración Pública, su contrato es privado (art. 26.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-10-002
+r: Correcta. El INSS es una entidad gestora de la Seguridad Social, Administración Pública (art. 3.2.a), y su concesión de obras es administrativa.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-10-003
+r: Correcta. Un ayuntamiento es Administración Pública y su contrato de servicios es administrativo (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-10-004
+r: Correcta. Las autoridades administrativas independientes son Administración Pública (art. 3.1.c y 3.2.a) y su contrato de servicios es administrativo.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-10-005
+r: Correcta. Los organismos autónomos son Administración Pública (art. 3.2.a) y su contrato de servicios es administrativo.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-12-003
+r: Las autoridades administrativas independientes son Administración Pública y, por tanto, poder adjudicador (arts. 3.2.a y 3.3.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-12-009
+r: Es la que NO. Los valores negociables no son suministro (art. 16.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-12-014
+r: Es el que NO. Los servicios sociales del Anexo IV tienen umbral de 750.000 euros y 250.000 no lo alcanza (art. 22.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-12-015
+r: Una Mutua tiene umbral de 216.000 en servicios y 218.000 lo supera (art. 22.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-12-016
+r: Ministerio y Organismo Autónomo son Administración Pública. Fundación y EPE no (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-12-017
+r: Es el que NO. La Autoridad Independiente de Responsabilidad Fiscal es AAI, Administración Pública, y su suministro es administrativo (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-12-018
+r: El suministro de un Ministerio es contrato administrativo: adjudicación y efectos van al contencioso-administrativo (arts. 25.1.a y 27.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-12-019
+r: La adjudicación de un poder adjudicador que no es Administración va al contencioso (art. 27.1.c) y la extinción de su contrato privado al orden civil (art. 27.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-12-026
+r: Doce meses: los menores no pueden superar un año (art. 29.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-13-011
+r: Correcta: la entidad gestora es Administración Pública y la mutua es poder adjudicador, ambas dentro del art. 44.1. La sociedad mercantil estatal no lo es salvo que cumpla el art. 3.3.d.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-13-012
+r: Correcta: un contrato de servicios de 120.000 € supera los 100.000 € del art. 44.1.a.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-13-013
+r: Correcta: la propuesta de adjudicación es un acto de trámite que no decide por sí mismo. Sus defectos se alegan al recurrir la adjudicación (art. 44.3).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-13-014
+r: Correcta: la fundación pública es poder adjudicador (art. 3.3.b), el suministro supera 100.000 € y los pliegos son recurribles (art. 44.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-13-015
+r: Correcta: no cabe recurso especial en emergencia (art. 44.4), así que se aplica la Ley 39/2015 (art. 44.6). La resolución de un ministro agota la vía y admite reposición potestativa.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-13-016
+r: Es la incorrecta: el art. 44.4 excluye el recurso en la emergencia, no en la urgencia.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-14-001
+r: Correcta: la AGE, de la que forma parte el ministerio, es Administración Pública (art. 3.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-14-003
+r: Correcta: el arrendamiento de bienes muebles es contrato de suministro (art. 16.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-14-004
+r: Correcta: 2 + 3 = 5 años, dentro del límite del art. 29.5.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-14-005
+r: Correcta: la prórroga se acuerda por el órgano de contratación y es obligatoria para el empresario (art. 29.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-14-006
+r: Correcta: preaviso de al menos dos meses, salvo que el pliego fije uno mayor (art. 29.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-14-007
+r: Correcta: es contrato administrativo de una Administración Pública y todas las cuestiones de preparación, adjudicación, efectos y extinción van al orden contencioso (art. 27.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-14-008
+r: Correcta: los contratos basados en un acuerdo marco se perfeccionan con su adjudicación (art. 36.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@pr-14-009
+r: Correcta: la limpieza es un servicio, es decir, una prestación de hacer distinta de la obra y del suministro (art. 17).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-14-010
+r: Correcta: no llega a 140.000 € (no armonizado), pero supera los 100.000 € del art. 44.1.a (recurrible).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-14-015
+r: Correcta: en concesiones de más de cinco años, la duración no puede exceder lo razonable para recuperar la inversión y el rendimiento (art. 29.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-14-019
+r: Correcta: no cabe recurso especial por el valor del contrato y se aplican los recursos ordinarios de la Ley 39/2015 (art. 44.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-14-020
+r: Correcta: obras, concesión de obras y concesión de servicios están sujetas a regulación armonizada desde 5.404.000 € (art. 20.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-17-002
+r: Correcta: 100.000 + 100.000 (prórroga) + 20.000 + 20.000 (modificación mantenida en la prórroga) + 10.000 (opción de compra) = 250.000 €, sin IVA (art. 101).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-18-002
+r: Correcta: 500.000 + 50.000 (modificación prevista) + 20.000 (dos primas de 10.000) = 570.000 €, sin IVA (art. 101.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-18-004
+r: Correcta: 5 % del precio final ofertado sin IVA (art. 107.1): 5 % de 400.000 € = 20.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-19-001
+r: Correcta: 5 % del precio final sin IVA (art. 107.1): 5 % de 298.000 € = 14.900 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-19-002
+r: Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 190.000 € = 5.700 €. No se calcula sobre el valor estimado ni la oferta.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-19-003
+r: Correcta: 5 % del precio final sin IVA (art. 107.1): 5 % de 50.000 € = 2.500 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-19-004
+r: Correcta: la complementaria puede llegar al 5 % del precio final sin IVA (art. 107.2): 5 % de 200.000 € = 10.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-19-005
+r: Correcta: 5 % del precio final sin IVA (art. 107.1): 5 % de 225.000 € = 11.250 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-20-001
+r: Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 400.000 € = 12.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-20-002
+r: Correcta: con precios unitarios la garantía se fija sobre el PBL sin IVA (art. 107.1): 5 % de 150.000 € = 7.500 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-20-003
+r: Correcta: en casos especiales la garantía total puede llegar al 10 % del precio final sin IVA (art. 107.2): 17.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-20-004
+r: Correcta: 5 % del precio final sin IVA (art. 107.1): 5 % de 100.000 € = 5.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-20-005
+r: Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 150.000 € = 4.500 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-21-011
+r: Correcta: el objeto debe ser determinado, y puede definirse por necesidades o funcionalidades sin cerrarlo a una solución única (art. 99.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@pr-21-012
+r: Correcta: no puede fraccionarse para bajar la cuantía y eludir publicidad o procedimiento (art. 99.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@pr-21-013
+r: Correcta: se aplican según el valor acumulado del conjunto, 300.000 € (art. 99.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@pr-21-014
+r: Es la incorrecta: puede limitar también el número de lotes que se adjudican a cada licitador (art. 99.4.b).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@pr-21-015
+r: Correcta: las economías de escala no figuran entre los motivos válidos del art. 99.3.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@pr-21-016
+r: Correcta: la excepción es la concesión de obras (art. 99.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@pr-21-018
+r: Correcta: el valor estimado se calcula sin IVA (art. 101.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-21-019
+r: Correcta: importe neto de la cifra de negocios que generará el concesionario, sin IVA (art. 101.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-21-025
+r: Correcta: solo excepcionalmente, por motivos de interés público debidamente justificados (art. 106.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-21-026
+r: Correcta: responde del mantenimiento de las ofertas hasta la perfección del contrato (art. 106.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-21-027
+r: Correcta: el límite es el 3 % del PBL sin IVA (art. 106.2): 3 % de 50.000 € = 1.500 €, como máximo.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-21-028
+r: Correcta: solo cuenta el importe de los lotes a los que ofertas (art. 106.2): 100.000 + 10.000 = 110.000 €, y 3 % = 3.300 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-21-029
+r: Correcta: provisional 3 % de 100.000 € = 3.000 €; definitiva 5 % de 80.000 € = 4.000 €. Puede aplicar la provisional y completar con 1.000 € (art. 106.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-21-030
+r: Es la incorrecta: la exención no es posible en obras ni en concesión de obras, pero sí cabe en la concesión de servicios (art. 107.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-21-032
+r: Correcta: se extingue automáticamente y se devuelve inmediatamente después de la perfección del contrato (art. 106.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-21-034
+r: Correcta: la complementaria puede llegar al 5 % del precio final sin IVA (art. 107.2): 5 % de 80.000 € = 4.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-22-001
+r: Correcta: el INAEM, organismo autónomo, es Administración Pública (arts. 3.1.c y 3.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-22-002
+r: Correcta: el umbral de las obras es 5.404.000 € (art. 20.1) y 4.000.000 € no lo alcanza.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-22-004
+r: Correcta: INAEM es AP y el contrato supera 3.000.000 €, así que cabe recurso especial en quince días hábiles.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-22-007
+r: Correcta: 5 % del precio final sin IVA (art. 107.1): 5 % de 3.600.000 € = 180.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-22-009
+r: Correcta: las autoridades administrativas independientes son Administración Pública (arts. 3.1.c y 3.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-22-010
+r: Correcta: valor estimado de 200.000 € (100.000 + 100.000 de prórroga), inferior a los 216.000 € de las entidades distintas de la AGE y sus organismos (art. 22.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-22-012
+r: Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 100.000 € = 3.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-22-013
+r: Correcta: el contrato de seguro de caución es una forma de garantía (art. 108.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-22-014
+r: Correcta: la provisional responde del mantenimiento de las ofertas hasta la perfección del contrato (art. 106.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-22-015
+r: Correcta: es recurrible y, al ser un ente del sector público estatal, lo resuelve el TACRC (art. 45.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-22-016
+r: Correcta: los contratos de poderes adjudicadores se perfeccionan con su formalización en documento administrativo (art. 36.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@pr-22-017
+r: Correcta: se prorroga hasta que comience el nuevo contrato y como máximo nueve meses (art. 29.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-22-018
+r: Correcta: el arrendamiento con opción de compra de bienes muebles es suministro (art. 16.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-22-019
+r: Correcta: es sector público por ser sociedad mercantil estatal (art. 3.1.h) pero no poder adjudicador, al actuar en el mercado.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-22-021
+r: Correcta: la preparación y adjudicación van al contencioso (art. 27.1.d) y los efectos y la extinción al civil (art. 27.2.b), por no ser poder adjudicador.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-22-022
+r: Correcta: el arrendamiento de bienes muebles no puede exceder de cinco años, incluidas las prórrogas (art. 29.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-22-023
+r: Correcta: la fundación pública es poder adjudicador sin ser Administración Pública (art. 3.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-22-027
+r: Correcta: debe preverse la división en lotes salvo que existan motivos válidos justificados en el expediente (art. 99.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@pr-22-029
+r: Correcta: la memoria justificativa no figura entre los actos del art. 44.2.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-22-030
+r: Correcta: la concesión de servicios sanitarios sin obras tiene un máximo de diez años.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-23-002
+r: Correcta: el expediente se inicia por el órgano de contratación motivando la necesidad del contrato (art. 116.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@pr-23-003
+r: Correcta: el documento descriptivo sustituye a los pliegos solo en el diálogo competitivo (art. 116.3), no en el abierto.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@pr-23-004
+r: Correcta: deben justificarse los criterios de solvencia y adjudicación y las condiciones especiales de ejecución (art. 116.4.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@pr-23-007
+r: Correcta: la redacción de un proyecto es un servicio y 18.000 € supera el límite de 15.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-23-008
+r: Correcta: es una obra y 18.000 € es inferior a 40.000 € (art. 118.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-23-009
+r: Correcta: el informe de la oficina de supervisión solo hace falta si la obra afecta a estabilidad, seguridad o estanqueidad (art. 118.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-23-010
+r: Correcta: la tramitación urgente es la modalidad para acelerar la adjudicación por razones de interés público (art. 119.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@pr-23-011
+r: Correcta: el plazo de quince días hábiles de espera antes de formalizar queda expresamente fuera de la reducción a la mitad (art. 119.2.b.1.º).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@pr-24-001
+r: Correcta: para las entidades distintas de la AGE el umbral es igual o superior a 216.000 € (art. 22.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-24-003
+r: Correcta: los servicios de creación e interpretación artística y literaria son privados aunque los celebre una AP (art. 25.1.a.1.º).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-24-004
+r: Correcta: el contrato de servicios tiene por objeto prestaciones de hacer consistentes en el desarrollo de una actividad (art. 17).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios.
+@pr-24-005
+r: Correcta: las universidades públicas son Administración Pública (arts. 3.1.c y 3.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-24-006
+r: Correcta: si la concesión de servicios lleva aparejada la ejecución de obras, el máximo es de cuarenta años, aunque sea sanitaria (art. 29.6).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-24-007
+r: Correcta: cinco años como máximo, incluyendo las posibles prórrogas (art. 29.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-24-008
+r: Correcta: las mutuas colaboradoras son poderes adjudicadores que no son Administraciones Públicas (art. 3.3.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-24-009
+r: Correcta: los contratos de una EPE, que no es AP, son privados (art. 26.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@pr-24-010
+r: Correcta: las AP celebran contratos administrativos y también privados (art. 26.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-24-011
+r: Correcta: la adquisición de energía primaria o transformada es suministro (art. 16.3.d).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-24-015
+r: Correcta: se perfeccionan con su adjudicación (art. 36.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@pr-24-018
+r: Correcta: efectos y extinción de los contratos de entidades que no son poder adjudicador van al orden civil (art. 27.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-24-019
+r: Correcta: las concesiones de obras tienen un máximo de cuarenta años (art. 29.6).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-24-021
+r: Correcta: el umbral de las concesiones de servicios es 5.404.000 € (art. 20.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-24-022
+r: Correcta: suministros y servicios son recurribles si el valor estimado supera 100.000 € (art. 44.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-25-001
+r: Correcta: servicios de una Administración Pública son contrato administrativo (art. 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-25-004
+r: Correcta: las eventuales prórrogas se computan en el valor estimado (art. 101.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-25-006
+r: Correcta: contrato no armonizado de un organismo autónomo estatal: perfil de contratante y BOE (art. 135.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@pr-25-007
+r: Correcta: el anuncio de licitación es recurrible en especial (el contrato supera 100.000 € de valor estimado), y contra él no caben recursos ordinarios (art. 44.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-25-008
+r: Correcta: 5 % del precio final sin IVA (art. 107.1): 5 % de 50.000 € = 2.500 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-25-009
+r: Correcta: si el acto recurrido es la adjudicación, queda suspendida la tramitación (art. 53).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-25-010
+r: Correcta: la prórroga no puede producirse por consentimiento tácito (art. 29.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-25-012
+r: Correcta: los contratos basados en un acuerdo marco se perfeccionan con su adjudicación (art. 36.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@pr-25-013
+r: Correcta: los contratos de fabricación con características peculiares fijadas por la entidad son suministro (art. 16.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-25-014
+r: Correcta: con precios unitarios se calcula sobre el PBL sin IVA (art. 107.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-25-015
+r: Correcta: es armonizado (140.000 € alcanza el umbral del art. 21.1.a) y de la AGE, así que perfil, BOE y DOUE (art. 135.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@pr-25-016
+r: Correcta: los órganos intervinientes disponen de cinco días para sus informes (art. 119.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@pr-25-018
+r: Correcta: en obras es menor el contrato de valor estimado inferior a 40.000 €, es decir, hasta 39.999,99 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-25-019
+r: Correcta: los contratos de suscripción a revistas, publicaciones y bases de datos son privados (art. 25.1.a.2.º).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-25-020
+r: Correcta: la preparación y adjudicación de contratos privados de las AP corresponde al contencioso (art. 27.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-26-001
+r: Correcta: la adjudicación se hace ordinariamente por procedimiento abierto o restringido (art. 131.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@pr-26-002
+r: Correcta: la subasta electrónica es un proceso repetitivo dentro de otros procedimientos, no un procedimiento de adjudicación (art. 143).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@pr-26-003
+r: Correcta: es un servicio menor (inferior a 15.000 €) y se adjudica directamente (art. 131.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@pr-26-004
+r: Correcta: si el valor estimado es inferior a 30.000 €, no se aplican las disposiciones sobre preparación y adjudicación.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción.
+@pr-26-007
+r: Correcta: contrato de la AGE no armonizado (70.000 €): perfil de contratante y BOE (art. 135.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@pr-26-008
+r: Correcta: contrato de una comunidad autónoma por debajo del umbral de 216.000 €: solo perfil de contratante (art. 135.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@pr-26-009
+r: Correcta: contrato armonizado (140.000 € alcanza el umbral del art. 22.1.a) de un organismo autónomo estatal: perfil, BOE y DOUE.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@pr-26-010
+r: Correcta: obras armonizadas (5.500.000 € supera 5.404.000 €) de un ayuntamiento: perfil de contratante y DOUE (art. 135.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@pr-27-001
+r: Correcta: los contratos de fabricación con características peculiares fijadas por la entidad son contratos de suministro (art. 16.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-27-002
+r: Correcta: la extinción de los contratos de entes que no son poderes adjudicadores es del orden civil (art. 27.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Jurisdicción: contencioso para preparar y adjudicar contratos de Administraciones (y SARA de otros poderes adjudicadores). Civil para efectos y extinción de los privados y de entes que no son poder adjudicador.
+@pr-27-003
+r: Correcta: los pliegos son actos recurribles (art. 44.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-27-006
+r: Correcta: las entidades gestoras de la Seguridad Social tienen el umbral reducido de 140.000 euros en suministros (art. 21.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-27-007
+r: Correcta: los suministros y servicios con valor estimado superior a 100.000 euros admiten recurso especial (art. 44.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-27-008
+r: Correcta: los servicios de creación e interpretación artística y literaria son privados aunque los celebre una Administración Pública (art. 25.1.a.1.º).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-27-011
+r: Correcta: la adquisición y el arrendamiento de estos equipos, dispositivos y programas son contratos de suministro (art. 16.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-27-013
+r: Correcta: la interposición del recurso especial es potestativa y gratuita, nunca preceptiva (art. 44.7).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-27-014
+r: Correcta: las concesiones de servicios cuyo objeto son servicios sanitarios no pueden pasar de diez años, prórrogas incluidas (art. 29.6).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-27-018
+r: Correcta: los contratos basados en un acuerdo marco y los específicos de un sistema dinámico se perfeccionan con la adjudicación (art. 36.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@pr-27-020
+r: Correcta: con precios unitarios, la garantía se fija sobre el presupuesto base de licitación, IVA excluido (art. 107.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-27-022
+r: Correcta: en casos especiales se puede exigir una complementaria de hasta un 5 % del precio final ofertado, IVA excluido (art. 107.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-27-023
+r: Correcta: los contratos de duración inferior a dos meses quedan exentos del preaviso de dos meses (art. 29.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-27-024
+r: Correcta: las concesiones de obras o servicios con valor estimado superior a tres millones de euros admiten recurso especial (art. 44.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-27-025
+r: Correcta: en los contratos basados en un acuerdo marco con nueva licitación, los pliegos se sustituyen por el documento de licitación (arts. 116.3 y 221.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@pr-27-026
+r: Correcta: en los contratos de servicios debe incluirse el informe de insuficiencia de medios (art. 116.4.f).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@pr-27-028
+r: Correcta: son menores los suministros de valor estimado inferior a 15.000 euros (art. 118.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-28-002
+r: Correcta: no es armonizado porque su valor estimado (3.300.000 euros) es inferior a 5.404.000 (art. 20.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-28-004
+r: Correcta: el valor estimado suma al presupuesto las modificaciones previstas, aquí 300.000 euros sin IVA (art. 101).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-28-005
+r: Correcta: la tramitación urgente responde a una necesidad inaplazable o a la necesidad de acelerar la adjudicación por interés público (art. 119.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@pr-28-006
+r: Correcta: los órganos disponen de cinco días, prorrogables hasta diez por causa justificada (art. 119.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@pr-28-007
+r: Correcta: el máximo es el 3 % del presupuesto base de licitación sin IVA: 90.000 euros (art. 106.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-28-008
+r: Correcta: el adjudicatario puede aplicar la garantía provisional a la definitiva o constituir una nueva (art. 106.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-28-010
+r: Correcta: la AGE publica además en el BOE y, al no ser armonizado, no hace falta el DOUE (art. 135.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@pr-28-014
+r: Correcta: es una obra de más de tres millones y la admisión o exclusión de licitadores es recurrible (art. 44).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-28-022
+r: Correcta: la garantía definitiva es el 5 % del precio final ofertado sin IVA: 2.700.000 por 5 % son 135.000 euros (art. 107.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-28-023
+r: Correcta: si se ejecutan penalidades, el contratista debe reponerla o ampliarla en quince días desde la ejecución (art. 109.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-28-025
+r: Correcta: el contrato es de tramitación urgente y la ejecución no puede empezar más tarde de un mes desde la formalización, esto es el 21 de octubre de 2026 (art. 119.2.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@pr-30-001
+r: Correcta: servicios de la AGE con 150.000 euros superan los 140.000, son armonizados y el plazo es de 35 días (art. 156.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-30-002
+r: Correcta: no es armonizado (menos de 5.404.000 euros) y las obras de las Administraciones Públicas tienen un mínimo de veintiséis días (art. 156.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-30-005
+r: Correcta: no es armonizado y lo licita una entidad local, por lo que el mínimo es de quince días (art. 156.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-30-007
+r: Correcta: es armonizado (180.000 euros supera 140.000), así que son 35 días menos cinco por presentación electrónica: treinta (art. 156.3.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-30-008
+r: Correcta: con urgencia, los plazos del procedimiento se reducen a la mitad (art. 119.2.b): 26 entre 2 son trece días.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@pr-31-001
+r: Correcta: no es armonizado, el plazo ordinario es de quince días, y la urgencia lo reduce a la mitad: ocho (art. 119.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@pr-31-002
+r: Correcta: obra armonizada con anuncio previo de información: el plazo baja a quince días (art. 156.3.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-31-003
+r: Correcta: no es armonizado, y se toma el mínimo de quince días de los contratos no armonizados.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-31-005
+r: Correcta: servicio de la AGE con 180.000 euros, armonizado: treinta y cinco días (art. 156.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-31-006
+r: Correcta: no es armonizado y es una obra de una Administración Pública, así que el mínimo es de veintiséis días (art. 156.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-31-007
+r: Correcta: con urgencia, el servicio armonizado tiene un mínimo de quince días (art. 156.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-31-008
+r: Correcta: veintiséis días entre dos, trece, por la urgencia (art. 119.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Urgente frente a emergencia: urgente es necesidad inaplazable y reduce plazos a la mitad (informes en 5 días, ejecución en un mes desde la formalización). Emergencia es catástrofe, grave peligro o defensa nacional y se hace sin expediente.
+@pr-33-001
+r: Correcta: no es armonizado y la urgencia reduce a la mitad los quince días: ocho (art. 119.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-33-004
+r: Correcta: no es armonizado (180.000 euros no llega a 216.000) y la urgencia reduce a ocho los quince días naturales (art. 119.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-33-008
+r: Correcta: obra no armonizada de una Administración Pública: mínimo de veintiséis días (art. 156.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-33-009
+r: Correcta: servicio armonizado (200.000 euros) con anuncio previo: el plazo se reduce a quince días (art. 156.3.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-33-010
+r: Correcta: no es armonizada (5.400.000 euros es inferior a 5.404.000) y la urgencia reduce a la mitad los veintiséis días: trece (art. 119.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-34-002
+r: Correcta: los servicios deben tener un valor estimado inferior a 140.000 euros, con juicio de valor hasta el 25 % (art. 159.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-34-006
+r: Correcta: servicio no intelectual: valor inferior a 140.000 euros y juicio de valor hasta el 25 % (art. 159.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-35-002
+r: Correcta: solo en el abierto ordinario cabe, excepcionalmente, exigir garantía provisional (art. 106.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-36-002
+r: Correcta: suministro armonizado (280.000 euros): 35 días menos 5 por medios electrónicos son treinta (art. 156.3.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-36-003
+r: Correcta: no es armonizado (3.500.000 euros) y la urgencia reduce a la mitad los veintiséis días de las obras: trece (art. 119.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-38-001
+r: Correcta: el valor estimado es 5.000.000 más el 20 % de modificaciones, 6.000.000 de euros, que supera 5.404.000. Al ser armonizado y de un organismo autónomo estatal, se publica en perfil, BOE y DOUE.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-38-020
+r: Correcta: el valor estimado es inferior a 15.000 euros, pero el contrato tiene prórroga y los menores no pueden prorrogarse (art. 29.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-39-002
+r: Correcta: 16.457 euros con IVA son unos 13.600 euros sin IVA, y el valor estimado se calcula sin IVA. Es inferior a 15.000, así que cabe el contrato menor.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-39-003
+r: Correcta: servicio de menos de 60.000 euros con criterios todos de fórmulas (precio y plazo de respuesta): supersimplificado (art. 159.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-39-005
+r: Correcta: con un 35 % de juicio de valor no cabe ninguna modalidad simplificada, y queda el abierto ordinario (art. 159.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-40-001
+r: Correcta: obras de menos de 40.000 euros y duración de dos meses: contrato menor (art. 118.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-40-003
+r: Correcta: servicio de menos de 60.000 euros y sin juicio de valor: supersimplificado (art. 159.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-40-005
+r: Correcta: con 140.000 euros de valor estimado el contrato es armonizado para la AGE, así que solo procede el abierto ordinario.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-41-007
+r: Correcta: prescindir del expediente solo es posible en la emergencia (art. 120), no en estos procedimientos.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@pr-42-001
+r: Correcta: servicio de 14.875 euros, inferior a 15.000: contrato menor (art. 118.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-42-004
+r: Correcta: obras de hasta 2.000.000 de euros con precio único: simplificado (art. 159.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-42-006
+r: Correcta: con un 10 % de juicio de valor y menos de 140.000 euros, cabe el simplificado (art. 159.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-43-008
+r: Correcta: el contratista debe cumplir el plazo total y los parciales, y la mora no precisa intimación previa (art. 193.1 y 2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Demora: penalidad diaria de 0,60 por mil sin IVA; la Administración opta entre resolver o penalizar sin intimación previa; múltiplos del 5 % del precio (sin IVA) dan opción a resolver.
+@pr-43-009
+r: Correcta: la penalidad diaria legal es de 0,60 euros por cada 1.000 euros del precio: 500.000 euros dan 300 euros al día (art. 193.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Demora: penalidad diaria de 0,60 por mil sin IVA; la Administración opta entre resolver o penalizar sin intimación previa; múltiplos del 5 % del precio (sin IVA) dan opción a resolver.
+@pr-43-010
+r: Correcta: cada vez que las penalidades alcanzan un múltiplo del 5 % del precio, la Administración puede resolver. El 5 % de 500.000 son 25.000 euros (art. 193.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Demora: penalidad diaria de 0,60 por mil sin IVA; la Administración opta entre resolver o penalizar sin intimación previa; múltiplos del 5 % del precio (sin IVA) dan opción a resolver.
+@pr-43-011
+r: Correcta: en los plazos parciales solo cabe penalizar si lo prevé el pliego o si el retraso hace presumir que no se cumplirá el plazo total. Aquí el retraso es recuperable (art. 193.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Demora: penalidad diaria de 0,60 por mil sin IVA; la Administración opta entre resolver o penalizar sin intimación previa; múltiplos del 5 % del precio (sin IVA) dan opción a resolver.
+@pr-43-016
+r: Correcta: el contratista tiene derecho a abonos a cuenta por operaciones preparatorias en las condiciones de los pliegos, asegurados con garantía (art. 198.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-43-017
+r: Correcta: la Administración aprueba la conformidad en treinta días desde la entrega o la prestación del servicio (art. 198.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-43-018
+r: Correcta: el plazo de treinta días para pagar se cuenta desde la aprobación del documento de conformidad (art. 198.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-43-019
+r: Correcta: si la demora supera los seis meses, el contratista puede resolver el contrato (art. 198.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-43-020
+r: No son embargables para esta finalidad: las indemnizaciones a terceros no figuran entre los supuestos del art. 198.7.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-44-003
+r: No lo justifica: el mutuo acuerdo entre las partes no es un supuesto del art. 205.2.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-44-004
+r: Correcta: añadir suministros que no pueden obtenerse con otro contratista por razones técnicas permite modificar hasta el 50 % del precio inicial (art. 205.2.a).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-44-005
+r: No es requisito: que el cambio de contratista no sea posible es del art. 205.2.a, no del 205.2.b.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-44-006
+r: Correcta: en obras la modificación no sustancial llega al 15 % del precio inicial, IVA excluido (art. 205.2.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-44-007
+r: Correcta: en contratos distintos de obras, la modificación no sustancial llega al 10 % del precio inicial (art. 205.2.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-44-008
+r: Correcta: se puede modificar hasta el 50 % y es obligatoria para el contratista cuando no excede del 20 %, que es el caso (art. 206.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-44-009
+r: Correcta: 60.000 euros son el 60 % de 100.000, y el límite de la modificación por circunstancias imprevisibles es el 50 % (art. 205.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-44-010
+r: Correcta: es posible, pero la suma de modificaciones supera el 20 %, así que no es obligatoria para el contratista y requiere su conformidad escrita (art. 206).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-45-005
+r: Correcta: el contrato se cumple cuando se realiza la totalidad de la prestación de acuerdo con el contrato y a satisfacción de la Administración (art. 210.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-45-006
+r: Correcta: el acto de recepción o conformidad se hace dentro del mes siguiente a la entrega (art. 210.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-45-007
+r: Correcta: en inversiones de 50.000 euros o más, IVA excluido, es preceptivo solicitar la designación de representante de la IGAE.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-45-008
+r: Correcta: treinta días hábiles en Madrid y cuarenta y cinco días hábiles si la recepción es en el extranjero (París).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-45-009
+r: Correcta: la liquidación se acuerda, se notifica y se abona el saldo dentro de los treinta días desde el acta de recepción (art. 210.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-45-010
+r: Correcta: la responsabilidad se extingue al pasar el plazo de garantía sin objeciones de la Administración (art. 210.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-46-001
+r: No es causa: lo es la declaración de concurso o de insolvencia, no la mera solicitud (art. 211.1.b).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Resolución: mutuo acuerdo, demora del contratista, concurso o insolvencia en cualquier procedimiento, impago de salarios y retraso de más de un tercio sobre el plan de trabajos. La fusión o escisión no lo son. Si hay varias causas, vale la primera en el tiempo.
+@pr-46-002
+r: Correcta: el impago de los salarios por el contratista a los trabajadores es causa de resolución (art. 211.1.i).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: mutuo acuerdo, demora del contratista, concurso o insolvencia en cualquier procedimiento, impago de salarios y retraso de más de un tercio sobre el plan de trabajos. La fusión o escisión no lo son. Si hay varias causas, vale la primera en el tiempo.
+@pr-46-003
+r: Correcta: el retraso injustificado sobre el plan de trabajos es causa si supera un tercio del plazo inicial del contrato, prórrogas incluidas: 36 meses entre 3 son doce (art. 211.1.d).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: mutuo acuerdo, demora del contratista, concurso o insolvencia en cualquier procedimiento, impago de salarios y retraso de más de un tercio sobre el plan de trabajos. La fusión o escisión no lo son. Si hay varias causas, vale la primera en el tiempo.
+@pr-46-004
+r: Correcta: cuando concurren varias causas, prevalece la que apareció antes en el tiempo, y aquí fue el incumplimiento del contratista (art. 211.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: mutuo acuerdo, demora del contratista, concurso o insolvencia en cualquier procedimiento, impago de salarios y retraso de más de un tercio sobre el plan de trabajos. La fusión o escisión no lo son. Si hay varias causas, vale la primera en el tiempo.
+@pr-46-005
+r: Correcta: el mutuo acuerdo solo es posible cuando no concurre otra causa de resolución imputable al contratista (art. 211.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: mutuo acuerdo, demora del contratista, concurso o insolvencia en cualquier procedimiento, impago de salarios y retraso de más de un tercio sobre el plan de trabajos. La fusión o escisión no lo son. Si hay varias causas, vale la primera en el tiempo.
+@pr-50-001
+r: Correcta: el contrato se cumple con la recepción formal y de conformidad por la Administración (arts. 210.2 y 243).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-50-002
+r: Correcta: podrá concederse otro plazo improrrogable o declararse resuelto el contrato (art. 243.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-50-003
+r: Correcta: el órgano de contratación aprueba la certificación final dentro de los tres meses siguientes a la recepción (art. 243.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-50-004
+r: Correcta: valor estimado superior a 12 millones y operaciones de liquidación y medición especialmente complejas; el plazo no pasa de cinco meses (art. 243.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-50-005
+r: Correcta: empieza con la recepción y el pliego no puede fijarlo en menos de un año, salvo casos especiales (art. 243.2 y 243.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-50-006
+r: Es la incorrecta: el contratista queda exonerado de responsabilidad salvo la de vicios ocultos del art. 244, que dura quince años.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-50-008
+r: Es el que no: el pago de obligaciones pendientes (sesenta días) viene tras el informe favorable y la liquidación, al final del plazo de garantía (art. 243.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-51-008
+r: No es suministro: el programa informático desarrollado a medida es contrato de servicios (art. 16.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-53-003
+r: Correcta: la exclusión es recurrible por recurso especial, en quince días hábiles (arts. 44.2.b y 50.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-53-005
+r: Correcta: los de fabricación, con características peculiares fijadas por el contratante, son contratos de suministro (art. 16.3.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-53-010
+r: Correcta: el preaviso debe producirse al menos con dos meses de antelación al fin del contrato (art. 29.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-53-018
+r: Correcta: contrato menor de servicios, valor estimado inferior a 15.000 euros, es decir, máximo 14.999,99 (art. 118).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-53-025
+r: Correcta: como supera el 20 % del precio inicial, solo se acuerda con la conformidad por escrito del contratista (art. 206.2); si no, se resuelve el contrato.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-53-026
+r: Correcta: se cumple con el acto formal y positivo de recepción de conformidad, el 28 de diciembre de 2026 (art. 210.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-53-028
+r: Correcta: tres meses desde la recepción del 28 de diciembre de 2026 vencen el 28 de marzo de 2027, domingo, y pasan al lunes 29 de marzo (art. 243.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-53-029
+r: Correcta: no menos de un año, desde la recepción del 28 de diciembre de 2026 (art. 243.2 y 243.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-61-001
+r: Correcta: en la AGE el anuncio se publica en el perfil de contratante y además en el BOE (art. 135.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Anuncio de licitación: perfil de contratante siempre; BOE solo para la AGE; DOUE solo si el contrato es SARA.
+@pr-61-002
+r: Correcta: no cabe recurso especial, así que se impugna por recurso de alzada en el plazo de un mes (art. 121 de la Ley 39/2015).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-61-011
+r: Correcta: el 5 % del precio final ofertado sin IVA: 1.700.000 x 5 % = 85.000 euros (art. 107.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-61-016
+r: Correcta: son contratos de suministro la adquisición y el arrendamiento de bienes muebles (art. 16.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-61-018
+r: Correcta: el valor estimado (116.900) supera 100.000 y la exclusión es acto de trámite recurrible; el plazo es de quince días hábiles (arts. 44 y 50).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-61-021
+r: Correcta: en el procedimiento abierto simplificado no procede la garantía provisional (art. 159.4.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-61-024
+r: Correcta: dos meses de preaviso, salvo que el pliego fije uno mayor (art. 29.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-61-025
+r: Correcta: 17.980 con IVA son 14.859,50 sin IVA, menos de 15.000, y cumple los requisitos del art. 159.6 (menos de 60.000 y solo fórmulas); también cabe como contrato menor.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-61-027
+r: Correcta: el suministro se adjudica como contrato específico dentro de un sistema dinámico de adquisición, y esos contratos se perfeccionan con su adjudicación (art. 36.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@pr-61-028
+r: Correcta: contrato menor de servicios es el de valor estimado inferior a 15.000 euros, es decir, 14.999,99 (art. 118.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-61-029
+r: Correcta: los contratos de creación e interpretación artística y literaria y los de espectáculos son privados (art. 26.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados: la preparación y adjudicación siguen la LCSP y van al contencioso; los efectos, la modificación y la extinción se rigen por el derecho privado y van al civil.
+@pr-61-030
+r: Correcta: los servicios sociales y otros específicos del Anexo IV son armonizados si su valor estimado es igual o superior a 750.000 euros (art. 22.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-62-002
+r: Correcta: la facultad de resolver o continuar se reabre cada vez que las penalidades alcanzan un múltiplo del 5 % del precio, IVA excluido (art. 193.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Demora: penalidad diaria de 0,60 por mil sin IVA; la Administración opta entre resolver o penalizar sin intimación previa; múltiplos del 5 % del precio (sin IVA) dan opción a resolver.
+@pr-62-004
+r: Correcta: la Administración debe pagar dentro de los treinta días siguientes a la aprobación de la certificación o conformidad (art. 198.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-62-005
+r: Correcta: con demora superior a cuatro meses el contratista puede suspender, comunicándolo con un mes de antelación (art. 198.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-62-006
+r: Correcta: con una demora en el pago superior a seis meses el contratista puede resolver y pedir los perjuicios (art. 198.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-62-011
+r: Correcta: un mes desde la entrega o realización del objeto, o el plazo que fije el pliego (art. 210.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-62-012
+r: Correcta: transcurrido el plazo de garantía sin objeciones de la Administración se extingue la responsabilidad del contratista (art. 210.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-62-013
+r: Correcta: el contrato se cumple cuando el contratista realiza la totalidad de la prestación a satisfacción de la Administración (art. 210.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-62-014
+r: No es causa tal como se redacta: solo lo es el incumplimiento de la obligación principal, o de obligaciones esenciales así calificadas (art. 211.1.f), no “cualquiera”.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Resolución: mutuo acuerdo, demora del contratista, concurso o insolvencia en cualquier procedimiento, impago de salarios y retraso de más de un tercio sobre el plan de trabajos. La fusión o escisión no lo son. Si hay varias causas, vale la primera en el tiempo.
+@pr-62-015
+r: Correcta: se atiende a la causa que haya aparecido con prioridad en el tiempo (art. 211.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: mutuo acuerdo, demora del contratista, concurso o insolvencia en cualquier procedimiento, impago de salarios y retraso de más de un tercio sobre el plan de trabajos. La fusión o escisión no lo son. Si hay varias causas, vale la primera en el tiempo.
+@pr-62-034
+r: Correcta: tres meses contados desde la recepción (art. 243.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-62-035
+r: Correcta: la ampliación no puede superar los cinco meses (art. 243.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-62-036
+r: Correcta: el plazo de garantía no puede ser inferior a un año, salvo casos especiales (art. 243.3).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Recepción de obras: concurren el facultativo de la Administración, el director de obra y el contratista; si todo está bien, acta y plazo de garantía (un año, salvo casos especiales); la certificación final en tres meses.
+@pr-62-054
+r: Correcta: un organismo autónomo es Administración Pública y por tanto poder adjudicador (art. 3.3.a), y con un valor estimado igual o superior a 12 millones necesita autorización del Consejo de Ministros (art. 324.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad.
+@pr-63-002
+r: Correcta: es obligatoria para el contratista hasta el 20 % del precio, que son 1.600.000 euros (art. 206.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-63-003
+r: Correcta: 0,60 euros por cada 1.000 euros del precio y día son 60 euros diarios, y por 20 días 1.200 euros (art. 193.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Demora: penalidad diaria de 0,60 por mil sin IVA; la Administración opta entre resolver o penalizar sin intimación previa; múltiplos del 5 % del precio (sin IVA) dan opción a resolver.
+@pr-63-004
+r: Correcta: 30 días para aprobar la conformidad desde la entrega y otros 30 desde esa aprobación para pagar, 60 en total (art. 198.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-63-007
+r: Correcta: el contrato se entiende cumplido con el acto formal y positivo de recepción, el 19 de mayo (art. 210).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cumplimiento: totalidad de la prestación a satisfacción de la Administración, acto formal en el mes siguiente, liquidación en 30 días desde el acta y garantía contada desde la recepción.
+@pr-63-008
+r: Correcta: retraso superior a un tercio del plazo inicial, que son 6 meses de 18 (art. 211.1.d).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: mutuo acuerdo, demora del contratista, concurso o insolvencia en cualquier procedimiento, impago de salarios y retraso de más de un tercio sobre el plan de trabajos. La fusión o escisión no lo son. Si hay varias causas, vale la primera en el tiempo.
+@pr-63-010
+r: Correcta: el plazo de pago son 30 días y vence el 6 de febrero, así que la demora empieza el 7 de febrero y al cumplir seis meses nace el derecho a resolver, el 7 de agosto (art. 198.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-64-001
+r: Correcta: 10.000 + 20 % de modificación prevista = 12.000 euros. Los 24 meses sin prórroga no suman nada.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-64-002
+r: Correcta: 50.000 euros por dos años son 25.000 al año, y con tres prórrogas son cinco años: 125.000 euros.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-64-003
+r: Correcta: 80.000 euros sin IVA más el 15 % de modificación prevista (12.000) son 92.000 euros.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-64-004
+r: Correcta: 60.000 euros por 18 meses son 3.333,33 al mes, y la prórroga de 6 meses suma 20.000 euros: 80.000 euros.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-64-005
+r: Correcta: 1.000.000 euros más el 12 % de modificación prevista (120.000) son 1.120.000 euros.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-64-006
+r: Correcta: 500.000 euros más las primas de 20.000 euros previstas para los licitadores del diálogo competitivo: 520.000 euros (art. 101.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-64-007
+r: Correcta: 160.000 euros por 200 equipos son 800 euros cada uno, y los 40 adicionales suman 32.000 euros: 192.000 euros (art. 101.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-64-008
+r: Correcta: 121.000 euros con IVA son 100.000 sin IVA, y con la prórroga de otro año son 200.000 euros.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-64-009
+r: Correcta: 10.000.000 euros. El plazo de garantía no multiplica el importe, solo cuentan prórrogas, opciones, primas y modificaciones previstas.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-64-010
+r: Correcta: en una concesión de obras el máximo es de 40 años, y 600.000 euros anuales por 40 años son 24.000.000 euros (arts. 29.6.a y 101.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-65-001
+r: Correcta: es un contrato de obras y solo está sujeto a regulación armonizada si el valor estimado es igual o superior a 5.404.000 euros, y aquí son 225.000.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-65-003
+r: Correcta: la garantía definitiva es el 5 % del precio final ofertado, IVA excluido: 5 % de 180.000 son 9.000 euros (art. 107.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
+@pr-65-005
+r: Correcta: el importe total sin IVA, incluidas las prórrogas, así que los 70.000 euros cubren los dos años (art. 101).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos.
+@pr-65-007
+r: Correcta: los contratos de servicios de prestación sucesiva duran como máximo cinco años, incluidas las prórrogas (art. 29.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-65-011
+r: Correcta: la acuerda el órgano de contratación y es obligatoria para el empresario si hay preaviso con al menos dos meses de antelación (art. 29.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-65-012
+r: Correcta: la adquisición de las botoneras es un contrato de suministro, porque tiene por objeto adquirir bienes muebles.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-65-013
+r: Correcta: 17.600 euros es inferior a 40.000 y es posible el menor, añadiendo el presupuesto de las obras (art. 118.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-65-014
+r: Correcta: el informe del órgano de contratación que motive la necesidad y que no se altera el objeto para evitar los umbrales (art. 118.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores.
+@pr-65-019
+r: Correcta: no cabe el menor por la duración, y el procedimiento ágil es el abierto simplificado, en su versión abreviada del art. 159.6 por el importe de 14.000 euros.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-65-021
+r: Correcta: la Administración debe abonar el precio dentro de los treinta días siguientes a la aprobación de los documentos que acrediten la conformidad (art. 198.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-65-022
+r: Correcta: si el contratista presenta tarde la factura, el devengo de intereses no empieza hasta transcurridos treinta días desde la correcta presentación sin que la Administración haya aprobado la conformidad y abonado (art. 198.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Pagos: 30 días desde la aprobación de la certificación; más de 4 meses de retraso permite suspender (con aviso de un mes) y más de 6 resolver. Siempre «superior a».
+@pr-66-053
+r: Correcta: la Consejería de la Junta de Andalucía no es AGE, así que el umbral de suministros es 216.000 euros (art. 21.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-66-063
+r: Correcta: los contratos basados en acuerdo marco y los específicos de un sistema dinámico se perfeccionan con su adjudicación (art. 36.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfección: el contrato nace con la formalización. Excepciones: menores y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación.
+@pr-66-064
+r: Correcta: si comprende ejecución de obras y explotación del servicio, el máximo es de 40 años, incluidas prórrogas (art. 29.6.a).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca.
+@pr-66-065
+r: Correcta: una comunidad autónoma no es AGE, así que su umbral de servicios es de 216.000 euros (art. 22.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior».
+@pr-66-067
+r: Correcta: un servicio de más de 100.000 euros es recurrible, y la tramitación de urgencia no lo impide (art. 44.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-66-070
+r: Correcta: la adquisición de energía primaria o transformada es suministro (art. 16.3.d).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-67-006
+r: Correcta: sin plazo propio, el máximo es de tres meses desde la entrada en el registro electrónico de la AGE (16 de septiembre), y vence el miércoles 16 de diciembre.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta.
+@pr-67-009
+r: Correcta: solo se inadmite si el competente es de otra Administración (art. 116.a); dentro de la misma Administración remite directamente las actuaciones al competente y notifica a los interesados (art. 14.1 Ley 40/2015).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Expediente: se inicia motivando la necesidad, no con el gasto ni el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia y la no división en lotes. Los menores solo necesitan informe de necesidad, gasto y factura.
+@pr-67-015
+r: Correcta: no cabe recurso especial en obras por menos de 3 millones, así que procede un recurso ordinario, que no suspende por sí solo la ejecución (art. 44.6).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-67-016
+r: Correcta: en obras la modificación no es sustancial si no excede del 15 % del precio inicial, IVA excluido: 15 % de 60.000 son 9.000 euros.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación no prevista: solo por circunstancias imprevisibles para una Administración diligente, sin alterar la naturaleza global; prestaciones adicionales hasta el 50 % del precio inicial sin IVA.
+@pr-67-017
+r: Correcta: 0,60 euros por cada 1.000 de precio son 36 euros al día, y diez días son 360 euros (art. 193.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Demora: penalidad diaria de 0,60 por mil sin IVA; la Administración opta entre resolver o penalizar sin intimación previa; múltiplos del 5 % del precio (sin IVA) dan opción a resolver.
+@pr-67-020
+r: Correcta: es un servicio de más de 100.000 euros, así que el anuncio de licitación es recurrible en vía especial (art. 44.1.a y 44.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-68-014
+r: Correcta: no puede ser superior al 3 % del presupuesto base de licitación, excluido el IVA (art. 106.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA.
+@pr-68-015
+r: Correcta: los programas de ordenador desarrollados a medida se consideran contrato de servicios (art. 16.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suministro: adquirir o alquilar bienes muebles, fabricar según características de quien contrata y comprar energía. Los valores negociables y la propiedad incorporal quedan fuera, y el software a medida es servicios.
+@pr-68-025
+r: Correcta: los pliegos de los contratos de servicios de valor estimado superior a cien mil euros son recurribles (arts. 44.1.a y 44.2.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito.
+@pr-68-027
+r: Correcta: se pueden reservar lotes a Centros Especiales de Empleo o a empresas de inserción (art. 99).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Lotes: se prevén siempre que la naturaleza lo permita; lo que se motiva es no dividir. Cada lote es un contrato, salvo ofertas integradoras. El objeto debe ser determinado y no se fracciona para bajar la cuantía.
+@pr-68-028
+r: Correcta: el suministro de energía contratado por una Administración Pública es un contrato administrativo (art. 25).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado.
+@pr-69-003
+r: Correcta: es un contrato de obras de 300.000 euros, inferior al umbral armonizado de 5.404.000 euros (art. 20).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes.
+@pr-69-006
+r: Correcta: el 5 % del precio ofertado, IVA excluido: 5 % de 298.000 son 14.900 euros (art. 107.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA. Con precios unitarios, el PBL.
