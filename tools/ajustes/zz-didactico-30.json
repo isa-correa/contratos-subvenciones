@@ -1,0 +1,195 @@
+{
+ "pr-01-011": {
+  "razona": [
+   "Mira primero qué tipo de ente es: una agencia estatal es un organismo público con personalidad jurídica propia, colgado de un ministerio. Eso lo coloca dentro de la Administración, en la yema del huevo.",
+   "Las otras dos opciones piden algo que la AESA no es: no es una fundación ni una sociedad que actúe en el mercado."
+  ],
+  "truco": [
+   "Regla: agencia estatal, organismo autónomo, universidad pública, entidad gestora de la Seguridad Social y ministerio, todos son Administración Pública (yema).",
+   "Si dudas, pregúntate: ¿nació por ley para ejercer potestades públicas? Entonces es yema."
+  ]
+ },
+ "pr-01-012": {
+  "razona": [
+   "Una fundación del sector público es una entidad privada en su forma pero financiada con dinero público. No ejerce potestades públicas.",
+   "Por eso no está en la yema (Administración Pública), pero sí en el huevo: es poder adjudicador. Es el ejemplo estrella de PANAP."
+  ],
+  "truco": [
+   "PANAP: Poder Adjudicador No Administración Pública. Fundaciones públicas y mutuas colaboradoras con la Seguridad Social.",
+   "Ojo: poder adjudicador sin ser Administración significa que sigue la LCSP, pero con menos reglas (por ejemplo, sus contratos son privados)."
+  ]
+ },
+ "pr-01-013": {
+  "razona": [
+   "Un consorcio se crea entre Administraciones (aquí varias en Madrid) para prestar un servicio público, y se rige por las normas públicas. Cuenta como Administración Pública.",
+   "No lo confundas con una fundación: la fundación nace de aportar bienes a un fin, el consorcio nace de una alianza de administraciones."
+  ],
+  "truco": [
+   "Consorcio de transportes = Administración Pública. Es de los que te colocan para despistar con el nombre «Consorcio» y que piensas «empresa»."
+  ]
+ },
+ "pr-01-014": {
+  "razona": [
+   "Un fondo sin personalidad jurídica no es una persona: es un patrimonio gestionado por otro. Aun así, el art. 3.1.i lo incluye en el sector público.",
+   "Pero no es poder adjudicador porque no cumple los requisitos de financiación y control que se piden. Queda en el plato, fuera del huevo."
+  ],
+  "truco": [
+   "Huevo: yema (Administración Pública), clara (poder adjudicador sin ser Administración) y plato (sector público que no es poder adjudicador). El fondo está en el plato."
+  ]
+ },
+ "pr-01-015": {
+  "razona": [
+   "Un ministerio es la Administración General del Estado en sí. Es el caso más básico de Administración Pública.",
+   "Es la pregunta fácil: no hay nada que ponderar, solo reconocerlo."
+  ],
+  "truco": [
+   "Ministerio igual a yema del huevo."
+  ]
+ },
+ "pr-09-002": {
+  "razona": [
+   "Primero, quién contrata: una fundación pública no es Administración, es PANAP. Eso decide si el contrato es privado o administrativo.",
+   "Los contratos de un poder adjudicador que no es Administración son privados (art. 26.1.b), aunque sea una obra de 6 millones."
+  ],
+  "truco": [
+   "Regla de calificación: Administración contrata, contrato administrativo; PANAP contrata, contrato privado. El valor y el tipo no lo cambian.",
+   "Que sea privado no quita que pueda ser SARA o recurrible. Son tres preguntas distintas: naturaleza, SARA y recurso."
+  ]
+ },
+ "pr-09-004": {
+  "razona": [
+   "Una universidad pública es Administración Pública (art. 3.2.a). Su contrato de concesión de obras es administrativo.",
+   "La concesión de obras es siempre administrativa cuando contrata una Administración."
+  ],
+  "truco": [
+   "Administración contrata, contrato administrativo. Basta reconocer a quien firma."
+  ]
+ },
+ "pr-09-005": {
+  "razona": [
+   "Una sociedad mercantil estatal está en el sector público pero no es Administración Pública: es una empresa pública.",
+   "Sus contratos son privados (art. 26.1.b), por muy grande que sea el servicio. El millón de euros solo afecta a si es SARA."
+  ],
+  "truco": [
+   "Sociedad mercantil = empresa. Contrato privado. No te dejes llevar por la cuantía."
+  ]
+ },
+ "pr-10-001": {
+  "razona": [
+   "Una entidad pública empresarial en este supuesto actúa como poder adjudicador que no es Administración. Su suministro es contrato privado.",
+   "Con 110.000 euros no llega a 140.000, así que tampoco sería SARA para la AGE."
+  ],
+  "truco": [
+   "Por quién contrata, no por qué contrata: EPE no Administración, privado."
+  ]
+ },
+ "pr-10-002": {
+  "razona": [
+   "El INSS es una entidad gestora de la Seguridad Social, que cuenta como Administración Pública. La concesión de obras es administrativa.",
+   "Distingue de las mutuas colaboradoras, que sí son PANAP."
+  ],
+  "truco": [
+   "Entidad gestora de la Seguridad Social = Administración (yema). Mutua colaboradora = PANAP."
+  ]
+ },
+ "pr-10-004": {
+  "razona": [
+   "Una autoridad administrativa independiente es Administración Pública (art. 3.2.a). Su contrato de servicios es administrativo.",
+   "Que esté basado en un acuerdo marco no cambia su naturaleza, solo cómo se perfecciona."
+  ],
+  "truco": [
+   "AAI = Administración Pública. Contrato administrativo."
+  ]
+ },
+ "pr-10-005": {
+  "razona": [
+   "Un organismo autónomo de la Junta de Andalucía es Administración Pública. Su contrato de servicios es administrativo.",
+   "Los 170.000 euros solo sirven para decir si es SARA: para una Administración no estatal el umbral de servicios es 216.000, así que aquí no lo es."
+  ],
+  "truco": [
+   "Organismo autónomo, sea estatal o autonómico, es Administración Pública."
+  ]
+ },
+ "pr-12-003": {
+  "razona": [
+   "Evalúa cada opción con el huevo. La entidad gestora de la Seguridad Social es Administración, no PANAP, y la fundación pública sí es poder adjudicador.",
+   "Un fondo sin personalidad jurídica no queda excluido: está dentro del sector público, aunque no sea poder adjudicador.",
+   "La correcta es la autoridad administrativa independiente: es Administración Pública."
+  ],
+  "truco": [
+   "Ojo con las opciones tipo «forma parte del sector público pero no es poder adjudicador» aplicadas a fundaciones: la fundación sí es poder adjudicador."
+  ]
+ },
+ "pr-14-001": {
+  "razona": [
+   "El Ministerio de Cultura es la Administración General del Estado. Que sea promotor de un centro cultural no cambia lo que es.",
+   "Quien promueve es el ministerio: eso es la yema."
+  ],
+  "truco": [
+   "Ministerio = Administración Pública, siempre."
+  ]
+ },
+ "pr-22-001": {
+  "razona": [
+   "El Instituto Nacional de las Artes Escénicas es un organismo autónomo. Los organismos autónomos son Administración Pública.",
+   "Por eso no es PANAP ni entidad fuera del huevo."
+  ],
+  "truco": [
+   "Cualquier «Instituto Nacional» con O.A. en el nombre es organismo autónomo, y por tanto yema."
+  ]
+ },
+ "pr-22-009": {
+  "razona": [
+   "La Agencia Española de Protección de Datos es una autoridad administrativa independiente (A.A.I.). Es Administración Pública.",
+   "Fíjate en las siglas: A.A.I. significa autoridad administrativa independiente."
+  ],
+  "truco": [
+   "Siglas que ayudan: O.A. y A.A.I. son Administración. F.S.P. y mutuas son PANAP. S.M.E. y S.A. son sociedades."
+  ]
+ },
+ "pr-22-019": {
+  "razona": [
+   "Loterías y Apuestas del Estado es una sociedad mercantil estatal. Actúa en el mercado y no cumple lo necesario para ser poder adjudicador.",
+   "Por eso queda en el plato: sector público, pero no poder adjudicador."
+  ],
+  "truco": [
+   "S.M.E. = sociedad mercantil estatal. Casi siempre es entidad del sector público que no es poder adjudicador."
+  ]
+ },
+ "pr-22-023": {
+  "razona": [
+   "Una fundación del sector público (F.S.P.) es poder adjudicador, pero no Administración Pública. Es el ejemplo estrella de PANAP.",
+   "No está excluida de la ley ni en la yema."
+  ],
+  "truco": [
+   "F.S.P. = PANAP. Memorízalo con el huevo: fundación en la clara."
+  ]
+ },
+ "pr-24-005": {
+  "razona": [
+   "Recorre las cuatro con el huevo. Fundaciones del sector público y mutuas son PANAP (clara), las sociedades mercantiles estatales son empresas (plato).",
+   "Solo la universidad pública es Administración Pública (yema)."
+  ],
+  "truco": [
+   "Yema: ministerios, organismos autónomos, universidades públicas, entidades gestoras de la SS, AAI y consorcios. Clara: fundaciones y mutuas. Plato: sociedades."
+  ]
+ },
+ "pr-24-008": {
+  "razona": [
+   "La pregunta pide PANAP. Las entidades gestoras de la SS son Administración (yema), no PANAP.",
+   "Los fondos sin personalidad jurídica ni siquiera son poder adjudicador (plato). La mutua colaboradora es la que encaja."
+  ],
+  "truco": [
+   "Mutua colaboradora con la Seguridad Social = PANAP, y a la inversa, entidad gestora = Administración. Se confunden por el nombre «Seguridad Social»."
+  ]
+ },
+ "pr-62-054": {
+  "razona": [
+   "Primero: un organismo autónomo es Administración, y el art. 324.1.a exige autorización previa del Consejo de Ministros cuando el valor estimado llega a 12 millones.",
+   "Aquí son 14 millones, por encima del umbral. Por eso no vale ni el informe ni la ratificación del departamento."
+  ],
+  "truco": [
+   "Umbral de 12 millones: por encima, autoriza el Consejo de Ministros. Es también «anualidades de más de cuatro años»."
+  ]
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "vo-08-009": {
+  "razona": [
+   "Un programa hecho a medida no existe antes de encargarlo: alguien tiene que desarrollarlo. Eso es un hacer, no entregar algo ya hecho.",
+   "Por eso es servicios (art. 17) y no suministro. Si fuera un programa de catálogo (licencia estándar), sería suministro."
+  ],
+  "truco": [
+   "Software: estándar, suministro; a medida, servicios. Pregúntate si lo compras hecho o lo mandas hacer."
+  ]
+ },
+ "pr-02-002": {
+  "razona": [
+   "El enunciado dice «desarrollados a medida»: esa es la palabra clave. Alguien lo va a programar para ti.",
+   "Un programa a medida es un hacer, es decir, servicios. No es obra (no es inmueble) ni suministro (no hay un bien ya hecho)."
+  ],
+  "truco": [
+   "A medida igual a servicios. Estándar igual a suministro."
+  ]
+ },
+ "pr-02-005": {
+  "razona": [
+   "Redactar un proyecto es un trabajo intelectual. Aunque el proyecto sea de una obra, lo que contratas es un hacer.",
+   "La obra solo es el contrato que ejecuta el proyecto. Quien lo redacta presta un servicio."
+  ],
+  "truco": [
+   "Proyecto, estudio, dirección y vigilancia de obra son servicios. Solo ejecutar la obra es obra."
+  ]
+ },
+ "pr-02-009": {
+  "razona": [
+   "Contratar «el proyecto de modernización» de unas webs es encargar trabajo intelectual: diseñar y desarrollar algo. Es un hacer.",
+   "No hay un bien ya fabricado que se compre ni un inmueble que se construya. Por eso es servicios."
+  ],
+  "truco": [
+   "Si lo que recibes es trabajo y no un bien que puedes tocar, es servicios."
+  ]
+ },
+ "pr-02-013": {
+  "razona": [
+   "La telefonía fija y móvil es una prestación continuada: la operadora te presta un servicio de comunicación mientras dure el contrato.",
+   "Por eso es servicios, aunque te entreguen teléfonos. Los terminales sueltos serían suministro, pero la prestación principal es el servicio."
+  ],
+  "truco": [
+   "Telefonía, limpieza, vigilancia y mantenimiento: servicios (hacer repetido en el tiempo)."
+  ]
+ },
+ "pr-03-010": {
+  "razona": [
+   "La pregunta parece de cifra (5.500.000 supera 5.404.000), pero el truco está en quién contrata. RENFE-Operadora es una EPE que no es poder adjudicador.",
+   "Si el contratante no es poder adjudicador, sus contratos no son de regulación armonizada de la LCSP, aunque la cuantía sea enorme."
+  ],
+  "truco": [
+   "Antes de comparar con la cifra, pregunta: ¿es poder adjudicador? Si no, SARA no existe."
+  ]
+ },
+ "pr-06-002": {
+  "razona": [
+   "Paso 1, tipo: redactar un proyecto es servicios. Paso 2, quién contrata: un Ayuntamiento es Administración, así que administrativo.",
+   "Paso 3, umbral: no es la AGE, así que el de servicios es 216.000. El contrato vale 230.000 y lo supera. Es SARA."
+  ],
+  "truco": [
+   "Receta de tres pasos: tipo, quién contrata, umbral. Con quién contrata eliges 140.000 o 216.000."
+  ]
+ },
+ "pr-06-007": {
+  "razona": [
+   "Paso 1: un programa adaptado a sus necesidades es a medida, servicios. Paso 2: un organismo autónomo es Administración, administrativo.",
+   "Paso 3: el organismo autónomo estatal es AGE a efectos del umbral: 140.000. Con 135.000 no llega, así que no es SARA."
+  ],
+  "truco": [
+   "Organismo autónomo estatal = umbral 140.000. Fíjate en que 135.000 queda justo debajo."
+  ]
+ },
+ "pr-07-003": {
+  "razona": [
+   "Paso 1: mantener equipos es servicios. Paso 2: la sociedad mercantil estatal no es poder adjudicador, así que su contrato es privado.",
+   "Paso 3: si no es poder adjudicador, no hay regulación armonizada, aunque 480.000 supere el umbral. Por eso «no sujeto»."
+  ],
+  "truco": [
+   "Sociedad mercantil estatal: privado y nunca SARA. Es la excepción a «cuanto más dinero, más SARA»."
+  ]
+ },
+ "pr-07-009": {
+  "razona": [
+   "Paso 1: traducir e interpretar es un hacer, servicios. Paso 2: la Junta de Andalucía es Administración, administrativo.",
+   "Paso 3: no es AGE, así que el umbral es 216.000. Con 180.000 no llega. Fíjate que dos años no importan: lo que cuenta es el valor estimado."
+  ],
+  "truco": [
+   "Administración no estatal: umbral de servicios 216.000."
+  ]
+ },
+ "pr-12-009": {
+  "razona": [
+   "Se pide la que NO es suministro. Tres opciones sí lo son por art. 16: telecomunicaciones, fabricación con características peculiares y energía.",
+   "Los valores negociables son un bien incorporal, no un mueble físico: quedan fuera del suministro y de la ley (excluidos)."
+  ],
+  "truco": [
+   "Suministro es cosa mueble que puedes tocar. Los valores y las acciones no son un bien mueble de suministro."
+  ]
+ },
+ "pr-12-014": {
+  "razona": [
+   "Se pide la que NO es SARA. Compara cada una con el umbral de su tipo y de quién contrata (organismo autónomo estatal: 140.000 en suministros y servicios).",
+   "Los servicios sociales del anexo IV tienen su propio umbral de 750.000, así que 250.000 no llega. Los otros tres superan su umbral."
+  ],
+  "truco": [
+   "Anexo IV (servicios sociales) = 750.000. Es el único umbral de servicios que no es 140.000 o 216.000."
+  ]
+ },
+ "pr-12-015": {
+  "razona": [
+   "Recorre cada contratante con el huevo. Paradores, S.M.E., es sociedad (plato), así que no hay SARA. La fundación y la mutua son PANAP (216.000). El ministerio tiene 140.000.",
+   "Fundación con 215.000 no llega a 216.000. Ministerio con 139.000 no llega a 140.000. Solo la mutua con 218.000 supera su umbral."
+  ],
+  "truco": [
+   "PANAP en servicios: 216.000. Cuenta la décima: 215.000 queda fuera, 218.000 dentro."
+  ]
+ },
+ "pr-14-020": {
+  "razona": [
+   "Una cafetería es una concesión de servicios y los accesos al recinto son una obra. Las dos pertenecen al grupo de contratos grandes.",
+   "Concesión de servicios y obras comparten el umbral más alto: 5.404.000. No uses el de servicios (140.000 o 216.000), porque es concesión."
+  ],
+  "truco": [
+   "Concesión de servicios no es servicios: va con las obras, a 5.404.000."
+  ]
+ },
+ "pr-24-021": {
+  "razona": [
+   "Las concesiones de servicios son el grupo grande: su umbral es 5.404.000, el mismo de obras y concesiones de obras.",
+   "Las otras cifras (5.350.000 y 5.382.000) son versiones de otros años del umbral. El vigente es 5.404.000."
+  ],
+  "truco": [
+   "Cifras al alza: umbrales cambian cada dos años. Apréndete el vigente: 140.000, 216.000 y 5.404.000."
+  ]
+ },
+ "pr-27-006": {
+  "razona": [
+   "El umbral de 140.000 es solo para la AGE, sus organismos autónomos y las entidades gestoras de la Seguridad Social. Mira quién contrata en cada opción.",
+   "Una Comunidad Autónoma, un Ayuntamiento y una Universidad tienen el umbral de 216.000 (y obras, 5.404.000). La entidad gestora de la Seguridad Social tiene 140.000."
+  ],
+  "truco": [
+   "Quién va a 140.000: AGE, organismos autónomos estatales y entidades gestoras de la SS. Resto, 216.000."
+  ]
+ }
+}
