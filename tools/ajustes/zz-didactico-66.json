@@ -1,0 +1,335 @@
+{
+ "au-17-017": {
+  "razona": [
+   "Las condiciones especiales de ejecución deben cumplir todo a la vez: vinculadas al objeto, no discriminatorias, compatibles con el derecho de la UE e indicadas en anuncio y pliegos."
+  ],
+  "truco": [
+   "Cuatro requisitos juntos."
+  ]
+ },
+ "au-17-019": {
+  "razona": [
+   "Además de no ser discriminatorias, deben estar vinculadas al objeto del contrato y ser compatibles con el Derecho de la UE."
+  ],
+  "truco": [
+   "Sin vínculo con el objeto, no vale."
+  ]
+ },
+ "au-18-002": {
+  "razona": [
+   "Los contratos se extinguen por cumplimiento o por resolución. Rescisión no existe en la LCSP."
+  ],
+  "truco": [
+   "Cumplir o resolver."
+  ]
+ },
+ "pr-43-008": {
+  "razona": [
+   "Si el incumplimiento de plazo es imputable al contratista, la Administración puede penalizarlo tanto en el plazo total como en parciales, sin intimación previa."
+  ],
+  "truco": [
+   "Penalidad por demora: sin intimación."
+  ]
+ },
+ "pr-43-009": {
+  "razona": [
+   "Si el pliego no dice nada, la penalidad diaria es 0,60 por cada 1.000 del precio: 500.000 son 300 al día.",
+   "Cifra justa: es por cada 1.000 euros, no por cada 100."
+  ],
+  "truco": [
+   "0,60 por mil, al día."
+  ]
+ },
+ "pr-43-010": {
+  "razona": [
+   "Con penalidades diarias, la Administración puede seguir con ellas o resolver. Cada vez que se acumulan penalidades por un 5 % del precio, la facultad se reabre. 5 % de 500.000 son 25.000.",
+   "Cifra justa: el múltiplo es «alcanzar» el 5 %: con 25.000 justos ya se reabre."
+  ],
+  "truco": [
+   "Cada 5 % del precio, la Administración decide otra vez."
+  ]
+ },
+ "pr-43-011": {
+  "razona": [
+   "En plazos parciales solo hay penalidad si el pliego lo prevé o si el retraso hace presumir que no se cumplirá el plazo total. Aquí el retraso es recuperable."
+  ],
+  "truco": [
+   "Parcial recuperable: sin penalidad diaria."
+  ]
+ },
+ "pr-44-002": {
+  "razona": [
+   "Las modificaciones previstas llegan al 20 % del precio inicial, y el precio inicial es el de adjudicación: 20 % de 180.000 son 36.000.",
+   "No cuentan el valor estimado (240.000) ni el PBL (200.000)."
+  ],
+  "truco": [
+   "20 % del precio de adjudicación."
+  ]
+ },
+ "pr-44-011": {
+  "razona": [
+   "Una modificación por prestaciones adicionales del 30 % es posible (hasta el 50 %), pero supera el 20 %: necesita la conformidad del contratista.",
+   "Cifra justa: «obligatoria hasta el 20 %»: con el 20 % justo, sin conformidad."
+  ],
+  "truco": [
+   "Hasta 20 %, obliga. De 20 % a 50 %, necesita acuerdo."
+  ]
+ },
+ "pr-44-012": {
+  "razona": [
+   "Una modificación del 30 % por circunstancias imprevisibles exige la conformidad del contratista. Si se opone, se resuelve el contrato por el art. 211.1.g."
+  ],
+  "truco": [
+   "Más del 20 % y no quiere: resolución."
+  ]
+ },
+ "pr-45-004": {
+  "razona": [
+   "Los contratos se extinguen por cumplimiento o por resolución."
+  ],
+  "truco": [
+   "Cumplimiento o resolución."
+  ]
+ },
+ "pr-46-006": {
+  "razona": [
+   "La resolución se inicia de oficio o a instancia del contratista y se resuelve en un máximo de ocho meses."
+  ],
+  "truco": [
+   "Resolver: ocho meses."
+  ]
+ },
+ "pr-46-008": {
+  "razona": [
+   "Se pide lo que NO es requisito. La cesión se formaliza en escritura pública, no en documento administrativo.",
+   "Sí hacen falta autorización previa, haber ejecutado el 20 % y aptitud del cesionario."
+  ],
+  "truco": [
+   "Cesión: autoriza la Administración, escritura pública."
+  ]
+ },
+ "pr-46-009": {
+  "razona": [
+   "Para subcontratar hay que comunicar por escrito al órgano de contratación la intención y los datos del subcontratista.",
+   "No hace falta autorización ni haber ejecutado el 20 %."
+  ],
+  "truco": [
+   "Subcontratar: comunicar, no pedir permiso."
+  ]
+ },
+ "pr-46-010": {
+  "razona": [
+   "Ante la Administración, el contratista principal responde de lo que haga el subcontratista."
+  ],
+  "truco": [
+   "Responde el principal."
+  ]
+ },
+ "pr-53-025": {
+  "razona": [
+   "La modificación de 120.000 supera el 20 % del precio inicial. Se puede acordar, pero exige la conformidad por escrito del contratista."
+  ],
+  "truco": [
+   "Más del 20 %: conformidad escrita."
+  ]
+ },
+ "pr-62-001": {
+  "razona": [
+   "Cada penalidad llega al 10 % del precio, sin IVA. El conjunto de las penalidades no puede superar el 50 % del precio.",
+   "Cifra justa: «no superior al 10 %»: exactamente el 10 % sí cabe."
+  ],
+  "truco": [
+   "10 % cada una, 50 % entre todas."
+  ]
+ },
+ "pr-62-002": {
+  "razona": [
+   "En demora del plazo total, la facultad de resolver o seguir se reabre cada vez que las penalidades alcanzan un múltiplo del 5 % del precio, IVA excluido."
+  ],
+  "truco": [
+   "Múltiplos del 5 %."
+  ]
+ },
+ "pr-62-004": {
+  "razona": [
+   "Una vez aprobadas las certificaciones o la conformidad, la Administración paga en treinta días."
+  ],
+  "truco": [
+   "Pago: 30 días."
+  ]
+ },
+ "pr-62-005": {
+  "razona": [
+   "El contratista puede suspender el cumplimiento si la demora de pago supera cuatro meses, avisando un mes antes.",
+   "Cifra justa: «más de cuatro meses»: cuatro justos no basta."
+  ],
+  "truco": [
+   "Más de 4 meses, suspender. Más de 6, resolver."
+  ]
+ },
+ "pr-62-006": {
+  "razona": [
+   "Si la Administración demora el pago más de seis meses, el contratista puede resolver y reclamar los perjuicios.",
+   "Cifra justa: «superior a seis meses»: seis justos no basta."
+  ],
+  "truco": [
+   "Suspender: 4 meses. Resolver: 6."
+  ]
+ },
+ "pr-62-007": {
+  "razona": [
+   "Cada penalidad no puede superar el 10 % del precio, IVA excluido."
+  ],
+  "truco": [
+   "10 % cada una."
+  ]
+ },
+ "pr-62-008": {
+  "razona": [
+   "Las modificaciones previstas en los pliegos pueden llegar hasta el 20 % del precio inicial.",
+   "Cifra justa: «hasta un máximo del 20 %»: el 20 % justo sí vale."
+  ],
+  "truco": [
+   "20 % del precio inicial."
+  ]
+ },
+ "pr-62-010": {
+  "razona": [
+   "Los contratos se extinguen por cumplimiento o por resolución. El mutuo acuerdo es una causa de resolución, no una forma distinta."
+  ],
+  "truco": [
+   "Cumplimiento o resolución."
+  ]
+ },
+ "pr-62-016": {
+  "razona": [
+   "La cesión se formaliza entre cedente y cesionario en escritura pública."
+  ],
+  "truco": [
+   "Cesión: escritura pública."
+  ]
+ },
+ "pr-62-020": {
+  "razona": [
+   "El expediente de resolución se instruye y resuelve en un máximo de ocho meses."
+  ],
+  "truco": [
+   "Ocho meses."
+  ]
+ },
+ "pr-63-002": {
+  "razona": [
+   "Una modificación por prestaciones adicionales es obligatoria para el contratista hasta el 20 % del precio inicial. 20 % de 8.000.000 son 1.600.000. El valor estimado no cuenta."
+  ],
+  "truco": [
+   "Obliga hasta el 20 % del precio."
+  ]
+ },
+ "pr-63-003": {
+  "razona": [
+   "Penalidad diaria legal: 0,60 por 1.000 del precio. 100.000 dan 60 al día. 20 días son 1.200."
+  ],
+  "truco": [
+   "0,60 por mil al día, por los días de demora."
+  ]
+ },
+ "pr-63-004": {
+  "razona": [
+   "Son 30 días para aprobar la conformidad desde la entrega y otros 30 para pagar: 60 en total."
+  ],
+  "truco": [
+   "30 más 30."
+  ]
+ },
+ "pr-63-005": {
+  "razona": [
+   "Cada penalidad llega al 10 % del precio de 80.000: 8.000. Dos penalidades suman 16.000, por debajo del tope del 50 %."
+  ],
+  "truco": [
+   "10 % cada una; vigila el 50 % total."
+  ]
+ },
+ "pr-63-006": {
+  "razona": [
+   "Cada penalidad llega al 10 % de 360.000: 36.000. Seis suman 216.000, pero el total no puede pasar del 50 % del precio: 180.000.",
+   "Cifra justa: el tope es «no superior al 50 %»: justo 180.000 sí."
+  ],
+  "truco": [
+   "Suma y compara con el tope del 50 %."
+  ]
+ },
+ "pr-63-010": {
+  "razona": [
+   "El pago son 30 días desde la aprobación de la certificación (7 de enero): vence el 6 de febrero. La demora empieza el 7 de febrero y a los seis meses nace el derecho a resolver: 7 de agosto."
+  ],
+  "truco": [
+   "30 días de pago, luego contar seis meses."
+  ]
+ },
+ "pr-65-021": {
+  "razona": [
+   "La Administración paga dentro de los treinta días siguientes a la aprobación de la conformidad."
+  ],
+  "truco": [
+   "30 días desde la conformidad."
+  ]
+ },
+ "pr-65-022": {
+  "razona": [
+   "Si el contratista presenta tarde la factura, los intereses no corren hasta pasados treinta días desde la correcta presentación."
+  ],
+  "truco": [
+   "Intereses: desde la factura correcta, más 30 días."
+  ]
+ },
+ "pr-66-055": {
+  "razona": [
+   "Los expedientes de resolución se instruyen y resuelven en un máximo de ocho meses."
+  ],
+  "truco": [
+   "Ocho meses."
+  ]
+ },
+ "pr-67-016": {
+  "razona": [
+   "En obras, una modificación no es sustancial si no pasa del 15 % del precio inicial, IVA excluido: 15 % de 60.000 son 9.000.",
+   "Cifra justa: «no exceda del 15 %»: el 15 % justo sí cabe. Fuera de obras, 10 %."
+  ],
+  "truco": [
+   "Obras 15, resto 10."
+  ]
+ },
+ "pr-67-017": {
+  "razona": [
+   "Penalidad diaria: 0,60 por 1.000. Con un precio de 60.000, son 36 al día y diez días son 360."
+  ],
+  "truco": [
+   "0,60 por mil al día."
+  ]
+ },
+ "vo-06-004": {
+  "razona": [
+   "Cada penalidad no puede superar el 10 % del precio, IVA excluido."
+  ],
+  "truco": [
+   "10 % sin IVA."
+  ]
+ },
+ "vo-06-016": {
+  "razona": [
+   "Las modificaciones previstas en los pliegos llegan al 20 % del precio inicial."
+  ],
+  "truco": [
+   "20 % del precio inicial."
+  ]
+ },
+ "vo-06-017": {
+  "razona": [
+   "Los pliegos no pueden prever modificaciones que alteren la naturaleza global del contrato.",
+   "Hay que prever la cláusula de forma clara en los PCAP, no en los PPT."
+  ],
+  "truco": [
+   "Modificar, sí; cambiar el contrato por completo, no."
+  ]
+ }
+}

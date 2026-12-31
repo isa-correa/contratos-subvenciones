@@ -1,0 +1,134 @@
+# Lote 66: penalidades, modificaciones, pagos, cesión, subcontratación y resolución, arts. 192 a 215 (reescrito a mano)
+@au-17-017
+r: Las condiciones especiales de ejecución deben cumplir todo a la vez: vinculadas al objeto, no discriminatorias, compatibles con el derecho de la UE e indicadas en anuncio y pliegos.
+t: Cuatro requisitos juntos.
+@au-17-019
+r: Además de no ser discriminatorias, deben estar vinculadas al objeto del contrato y ser compatibles con el Derecho de la UE.
+t: Sin vínculo con el objeto, no vale.
+@au-18-002
+r: Los contratos se extinguen por cumplimiento o por resolución. Rescisión no existe en la LCSP.
+t: Cumplir o resolver.
+@pr-43-008
+r: Si el incumplimiento de plazo es imputable al contratista, la Administración puede penalizarlo tanto en el plazo total como en parciales, sin intimación previa.
+t: Penalidad por demora: sin intimación.
+@pr-43-009
+r: Si el pliego no dice nada, la penalidad diaria es 0,60 por cada 1.000 del precio: 500.000 son 300 al día.
+r: Cifra justa: es por cada 1.000 euros, no por cada 100.
+t: 0,60 por mil, al día.
+@pr-43-010
+r: Con penalidades diarias, la Administración puede seguir con ellas o resolver. Cada vez que se acumulan penalidades por un 5 % del precio, la facultad se reabre. 5 % de 500.000 son 25.000.
+r: Cifra justa: el múltiplo es «alcanzar» el 5 %: con 25.000 justos ya se reabre.
+t: Cada 5 % del precio, la Administración decide otra vez.
+@pr-43-011
+r: En plazos parciales solo hay penalidad si el pliego lo prevé o si el retraso hace presumir que no se cumplirá el plazo total. Aquí el retraso es recuperable.
+t: Parcial recuperable: sin penalidad diaria.
+@pr-44-002
+r: Las modificaciones previstas llegan al 20 % del precio inicial, y el precio inicial es el de adjudicación: 20 % de 180.000 son 36.000.
+r: No cuentan el valor estimado (240.000) ni el PBL (200.000).
+t: 20 % del precio de adjudicación.
+@pr-44-011
+r: Una modificación por prestaciones adicionales del 30 % es posible (hasta el 50 %), pero supera el 20 %: necesita la conformidad del contratista.
+r: Cifra justa: «obligatoria hasta el 20 %»: con el 20 % justo, sin conformidad.
+t: Hasta 20 %, obliga. De 20 % a 50 %, necesita acuerdo.
+@pr-44-012
+r: Una modificación del 30 % por circunstancias imprevisibles exige la conformidad del contratista. Si se opone, se resuelve el contrato por el art. 211.1.g.
+t: Más del 20 % y no quiere: resolución.
+@pr-45-004
+r: Los contratos se extinguen por cumplimiento o por resolución.
+t: Cumplimiento o resolución.
+@pr-46-006
+r: La resolución se inicia de oficio o a instancia del contratista y se resuelve en un máximo de ocho meses.
+t: Resolver: ocho meses.
+@pr-46-008
+r: Se pide lo que NO es requisito. La cesión se formaliza en escritura pública, no en documento administrativo.
+r: Sí hacen falta autorización previa, haber ejecutado el 20 % y aptitud del cesionario.
+t: Cesión: autoriza la Administración, escritura pública.
+@pr-46-009
+r: Para subcontratar hay que comunicar por escrito al órgano de contratación la intención y los datos del subcontratista.
+r: No hace falta autorización ni haber ejecutado el 20 %.
+t: Subcontratar: comunicar, no pedir permiso.
+@pr-46-010
+r: Ante la Administración, el contratista principal responde de lo que haga el subcontratista.
+t: Responde el principal.
+@pr-53-025
+r: La modificación de 120.000 supera el 20 % del precio inicial. Se puede acordar, pero exige la conformidad por escrito del contratista.
+t: Más del 20 %: conformidad escrita.
+@pr-62-001
+r: Cada penalidad llega al 10 % del precio, sin IVA. El conjunto de las penalidades no puede superar el 50 % del precio.
+r: Cifra justa: «no superior al 10 %»: exactamente el 10 % sí cabe.
+t: 10 % cada una, 50 % entre todas.
+@pr-62-002
+r: En demora del plazo total, la facultad de resolver o seguir se reabre cada vez que las penalidades alcanzan un múltiplo del 5 % del precio, IVA excluido.
+t: Múltiplos del 5 %.
+@pr-62-004
+r: Una vez aprobadas las certificaciones o la conformidad, la Administración paga en treinta días.
+t: Pago: 30 días.
+@pr-62-005
+r: El contratista puede suspender el cumplimiento si la demora de pago supera cuatro meses, avisando un mes antes.
+r: Cifra justa: «más de cuatro meses»: cuatro justos no basta.
+t: Más de 4 meses, suspender. Más de 6, resolver.
+@pr-62-006
+r: Si la Administración demora el pago más de seis meses, el contratista puede resolver y reclamar los perjuicios.
+r: Cifra justa: «superior a seis meses»: seis justos no basta.
+t: Suspender: 4 meses. Resolver: 6.
+@pr-62-007
+r: Cada penalidad no puede superar el 10 % del precio, IVA excluido.
+t: 10 % cada una.
+@pr-62-008
+r: Las modificaciones previstas en los pliegos pueden llegar hasta el 20 % del precio inicial.
+r: Cifra justa: «hasta un máximo del 20 %»: el 20 % justo sí vale.
+t: 20 % del precio inicial.
+@pr-62-010
+r: Los contratos se extinguen por cumplimiento o por resolución. El mutuo acuerdo es una causa de resolución, no una forma distinta.
+t: Cumplimiento o resolución.
+@pr-62-016
+r: La cesión se formaliza entre cedente y cesionario en escritura pública.
+t: Cesión: escritura pública.
+@pr-62-020
+r: El expediente de resolución se instruye y resuelve en un máximo de ocho meses.
+t: Ocho meses.
+@pr-63-002
+r: Una modificación por prestaciones adicionales es obligatoria para el contratista hasta el 20 % del precio inicial. 20 % de 8.000.000 son 1.600.000. El valor estimado no cuenta.
+t: Obliga hasta el 20 % del precio.
+@pr-63-003
+r: Penalidad diaria legal: 0,60 por 1.000 del precio. 100.000 dan 60 al día. 20 días son 1.200.
+t: 0,60 por mil al día, por los días de demora.
+@pr-63-004
+r: Son 30 días para aprobar la conformidad desde la entrega y otros 30 para pagar: 60 en total.
+t: 30 más 30.
+@pr-63-005
+r: Cada penalidad llega al 10 % del precio de 80.000: 8.000. Dos penalidades suman 16.000, por debajo del tope del 50 %.
+t: 10 % cada una; vigila el 50 % total.
+@pr-63-006
+r: Cada penalidad llega al 10 % de 360.000: 36.000. Seis suman 216.000, pero el total no puede pasar del 50 % del precio: 180.000.
+r: Cifra justa: el tope es «no superior al 50 %»: justo 180.000 sí.
+t: Suma y compara con el tope del 50 %.
+@pr-63-010
+r: El pago son 30 días desde la aprobación de la certificación (7 de enero): vence el 6 de febrero. La demora empieza el 7 de febrero y a los seis meses nace el derecho a resolver: 7 de agosto.
+t: 30 días de pago, luego contar seis meses.
+@pr-65-021
+r: La Administración paga dentro de los treinta días siguientes a la aprobación de la conformidad.
+t: 30 días desde la conformidad.
+@pr-65-022
+r: Si el contratista presenta tarde la factura, los intereses no corren hasta pasados treinta días desde la correcta presentación.
+t: Intereses: desde la factura correcta, más 30 días.
+@pr-66-055
+r: Los expedientes de resolución se instruyen y resuelven en un máximo de ocho meses.
+t: Ocho meses.
+@pr-67-016
+r: En obras, una modificación no es sustancial si no pasa del 15 % del precio inicial, IVA excluido: 15 % de 60.000 son 9.000.
+r: Cifra justa: «no exceda del 15 %»: el 15 % justo sí cabe. Fuera de obras, 10 %.
+t: Obras 15, resto 10.
+@pr-67-017
+r: Penalidad diaria: 0,60 por 1.000. Con un precio de 60.000, son 36 al día y diez días son 360.
+t: 0,60 por mil al día.
+@vo-06-004
+r: Cada penalidad no puede superar el 10 % del precio, IVA excluido.
+t: 10 % sin IVA.
+@vo-06-016
+r: Las modificaciones previstas en los pliegos llegan al 20 % del precio inicial.
+t: 20 % del precio inicial.
+@vo-06-017
+r: Los pliegos no pueden prever modificaciones que alteren la naturaleza global del contrato.
+r: Hay que prever la cláusula de forma clara en los PCAP, no en los PPT.
+t: Modificar, sí; cambiar el contrato por completo, no.

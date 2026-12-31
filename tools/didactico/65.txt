@@ -29,7 +29,6 @@ r: No lo es cualquier delito, y la falta de formalización imputable a la Admini
 t: Concurso voluntario solicitado: prohibición.
 @pr-28-015
 r: La interposición del recurso especial no suspende automáticamente. Solo cabe pedir la suspensión como medida cautelar.
-r: Distinto es el efecto que sí produce el recurso contra la adjudicación.
 t: Recurso especial: sin suspensión automática.
 @pr-28-021
 r: Con un único criterio puede usarse el precio o un criterio relacionado con los costes, como el ciclo de vida. No vale cualquiera.
