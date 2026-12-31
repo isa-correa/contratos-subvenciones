@@ -1,0 +1,172 @@
+{
+ "au-05-002": {
+  "razona": [
+   "La regla es que los contratos se formalizan por escrito. Lo verbal solo se permite en la emergencia, porque no hay tiempo para papeleo.",
+   "Urgencia no vale: en urgencia se acorta el trámite, pero sigue siendo escrito."
+  ],
+  "truco": [
+   "Verbal, solo emergencia. Urgencia no es emergencia."
+  ]
+ },
+ "au-05-010": {
+  "razona": [
+   "Contratación verbal: solo en emergencia, no en urgencia."
+  ],
+  "truco": [
+   "Emergencia es la que tiene permiso para lo verbal."
+  ]
+ },
+ "au-12-003": {
+  "razona": [
+   "El anuncio de información previa se publica, a elección del órgano de contratación, en el DOUE o en el perfil de contratante.",
+   "Elige el órgano, no el contratista. Y no es obligatorio en uno solo."
+  ],
+  "truco": [
+   "Elige quien contrata."
+  ]
+ },
+ "of-02-002": {
+  "razona": [
+   "Lo verbal solo vale en emergencia."
+  ],
+  "truco": [
+   "Solo emergencia."
+  ]
+ },
+ "of-02-009": {
+  "razona": [
+   "Los encargos a medios propios personificados se formalizan en un documento que se publica en la Plataforma si superan 50.000 euros, IVA excluido.",
+   "Cifra justa: «superior a 50.000», así que 50.000 justos NO se publica."
+  ],
+  "truco": [
+   "Más de 50.000 sin IVA se publica; no más, no."
+  ]
+ },
+ "of-02-027": {
+  "razona": [
+   "Las cláusulas de un contrato público no pueden ir contra el interés público, el ordenamiento jurídico ni los principios de buena administración."
+  ],
+  "truco": [
+   "Interés público, ordenamiento y buena administración."
+  ]
+ },
+ "vo-01-038": {
+  "razona": [
+   "La compensación del encargo se fija por referencia a tarifas aprobadas por la entidad pública de la que depende el medio propio, no por el propio medio ni por mercado.",
+   "Si fuese el propio medio quien pusiese precio, se pondría el precio él mismo."
+  ],
+  "truco": [
+   "Tarifas aprobadas por la entidad de la que depende."
+  ]
+ },
+ "vo-01-039": {
+  "razona": [
+   "Los encargos a medios propios no son contratos, pero la LCSP los regula (art. 32). No quedan excluidos de la ley."
+  ],
+  "truco": [
+   "No son contrato, pero la LCSP los regula."
+  ]
+ },
+ "vo-01-040": {
+  "razona": [
+   "Las obras de mera conservación y mantenimiento pueden hacerse con medios propios no personificados.",
+   "La ejecución de obras por la Administración sí está permitida en los casos tasados del art. 30."
+  ],
+  "truco": [
+   "Conservar y mantener, lo hace la Administración por sí misma."
+  ]
+ },
+ "vo-02-001": {
+  "razona": [
+   "Un contrato de poder adjudicador se perfecciona con la formalización, salvo los menores, los basados en acuerdo marco y los específicos de SDA.",
+   "Adjudicar no es perfeccionar: tras adjudicar hay que formalizar."
+  ],
+  "truco": [
+   "Perfecciona la formalización. La adjudicación no basta."
+  ]
+ },
+ "vo-02-002": {
+  "razona": [
+   "Los contratos basados en un acuerdo marco se perfeccionan con la adjudicación, porque lo importante ya se formalizó en el marco."
+  ],
+  "truco": [
+   "Basados y específicos: adjudicación. El resto: formalización."
+  ]
+ },
+ "vo-02-003": {
+  "razona": [
+   "Verbal solo en emergencia."
+  ],
+  "truco": [
+   "Emergencia."
+  ]
+ },
+ "vo-02-004": {
+  "razona": [
+   "Los contratos se entienden celebrados donde esté la sede del órgano de contratación, salvo que el clausulado diga otra cosa."
+  ],
+  "truco": [
+   "Sede del órgano, no del contratista."
+  ]
+ },
+ "vo-08-018": {
+  "razona": [
+   "Las entidades del sector público no pueden celebrar más contratos que los necesarios para cumplir sus fines institucionales."
+  ],
+  "truco": [
+   "Contratar solo lo necesario para los fines."
+  ]
+ },
+ "vo-08-022": {
+  "razona": [
+   "Se pueden ejecutar obras por la propia Administración si no hubo ofertas en la licitación previa.",
+   "Ni un municipio grande, ni un contrato menor, ni la urgencia lo permiten por sí solos."
+  ],
+  "truco": [
+   "Si nadie se presenta, que lo haga la Administración."
+  ]
+ },
+ "vo-08-023": {
+  "razona": [
+   "Medios propios para obras si la Administración tiene elementos auxiliares cuyo empleo suponga una economía superior al 5 % del presupuesto, o mayor celeridad.",
+   "Cifra justa: «superior al 5 %», así que un 5 % exacto NO basta."
+  ],
+  "truco": [
+   "Más del 5 %."
+  ]
+ },
+ "vo-08-024": {
+  "razona": [
+   "Un medio propio personificado debe poder recibir encargos de ejecución obligatoria, con instrucciones unilaterales del poder adjudicador."
+  ],
+  "truco": [
+   "Medio propio: obedece, no negocia."
+  ]
+ },
+ "vo-09-001": {
+  "razona": [
+   "Se perfeccionan con la formalización, salvo menores, basados y específicos."
+  ],
+  "truco": [
+   "Formalización."
+  ]
+ },
+ "pr-12-026": {
+  "razona": [
+   "Un contrato menor no puede durar más de un año y no admite prórroga. Aunque la dirección de obra deba extenderse, el tope es doce meses.",
+   "Cifra justa: «no superior a un año»: doce meses justos valen, trece ya no."
+  ],
+  "truco": [
+   "Menor: un año, sin prórroga."
+  ]
+ },
+ "pr-12-027": {
+  "razona": [
+   "Se pide la que NO permite ejecutar obras con medios propios. La urgencia no es una de las circunstancias del art. 30.",
+   "Sí valen: sin ofertas previas, mera conservación y no poder fijar un precio previo."
+  ],
+  "truco": [
+   "La urgencia no da derecho a ejecución directa."
+  ]
+ }
+}

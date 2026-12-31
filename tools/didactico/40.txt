@@ -1,0 +1,87 @@
+# Lote 40: recurso especial en materia de contratación, arts. 44 a 59 (reescrito a mano)
+@au-05-004
+r: El recurso especial se presenta en quince días hábiles. Es plazo de recurso, y los plazos de recurso de la LCSP se cuentan en hábiles.
+r: Cifra justa: el último día, el decimoquinto, todavía vale.
+t: Recurso especial: 15 hábiles. Si te cuentan días naturales, desconfía.
+@au-05-017
+r: Si pasan dos meses desde la interposición sin resolución, el silencio es desestimatorio y puedes ir a la vía contenciosa.
+r: Silencio en recursos es negativo: desestimado. Estimado sería la trampa.
+t: Dos meses y desestimado.
+@au-05-018
+r: Si hay temeridad o mala fe en el recurso, la multa va de 1.000 a 30.000 euros.
+r: Los dos extremos están incluidos: 1.000 y 30.000 justos valen.
+t: Mil a treinta mil.
+@au-05-019
+r: Al interponer el recurso especial queda en suspenso el acto de adjudicación (art. 53), salvo en contratos basados en un acuerdo marco o específicos de un SDA.
+r: Pliegos y anuncios no se suspenden: lo que se frena es la adjudicación.
+t: Se suspende la adjudicación, no la licitación.
+@of-02-001
+r: El escrito del recurso especial se presenta en quince días hábiles.
+t: 15 hábiles.
+@of-02-023
+r: Contra la resolución del recurso especial solo cabe recurso contencioso-administrativo. No hay alzada, ni reposición, ni económico-administrativo.
+t: Resuelto el especial, el siguiente paso es el juez.
+@of-02-024
+r: Quince días hábiles. No es «un mes» ni veinte.
+t: 15 hábiles.
+@vo-02-018
+r: El plazo del recurso especial es de quince días hábiles.
+t: 15 hábiles.
+@vo-02-020
+r: Contra la resolución del recurso especial, solo recurso contencioso-administrativo.
+t: Después del especial, juez.
+@vo-09-008
+r: Si el escrito tiene defectos subsanables, se concede un plazo de tres días hábiles desde el siguiente a la notificación del requerimiento.
+r: Es plazo corto porque el recurso especial es un procedimiento rápido.
+t: Subsanar en el especial: 3 días hábiles. Si lo dejas pasar, se archiva.
+@vo-09-009
+r: El recurso especial se inicia con un escrito (no con demanda) y en quince días hábiles.
+t: Escrito y 15 hábiles.
+@vo-09-010
+r: Contra la resolución del recurso especial cabe solo recurso contencioso-administrativo. Ni alzada ni reposición.
+t: Se acaba la vía administrativa y se va al juez.
+@pr-13-011
+r: La entidad gestora de la SS es Administración Pública y la mutua es poder adjudicador: los dos entran en el art. 44.1.
+r: La sociedad mercantil estatal solo entra si cumple los requisitos del art. 3.3.d, así que no entra por defecto.
+t: Recurso especial: Administración y poderes adjudicadores. La mercantil estatal, solo si cumple los requisitos del art. 3.3.d.
+@pr-13-012
+r: Recurso especial en servicios: valor estimado superior a 100.000. 120.000 supera la cifra.
+r: Cifra justa: 100.000 justos NO entra, «superior a». Por eso la compra de 100.000 no vale.
+t: Servicios y suministros: más de 100.000. Obras y concesiones: más de 3.000.000.
+@pr-13-013
+r: Se pide lo que NO se recurre. La propuesta de adjudicación de la mesa es un acto que propone, no decide: no se recurre.
+r: Sí se recurre el acuerdo de adjudicación, el de admisión de ofertas y la formalización de un encargo a un medio propio que incumple requisitos.
+t: Se recurre lo que decide (adjudicar, admitir, excluir), no lo que propone.
+@pr-13-014
+r: Los pliegos de un suministro de 180.000 de una fundación pública (poder adjudicador) se pueden recurrir: supera 100.000 y los pliegos son recurribles.
+r: Un ministerio con informe de insuficiencia de medios no, y un Ayuntamiento con 100.000 justos tampoco (no es «superior a»).
+t: Tres filtros: quién contrata, cuánto y qué acto.
+@pr-13-015
+r: Una adjudicación por emergencia no admite recurso especial (art. 44.4). Se aplican los recursos ordinarios de la Ley 39/2015.
+r: La resolución de un ministro agota la vía administrativa, así que cabe reposición potestativa ante él.
+t: Emergencia sin especial. Ministro: reposición.
+@pr-13-016
+r: Se pide la INCORRECTA. El recurso especial no cabe en emergencia, pero sí en urgencia. La afirmación confunde las dos.
+r: Las demás son ciertas: potestativo y gratuito, excluye otros recursos administrativos y la resolución solo se recurre ante el juez.
+t: Emergencia sí lo excluye. Urgencia no.
+@pr-13-020
+r: Por la mera interposición se suspende la tramitación cuando el acto recurrido es la adjudicación, salvo en los contratos basados en acuerdo marco o específicos de SDA.
+t: Se suspende lo que se adjudica.
+@pr-13-021
+r: Quince días hábiles para interponerlo y, si no se resuelve en dos meses, se entiende desestimado.
+t: Quince, dos, desestimado.
+@pr-14-019
+r: La admisión o inadmisión de candidatos en un contrato que no alcanza el umbral del recurso especial se recurre por la vía ordinaria de la Ley 39/2015.
+r: No es acto de mero trámite: decide sobre el candidato.
+t: Sin umbral, vía ordinaria.
+@pr-22-004
+r: INAEM es Administración Pública y el contrato supera 3.000.000, así que sí cabe recurso especial.
+r: Es de quince días hábiles, no naturales. Ni la regulación armonizada ni la UTE son motivos para negarlo.
+t: Obras: más de 3 millones.
+@pr-22-015
+r: El anuncio de licitación sí es recurrible y lo resuelve el TACRC cuando el contratante es del sector público estatal.
+r: Interponerlo no suspende la tramitación: solo se suspende la adjudicación.
+t: Recurrible, pero no frena la licitación.
+@pr-22-029
+r: La memoria justificativa es un acto preparatorio interno, no los pliegos ni el anuncio. No se recurre.
+t: Sí se recurre: pliegos, anuncio, adjudicación, admisión. No: memorias e informes internos.

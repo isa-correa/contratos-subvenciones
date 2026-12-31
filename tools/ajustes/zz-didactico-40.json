@@ -1,0 +1,208 @@
+{
+ "au-05-004": {
+  "razona": [
+   "El recurso especial se presenta en quince días hábiles. Es plazo de recurso, y los plazos de recurso de la LCSP se cuentan en hábiles.",
+   "Cifra justa: el último día, el decimoquinto, todavía vale."
+  ],
+  "truco": [
+   "Recurso especial: 15 hábiles. Si te cuentan días naturales, desconfía."
+  ]
+ },
+ "au-05-017": {
+  "razona": [
+   "Si pasan dos meses desde la interposición sin resolución, el silencio es desestimatorio y puedes ir a la vía contenciosa.",
+   "Silencio en recursos es negativo: desestimado. Estimado sería la trampa."
+  ],
+  "truco": [
+   "Dos meses y desestimado."
+  ]
+ },
+ "au-05-018": {
+  "razona": [
+   "Si hay temeridad o mala fe en el recurso, la multa va de 1.000 a 30.000 euros.",
+   "Los dos extremos están incluidos: 1.000 y 30.000 justos valen."
+  ],
+  "truco": [
+   "Mil a treinta mil."
+  ]
+ },
+ "au-05-019": {
+  "razona": [
+   "Al interponer el recurso especial queda en suspenso el acto de adjudicación (art. 53), salvo en contratos basados en un acuerdo marco o específicos de un SDA.",
+   "Pliegos y anuncios no se suspenden: lo que se frena es la adjudicación."
+  ],
+  "truco": [
+   "Se suspende la adjudicación, no la licitación."
+  ]
+ },
+ "of-02-001": {
+  "razona": [
+   "El escrito del recurso especial se presenta en quince días hábiles."
+  ],
+  "truco": [
+   "15 hábiles."
+  ]
+ },
+ "of-02-023": {
+  "razona": [
+   "Contra la resolución del recurso especial solo cabe recurso contencioso-administrativo. No hay alzada, ni reposición, ni económico-administrativo."
+  ],
+  "truco": [
+   "Resuelto el especial, el siguiente paso es el juez."
+  ]
+ },
+ "of-02-024": {
+  "razona": [
+   "Quince días hábiles. No es «un mes» ni veinte."
+  ],
+  "truco": [
+   "15 hábiles."
+  ]
+ },
+ "vo-02-018": {
+  "razona": [
+   "El plazo del recurso especial es de quince días hábiles."
+  ],
+  "truco": [
+   "15 hábiles."
+  ]
+ },
+ "vo-02-020": {
+  "razona": [
+   "Contra la resolución del recurso especial, solo recurso contencioso-administrativo."
+  ],
+  "truco": [
+   "Después del especial, juez."
+  ]
+ },
+ "vo-09-008": {
+  "razona": [
+   "Si el escrito tiene defectos subsanables, se concede un plazo de tres días hábiles desde el siguiente a la notificación del requerimiento.",
+   "Es plazo corto porque el recurso especial es un procedimiento rápido."
+  ],
+  "truco": [
+   "Subsanar en el especial: 3 días hábiles. Si lo dejas pasar, se archiva."
+  ]
+ },
+ "vo-09-009": {
+  "razona": [
+   "El recurso especial se inicia con un escrito (no con demanda) y en quince días hábiles."
+  ],
+  "truco": [
+   "Escrito y 15 hábiles."
+  ]
+ },
+ "vo-09-010": {
+  "razona": [
+   "Contra la resolución del recurso especial cabe solo recurso contencioso-administrativo. Ni alzada ni reposición."
+  ],
+  "truco": [
+   "Se acaba la vía administrativa y se va al juez."
+  ]
+ },
+ "pr-13-011": {
+  "razona": [
+   "La entidad gestora de la SS es Administración Pública y la mutua es poder adjudicador: los dos entran en el art. 44.1.",
+   "La sociedad mercantil estatal solo entra si cumple los requisitos del art. 3.3.d, así que no entra por defecto."
+  ],
+  "truco": [
+   "Recurso especial: Administración y poderes adjudicadores. La mercantil estatal, solo si cumple los requisitos del art. 3.3.d."
+  ]
+ },
+ "pr-13-012": {
+  "razona": [
+   "Recurso especial en servicios: valor estimado superior a 100.000. 120.000 supera la cifra.",
+   "Cifra justa: 100.000 justos NO entra, «superior a». Por eso la compra de 100.000 no vale."
+  ],
+  "truco": [
+   "Servicios y suministros: más de 100.000. Obras y concesiones: más de 3.000.000."
+  ]
+ },
+ "pr-13-013": {
+  "razona": [
+   "Se pide lo que NO se recurre. La propuesta de adjudicación de la mesa es un acto que propone, no decide: no se recurre.",
+   "Sí se recurre el acuerdo de adjudicación, el de admisión de ofertas y la formalización de un encargo a un medio propio que incumple requisitos."
+  ],
+  "truco": [
+   "Se recurre lo que decide (adjudicar, admitir, excluir), no lo que propone."
+  ]
+ },
+ "pr-13-014": {
+  "razona": [
+   "Los pliegos de un suministro de 180.000 de una fundación pública (poder adjudicador) se pueden recurrir: supera 100.000 y los pliegos son recurribles.",
+   "Un ministerio con informe de insuficiencia de medios no, y un Ayuntamiento con 100.000 justos tampoco (no es «superior a»)."
+  ],
+  "truco": [
+   "Tres filtros: quién contrata, cuánto y qué acto."
+  ]
+ },
+ "pr-13-015": {
+  "razona": [
+   "Una adjudicación por emergencia no admite recurso especial (art. 44.4). Se aplican los recursos ordinarios de la Ley 39/2015.",
+   "La resolución de un ministro agota la vía administrativa, así que cabe reposición potestativa ante él."
+  ],
+  "truco": [
+   "Emergencia sin especial. Ministro: reposición."
+  ]
+ },
+ "pr-13-016": {
+  "razona": [
+   "Se pide la INCORRECTA. El recurso especial no cabe en emergencia, pero sí en urgencia. La afirmación confunde las dos.",
+   "Las demás son ciertas: potestativo y gratuito, excluye otros recursos administrativos y la resolución solo se recurre ante el juez."
+  ],
+  "truco": [
+   "Emergencia sí lo excluye. Urgencia no."
+  ]
+ },
+ "pr-13-020": {
+  "razona": [
+   "Por la mera interposición se suspende la tramitación cuando el acto recurrido es la adjudicación, salvo en los contratos basados en acuerdo marco o específicos de SDA."
+  ],
+  "truco": [
+   "Se suspende lo que se adjudica."
+  ]
+ },
+ "pr-13-021": {
+  "razona": [
+   "Quince días hábiles para interponerlo y, si no se resuelve en dos meses, se entiende desestimado."
+  ],
+  "truco": [
+   "Quince, dos, desestimado."
+  ]
+ },
+ "pr-14-019": {
+  "razona": [
+   "La admisión o inadmisión de candidatos en un contrato que no alcanza el umbral del recurso especial se recurre por la vía ordinaria de la Ley 39/2015.",
+   "No es acto de mero trámite: decide sobre el candidato."
+  ],
+  "truco": [
+   "Sin umbral, vía ordinaria."
+  ]
+ },
+ "pr-22-004": {
+  "razona": [
+   "INAEM es Administración Pública y el contrato supera 3.000.000, así que sí cabe recurso especial.",
+   "Es de quince días hábiles, no naturales. Ni la regulación armonizada ni la UTE son motivos para negarlo."
+  ],
+  "truco": [
+   "Obras: más de 3 millones."
+  ]
+ },
+ "pr-22-015": {
+  "razona": [
+   "El anuncio de licitación sí es recurrible y lo resuelve el TACRC cuando el contratante es del sector público estatal.",
+   "Interponerlo no suspende la tramitación: solo se suspende la adjudicación."
+  ],
+  "truco": [
+   "Recurrible, pero no frena la licitación."
+  ]
+ },
+ "pr-22-029": {
+  "razona": [
+   "La memoria justificativa es un acto preparatorio interno, no los pliegos ni el anuncio. No se recurre."
+  ],
+  "truco": [
+   "Sí se recurre: pliegos, anuncio, adjudicación, admisión. No: memorias e informes internos."
+  ]
+ }
+}

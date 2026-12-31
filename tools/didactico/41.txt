@@ -1,0 +1,71 @@
+# Lote 41: formalización, forma, medios propios y encargos, arts. 28 a 37 (reescrito a mano)
+@au-05-002
+r: La regla es que los contratos se formalizan por escrito. Lo verbal solo se permite en la emergencia, porque no hay tiempo para papeleo.
+r: Urgencia no vale: en urgencia se acorta el trámite, pero sigue siendo escrito.
+t: Verbal, solo emergencia. Urgencia no es emergencia.
+@au-05-010
+r: Contratación verbal: solo en emergencia, no en urgencia.
+t: Emergencia es la que tiene permiso para lo verbal.
+@au-12-003
+r: El anuncio de información previa se publica, a elección del órgano de contratación, en el DOUE o en el perfil de contratante.
+r: Elige el órgano, no el contratista. Y no es obligatorio en uno solo.
+t: Elige quien contrata.
+@of-02-002
+r: Lo verbal solo vale en emergencia.
+t: Solo emergencia.
+@of-02-009
+r: Los encargos a medios propios personificados se formalizan en un documento que se publica en la Plataforma si superan 50.000 euros, IVA excluido.
+r: Cifra justa: «superior a 50.000», así que 50.000 justos NO se publica.
+t: Más de 50.000 sin IVA se publica; no más, no.
+@of-02-027
+r: Las cláusulas de un contrato público no pueden ir contra el interés público, el ordenamiento jurídico ni los principios de buena administración.
+t: Interés público, ordenamiento y buena administración.
+@vo-01-038
+r: La compensación del encargo se fija por referencia a tarifas aprobadas por la entidad pública de la que depende el medio propio, no por el propio medio ni por mercado.
+r: Si fuese el propio medio quien pusiese precio, se pondría el precio él mismo.
+t: Tarifas aprobadas por la entidad de la que depende.
+@vo-01-039
+r: Los encargos a medios propios no son contratos, pero la LCSP los regula (art. 32). No quedan excluidos de la ley.
+t: No son contrato, pero la LCSP los regula.
+@vo-01-040
+r: Las obras de mera conservación y mantenimiento pueden hacerse con medios propios no personificados.
+r: La ejecución de obras por la Administración sí está permitida en los casos tasados del art. 30.
+t: Conservar y mantener, lo hace la Administración por sí misma.
+@vo-02-001
+r: Un contrato de poder adjudicador se perfecciona con la formalización, salvo los menores, los basados en acuerdo marco y los específicos de SDA.
+r: Adjudicar no es perfeccionar: tras adjudicar hay que formalizar.
+t: Perfecciona la formalización. La adjudicación no basta.
+@vo-02-002
+r: Los contratos basados en un acuerdo marco se perfeccionan con la adjudicación, porque lo importante ya se formalizó en el marco.
+t: Basados y específicos: adjudicación. El resto: formalización.
+@vo-02-003
+r: Verbal solo en emergencia.
+t: Emergencia.
+@vo-02-004
+r: Los contratos se entienden celebrados donde esté la sede del órgano de contratación, salvo que el clausulado diga otra cosa.
+t: Sede del órgano, no del contratista.
+@vo-08-018
+r: Las entidades del sector público no pueden celebrar más contratos que los necesarios para cumplir sus fines institucionales.
+t: Contratar solo lo necesario para los fines.
+@vo-08-022
+r: Se pueden ejecutar obras por la propia Administración si no hubo ofertas en la licitación previa.
+r: Ni un municipio grande, ni un contrato menor, ni la urgencia lo permiten por sí solos.
+t: Si nadie se presenta, que lo haga la Administración.
+@vo-08-023
+r: Medios propios para obras si la Administración tiene elementos auxiliares cuyo empleo suponga una economía superior al 5 % del presupuesto, o mayor celeridad.
+r: Cifra justa: «superior al 5 %», así que un 5 % exacto NO basta.
+t: Más del 5 %.
+@vo-08-024
+r: Un medio propio personificado debe poder recibir encargos de ejecución obligatoria, con instrucciones unilaterales del poder adjudicador.
+t: Medio propio: obedece, no negocia.
+@vo-09-001
+r: Se perfeccionan con la formalización, salvo menores, basados y específicos.
+t: Formalización.
+@pr-12-026
+r: Un contrato menor no puede durar más de un año y no admite prórroga. Aunque la dirección de obra deba extenderse, el tope es doce meses.
+r: Cifra justa: «no superior a un año»: doce meses justos valen, trece ya no.
+t: Menor: un año, sin prórroga.
+@pr-12-027
+r: Se pide la que NO permite ejecutar obras con medios propios. La urgencia no es una de las circunstancias del art. 30.
+r: Sí valen: sin ofertas previas, mera conservación y no poder fijar un precio previo.
+t: La urgencia no da derecho a ejecución directa.
