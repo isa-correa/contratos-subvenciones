@@ -1,0 +1,93 @@
+# Lote 13: valor estimado y contratos menores, arts. 101 y 118
+@au-08-002
+r: Se suman las opciones eventuales y las prórrogas. Las multas no, y el beneficio industrial sí entra.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@au-08-003
+r: Obras, suministros y servicios: importe total sin IVA. Con IVA sería el PBL.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@au-08-004
+r: Se tienen en cuenta todas las modificaciones al alza previstas, las prórrogas y las primas.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@au-08-006
+r: Valor estimado: sin IVA, incluyendo prórrogas y modificaciones previstas.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@au-08-008
+r: El importe total sin IVA según las estimaciones es el valor estimado, no el PBL ni el importe de adjudicación.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@au-10-002
+r: Menores: 40.000 en obras y 15.000 en suministros y servicios, valor estimado inferior.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@au-10-003
+r: Un servicio de 15.000 justos ya no es menor, porque tiene que ser inferior. La obra de 18.000 sí es menor, bajo 40.000.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@au-10-004
+r: Los menores no tienen expediente completo, pero sí un informe motivado del órgano de contratación sobre la necesidad y que no se altera el objeto.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@au-10-007
+r: La definición de menores solo alcanza a obras, suministros y servicios. Las concesiones nunca son contratos menores.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@of-03-008
+r: Se pide lo que no cuenta: el IVA, que nunca entra en el valor estimado.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@of-03-010
+r: Las prórrogas y opciones eventuales se suman. El IVA y el importe de adjudicación no.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@of-03-015
+r: Sin IVA en todos los casos: ninguna excepción por tipo de contrato.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@of-04-003
+r: Obras menores: valor estimado inferior a 40.000. Cuidado con «presupuesto de licitación», que no es la cifra.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@of-04-007
+r: Menor de obras: inferior a 40.000.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@of-04-011
+r: 18.000 en suministro supera 15.000, así que no es menor.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@of-04-012
+r: Arreglar una puerta es obra, y la obra menor llega a menos de 40.000.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@of-04-013
+r: Servicios menores: inferior a 15.000.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@of-04-017
+r: Obra menor: 40.000 de valor estimado y duración de un año sin prórroga.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@of-04-019
+r: Suministros y servicios menores: inferior a 15.000.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@vo-01-037
+r: Duración de menores: no más de un año y sin posibilidad de prórroga.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.
+@vo-03-014
+r: Se suman opciones eventuales y prórrogas. El IVA no.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@vo-03-015
+r: Sin IVA en ningún caso.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Regla de oro del profe: el presupuesto base de licitación lleva IVA y no lleva prórrogas ni modificaciones; el valor estimado no lleva IVA y sí suma opciones, prórrogas, primas y modificaciones previstas. Para acordarte: el valor estimado es el techo total del contrato, sin impuestos.
+@vo-04-007
+r: Servicios menores: inferior a 15.000.
+r: Antes de contestar, pregúntate qué cifra te piden: valor estimado, presupuesto base de licitación o importe de adjudicación. Son tres cosas distintas.
+t: Menor = 40.000 para obras y 15.000 para suministros y servicios, siempre «inferior» y sobre valor estimado sin IVA. Regla para recordar: obras es el contrato caro de construir y tiene el techo más alto. Duración: un año y nada de prórroga.

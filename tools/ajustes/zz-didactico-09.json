@@ -1,0 +1,332 @@
+{
+ "au-04-001": {
+  "razona": [
+   "Suministro y servicios de prestación sucesiva: el tope es 5 años y cuenta todo, prórrogas incluidas.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Si ves «excluyendo prórrogas», es trampa: el tope siempre las incluye.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-04-002": {
+  "razona": [
+   "El arrendamiento de bienes muebles tiene el mismo tope que suministro: 5 años con prórrogas incluidas.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Ninguna opción dice eso bien: las que dicen cinco años lo hacen «excluyendo» prórrogas, y por eso la correcta es «ninguna».",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-04-003": {
+  "razona": [
+   "Contrato menor: máximo un año y nada de prórroga. Son dos requisitos y hay que cumplir los dos.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Menor = un año y sin prórroga. Si la opción tiene «con posibilidad de prórroga», cae.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-04-004": {
+  "razona": [
+   "Concesión de servicios sanitarios: 10 años, prórrogas incluidas.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Sanitario es el escalón intermedio: 10.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-04-005": {
+  "razona": [
+   "La prórroga tiene que ser expresa. Un contrato que sigue ejecutándose sin acuerdo no se prorroga solo.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Tácita nunca. No lo salva ni el pliego ni un informe.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-04-006": {
+  "razona": [
+   "Menores: no más de un año y sin prórroga.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Un año y sin prórroga: dos condiciones juntas.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-04-007": {
+  "razona": [
+   "Suministros y servicios: 5 años incluyendo las posibles prórrogas.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Escalera 5-10-25-40. Este es el primer peldaño.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-04-008": {
+  "razona": [
+   "Pasar de 5 años solo pueden las concesiones. El suministro, el arrendamiento y los menores no.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Más inversión, más duración. Las concesiones son lo único que pasa de 5.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-04-009": {
+  "razona": [
+   "Concesión de obras: 40 años, prórrogas incluidas.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Obra más explotación: el escalón de arriba, 40.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-04-010": {
+  "razona": [
+   "Concesión de servicios no sanitarios: 25 años con prórrogas.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Sanitario 10, no sanitario 25, con obra 40.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "au-10-006": {
+  "razona": [
+   "Menores: un año y sin prórroga.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Cinco o dos años no existen para menores.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "of-01-004": {
+  "razona": [
+   "Suministro: 5 años incluyendo prórrogas. La opción de 6 años por inversiones no existe para suministros.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Las prórrogas dentro del tope, nunca encima.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "of-01-009": {
+  "razona": [
+   "Suministro: cinco años y las prórrogas ya van dentro, no se añaden dos años más.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "«Cinco más dos» es la trampa clásica: serían siete.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "of-01-010": {
+  "razona": [
+   "Concesión de obras: 40 años, prórrogas incluidas.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "40 para obra con explotación.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "of-01-011": {
+  "razona": [
+   "La prórroga no puede ser tácita en ningún caso.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Prórroga expresa, y con preaviso.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "of-01-014": {
+  "razona": [
+   "Suministro y servicios: 5 años incluidas las prórrogas; «cinco prorrogables por otros dos» sumaría siete.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Suma siempre inicial más prórrogas y compara con el tope.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "of-01-021": {
+  "razona": [
+   "La prórroga obliga al contratista salvo si la Administración se retrasó más de seis meses en pagar. Tres años más tres sumarían seis y no caben.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Impago de más de seis meses libera al contratista de prorrogar.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "of-01-022": {
+  "razona": [
+   "El preaviso para que la prórroga obligue al contratista es de al menos dos meses, salvo contratos de menos de dos meses.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Dos meses de preaviso. Menos, la prórroga ya no le obliga.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "of-01-027": {
+  "razona": [
+   "Concesiones que comprenden obra y explotación de servicio: 40 años.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Obra más servicio, 40.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "vo-01-032": {
+  "razona": [
+   "Arrendamiento de bienes muebles: 5 años, prórrogas incluidas.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Mismo tope que suministro.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "vo-01-033": {
+  "razona": [
+   "La prórroga no es obligatoria si la Administración se retrasó más de seis meses en el pago. No puede ser tácita.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Tres más tres son seis años: no cabe en servicios.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "vo-01-034": {
+  "razona": [
+   "Si no se ha formalizado el nuevo contrato por acontecimientos imprevisibles, se puede prorrogar hasta 9 meses, y solo si el anuncio del nuevo se publicó al menos 3 meses antes.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "9 meses de prórroga y 3 meses de antelación del anuncio: guarda el 9 y el 3.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "vo-01-035": {
+  "razona": [
+   "Concesión de obras: 40 años.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "40 años, prórrogas incluidas.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "vo-01-036": {
+  "razona": [
+   "Concesión de servicios no sanitarios: 25 años.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Sanitario 10, no sanitario 25.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "vo-08-019": {
+  "razona": [
+   "En ningún caso se prorroga por consentimiento tácito.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Siempre expresa.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "vo-08-020": {
+  "razona": [
+   "Cinco años incluyendo las prórrogas.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Prórrogas dentro del tope.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "vo-08-021": {
+  "razona": [
+   "Concesión de obras: 40 años.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "40 de obra.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "pr-12-020": {
+  "razona": [
+   "El preaviso es de dos meses salvo que el pliego fije más. Con un mes la prórroga no obliga al contratista.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Dos meses de preaviso, no uno.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "pr-12-021": {
+  "razona": [
+   "Tope de 5 años con dos prórrogas de un año: la duración inicial máxima es 5 menos 2, tres años.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Cuenta hacia atrás: tope menos prórrogas igual a duración inicial.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "pr-12-022": {
+  "razona": [
+   "La prórroga excepcional de 9 meses exige haber publicado el anuncio del nuevo contrato con al menos tres meses de antelación. Cuenta las fechas del enunciado.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Mira siempre la fecha del anuncio contra el vencimiento: tres meses o no hay prórroga.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "pr-12-023": {
+  "razona": [
+   "Una cafetería de museo con riesgo operacional es concesión de servicios no sanitaria sin obra: 25 años.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Sin obra y no sanitaria, 25.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "pr-12-024": {
+  "razona": [
+   "Construir un centro y explotar el servicio: la concesión comprende obra y explotación, por eso 40 años aunque sea servicio sanitario.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "Si hay obra, manda la de obra: 40.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ },
+ "pr-12-025": {
+  "razona": [
+   "Un menor de 3 meses no puede prorrogarse nunca, aunque quede margen hasta el año.",
+   "Antes de elegir, pasa cada opción por el filtro: tipo de contrato, tope y si cuenta las prórrogas."
+  ],
+  "truco": [
+   "El margen del año no es de prórroga: es el tope de duración total.",
+   "Escalera de duraciones 5-10-25-40: cuanto más tiene que invertir el contratista, más tiempo necesita para recuperarlo. Suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con las prórrogas incluidas."
+  ]
+ }
+}

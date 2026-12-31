@@ -1,0 +1,173 @@
+{
+ "au-02-004": {
+  "razona": [
+   "Alquilar bienes muebles es suministro, no servicios ni mixto ni excluido.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "au-02-005": {
+  "razona": [
+   "Adquisición, arrendamiento financiero o arrendamiento con o sin opción de compra de bienes muebles: todo suministro.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "au-02-006": {
+  "razona": [
+   "Equipos y sistemas de telecomunicaciones o informáticos y sus programas, comprados o alquilados: suministro.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "au-02-009": {
+  "razona": [
+   "Programa a medida: servicios, porque es un hacer y no un bien que ya existe.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro."
+  ]
+ },
+ "au-02-010": {
+  "razona": [
+   "Entregar bienes de forma sucesiva a precio unitario sin fijar la cantidad total es suministro.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "au-02-013": {
+  "razona": [
+   "La energía primaria o transformada es suministro en todo caso, y no está excluida de la ley.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "of-01-002": {
+  "razona": [
+   "Programa informático desarrollado a medida: servicios.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro."
+  ]
+ },
+ "of-01-005": {
+  "razona": [
+   "Fabricación con características fijadas por quien contrata sigue siendo suministro. La excepción es el software a medida.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "of-01-006": {
+  "razona": [
+   "Adquirir o arrendar bienes muebles: suministro.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "of-01-016": {
+  "razona": [
+   "Un aparato de desinfección es un bien mueble y entra en la ley. El convenio, el alquiler de un edificio y el contrato laboral quedan fuera.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "of-01-020": {
+  "razona": [
+   "Programas a medida: servicios, no suministro.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro."
+  ]
+ },
+ "of-01-023": {
+  "razona": [
+   "Se pide el que NO está excluido: la energía es suministro y entra en la ley.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "of-01-024": {
+  "razona": [
+   "Arrendar bienes muebles, con o sin opción de compra: suministro.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "of-01-026": {
+  "razona": [
+   "La definición de suministro es adquirir o arrendar bienes muebles. Las otras describen concesión de servicios, obras y servicios.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "of-01-028": {
+  "razona": [
+   "Equipos y sistemas informáticos y de telecomunicaciones: suministro.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "of-07-017": {
+  "razona": [
+   "Los contratos de fabricación se rigen por las normas de suministro, pero en su ejecución se aplican las de obras que fije el pliego. Compara con lo que dice la opción.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro."
+  ]
+ },
+ "vo-01-014": {
+  "razona": [
+   "Programa a medida: servicios.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro."
+  ]
+ },
+ "vo-01-015": {
+  "razona": [
+   "El arrendamiento financiero de bienes muebles es suministro. Valores negociables y propiedad incorporal quedan excluidos y el software a medida es servicios.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ },
+ "vo-01-016": {
+  "razona": [
+   "Fabricación con características peculiares: suministro.",
+   "Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones."
+  ],
+  "truco": [
+   "Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración."
+  ]
+ }
+}

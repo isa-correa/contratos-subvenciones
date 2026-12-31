@@ -1,0 +1,97 @@
+# Lote 10: recurso especial, art. 44
+@au-05-003
+r: El recurso especial es potestativo (44.7): no es obligatorio en ningún caso como paso previo.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco del recurso: potestativo y gratuito. Nunca es previo obligatorio para ir a lo contencioso.
+@au-05-005
+r: Los acuerdos de rescate de concesiones se pueden recurrir si superan los 3.000.000. Los pliegos y la modificación solo si cumplen requisitos de la ley.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de las dos cifras del 44: 100.000 para lo que se compra o se presta (suministros y servicios) y 3.000.000 para lo que se construye o se explota (obras y concesiones). Siempre «superior a».
+@au-05-006
+r: Concesiones de servicios: más de 3.000.000. Las obras también exigen 3.000.000, no un millón.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de las dos cifras del 44: 100.000 para lo que se compra o se presta (suministros y servicios) y 3.000.000 para lo que se construye o se explota (obras y concesiones). Siempre «superior a».
+@au-05-011
+r: Suministros y servicios: valor estimado superior a 100.000. Las otras opciones cambian las cifras de obras y concesiones.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de las dos cifras del 44: 100.000 para lo que se compra o se presta (suministros y servicios) y 3.000.000 para lo que se construye o se explota (obras y concesiones). Siempre «superior a».
+@au-05-012
+r: Potestativo y cabe contra actos de la mesa de admisión o exclusión. La emergencia queda fuera.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco del recurso: potestativo y gratuito. Nunca es previo obligatorio para ir a lo contencioso.
+@au-05-013
+r: Se pide el que no se recurre: el informe de insuficiencia de medios, que es un documento previo, no una decisión de la lista.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.
+@au-05-014
+r: Los pliegos y documentos que fijan las condiciones son recurribles. La emergencia no.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.
+@of-02-005
+r: Concesiones de obras o servicios por encima de 3.000.000.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de las dos cifras del 44: 100.000 para lo que se compra o se presta (suministros y servicios) y 3.000.000 para lo que se construye o se explota (obras y concesiones). Siempre «superior a».
+@of-02-007
+r: Es potestativo y gratuito, y no exige abogado ni procurador.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco del recurso: potestativo y gratuito. Nunca es previo obligatorio para ir a lo contencioso.
+@of-02-010
+r: Se pide el que no se recurre: el acuerdo de inicio del expediente, un trámite interno.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.
+@of-02-014
+r: Se pide la falsa: dice que se aplica en emergencia, y la emergencia queda excluida del recurso (44.4).
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.
+@of-02-019
+r: Las admisiones y exclusiones de ofertas, también por anormalmente bajas, son recurribles.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.
+@of-02-022
+r: Se pide donde NO cabe. Un contrato de obras de un millón no llega a 3.000.000, así que no cabe.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de las dos cifras del 44: 100.000 para lo que se compra o se presta (suministros y servicios) y 3.000.000 para lo que se construye o se explota (obras y concesiones). Siempre «superior a».
+@of-02-026
+r: Potestativo y gratuito, sin tasas.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco del recurso: potestativo y gratuito. Nunca es previo obligatorio para ir a lo contencioso.
+@vo-02-011
+r: Se pide donde NO cabe: obras de un millón. Las obras necesitan más de 3.000.000.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de las dos cifras del 44: 100.000 para lo que se compra o se presta (suministros y servicios) y 3.000.000 para lo que se construye o se explota (obras y concesiones). Siempre «superior a».
+@vo-02-012
+r: Servicios por encima de 100.000: es el que cumple.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de las dos cifras del 44: 100.000 para lo que se compra o se presta (suministros y servicios) y 3.000.000 para lo que se construye o se explota (obras y concesiones). Siempre «superior a».
+@vo-02-013
+r: Cabe en los encargos cuyo importe no se pueda fijar. Las obras no son recurribles «cualquiera que sea su valor».
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de las dos cifras del 44: 100.000 para lo que se compra o se presta (suministros y servicios) y 3.000.000 para lo que se construye o se explota (obras y concesiones). Siempre «superior a».
+@vo-02-014
+r: Anuncios y pliegos son recurribles. La emergencia y las cifras de obras de dos millones no.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.
+@vo-02-015
+r: Se pide el que no se recurre: el acuerdo de inicio del expediente.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.
+@vo-02-016
+r: Potestativo, y cabe contra actos de trámite cualificados que impiden continuar el procedimiento.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco del recurso: potestativo y gratuito. Nunca es previo obligatorio para ir a lo contencioso.
+@vo-02-019
+r: Se pide la falsa: aplicar el recurso a procedimientos de emergencia.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.
+@vo-09-004
+r: Concesiones por encima de 3.000.000: la buena. Los encargos no se miden por menos de cien mil.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de las dos cifras del 44: 100.000 para lo que se compra o se presta (suministros y servicios) y 3.000.000 para lo que se construye o se explota (obras y concesiones). Siempre «superior a».
+@vo-09-005
+r: Se recurre la formalización de encargos a medios propios que incumplen los requisitos. Los actos de trámite no cualificados no.
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.
+@vo-09-006
+r: No cabe recurso especial en la emergencia (44.4).
+r: Primero decide qué te preguntan: si es una cifra, un acto concreto o el carácter del recurso. Luego descarta lo que cambie una cifra o añada un «obligatorio» que no existe.
+t: Truco de los actos recurribles: se recurre lo que decide o corta el procedimiento (anuncio, pliegos, admisión o exclusión, adjudicación, rescate). El simple inicio del expediente es un trámite interno y no se recurre. Y la emergencia nunca.

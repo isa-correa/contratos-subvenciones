@@ -1,0 +1,77 @@
+# Lote 11: contrato de suministro, art. 16
+@au-02-004
+r: Alquilar bienes muebles es suministro, no servicios ni mixto ni excluido.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@au-02-005
+r: Adquisición, arrendamiento financiero o arrendamiento con o sin opción de compra de bienes muebles: todo suministro.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@au-02-006
+r: Equipos y sistemas de telecomunicaciones o informáticos y sus programas, comprados o alquilados: suministro.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@au-02-009
+r: Programa a medida: servicios, porque es un hacer y no un bien que ya existe.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro.
+@au-02-010
+r: Entregar bienes de forma sucesiva a precio unitario sin fijar la cantidad total es suministro.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@au-02-013
+r: La energía primaria o transformada es suministro en todo caso, y no está excluida de la ley.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@of-01-002
+r: Programa informático desarrollado a medida: servicios.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro.
+@of-01-005
+r: Fabricación con características fijadas por quien contrata sigue siendo suministro. La excepción es el software a medida.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@of-01-006
+r: Adquirir o arrendar bienes muebles: suministro.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@of-01-016
+r: Un aparato de desinfección es un bien mueble y entra en la ley. El convenio, el alquiler de un edificio y el contrato laboral quedan fuera.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@of-01-020
+r: Programas a medida: servicios, no suministro.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro.
+@of-01-023
+r: Se pide el que NO está excluido: la energía es suministro y entra en la ley.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@of-01-024
+r: Arrendar bienes muebles, con o sin opción de compra: suministro.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@of-01-026
+r: La definición de suministro es adquirir o arrendar bienes muebles. Las otras describen concesión de servicios, obras y servicios.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@of-01-028
+r: Equipos y sistemas informáticos y de telecomunicaciones: suministro.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@of-07-017
+r: Los contratos de fabricación se rigen por las normas de suministro, pero en su ejecución se aplican las de obras que fije el pliego. Compara con lo que dice la opción.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro.
+@vo-01-014
+r: Programa a medida: servicios.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Trampa clásica del profe: un programa estándar (Windows, un antivirus) es suministro; el programa hecho a medida es la única fabricación a medida que cuenta como servicios. Un uniforme o un mueble a medida siguen siendo suministro.
+@vo-01-015
+r: El arrendamiento financiero de bienes muebles es suministro. Valores negociables y propiedad incorporal quedan excluidos y el software a medida es servicios.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
+@vo-01-016
+r: Fabricación con características peculiares: suministro.
+r: Piensa qué recibe la Administración al final: un bien, una obra o un hacer. Con eso eliges tipo antes de leer las opciones.
+t: Regla para calificar: si lo que se da o se alquila es un bien mueble, es suministro; si es un inmueble que se construye, obra; si es un hacer, servicios. Pregúntate qué recibe la Administración.
