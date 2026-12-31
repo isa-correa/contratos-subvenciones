@@ -1,0 +1,206 @@
+{
+ "au-22-005": {
+  "razona": [
+   "Se pide lo que NO es causa. En la concesión de obras, la demora de la Administración en la contraprestación resuelve el contrato solo si supera seis meses, no tres."
+  ],
+  "truco": [
+   "Concesión: demora de seis meses."
+  ]
+ },
+ "au-22-006": {
+  "razona": [
+   "Al extinguirse la concesión de obras, el concesionario entrega a la Administración las obras incluidas en la concesión."
+  ],
+  "truco": [
+   "Se entregan, no se demuelen."
+  ]
+ },
+ "au-22-010": {
+  "razona": [
+   "El concesionario cobra la retribución por utilización directamente de los usuarios o de la propia Administración."
+  ],
+  "truco": [
+   "Usuarios o Administración."
+  ]
+ },
+ "pr-51-003": {
+  "razona": [
+   "El contratista solo se indemniza por pérdidas o averías antes de la entrega si la Administración incurrió en mora al recibirlos."
+  ],
+  "truco": [
+   "Mora de la Administración."
+  ]
+ },
+ "pr-51-004": {
+  "razona": [
+   "Se pide lo que NO es requisito. No hace falta aceptación expresa del contratista: basta que el pliego lo prevea."
+  ],
+  "truco": [
+   "Pliego lo prevé, vale."
+  ]
+ },
+ "pr-51-005": {
+  "razona": [
+   "Los bienes entregados como parte del precio no pueden superar el 50 % del precio total: 10.000 de 20.000.",
+   "Cifra justa: «no podrán superar el 50 %»: el 50 % justo sí cabe."
+  ],
+  "truco": [
+   "Mitad del precio como máximo."
+  ]
+ },
+ "pr-51-006": {
+  "razona": [
+   "Entregar y transportar los bienes al lugar convenido corre a cargo del contratista, salvo pacto."
+  ],
+  "truco": [
+   "Contratista, salvo pacto."
+  ]
+ },
+ "pr-51-007": {
+  "razona": [
+   "Si se desiste con el suministro iniciado, indemnización del 6 % del precio de lo dejado de suministrar: 200.000 menos 80.000 son 120.000, y el 6 % son 7.200."
+  ],
+  "truco": [
+   "6 % de lo que queda."
+  ]
+ },
+ "pr-51-009": {
+  "razona": [
+   "En un contrato de servicios, al extinguirse, los trabajadores no se convierten en personal de la Administración en ningún caso."
+  ],
+  "truco": [
+   "Contratista que cesa: trabajadores no pasan a ser públicos."
+  ]
+ },
+ "pr-51-010": {
+  "razona": [
+   "Proyecto y dirección de obra se pueden contratar juntos cuando contratar por separado merme la calidad por dificultar la coordinación."
+  ],
+  "truco": [
+   "Juntos si separar empeora la calidad."
+  ]
+ },
+ "pr-53-011": {
+  "razona": [
+   "Entrega y transporte de los uniformes: del contratista en su totalidad, salvo pacto."
+  ],
+  "truco": [
+   "Contratista."
+  ]
+ },
+ "pr-53-012": {
+  "razona": [
+   "Si el pliego lo prevé, se pueden comprar uniformes adicionales hasta el 10 % del precio del contrato, sin modificar: 10 % de 6.000 son 600.",
+   "Cifra justa: hasta el 10 % incluido."
+  ],
+  "truco": [
+   "10 % del precio."
+  ]
+ },
+ "pr-62-045": {
+  "razona": [
+   "Si la Administración desiste del suministro antes de empezar, el contratista cobra el 3 % del precio de adjudicación, IVA excluido."
+  ],
+  "truco": [
+   "2-3-6: antes de empezar, 3 %."
+  ]
+ },
+ "pr-62-048": {
+  "razona": [
+   "Se puede pagar parte del precio con bienes entregados, hasta el 50 % del precio total."
+  ],
+  "truco": [
+   "Mitad como máximo."
+  ]
+ },
+ "pr-62-049": {
+  "razona": [
+   "Proyecto y dirección de obra se contratan juntos si la contratación separada merma la calidad."
+  ],
+  "truco": [
+   "Calidad: juntos."
+  ]
+ },
+ "pr-62-050": {
+  "razona": [
+   "Las variaciones en el número de unidades de un contrato de servicios no son modificación si el pliego lo prevé y no suponen más del 10 % del precio del contrato.",
+   "Cifra justa: hasta el 10 %."
+  ],
+  "truco": [
+   "Unidades: 10 %."
+  ]
+ },
+ "pr-62-051": {
+  "razona": [
+   "En servicios que desarrollan productos protegidos por propiedad intelectual, la cesión a la Administración va incluida, salvo que el pliego diga otra cosa."
+  ],
+  "truco": [
+   "Cesión: sí, salvo pliego."
+  ]
+ },
+ "pr-66-058": {
+  "razona": [
+   "Si la Administración suspende un suministro más de ocho meses, el contratista cobra el 6 % de lo dejado de suministrar, como beneficio industrial."
+  ],
+  "truco": [
+   "6 % de lo que queda."
+  ]
+ },
+ "vo-14-012": {
+  "razona": [
+   "La ejecución hipotecaria declarada desierta es causa de resolución de la concesión de obras.",
+   "La demora de la Administración se cuenta en seis meses, no tres. La supresión por interés público, no particular."
+  ],
+  "truco": [
+   "Hipoteca desierta: resolución."
+  ]
+ },
+ "vo-14-013": {
+  "razona": [
+   "La Administración concede los servicios de su titularidad o competencia que son susceptibles de explotación económica por particulares."
+  ],
+  "truco": [
+   "Concesión: explotable por particulares."
+  ]
+ },
+ "vo-14-014": {
+  "razona": [
+   "El estudio de viabilidad es vinculante si concluye que el proyecto es inviable."
+  ],
+  "truco": [
+   "Inviable: obliga."
+  ]
+ },
+ "vo-14-015": {
+  "razona": [
+   "Terminada la concesión, el servicio revierte a la Administración y el contratista entrega las obras en estado adecuado de conservación y funcionamiento."
+  ],
+  "truco": [
+   "Revierte en buen estado."
+  ]
+ },
+ "vo-14-016": {
+  "razona": [
+   "El contratista entrega los bienes en el tiempo y lugar fijados en el contrato y de conformidad con las prescripciones técnicas y las cláusulas administrativas."
+  ],
+  "truco": [
+   "Contrato más pliegos."
+  ]
+ },
+ "vo-14-017": {
+  "razona": [
+   "Si los bienes llegan en mal estado, se hace constar en el acto de recepción y se dan instrucciones al contratista para subsanar o reponer."
+  ],
+  "truco": [
+   "Constar en recepción."
+  ]
+ },
+ "vo-14-019": {
+  "razona": [
+   "En los contratos de servicios que desarrollan productos protegidos por propiedad intelectual, se cede a la Administración, salvo que el pliego diga otra cosa."
+  ],
+  "truco": [
+   "Cesión, salvo pliego."
+  ]
+ }
+}

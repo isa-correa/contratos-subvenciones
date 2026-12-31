@@ -1,0 +1,95 @@
+# Lote 77: ofertas anormales (RD 1098), mesas, órganos consultivos, registros y contratación de otros entes (reescrito a mano)
+@au-14-013
+r: Con un solo licitador, se presume anormal la oferta que baja más de 25 puntos del PBL.
+r: Cifra justa: «más de 25»: bajar justo 25 puntos no es anormal.
+t: Uno solo: PBL menos 25.
+@au-14-014
+r: Con dos licitadores, es anormal la oferta que baja más de 20 puntos respecto de la otra.
+t: Dos: 20 puntos sobre la otra.
+@au-24-007
+r: En diálogo competitivo y asociación para la innovación, se suman a la mesa personas cualificadas, un tercio de la mesa, con voz y voto.
+t: Un tercio, con voto.
+@au-25-001
+r: El órgano específico de regulación y consulta estatal es la Junta Consultiva de Contratación Pública del Estado.
+t: Consulta: Junta Consultiva.
+@au-25-002
+r: Velar por la correcta aplicación de la legislación y combatir ilegalidades corresponde a la Oficina Independiente de Regulación y Supervisión de la Contratación.
+t: Vigilancia: la Oficina Independiente.
+@au-25-003
+r: La Oficina Independiente se adscribe al Ministerio de Hacienda.
+t: Hacienda.
+@au-25-004
+r: La Estrategia Nacional de Contratación Pública tiene un horizonte de cuatro años.
+t: Cuatro.
+@au-25-007
+r: El Registro de Contratos recoge los datos básicos de los contratos adjudicados por las distintas Administraciones.
+t: Datos básicos, de todas.
+@au-25-008
+r: El sistema oficial central de información sobre la contratación pública es el Registro de Contratos del Sector Público.
+t: Información: el Registro de Contratos.
+@au-25-010
+r: La Estrategia Nacional la aprueba la Oficina Independiente de Regulación y Supervisión de la Contratación.
+t: Aprueba la Oficina.
+@au-25-013
+r: La Junta Consultiva de Contratación Pública del Estado está adscrita al Ministerio de Hacienda.
+t: Hacienda.
+@au-25-015
+r: Los perfiles de contratante del sector público estatal se alojan obligatoriamente en la Plataforma de Contratación del Sector Público.
+t: Estatal: Plataforma.
+@pr-52-006
+r: La desconcentración de competencias del ministro se hace por real decreto acordado en Consejo de Ministros, en órganos dependientes o no del órgano de contratación.
+t: Desconcentrar: real decreto.
+@pr-52-010
+r: En diálogo competitivo y asociación para la innovación, los expertos que se incorporan son un tercio de la mesa, con voz y voto.
+t: Un tercio, con voto.
+@pr-52-011
+r: La Estrategia la aprueba la Oficina Independiente de Regulación y Supervisión de la Contratación y dura cuatro años.
+t: Oficina, cuatro años.
+@pr-67-021
+r: Un arrendamiento con opción de compra pagado en más de cuatro anualidades necesita autorización del Consejo de Ministros.
+r: Cifra justa: «más de cuatro»: con cuatro anualidades justas no hace falta.
+t: Opción de compra: más de cuatro anualidades.
+@pr-69-002
+r: Si la competencia no está delegada, el órgano de contratación es el ministro.
+t: Sin delegar: ministro.
+@vo-12-001
+r: Con cinco empresas, la oferta es desproporcionada si baja más de 10 puntos de la media aritmética (RD 1098, art. 85).
+t: 3 o más: 10 puntos sobre la media.
+@vo-14-020
+r: Quedan fuera de la LCSP en preparación y adjudicación los seminarios, coloquios, conferencias y actividades similares impartidas por personas físicas.
+t: Charlas con personas físicas: fuera.
+@vo-14-022
+r: Para los contratos SARA de entidades que no son Administración (PANAP), la preparación y adjudicación siguen las secciones 1.ª y 2.ª del Capítulo I del Título I del Libro II.
+t: SARA de PANAP: reglas de SARA.
+@vo-14-023
+r: Los contratos de entes que no son poderes adjudicadores se adjudican según instrucciones aprobadas por los órganos competentes.
+t: Instrucciones propias.
+@vo-14-024
+r: En la Administración General del Estado, los órganos de contratación son los ministros y los secretarios de Estado.
+t: Ministros y secretarios de Estado.
+@vo-14-025
+r: Entre los vocales de las Juntas de Contratación figuran un funcionario con asesoramiento jurídico y un interventor.
+t: Jurídico más interventor.
+@vo-14-026
+r: Necesitan autorización del Consejo de Ministros los contratos de valor estimado igual o superior a 12.000.000.
+r: Cifra justa: «igual o superior»: 12 millones justos sí.
+t: 12 millones o más.
+@vo-14-027
+r: No pueden formar parte de las mesas ni emitir informes de valoración los cargos públicos representativos.
+t: Cargos públicos fuera.
+@vo-14-028
+r: El órgano de regulación y consulta estatal es la Junta Consultiva de Contratación Pública del Estado.
+t: Consulta: Junta Consultiva.
+@vo-14-029
+r: Se envían al Tribunal de Cuentas los contratos de obras y concesiones por encima de 600.000.
+r: Cifra justa: «exceda»: 600.000 justos no se remite.
+t: Obras y concesiones: 600.000.
+@vo-14-030
+r: El Registro Oficial de Licitadores depende del Ministerio de Hacienda.
+t: Hacienda.
+@vo-14-031
+r: El Registro de Contratos recoge los datos básicos de los contratos de las Administraciones y entes sujetos a la Ley.
+t: Datos básicos, sujetos a la ley.
+@vo-14-032
+r: Si los entes locales alojan su perfil en el servicio de la Comunidad Autónoma, la opción es excluyente y exclusiva.
+t: Elegir uno, no dos.

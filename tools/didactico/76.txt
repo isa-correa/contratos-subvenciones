@@ -1,0 +1,80 @@
+# Lote 76: concesiones, suministro y servicios, arts. 279 a 309 (reescrito a mano)
+@au-22-005
+r: Se pide lo que NO es causa. En la concesión de obras, la demora de la Administración en la contraprestación resuelve el contrato solo si supera seis meses, no tres.
+t: Concesión: demora de seis meses.
+@au-22-006
+r: Al extinguirse la concesión de obras, el concesionario entrega a la Administración las obras incluidas en la concesión.
+t: Se entregan, no se demuelen.
+@au-22-010
+r: El concesionario cobra la retribución por utilización directamente de los usuarios o de la propia Administración.
+t: Usuarios o Administración.
+@pr-51-003
+r: El contratista solo se indemniza por pérdidas o averías antes de la entrega si la Administración incurrió en mora al recibirlos.
+t: Mora de la Administración.
+@pr-51-004
+r: Se pide lo que NO es requisito. No hace falta aceptación expresa del contratista: basta que el pliego lo prevea.
+t: Pliego lo prevé, vale.
+@pr-51-005
+r: Los bienes entregados como parte del precio no pueden superar el 50 % del precio total: 10.000 de 20.000.
+r: Cifra justa: «no podrán superar el 50 %»: el 50 % justo sí cabe.
+t: Mitad del precio como máximo.
+@pr-51-006
+r: Entregar y transportar los bienes al lugar convenido corre a cargo del contratista, salvo pacto.
+t: Contratista, salvo pacto.
+@pr-51-007
+r: Si se desiste con el suministro iniciado, indemnización del 6 % del precio de lo dejado de suministrar: 200.000 menos 80.000 son 120.000, y el 6 % son 7.200.
+t: 6 % de lo que queda.
+@pr-51-009
+r: En un contrato de servicios, al extinguirse, los trabajadores no se convierten en personal de la Administración en ningún caso.
+t: Contratista que cesa: trabajadores no pasan a ser públicos.
+@pr-51-010
+r: Proyecto y dirección de obra se pueden contratar juntos cuando contratar por separado merme la calidad por dificultar la coordinación.
+t: Juntos si separar empeora la calidad.
+@pr-53-011
+r: Entrega y transporte de los uniformes: del contratista en su totalidad, salvo pacto.
+t: Contratista.
+@pr-53-012
+r: Si el pliego lo prevé, se pueden comprar uniformes adicionales hasta el 10 % del precio del contrato, sin modificar: 10 % de 6.000 son 600.
+r: Cifra justa: hasta el 10 % incluido.
+t: 10 % del precio.
+@pr-62-045
+r: Si la Administración desiste del suministro antes de empezar, el contratista cobra el 3 % del precio de adjudicación, IVA excluido.
+t: 2-3-6: antes de empezar, 3 %.
+@pr-62-048
+r: Se puede pagar parte del precio con bienes entregados, hasta el 50 % del precio total.
+t: Mitad como máximo.
+@pr-62-049
+r: Proyecto y dirección de obra se contratan juntos si la contratación separada merma la calidad.
+t: Calidad: juntos.
+@pr-62-050
+r: Las variaciones en el número de unidades de un contrato de servicios no son modificación si el pliego lo prevé y no suponen más del 10 % del precio del contrato.
+r: Cifra justa: hasta el 10 %.
+t: Unidades: 10 %.
+@pr-62-051
+r: En servicios que desarrollan productos protegidos por propiedad intelectual, la cesión a la Administración va incluida, salvo que el pliego diga otra cosa.
+t: Cesión: sí, salvo pliego.
+@pr-66-058
+r: Si la Administración suspende un suministro más de ocho meses, el contratista cobra el 6 % de lo dejado de suministrar, como beneficio industrial.
+t: 6 % de lo que queda.
+@vo-14-012
+r: La ejecución hipotecaria declarada desierta es causa de resolución de la concesión de obras.
+r: La demora de la Administración se cuenta en seis meses, no tres. La supresión por interés público, no particular.
+t: Hipoteca desierta: resolución.
+@vo-14-013
+r: La Administración concede los servicios de su titularidad o competencia que son susceptibles de explotación económica por particulares.
+t: Concesión: explotable por particulares.
+@vo-14-014
+r: El estudio de viabilidad es vinculante si concluye que el proyecto es inviable.
+t: Inviable: obliga.
+@vo-14-015
+r: Terminada la concesión, el servicio revierte a la Administración y el contratista entrega las obras en estado adecuado de conservación y funcionamiento.
+t: Revierte en buen estado.
+@vo-14-016
+r: El contratista entrega los bienes en el tiempo y lugar fijados en el contrato y de conformidad con las prescripciones técnicas y las cláusulas administrativas.
+t: Contrato más pliegos.
+@vo-14-017
+r: Si los bienes llegan en mal estado, se hace constar en el acto de recepción y se dan instrucciones al contratista para subsanar o reponer.
+t: Constar en recepción.
+@vo-14-019
+r: En los contratos de servicios que desarrollan productos protegidos por propiedad intelectual, se cede a la Administración, salvo que el pliego diga otra cosa.
+t: Cesión, salvo pliego.
