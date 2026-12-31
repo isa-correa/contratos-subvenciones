@@ -391,8 +391,7 @@
    "Correcta: el anuncio previo o la urgencia dejan el plazo en quince días, y la presentación electrónica resta otros cinco: diez (art. 156.3).",
    "No: el plazo no puede acabar antes de publicarse el anuncio."
   ],
-  "ojo": "Se aplica el criterio habitual: las reducciones del art. 156.3 se acumulan y la electrónica resta cinco días al plazo ya reducido. El apartado 3.b fija un mínimo de quince días solo para la urgencia por sí sola.",
-  "revisar": "Los umbrales de regulación armonizada se actualizan cada dos años (en 2026: 140.000, 216.000 y 5.404.000 euros)."
+  "ojo": "El art. 156.3 LCSP enumera tres reducciones por separado: a) anuncio previo, hasta 15 días; b) urgencia, no inferior a 15; c) presentación electrónica, 5 días menos. La letra c) no dice que sea incompatible con las otras, así que se resta del plazo ya rebajado: 15 menos 5 son 10. Anuncio previo y urgencia no suman entre sí, ambas dejan 15."
  },
  "pr-31-010": {
   "bloque": "lcsp-adjudicacion",

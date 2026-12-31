@@ -181,12 +181,12 @@
  },
  "pr-31-009": {
   "razona": [
-   "Suministro de 150.000 euros, supera 140.000, así que es SARA. Con anuncio previo baja a 15.",
-   "Esta es la pregunta dudosa. La clave de la base da 10 (15 de la rebaja gorda y 5 más de la electrónica). Pero en tus apuntes las reducciones no se acumulan y el mínimo se queda en 15.",
-   "Si en tu clase el profe os dijo lo de los apuntes, la opción de 15 días sería la tuya. Mira el aviso de revisión de la pregunta."
+   "Suministro de 150.000 euros: pasa de 140.000, es SARA, con plazo general de 35 días.",
+   "Anuncio previo y urgencia llevan el plazo a 15 días, pero no se suman entre sí: ambas dejan 15. La presentación electrónica resta 5 al plazo ya rebajado (art. 156.3.c): 15 menos 5 son 10.",
+   "Cifra justa: la urgencia fija «no inferior a 15» y la electrónica resta 5 sobre ese plazo, por eso 10 es el mínimo."
   ],
   "truco": [
-   "Antes de restar 5, lee si el enunciado dice que se acepta presentación electrónica. Y recuerda qué regla manda en tu examen: los 5 días se restan del plazo general (35), no de uno ya rebajado."
+   "Dos rebajas fuertes no se suman, la de los 5 días sí. Primero 15, luego menos 5."
   ]
  },
  "pr-31-010": {

@@ -443,15 +443,14 @@
  },
  "pr-45-007": {
   "bloque": "lcsp-ejecucion",
-  "precepto": "art. 210.2 y normativa de la IGAE",
-  "correcta": 0,
+  "precepto": "art. 210.2 y Resolución IGAE de 7 de julio de 2015",
+  "correcta": 1,
   "justificaciones": [
-   "Correcta: en inversiones de 50.000 euros o más, IVA excluido, es preceptivo solicitar la designación de representante de la IGAE.",
-   "No: la asistencia no es potestativa en estos casos.",
-   "No: la solicitud no es facultativa, es preceptiva.",
-   "No: el umbral incluye los 50.000 euros, no exige superarlos."
-  ],
-  "revisar": "El umbral y los plazos de la IGAE no están en la LCSP sino en resoluciones de la propia IGAE, y una nota del INAP de 2024 apunta a cambios. Confirma la norma vigente."
+   "No. Hay que solicitar la designación: es preceptivo desde 50.000 sin IVA, y la asistencia de la Intervención no es obligatoria en todo caso (**art. 210.2 y Resolución IGAE de 7 de julio de 2015**).",
+   "Es esta. Con 50.000 euros (inclusive) la solicitud es preceptiva, y la Intervención asiste de forma potestativa: decide si acude (**art. 210.2 y Resolución IGAE de 7 de julio de 2015**).",
+   "No. La solicitud no es facultativa: es preceptiva desde 50.000 euros (**art. 210.2 y Resolución IGAE de 7 de julio de 2015**).",
+   "No. El umbral es «igual o superior a 50.000», así que 50.000 justos sí obliga a solicitar (**art. 210.2 y Resolución IGAE de 7 de julio de 2015**)."
+  ]
  },
  "pr-45-008": {
   "bloque": "lcsp-ejecucion",

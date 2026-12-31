@@ -199,11 +199,11 @@
  },
  "pr-45-007": {
   "razona": [
-   "En inversiones de 50.000 euros o más, IVA excluido, es preceptivo pedir a la IGAE un representante, y su asistencia es obligatoria.",
-   "Cifra justa: «50.000 o más»: 50.000 justos SÍ obliga."
+   "Desde 50.000 euros sin IVA, inclusive, es preceptivo pedir a la IGAE un representante. Pedirlo es obligatorio, pero la asistencia de la Intervención es potestativa: ella decide si acude.",
+   "Cifra justa: «igual o superior a 50.000»: 50.000 justos SÍ obliga a solicitar."
   ],
   "truco": [
-   "50.000 sin IVA, inclusive: Intervención en la recepción."
+   "Pedir, obligatorio. Ir, potestativo. Y desde 50.000 inclusive."
   ]
  },
  "pr-45-008": {

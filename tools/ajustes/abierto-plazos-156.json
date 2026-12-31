@@ -226,15 +226,14 @@
    "Es esta. El anuncio previo o la urgencia dejan el plazo en quince días, y la presentación electrónica resta otros cinco: diez (**art. 156.3**).",
    "No. El plazo no puede acabar antes de publicarse el anuncio (**art. 156.5**)."
   ],
-  "ojo": "Se aplica el criterio habitual: las reducciones del art. 156.3 se acumulan y la electrónica resta cinco días al plazo ya reducido. El apartado 3.b fija un mínimo de quince días solo para la urgencia por sí sola.",
+  "ojo": "El art. 156.3 LCSP enumera tres reducciones por separado: a) anuncio previo, hasta 15 días; b) urgencia, no inferior a 15; c) presentación electrónica, 5 días menos. La letra c) no dice que sea incompatible con las otras, así que se resta del plazo ya rebajado: 15 menos 5 son 10. Anuncio previo y urgencia no suman entre sí, ambas dejan 15.",
   "en_clase": [
    "Reducciones en SARA (apuntes): en obras, suministros y servicios, a 15 días con anuncio previo de información o con urgencia impracticable, y 5 días menos si se aceptan ofertas electrónicas. En concesiones, solo los 5 días de las ofertas electrónicas (30 pasan a 25).",
    "Ojo (apuntes): las reducciones no se acumulan, los 5 días de las ofertas electrónicas se restan del plazo general y no de uno ya reducido. Con anuncio previo y ofertas electrónicas, el mínimo seguiría siendo 15."
   ],
   "truco": [
    "Son plazos mínimos y naturales: si una opción habla de máximo o de días hábiles, está mal."
-  ],
-  "revisar": "Tus apuntes dicen que las reducciones no se acumulan y que con anuncio previo y ofertas electrónicas el mínimo sigue siendo 15, lo que daría la opción b. La clave actual da 10. Comprueba cuál es la clave de tu profesor."
+  ]
  },
  "pr-31-010": {
   "justificaciones": [

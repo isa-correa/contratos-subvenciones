@@ -164,18 +164,17 @@
  },
  "pr-45-007": {
   "justificaciones": [
-   "Es esta. En inversiones de 50.000 € o más, IVA excluido, es preceptivo solicitar la designación de representante de la IGAE (**art. 210.2 y normativa de la IGAE**).",
-   "No. La clave da por obligatoria la asistencia de la Intervención y esta opción la deja como potestativa (**art. 210.2 y normativa de la IGAE**), aunque ver el aviso de revisión.",
-   "No. La solicitud no es facultativa, es preceptiva desde 50.000 € (**art. 210.2 y normativa de la IGAE**).",
-   "No. El umbral incluye los 50.000 €, no exige superarlos (**art. 210.2 y normativa de la IGAE**)."
+   "No. Hay que solicitar la designación: es preceptivo desde 50.000 sin IVA, y la asistencia de la Intervención no es obligatoria en todo caso (**art. 210.2 y Resolución IGAE de 7 de julio de 2015**).",
+   "Es esta. Con 50.000 euros (inclusive) la solicitud es preceptiva, y la Intervención asiste de forma potestativa: decide si acude (**art. 210.2 y Resolución IGAE de 7 de julio de 2015**).",
+   "No. La solicitud no es facultativa: es preceptiva desde 50.000 euros (**art. 210.2 y Resolución IGAE de 7 de julio de 2015**).",
+   "No. El umbral es «igual o superior a 50.000», así que 50.000 justos sí obliga a solicitar (**art. 210.2 y Resolución IGAE de 7 de julio de 2015**)."
   ],
   "en_clase": [
    "Obras de 50.000 € o más, IVA excluido (apuntes, art. 243): hay que pedir representante a la Intervención General con 30 días hábiles de antelación, 45 si es fuera de España, para la comprobación material de la inversión."
   ],
   "truco": [
    "El umbral es «50.000 € o más», no «más de 50.000». Si una opción dice que hay que superarlos, es falsa."
-  ],
-  "revisar": "El umbral y los plazos de la IGAE no están en la LCSP sino en resoluciones de la propia IGAE, y una nota del INAP de 2024 apunta a cambios. Además, tus apuntes del art. 243 dicen que pedir representante es obligatorio desde 50.000 € pero su asistencia es potestativa, lo que encajaría con la opción b. Comprueba la clave de tu profesor."
+  ]
  },
  "pr-45-008": {
   "justificaciones": [
