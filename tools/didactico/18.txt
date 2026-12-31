@@ -1,0 +1,69 @@
+# Lote 18: perfección, expediente y urgencia, arts. 36, 116 y 119
+@au-05-001
+r: Salvo que el clausulado diga otra cosa, el contrato se celebra donde esté la sede del órgano de contratación.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Perfección (art. 36): el contrato nace con la formalización. Excepciones: los menores (con su adjudicación o el pago) y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación. Regla: si ya está escogido el adjudicatario de antemano (marco), basta adjudicar; si no, hay que firmar.
+@au-05-007
+r: Contratos basados en acuerdo marco o específicos de SDA: se perfeccionan con la adjudicación.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Perfección (art. 36): el contrato nace con la formalización. Excepciones: los menores (con su adjudicación o el pago) y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación. Regla: si ya está escogido el adjudicatario de antemano (marco), basta adjudicar; si no, hay que firmar.
+@au-05-008
+r: Poderes adjudicadores: formalización.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Perfección (art. 36): el contrato nace con la formalización. Excepciones: los menores (con su adjudicación o el pago) y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación. Regla: si ya está escogido el adjudicatario de antemano (marco), basta adjudicar; si no, hay que firmar.
+@au-10-005
+r: El expediente se inicia motivando la necesidad y se publica en el perfil de contratante.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Expediente (art. 116): se inicia motivando la necesidad del contrato, no con el gasto ni con el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia, la no división en lotes y la insuficiencia de medios en servicios. La mesa de contratación no se justifica.
+@au-10-010
+r: Se inicia motivando la necesidad, antes que el pliego o el gasto.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Expediente (art. 116): se inicia motivando la necesidad del contrato, no con el gasto ni con el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia, la no división en lotes y la insuficiencia de medios en servicios. La mesa de contratación no se justifica.
+@au-10-012
+r: Se pide la falsa: la necesidad inaplazable es causa de urgencia, no de emergencia.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Urgente frente a emergencia: urgente es una necesidad inaplazable (o acelerar por interés público) y reduce plazos a la mitad, con informes en 5 días (hasta 10) y ejecución en un mes desde la formalización. Emergencia es catástrofe, grave peligro o defensa nacional, y se hace sin expediente previo. Nemotecnia: inaplazable = urgente; catástrofe = emergencia.
+@au-10-013
+r: Informes en 5 días, prorrogables hasta 10.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Urgente frente a emergencia: urgente es una necesidad inaplazable (o acelerar por interés público) y reduce plazos a la mitad, con informes en 5 días (hasta 10) y ejecución en un mes desde la formalización. Emergencia es catástrofe, grave peligro o defensa nacional, y se hace sin expediente previo. Nemotecnia: inaplazable = urgente; catástrofe = emergencia.
+@au-10-014
+r: Se pide la falsa: la existencia de mesa de contratación no se justifica.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Expediente (art. 116): se inicia motivando la necesidad del contrato, no con el gasto ni con el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia, la no división en lotes y la insuficiencia de medios en servicios. La mesa de contratación no se justifica.
+@au-10-015
+r: Se pide la falsa: el mes para empezar la ejecución cuenta desde la formalización, no desde la adjudicación.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Urgente frente a emergencia: urgente es una necesidad inaplazable (o acelerar por interés público) y reduce plazos a la mitad, con informes en 5 días (hasta 10) y ejecución en un mes desde la formalización. Emergencia es catástrofe, grave peligro o defensa nacional, y se hace sin expediente previo. Nemotecnia: inaplazable = urgente; catástrofe = emergencia.
+@au-10-016
+r: Las tres cosas se justifican en el expediente.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Expediente (art. 116): se inicia motivando la necesidad del contrato, no con el gasto ni con el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia, la no división en lotes y la insuficiencia de medios en servicios. La mesa de contratación no se justifica.
+@au-10-019
+r: Urgente: necesidad inaplazable. Las otras tres son emergencia.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Urgente frente a emergencia: urgente es una necesidad inaplazable (o acelerar por interés público) y reduce plazos a la mitad, con informes en 5 días (hasta 10) y ejecución en un mes desde la formalización. Emergencia es catástrofe, grave peligro o defensa nacional, y se hace sin expediente previo. Nemotecnia: inaplazable = urgente; catástrofe = emergencia.
+@au-10-020
+r: En urgencia los plazos se reducen a la mitad.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Urgente frente a emergencia: urgente es una necesidad inaplazable (o acelerar por interés público) y reduce plazos a la mitad, con informes en 5 días (hasta 10) y ejecución en un mes desde la formalización. Emergencia es catástrofe, grave peligro o defensa nacional, y se hace sin expediente previo. Nemotecnia: inaplazable = urgente; catástrofe = emergencia.
+@au-10-021
+r: Ejecución en un mes desde la formalización.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Urgente frente a emergencia: urgente es una necesidad inaplazable (o acelerar por interés público) y reduce plazos a la mitad, con informes en 5 días (hasta 10) y ejecución en un mes desde la formalización. Emergencia es catástrofe, grave peligro o defensa nacional, y se hace sin expediente previo. Nemotecnia: inaplazable = urgente; catástrofe = emergencia.
+@au-11-002
+r: Los contratos menores no necesitan PCAP: solo informe de necesidad, gasto y factura.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Expediente (art. 116): se inicia motivando la necesidad del contrato, no con el gasto ni con el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia, la no división en lotes y la insuficiencia de medios en servicios. La mesa de contratación no se justifica.
+@au-14-002
+r: Poderes adjudicadores: formalización, salvo menores y los basados en marco.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Perfección (art. 36): el contrato nace con la formalización. Excepciones: los menores (con su adjudicación o el pago) y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación. Regla: si ya está escogido el adjudicatario de antemano (marco), basta adjudicar; si no, hay que firmar.
+@of-02-008
+r: Formalización.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Perfección (art. 36): el contrato nace con la formalización. Excepciones: los menores (con su adjudicación o el pago) y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación. Regla: si ya está escogido el adjudicatario de antemano (marco), basta adjudicar; si no, hay que firmar.
+@of-02-015
+r: Los basados en un acuerdo marco se perfeccionan con la adjudicación.
+r: Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.
+t: Perfección (art. 36): el contrato nace con la formalización. Excepciones: los menores (con su adjudicación o el pago) y los basados en un acuerdo marco o específicos de un SDA, que nacen con la adjudicación. Regla: si ya está escogido el adjudicatario de antemano (marco), basta adjudicar; si no, hay que firmar.
