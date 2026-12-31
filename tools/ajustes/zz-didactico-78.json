@@ -1,0 +1,276 @@
+{
+ "au-01-001": {
+  "razona": [
+   "La Ley 9/2017 transpone las Directivas 2014/23/UE (concesiones) y 2014/24/UE (contratación pública), de 26 de febrero de 2014."
+  ],
+  "truco": [
+   "Las dos de 2014, 23 y 24."
+  ]
+ },
+ "of-01-012": {
+  "razona": [
+   "Las encomiendas de gestión quedan excluidas de la LCSP."
+  ],
+  "truco": [
+   "Encomienda: fuera de la Ley."
+  ]
+ },
+ "of-06-001": {
+  "razona": [
+   "En obras de 760.000, se solicita a la IGAE un representante, que asiste de forma potestativa, con treinta días hábiles de antelación."
+  ],
+  "truco": [
+   "Se pide con 30 hábiles."
+  ]
+ },
+ "pr-02-014": {
+  "razona": [
+   "Un servicio público cuyo uso se paga con tarifa, tasa o precio público de aplicación general no es contrato: queda excluido."
+  ],
+  "truco": [
+   "Tarifa general: excluido."
+  ]
+ },
+ "pr-12-004": {
+  "razona": [
+   "Los contratos del art. 3 se someten a la LCSP cuando son onerosos."
+  ],
+  "truco": [
+   "Oneroso: con coste."
+  ]
+ },
+ "pr-13-003": {
+  "razona": [
+   "Se pide lo que NO es mención obligatoria. El documento de formalización no puede establecer derechos y obligaciones distintos de los pliegos."
+  ],
+  "truco": [
+   "Formalizar copia los pliegos, no los cambia."
+  ]
+ },
+ "pr-13-008": {
+  "razona": [
+   "La indemnización por revisión de oficio por nulidad la acuerda el órgano delegante, el ministro: esa facultad no se delega."
+  ],
+  "truco": [
+   "Indemnizar en nulidad: ministro."
+  ]
+ },
+ "pr-13-010": {
+  "razona": [
+   "En las causas civiles de invalidez, los requisitos y plazos de las acciones son los del Derecho civil."
+  ],
+  "truco": [
+   "Civil: plazos civiles."
+  ]
+ },
+ "pr-24-009": {
+  "razona": [
+   "Una entidad pública empresarial no es Administración, y sus contratos son privados."
+  ],
+  "truco": [
+   "EPE: privado."
+  ]
+ },
+ "pr-24-012": {
+  "razona": [
+   "Los servicios de arbitraje y conciliación están excluidos de la LCSP."
+  ],
+  "truco": [
+   "Arbitraje: fuera."
+  ]
+ },
+ "pr-24-026": {
+  "razona": [
+   "Los criterios sociales y medioambientales se incorporan de forma transversal y preceptiva, siempre que guarden relación con el objeto del contrato."
+  ],
+  "truco": [
+   "Transversal y preceptiva, con vínculo al objeto."
+  ]
+ },
+ "pr-27-009": {
+  "razona": [
+   "El documento de formalización no puede incluir estipulaciones que establezcan derechos y obligaciones distintos de los pliegos."
+  ],
+  "truco": [
+   "No se cambia lo de los pliegos."
+  ]
+ },
+ "pr-28-001": {
+  "razona": [
+   "Construir una estación intermodal es un contrato de obras, administrativo."
+  ],
+  "truco": [
+   "Construir: obra."
+  ]
+ },
+ "pr-61-027": {
+  "razona": [
+   "El suministro de consumibles es un contrato basado, que se perfecciona con su adjudicación."
+  ],
+  "truco": [
+   "Basados: adjudicación."
+  ]
+ },
+ "pr-61-029": {
+  "razona": [
+   "La creación e interpretación artística y literaria es un contrato privado de la Administración."
+  ],
+  "truco": [
+   "Arte: privado."
+  ]
+ },
+ "pr-65-012": {
+  "razona": [
+   "Adquirir botoneras nuevas es un suministro."
+  ],
+  "truco": [
+   "Comprar bienes: suministro."
+  ]
+ },
+ "pr-66-062": {
+  "razona": [
+   "Los contratos excluidos se rigen por sus normas especiales, y los principios de la LCSP sirven para dudas y lagunas."
+  ],
+  "truco": [
+   "Normas especiales; principios para dudas."
+  ]
+ },
+ "pr-66-063": {
+  "razona": [
+   "Los basados en un acuerdo marco y los específicos en un SDA se perfeccionan con su adjudicación."
+  ],
+  "truco": [
+   "Basados y específicos: adjudicación."
+  ]
+ },
+ "pr-66-064": {
+  "razona": [
+   "Una concesión de servicios sanitarios que incluye obras dura hasta 40 años, prórrogas incluidas."
+  ],
+  "truco": [
+   "Con obras: 40."
+  ]
+ },
+ "pr-66-065": {
+  "razona": [
+   "Los contratos de servicios de una Comunidad Autónoma son SARA con valor estimado igual o superior a 216.000.",
+   "Cifra justa: 140.000 solo para AGE, OOAA estatales y gestoras. Ayuntamientos y universidades, 216.000."
+  ],
+  "truco": [
+   "140.000 AGE. 216.000 resto."
+  ]
+ },
+ "pr-66-069": {
+  "razona": [
+   "El recurso especial se presenta en quince días hábiles."
+  ],
+  "truco": [
+   "Quince hábiles."
+  ]
+ },
+ "pr-66-070": {
+  "razona": [
+   "Son suministros los contratos de adquisición de energía primaria o energía transformada."
+  ],
+  "truco": [
+   "Energía: suministro."
+  ]
+ },
+ "pr-67-007": {
+  "razona": [
+   "Aunque se haya elegido papel, la notificación también se pone a disposición en la sede electrónica."
+  ],
+  "truco": [
+   "Siempre también en sede electrónica."
+  ]
+ },
+ "pr-67-026": {
+  "razona": [
+   "Para calcular la indemnización por lesiones corporales se puede usar los baremos de la normativa de seguros obligatorios y de la Seguridad Social."
+  ],
+  "truco": [
+   "Baremo de seguros y Seguridad Social."
+  ]
+ },
+ "pr-67-027": {
+  "razona": [
+   "La cuantía se calcula con referencia al día en que la lesión efectivamente se produjo."
+  ],
+  "truco": [
+   "Fecha del daño."
+  ]
+ },
+ "pr-68-015": {
+  "razona": [
+   "Son servicios los contratos de programas de ordenador desarrollados a medida."
+  ],
+  "truco": [
+   "Software a medida: servicios."
+  ]
+ },
+ "pr-68-028": {
+  "razona": [
+   "El suministro de energía primaria o transformada contratado por una Administración es administrativo."
+  ],
+  "truco": [
+   "Energía de Administración: administrativo."
+  ]
+ },
+ "pr-69-001": {
+  "razona": [
+   "Reformar un pabellón es obra."
+  ],
+  "truco": [
+   "Reformar: obra."
+  ]
+ },
+ "pr-69-003": {
+  "razona": [
+   "Una obra no es SARA hasta 5.404.000, así que no lo es la reforma del pabellón.",
+   "Cifra justa: «igual o superior a 5.404.000»."
+  ],
+  "truco": [
+   "Obras: 5.404.000."
+  ]
+ },
+ "pr-69-013": {
+  "razona": [
+   "Para acreditar la representación, diez días, ampliables si las circunstancias lo requieren."
+  ],
+  "truco": [
+   "Diez días."
+  ]
+ },
+ "pr-69-014": {
+  "razona": [
+   "La indemnización se calcula con referencia a la fecha del daño (15 de julio de 2024), actualizada hasta la fecha de la resolución."
+  ],
+  "truco": [
+   "Fecha del daño, actualizada."
+  ]
+ },
+ "pr-69-017": {
+  "razona": [
+   "Quien tramita la recusación resuelve en el día siguiente."
+  ],
+  "truco": [
+   "Día siguiente."
+  ]
+ },
+ "pr-69-023": {
+  "razona": [
+   "Un convenio dura como máximo cuatro años, salvo previsión normativa, y se puede prorrogar por unanimidad hasta cuatro años más."
+  ],
+  "truco": [
+   "Cuatro más cuatro."
+  ]
+ },
+ "pr-69-024": {
+  "razona": [
+   "Se pide lo que NO es causa de extinción. El acuerdo unilateral de la AGE no extingue un convenio."
+  ],
+  "truco": [
+   "Unilateral: no."
+  ]
+ }
+}

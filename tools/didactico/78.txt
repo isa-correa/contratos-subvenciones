@@ -1,0 +1,105 @@
+# Lote 78: objeto, exclusiones, calificación, formalización y convenios (reescrito a mano)
+@au-01-001
+r: La Ley 9/2017 transpone las Directivas 2014/23/UE (concesiones) y 2014/24/UE (contratación pública), de 26 de febrero de 2014.
+t: Las dos de 2014, 23 y 24.
+@of-01-012
+r: Las encomiendas de gestión quedan excluidas de la LCSP.
+t: Encomienda: fuera de la Ley.
+@of-06-001
+r: En obras de 760.000, se solicita a la IGAE un representante, que asiste de forma potestativa, con treinta días hábiles de antelación.
+t: Se pide con 30 hábiles.
+@pr-02-014
+r: Un servicio público cuyo uso se paga con tarifa, tasa o precio público de aplicación general no es contrato: queda excluido.
+t: Tarifa general: excluido.
+@pr-12-004
+r: Los contratos del art. 3 se someten a la LCSP cuando son onerosos.
+t: Oneroso: con coste.
+@pr-13-003
+r: Se pide lo que NO es mención obligatoria. El documento de formalización no puede establecer derechos y obligaciones distintos de los pliegos.
+t: Formalizar copia los pliegos, no los cambia.
+@pr-13-008
+r: La indemnización por revisión de oficio por nulidad la acuerda el órgano delegante, el ministro: esa facultad no se delega.
+t: Indemnizar en nulidad: ministro.
+@pr-13-010
+r: En las causas civiles de invalidez, los requisitos y plazos de las acciones son los del Derecho civil.
+t: Civil: plazos civiles.
+@pr-24-009
+r: Una entidad pública empresarial no es Administración, y sus contratos son privados.
+t: EPE: privado.
+@pr-24-012
+r: Los servicios de arbitraje y conciliación están excluidos de la LCSP.
+t: Arbitraje: fuera.
+@pr-24-026
+r: Los criterios sociales y medioambientales se incorporan de forma transversal y preceptiva, siempre que guarden relación con el objeto del contrato.
+t: Transversal y preceptiva, con vínculo al objeto.
+@pr-27-009
+r: El documento de formalización no puede incluir estipulaciones que establezcan derechos y obligaciones distintos de los pliegos.
+t: No se cambia lo de los pliegos.
+@pr-28-001
+r: Construir una estación intermodal es un contrato de obras, administrativo.
+t: Construir: obra.
+@pr-61-027
+r: El suministro de consumibles es un contrato basado, que se perfecciona con su adjudicación.
+t: Basados: adjudicación.
+@pr-61-029
+r: La creación e interpretación artística y literaria es un contrato privado de la Administración.
+t: Arte: privado.
+@pr-65-012
+r: Adquirir botoneras nuevas es un suministro.
+t: Comprar bienes: suministro.
+@pr-66-062
+r: Los contratos excluidos se rigen por sus normas especiales, y los principios de la LCSP sirven para dudas y lagunas.
+t: Normas especiales; principios para dudas.
+@pr-66-063
+r: Los basados en un acuerdo marco y los específicos en un SDA se perfeccionan con su adjudicación.
+t: Basados y específicos: adjudicación.
+@pr-66-064
+r: Una concesión de servicios sanitarios que incluye obras dura hasta 40 años, prórrogas incluidas.
+t: Con obras: 40.
+@pr-66-065
+r: Los contratos de servicios de una Comunidad Autónoma son SARA con valor estimado igual o superior a 216.000.
+r: Cifra justa: 140.000 solo para AGE, OOAA estatales y gestoras. Ayuntamientos y universidades, 216.000.
+t: 140.000 AGE. 216.000 resto.
+@pr-66-069
+r: El recurso especial se presenta en quince días hábiles.
+t: Quince hábiles.
+@pr-66-070
+r: Son suministros los contratos de adquisición de energía primaria o energía transformada.
+t: Energía: suministro.
+@pr-67-007
+r: Aunque se haya elegido papel, la notificación también se pone a disposición en la sede electrónica.
+t: Siempre también en sede electrónica.
+@pr-67-026
+r: Para calcular la indemnización por lesiones corporales se puede usar los baremos de la normativa de seguros obligatorios y de la Seguridad Social.
+t: Baremo de seguros y Seguridad Social.
+@pr-67-027
+r: La cuantía se calcula con referencia al día en que la lesión efectivamente se produjo.
+t: Fecha del daño.
+@pr-68-015
+r: Son servicios los contratos de programas de ordenador desarrollados a medida.
+t: Software a medida: servicios.
+@pr-68-028
+r: El suministro de energía primaria o transformada contratado por una Administración es administrativo.
+t: Energía de Administración: administrativo.
+@pr-69-001
+r: Reformar un pabellón es obra.
+t: Reformar: obra.
+@pr-69-003
+r: Una obra no es SARA hasta 5.404.000, así que no lo es la reforma del pabellón.
+r: Cifra justa: «igual o superior a 5.404.000».
+t: Obras: 5.404.000.
+@pr-69-013
+r: Para acreditar la representación, diez días, ampliables si las circunstancias lo requieren.
+t: Diez días.
+@pr-69-014
+r: La indemnización se calcula con referencia a la fecha del daño (15 de julio de 2024), actualizada hasta la fecha de la resolución.
+t: Fecha del daño, actualizada.
+@pr-69-017
+r: Quien tramita la recusación resuelve en el día siguiente.
+t: Día siguiente.
+@pr-69-023
+r: Un convenio dura como máximo cuatro años, salvo previsión normativa, y se puede prorrogar por unanimidad hasta cuatro años más.
+t: Cuatro más cuatro.
+@pr-69-024
+r: Se pide lo que NO es causa de extinción. El acuerdo unilateral de la AGE no extingue un convenio.
+t: Unilateral: no.
