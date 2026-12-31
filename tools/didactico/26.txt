@@ -1,0 +1,1633 @@
+# Lote 26: resto de artículos
+@au-01-005
+r: La disposición adicional 12.ª dice que los plazos por días se entienden naturales, salvo que la ley indique expresamente que solo cuentan los hábiles. Ejemplo de excepción: los 15 días hábiles que hay que esperar entre la adjudicación y la formalización (art. 153.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Plazos en la LCSP: días naturales salvo que la ley diga expresamente hábiles (al revés que la Ley 39). El contrato de gestión de servicio público ya no existe: ahora es concesión de servicios.
+@au-02-002
+r: El contrato de gestión de servicio público era una figura de la ley anterior. La LCSP la sustituyó por la concesión de servicios y no aparece en el art. 12.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Plazos en la LCSP: días naturales salvo que la ley diga expresamente hábiles (al revés que la Ley 39). El contrato de gestión de servicio público ya no existe: ahora es concesión de servicios.
+@au-02-003
+r: Es la definición del art. 15.1: un poder adjudicador encomienda a título oneroso la gestión de un servicio de su titularidad o competencia, y la contrapartida es explotarlo (con o sin precio). Se transfiere el riesgo operacional.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@au-02-007
+r: La compraventa es un negocio civil, no un tipo contractual de la LCSP. El contrato típico que la ley regula para adquirir bienes muebles es el de suministro (art. 16).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Plazos en la LCSP: días naturales salvo que la ley diga expresamente hábiles (al revés que la Ley 39). El contrato de gestión de servicio público ya no existe: ahora es concesión de servicios.
+@au-02-008
+r: Las tres descripciones son del art. 13.1, así que “todas las anteriores” es la respuesta.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@au-02-011
+r: El art. 12.1 enumera cinco contratos: obras, concesión de obras, concesión de servicios, suministro y servicios.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Plazos en la LCSP: días naturales salvo que la ley diga expresamente hábiles (al revés que la Ley 39). El contrato de gestión de servicio público ya no existe: ahora es concesión de servicios.
+@au-06-001
+r: Para conservar la clasificación hay que justificar cada año la solvencia económica y financiera, y cada tres años la técnica y profesional (art. 82.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@au-06-003
+r: El art. 69.1 dice que no hace falta escritura pública hasta que se haya efectuado la adjudicación a favor de la unión. Es decir, deben formalizarla cuando resulten adjudicatarias.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: UTE: no hace falta escritura pública para licitar, solo cuando resulta adjudicataria. Un licitador no puede presentarse solo y en UTE a la vez.
+@au-06-007
+r: El art. 82.1 dice que la clasificación tiene vigencia indefinida mientras se mantengan las condiciones en que se concedió.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@au-06-010
+r: El art. 82.2 dice que hay que justificar anualmente el mantenimiento de la solvencia económica y financiera y, cada tres años, el de la técnica y profesional.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@au-06-012
+r: El art. 62.2 dice que en los contratos de obras las facultades del responsable del contrato las ejerce el Director Facultativo.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: En obras, el responsable del contrato es el director facultativo. En el resto, el responsable supervisa la ejecución y dicta instrucciones.
+@au-06-013
+r: El art. 63.4 dice que la información sobre contratos menores debe publicarse al menos trimestralmente.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@au-06-014
+r: La información permanece accesible durante un periodo no inferior a cinco años, no tres (art. 63.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@au-06-015
+r: El art. 63.3.b obliga a publicar el objeto detallado del contrato, su duración, el presupuesto base de licitación y el importe de adjudicación, incluido el IVA.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@au-06-016
+r: El art. 62.1 dice que al responsable del contrato le corresponde supervisar su ejecución y adoptar las decisiones y dictar las instrucciones necesarias para asegurar la correcta realización de la prestación pactada.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: En obras, el responsable del contrato es el director facultativo. En el resto, el responsable supervisa la ejecución y dicta instrucciones.
+@au-06-017
+r: El art. 62.1 dice que el responsable del contrato puede ser una persona física o jurídica, vinculada a la entidad contratante o ajena a ella.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: En obras, el responsable del contrato es el director facultativo. En el resto, el responsable supervisa la ejecución y dicta instrucciones.
+@au-06-018
+r: El acceso es libre y no requiere identificación previa (art. 63.1). La identificación solo puede pedirse para servicios personalizados, como alertas o suscripciones.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@au-06-022
+r: El art. 69.1 dice que no hace falta formalizar la unión en escritura pública hasta que se haya adjudicado el contrato a su favor.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: UTE: no hace falta escritura pública para licitar, solo cuando resulta adjudicataria. Un licitador no puede presentarse solo y en UTE a la vez.
+@au-07-001
+r: El art. 88.1.a pide una relación de las obras ejecutadas en el curso de los cinco últimos años, avalada por certificados de buena ejecución.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@au-07-002
+r: En los contratos de servicios la relación de servicios realizados se refiere como máximo a los tres últimos años, no cinco (art. 90.1.a). Los cinco años son de obras.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@au-07-004
+r: El art. 84.2 dice que la capacidad de obrar de los empresarios no españoles de la UE o del EEE se acredita por su inscripción en el registro procedente según la legislación del Estado donde están establecidos (o con una declaración jurada o certificado).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Capacidad de obrar: españoles con escritura y estatutos inscritos; empresarios de la UE o del EEE con su inscripción en el registro de su Estado.
+@au-07-005
+r: Un seguro de responsabilidad civil por riesgos profesionales, cuando resulte apropiado, es un medio de solvencia económica y financiera (art. 87.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@au-07-006
+r: El art. 89.1.a habla de una relación de los principales suministros de igual o similar naturaleza realizados, como máximo, en los tres últimos años.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@au-07-007
+r: El art. 89.1.e admite muestras, descripciones y fotografías de los productos a suministrar, con autenticidad certificable.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@au-07-008
+r: La declaración sobre plantilla media anual y directivos se refiere a los tres últimos años (art. 90.1.g), no a los cinco, así que esta opción no es un medio válido tal como está escrita.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@au-07-010
+r: Indicar el personal técnico o las unidades técnicas participantes es medio de solvencia en obras, suministros y servicios (arts. 88.1.b, 89.1.b y 90.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@au-07-011
+r: Los títulos académicos y profesionales figuran en obras (art. 88.1.c) y en servicios (art. 90.1.e), siempre que no se evalúen como criterio de adjudicación.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@au-07-012
+r: La descripción de instalaciones técnicas, medidas de calidad y medios de estudio e investigación está en suministros (art. 89.1.c) y en servicios (art. 90.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@au-07-013
+r: Indicar la parte del contrato que se pretende subcontratar es medio de solvencia técnica solo en servicios (art. 90.1.i).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@au-08-001
+r: El presupuesto base de licitación es el límite máximo de gasto que puede comprometer el órgano de contratación, con IVA incluido salvo disposición en contrario (art. 100.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@au-08-005
+r: El precio puede ser unitario, a tanto alzado o, excepcionalmente, provisional (art. 102), así que valen las tres.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@au-08-007
+r: El presupuesto base de licitación es el límite máximo de gasto que puede comprometer el órgano de contratación, con IVA incluido (art. 100.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@au-08-009
+r: En el precio se entiende incluido el IVA, que en todo caso se indica como partida independiente (art. 102.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@au-08-013
+r: El precio se abona en función de la prestación realmente ejecutada y de acuerdo con lo pactado (art. 102.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@au-08-014
+r: Si la naturaleza lo permite, los contratos pueden incluir cláusulas de variación de precios según objetivos de plazos o de rendimiento (art. 102.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@au-08-015
+r: En los contratos con precios provisionales no cabe la revisión de precios (art. 102.7).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@au-08-017
+r: En los contratos de las Administraciones Públicas se prohíbe el pago aplazado, salvo arrendamiento financiero, arrendamiento con opción de compra o autorización legal (art. 102.8).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@au-08-018
+r: El PCAP debe detallar la fórmula de revisión, que será invariable durante la vigencia del contrato (art. 103.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@au-08-019
+r: El umbral es de cinco años de recuperación de la inversión, no de tres (art. 103.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@au-08-020
+r: Quedan excluidos el primer 20 por ciento ejecutado y el importe ejecutado en el primer año desde la formalización (art. 103.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@au-10-009
+r: Los expedientes pueden ultimarse incluso con la adjudicación y formalización, aunque la ejecución deba iniciarse en el ejercicio siguiente (art. 117.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@au-10-017
+r: La resolución aprueba el expediente y dispone la apertura del procedimiento de adjudicación (art. 117.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@au-10-018
+r: La resolución implica también la aprobación del gasto, salvo excepciones (art. 117.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@au-10-024
+r: La resolución se publica en el perfil de contratante (art. 117.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@au-12-006
+r: No puede presentar proposición individual y en UTE: se inadmiten todas las que suscriba (art. 139.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@au-12-007
+r: Cada licitador no puede presentar más de una proposición, salvo variantes y subasta electrónica (art. 139.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@au-12-013
+r: Son secretas hasta el momento de apertura de las proposiciones, no hasta formalizar el contrato (art. 139.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@au-12-018
+r: La proposición supone la aceptación de todas las cláusulas sin salvedad o reserva alguna (art. 139.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@au-17-001
+r: Cada penalidad por cumplimiento defectuoso no puede pasar del 10 % del precio del contrato, IVA excluido (art. 192.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@au-17-006
+r: En todos estos procedimientos debe darse audiencia al contratista (art. 191.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@au-17-007
+r: Cada penalidad no pasa del 10 % del precio sin IVA, y el total de las penalidades no puede superar el 50 % del precio (art. 192.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@au-17-010
+r: La modificación solo exige dictamen cuando no estaba prevista en el pliego, supera el 20 % del precio y el contrato llega a 6.000.000 de euros, no por la mera oposición del contratista (art. 191.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@au-17-012
+r: Indemnizar los daños que se causen a terceros por las operaciones de ejecución es obligación del contratista (art. 196.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Daños a terceros: responde el contratista, salvo que el daño sea consecuencia inmediata y directa de una orden de la Administración o de vicios del proyecto en obras.
+@au-17-013
+r: Si el daño es consecuencia inmediata y directa de una orden de la Administración, o de vicios del proyecto en obras, responde la Administración (art. 196.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Daños a terceros: responde el contratista, salvo que el daño sea consecuencia inmediata y directa de una orden de la Administración o de vicios del proyecto en obras.
+@au-17-020
+r: La resolución exige dictamen cuando el contratista se opone (art. 191.3.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@au-17-021
+r: Se exige dictamen si la modificación no estaba prevista, supera el 20 % del precio inicial sin IVA y el contrato es de 6.000.000 de euros o más (art. 191.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@au-17-022
+r: Puede optar por penalidades, siempre que el PCAP las haya previsto (art. 192.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@au-18-009
+r: La acuerda el órgano de contratación, de oficio o a instancia del contratista (art. 212.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@au-18-010
+r: La Administración podrá acordar la continuación del contrato con los herederos o sucesores (art. 212.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@au-18-011
+r: Solo cabe resolver por mutuo acuerdo cuando no concurra otra causa de resolución imputable al contratista (art. 212.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@au-18-012
+r: Los expedientes de resolución deben instruirse y resolverse en un máximo de ocho meses (art. 212.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@au-18-014
+r: La autorización del órgano de contratación debe ser previa y expresa, no tácita (art. 214.2.a).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Cesión: autorización previa y expresa del órgano de contratación (nunca tácita), que el cedente haya ejecutado el 20 %, y el cesionario se subroga en todo.
+@au-18-015
+r: El cesionario queda subrogado en todos los derechos y obligaciones del cedente (art. 214.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cesión: autorización previa y expresa del órgano de contratación (nunca tácita), que el cedente haya ejecutado el 20 %, y el cesionario se subroga en todo.
+@au-18-017
+r: Si el pliego lo advierte expresamente, la modificación puede llegar al 20 % del precio inicial (art. 204.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación prevista: si el pliego lo advierte expresamente, hasta el 20 % del precio inicial. Más allá, solo por las causas del art. 205.
+@au-18-019
+r: Con advertencia expresa en el PCAP, se puede modificar hasta el 20 % del precio inicial (art. 204.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación prevista: si el pliego lo advierte expresamente, hasta el 20 % del precio inicial. Más allá, solo por las causas del art. 205.
+@au-19-001
+r: El órgano de contratación del sistema estatal es la Junta de Contratación Centralizada (art. 229.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@au-19-003
+r: Fijar las condiciones de los contratos que se adjudicarán durante un período es la función del acuerdo marco (art. 219.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@au-19-004
+r: No puede exceder de cuatro años, salvo casos excepcionales debidamente justificados (art. 219.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@au-19-005
+r: La duración de los contratos basados es independiente de la del acuerdo marco (art. 219.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@au-19-006
+r: Los contratos basados solo pueden adjudicarse durante la vigencia del acuerdo marco (art. 219.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@au-19-008
+r: Quien puede declarar de contratación centralizada los suministros, obras y servicios homogéneos es el Ministro de Hacienda y Función Pública (art. 229.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@au-19-011
+r: La ley admite excepciones: cuatro años, salvo casos excepcionales justificados (art. 219.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@au-19-012
+r: La duración de los contratos basados es independiente de la del acuerdo marco (art. 219.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@au-19-014
+r: La Junta de Contratación Centralizada está adscrita a la Dirección General de Racionalización y Centralización de la Contratación (art. 229.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@au-21-003
+r: La ejecución del contrato de obras comienza con el acta de comprobación del replanteo (art. 237).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: La ejecución de las obras empieza con el acta de comprobación del replanteo. Orden: proyecto, supervisión, aprobación, replanteo y luego ejecución.
+@au-23-009
+r: Indemnización del 3 % del precio de adjudicación, IVA excluido (art. 307.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suspensión de suministro: la indemnización por resolución es el 3 % del precio de adjudicación sin IVA.
+@au-23-010
+r: 3 % del precio de adjudicación, IVA excluido (art. 307.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suspensión de suministro: la indemnización por resolución es el 3 % del precio de adjudicación sin IVA.
+@au-23-011
+r: 6 % del precio de los suministros dejados de realizar, IVA excluido, como beneficio industrial (art. 307.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suspensión de suministro: la indemnización por resolución es el 3 % del precio de adjudicación sin IVA.
+@au-23-015
+r: Más de cuatro meses, salvo que el pliego señale otro menor (art. 313.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: el desistimiento del contratista por más de cuatro meses de suspensión, y por más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale menos.
+@au-23-016
+r: Más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale otro menor (art. 313.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: el desistimiento del contratista por más de cuatro meses de suspensión, y por más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale menos.
+@au-23-017
+r: Indemnización del 3 % del precio de adjudicación, IVA excluido (art. 313.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: el desistimiento del contratista por más de cuatro meses de suspensión, y por más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale menos.
+@au-23-018
+r: La suspensión de la iniciación debe superar cuatro meses, no tres (art. 313.1.a).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Servicios: el desistimiento del contratista por más de cuatro meses de suspensión, y por más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale menos.
+@au-24-001
+r: Los Ministros y los Secretarios de Estado son los órganos de contratación de la AGE (art. 323.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@au-24-002
+r: Corresponde al Ministro, salvo en los casos en que se atribuya a la Junta de Contratación (art. 323.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@au-24-003
+r: Hace falta autorización si el valor estimado es igual o superior a doce millones de euros (art. 324.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@au-24-004
+r: Se necesita autorización si las anualidades superan cuatro años (art. 324.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@au-24-005
+r: Presidente, vocales según el reglamento y un Secretario (art. 326.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@au-24-006
+r: En los negociados sin publicidad la mesa es potestativa, salvo si se funda en imperiosa urgencia (art. 326.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@au-24-008
+r: La ley las define como órganos de asistencia técnica especializada (art. 326.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@au-24-009
+r: Entre los vocales debe figurar un funcionario con el asesoramiento jurídico del órgano de contratación y un interventor (art. 326.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@au-24-010
+r: Con arrendamiento financiero o con opción de compra, se necesita autorización si las anualidades superan cuatro años (art. 324.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@au-24-011
+r: Corresponde al Ministerio de Hacienda, a través de la Junta de Contratación Centralizada (art. 323.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@au-24-012
+r: El Consejo de Ministros no es órgano de contratación según el art. 323: autoriza, pero no contrata.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@au-24-013
+r: Es al revés: la aprobación del expediente y del gasto corresponde al órgano con carácter posterior a la autorización (art. 324.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@au-24-014
+r: El Consejo de Ministros puede reclamar discrecionalmente el conocimiento de cualquier otro contrato (art. 324.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@au-24-015
+r: Informe preceptivo y vinculante del Ministerio de Hacienda desde doce millones de valor estimado (art. 324.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@of-01-003
+r: El art. 15.1 habla de uno o varios poderes adjudicadores que encomiendan la gestión del servicio (art. 15.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@of-02-004
+r: Tiene vigencia indefinida mientras se mantengan las condiciones en que se basó (art. 82.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@of-02-012
+r: Al menos trimestralmente (art. 63.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@of-02-025
+r: La solvencia técnica y profesional se justifica cada tres años (art. 82.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@of-03-004
+r: La descripción de las instalaciones técnicas, de las medidas de calidad y de los medios de estudio e investigación es un medio de solvencia en suministros (art. 89.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@of-03-005
+r: Se acredita con la escritura o documento de constitución, los estatutos o el acta fundacional, inscritos en su caso en el registro que corresponda (art. 84.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Capacidad de obrar: españoles con escritura y estatutos inscritos; empresarios de la UE o del EEE con su inscripción en el registro de su Estado.
+@of-03-006
+r: Es la falsa. La relación de obras abarca los cinco últimos años, no tres (art. 88.1.a).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@of-03-011
+r: Se acredita con la escritura o documento de constitución, los estatutos o el acta fundacional (art. 84.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Capacidad de obrar: españoles con escritura y estatutos inscritos; empresarios de la UE o del EEE con su inscripción en el registro de su Estado.
+@of-03-016
+r: Los costes de mano de obra de contratos que no son de obra se revisan cuando la recuperación de la inversión sea de cinco años o más y el factor trabajo sea significativo (art. 103.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@of-04-022
+r: La resolución que aprueba el expediente implica también la aprobación del gasto (art. 117.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@of-06-006
+r: Los expedientes de resolución se instruyen y resuelven en un máximo de ocho meses (art. 212.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@of-06-008
+r: Si el pliego lo prevé, la modificación puede llegar al 20 % del precio inicial (art. 204.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación prevista: si el pliego lo advierte expresamente, hasta el 20 % del precio inicial. Más allá, solo por las causas del art. 205.
+@of-06-011
+r: Si el pliego lo recoge, hasta el 20 % del precio inicial (art. 204.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación prevista: si el pliego lo advierte expresamente, hasta el 20 % del precio inicial. Más allá, solo por las causas del art. 205.
+@of-06-012
+r: Cada penalidad no puede superar el 10 % del precio del contrato, IVA excluido (art. 192.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@of-06-017
+r: El órgano de contratación del sistema estatal es la Junta de Contratación Centralizada (art. 229.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@of-06-020
+r: El cedente debe haber ejecutado al menos el 20 % del importe, o la quinta parte del plazo en concesiones (art. 214.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cesión: autorización previa y expresa del órgano de contratación (nunca tácita), que el cedente haya ejecutado el 20 %, y el cesionario se subroga en todo.
+@of-07-001
+r: Con valor estimado igual o superior a doce millones de euros, hace falta autorización previa del Consejo de Ministros (art. 324.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@of-07-007
+r: Los fija la Administración, previa audiencia del contratista por plazo mínimo de tres días hábiles (art. 242.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@of-07-009
+r: Desistida la Administración una vez iniciado el suministro, el contratista percibe el 6 % del precio de los suministros dejados de realizar, como beneficio industrial, IVA excluido (art. 307.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suspensión de suministro: la indemnización por resolución es el 3 % del precio de adjudicación sin IVA.
+@of-07-011
+r: La ejecución comienza con el acta de comprobación del replanteo, dentro del plazo del contrato (art. 237).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: La ejecución de las obras empieza con el acta de comprobación del replanteo. Orden: proyecto, supervisión, aprobación, replanteo y luego ejecución.
+@of-07-014
+r: No puede ser superior a un mes desde la formalización, salvo casos excepcionales justificados (art. 237).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: La ejecución de las obras empieza con el acta de comprobación del replanteo. Orden: proyecto, supervisión, aprobación, replanteo y luego ejecución.
+@of-07-015
+r: El 3 % del precio de adjudicación, IVA excluido (art. 307.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suspensión de suministro: la indemnización por resolución es el 3 % del precio de adjudicación sin IVA.
+@vo-01-001
+r: Los plazos por días se computan como naturales, con lo que se incluyen los inhábiles (DA 12.ª).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Plazos en la LCSP: días naturales salvo que la ley diga expresamente hábiles (al revés que la Ley 39). El contrato de gestión de servicio público ya no existe: ahora es concesión de servicios.
+@vo-01-009
+r: Los contratos de concesión de obras son uno de los tipos que regula la ley (art. 14).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
+@vo-01-011
+r: Obras, concesión de obras, concesión de servicios, suministro y servicios (art. 12.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Plazos en la LCSP: días naturales salvo que la ley diga expresamente hábiles (al revés que la Ley 39). El contrato de gestión de servicio público ya no existe: ahora es concesión de servicios.
+@vo-01-012
+r: Redactar solo el proyecto es un servicio, no una obra (art. 17).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@vo-01-013
+r: El derecho de explotación implica transferir al concesionario un riesgo operacional (art. 14.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
+@vo-01-017
+r: El riesgo operacional caracteriza la concesión de obras y la de servicios (arts. 14.4 y 15.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
+@vo-01-019
+r: El art. 15.1 habla de poderes adjudicadores que encomiendan la gestión del servicio (art. 15.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@vo-02-021
+r: Puede ser una persona física o jurídica, vinculada al ente contratante o ajena a él (art. 62.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: En obras, el responsable del contrato es el director facultativo. En el resto, el responsable supervisa la ejecución y dicta instrucciones.
+@vo-02-022
+r: Los órganos de contratación difunden su perfil exclusivamente a través de Internet (art. 63.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@vo-02-023
+r: El informe motivando la necesidad no forma parte de la publicación mínima (art. 63.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@vo-02-024
+r: Se publican en el perfil los encargos de más de 50.000 euros, IVA excluido (art. 63.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@vo-02-026
+r: No hace falta escritura pública hasta que se haya adjudicado el contrato a su favor (art. 69.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: UTE: no hace falta escritura pública para licitar, solo cuando resulta adjudicataria. Un licitador no puede presentarse solo y en UTE a la vez.
+@vo-02-034
+r: Vigencia indefinida mientras se mantengan las condiciones en que se basó (art. 82.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@vo-03-001
+r: Se acredita con la escritura o documento de constitución, los estatutos o el acta fundacional, inscritos en el registro público que corresponda (art. 84.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Capacidad de obrar: españoles con escritura y estatutos inscritos; empresarios de la UE o del EEE con su inscripción en el registro de su Estado.
+@vo-03-002
+r: El volumen anual de negocios, referido al mejor ejercicio de los tres últimos disponibles (art. 87.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@vo-03-003
+r: Es la falsa. La relación de obras ejecutadas abarca los cinco últimos años, no tres (art. 88.1.a).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@vo-03-004
+r: La descripción de instalaciones técnicas, medidas de calidad y medios de estudio e investigación es un medio de solvencia técnica en suministros (art. 89.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@vo-03-005
+r: Indicar la parte del contrato que se pretende subcontratar es un medio de solvencia técnica en servicios (art. 90.1.i).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@vo-03-006
+r: La declaración de plantilla media y directivos no figura entre los medios de suministros (art. 89.1). Sí está en obras y servicios.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@vo-03-013
+r: Límite máximo de gasto que puede comprometer el órgano, IVA incluido (art. 100.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@vo-03-016
+r: Es la falsa. Sí puede preverse que todo o parte del precio se pague en moneda distinta del euro (art. 102.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@vo-03-017
+r: Al menos el 20 por ciento ejecutado y un año desde la formalización (art. 103.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@vo-03-018
+r: El PCAP detalla la fórmula de revisión, invariable durante la vigencia del contrato (art. 103.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@vo-04-004
+r: La resolución aprobando el expediente implica también la aprobación del gasto (art. 117.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@vo-04-005
+r: Pueden ultimarse hasta la formalización, aunque la ejecución empiece el ejercicio siguiente (art. 117.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@vo-04-006
+r: La resolución que aprueba el expediente y abre la adjudicación implica la aprobación del gasto (art. 117.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@vo-04-027
+r: Cada licitador no puede presentar más de una proposición, salvo las variantes (art. 142) y los nuevos precios de una subasta electrónica (art. 143).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@vo-04-032
+r: Criterios económicos y cualitativos (art. 145.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@vo-04-033
+r: Al menos el 51 por ciento de la puntuación (art. 145.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@vo-04-036
+r: La adjudicación se realiza con una pluralidad de criterios (art. 145.1), salvo el caso de único criterio de costes (art. 146.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@vo-05-002
+r: Cinco días hábiles desde la recepción de la documentación (art. 150.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@vo-05-004
+r: Documento administrativo que se ajuste con exactitud a las condiciones de la licitación (art. 153.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@vo-05-005
+r: No antes de quince días hábiles desde la remisión de la notificación (art. 153.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@vo-05-006
+r: 3 por ciento del presupuesto base de licitación, IVA excluido (art. 153.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@vo-06-002
+r: Ponen fin a la vía administrativa y son inmediatamente ejecutivos (art. 191.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@vo-06-003
+r: Interpretación, nulidad y resolución con oposición del contratista (art. 191.3.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@vo-06-004
+r: Cada penalidad no supera el 10 por ciento del precio, IVA excluido (art. 192.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@vo-06-005
+r: Podrá optar entre resolver el contrato o imponer las penalidades que fije el PCAP (art. 192.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@vo-06-006
+r: El total de penalidades no supera el 50 por ciento del precio, IVA excluido (art. 192.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@vo-06-012
+r: Indemnizar los daños a terceros por las operaciones de ejecución es obligación del contratista (art. 196.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Daños a terceros: responde el contratista, salvo que el daño sea consecuencia inmediata y directa de una orden de la Administración o de vicios del proyecto en obras.
+@vo-06-016
+r: Hasta un máximo del veinte por ciento del precio inicial (art. 204.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación prevista: si el pliego lo advierte expresamente, hasta el 20 % del precio inicial. Más allá, solo por las causas del art. 205.
+@vo-06-017
+r: No pueden preverse modificaciones que alteren la naturaleza global del contrato (art. 204.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación prevista: si el pliego lo advierte expresamente, hasta el 20 % del precio inicial. Más allá, solo por las causas del art. 205.
+@vo-06-028
+r: Ocho meses (art. 212.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@vo-06-030
+r: Es la que NO. No se exige un plazo de dos años desde la formalización. Se exige que el cedente haya ejecutado el 20 por ciento (art. 214.2.b).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Cesión: autorización previa y expresa del órgano de contratación (nunca tácita), que el cedente haya ejecutado el 20 %, y el cesionario se subroga en todo.
+@vo-06-031
+r: El cedente debe tener ejecutado al menos el 20 por ciento del importe (art. 214.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cesión: autorización previa y expresa del órgano de contratación (nunca tácita), que el cedente haya ejecutado el 20 %, y el cesionario se subroga en todo.
+@vo-06-034
+r: Cuatro años, salvo casos excepcionales debidamente justificados (art. 219.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@vo-06-035
+r: Es independiente de la duración del acuerdo marco y se rige por el art. 29 y los pliegos (art. 219.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@vo-06-038
+r: El Ministro de Hacienda y Función Pública declara de contratación centralizada (art. 229.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@vo-06-039
+r: La Junta de Contratación Centralizada (art. 229.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@vo-06-040
+r: Acuerdos marco para fijar las condiciones de los contratos futuros (art. 219.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@vo-08-008
+r: El derecho de explotación implica la transferencia al concesionario del riesgo operacional (art. 15.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@vo-09-012
+r: Persona física o jurídica, vinculada a la entidad contratante o ajena a ella (art. 62.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: En obras, el responsable del contrato es el director facultativo. En el resto, el responsable supervisa la ejecución y dicta instrucciones.
+@vo-09-013
+r: No inferior a cinco años (art. 63.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@vo-09-014
+r: Debe publicarse al menos trimestralmente (art. 63.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@vo-09-017
+r: Pueden contratar sin escritura pública hasta que se les adjudique el contrato (art. 69.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: UTE: no hace falta escritura pública para licitar, solo cuando resulta adjudicataria. Un licitador no puede presentarse solo y en UTE a la vez.
+@vo-09-022
+r: La solvencia económica y financiera se justifica anualmente (art. 82.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@vo-09-023
+r: De oficio, en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (art. 84).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Capacidad de obrar: españoles con escritura y estatutos inscritos; empresarios de la UE o del EEE con su inscripción en el registro de su Estado.
+@vo-10-001
+r: Informe de la Misión Diplomática Permanente de España en el Estado correspondiente o de la Oficina Consular (art. 84.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Capacidad de obrar: españoles con escritura y estatutos inscritos; empresarios de la UE o del EEE con su inscripción en el registro de su Estado.
+@vo-10-002
+r: Patrimonio neto al cierre del último ejercicio igual o superior al exigido (art. 87.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@vo-10-004
+r: Obras ejecutadas en los últimos cinco años (art. 88.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@vo-10-005
+r: Muestras, descripciones y fotografías de los productos (art. 89.1.e).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@vo-10-006
+r: Indicación de la parte del contrato que se pretende subcontratar (art. 90.1.i).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@vo-10-009
+r: Límite máximo de gasto, incluido el IVA, salvo disposición en contrario (art. 100.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@vo-10-011
+r: Se entiende incluido el IVA, que se indica como partida independiente (art. 102.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@vo-10-012
+r: El primer 20 por ciento ejecutado y el primer año quedan excluidos de la revisión (art. 103.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@vo-10-018
+r: Diez días hábiles desde el siguiente a la recepción del requerimiento (art. 150.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@vo-11-003
+r: Las tres afirmaciones son ciertas (art. 117.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@vo-11-019
+r: Mejor relación calidad-precio (art. 145.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@vo-12-002
+r: Diez días hábiles desde el siguiente a la recepción del requerimiento (art. 150.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@vo-12-003
+r: Cinco días hábiles siguientes a la recepción de la documentación (art. 150.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@vo-12-006
+r: No antes de 15 días hábiles desde la remisión de la notificación de adjudicación (art. 153.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@vo-13-003
+r: Modificaciones no previstas que superen el 20 por ciento y un precio igual o superior a 6.000.000 de euros (art. 191.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@vo-13-004
+r: Cada una hasta el 10 por ciento del precio sin IVA, y el total hasta el 50 por ciento (art. 192.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@vo-13-006
+r: Dentro del año siguiente a la producción del hecho (art. 196.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Daños a terceros: responde el contratista, salvo que el daño sea consecuencia inmediata y directa de una orden de la Administración o de vicios del proyecto en obras.
+@vo-13-010
+r: Hasta el 20 por ciento del precio inicial (art. 204.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación prevista: si el pliego lo advierte expresamente, hasta el 20 % del precio inicial. Más allá, solo por las causas del art. 205.
+@vo-13-015
+r: Ocho meses (art. 212.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@vo-13-016
+r: Al menos el 20 por ciento del importe del contrato (art. 214.2.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cesión: autorización previa y expresa del órgano de contratación (nunca tácita), que el cedente haya ejecutado el 20 %, y el cesionario se subroga en todo.
+@vo-13-018
+r: El cesionario debe tener capacidad para contratar con la Administración (art. 214.2.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cesión: autorización previa y expresa del órgano de contratación (nunca tácita), que el cedente haya ejecutado el 20 %, y el cesionario se subroga en todo.
+@vo-13-019
+r: Es la incorrecta. El acuerdo marco no puede exceder de cuatro años, no cinco (art. 219.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@vo-13-021
+r: El Ministro de Hacienda y Función Pública (art. 229.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@vo-14-004
+r: El acta de comprobación del replanteo (art. 237).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: La ejecución de las obras empieza con el acta de comprobación del replanteo. Orden: proyecto, supervisión, aprobación, replanteo y luego ejecución.
+@vo-14-018
+r: El 3 por ciento del precio de adjudicación, IVA excluido (art. 307.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suspensión de suministro: la indemnización por resolución es el 3 % del precio de adjudicación sin IVA.
+@vo-14-021
+r: Desistimiento una vez iniciado el servicio o suspensión de más de ocho meses (art. 313.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: el desistimiento del contratista por más de cuatro meses de suspensión, y por más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale menos.
+@vo-14-024
+r: Los Ministros y los Secretarios de Estado (art. 323).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@vo-14-025
+r: Un funcionario con asesoramiento jurídico y un interventor (art. 326.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@vo-14-026
+r: Valor estimado igual o superior a doce millones de euros (art. 324.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@vo-14-027
+r: Los cargos públicos representativos no pueden formar parte de las Mesas ni emitir informes (art. 326.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@vo-14-029
+r: Obras y concesiones por encima de 600.000 euros (art. 335.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tribunal de Cuentas 600-450-150: obras y concesiones por encima de 600.000, suministros 450.000 y servicios 150.000.
+@pr-02-008
+r: Ampliar una sala de un edificio es ejecutar una obra sobre un bien inmueble (art. 13.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-02-010
+r: La instalación de calefacción o aire acondicionado en un edificio es trabajo del Anexo I: contrato de obras (art. 13.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-02-012
+r: Instalar un ascensor en un edificio es trabajo del Anexo I: contrato de obras (art. 13.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-06-004
+r: Concesión de servicios (riesgo operacional del adjudicatario), privado (la Mutua no es Administración) y sujeto a regulación armonizada (5.600.000 supera 5.404.000) (arts. 15, 26.1.b y 20).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@pr-06-006
+r: Obras, administrativo (Universidad pública) y no sujeto a regulación armonizada, porque 280.000 no alcanza 5.404.000 (arts. 13, 25.1.a y 20).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-06-010
+r: Obras, administrativo (agencia estatal) y sujeto a regulación armonizada, porque 5.500.000 supera 5.404.000 (arts. 13, 25.1.a y 20).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-07-002
+r: Obras, privado (fundación pública) y sujeto a regulación armonizada, porque 5.800.000 supera 5.404.000 (arts. 13, 26.1.b y 20).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-07-006
+r: Concesión de obras (construye y explota con riesgo operacional), administrativo y no sujeto, porque 5.000.000 no alcanza 5.404.000 (arts. 14, 25.1.a y 20).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
+@pr-07-007
+r: Concesión de servicios, administrativo (Ayuntamiento) y sujeto a regulación armonizada, porque 5.600.000 supera 5.404.000 (arts. 15, 25.1.a y 20).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@pr-07-010
+r: Obras (proyecto y ejecución), privado (EPE) y no sujeto a regulación armonizada, al no ser poder adjudicador la EPE (arts. 13.1.a, 26.1.b y 3.3.d).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-12-001
+r: Los plazos por días son naturales salvo indicación y, si el último día es inhábil, se prorroga al primer hábil siguiente (DA 12.ª).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Plazos en la LCSP: días naturales salvo que la ley diga expresamente hábiles (al revés que la Ley 39). El contrato de gestión de servicio público ya no existe: ahora es concesión de servicios.
+@pr-12-007
+r: Pueden contratarse separadamente partes de una obra completa susceptibles de utilización independiente (art. 13.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-12-008
+r: Debe implicar la transferencia al concesionario del riesgo operacional (art. 14).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
+@pr-12-010
+r: Es la incorrecta. En ningún caso pueden prestarse así los servicios que impliquen ejercicio de autoridad (art. 284.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@pr-13-023
+r: en obras, el director facultativo ejerce las facultades del responsable (art. 62.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: En obras, el responsable del contrato es el director facultativo. En el resto, el responsable supervisa la ejecución y dicta instrucciones.
+@pr-13-024
+r: Es la incorrecta: el perfil se difunde exclusivamente a través de Internet, no preferentemente (art. 63.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@pr-13-025
+r: la formalización se publica cuando el importe supera 50.000 €, IVA excluido (art. 63.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@pr-13-029
+r: Es la incorrecta: no hace falta escritura pública hasta la adjudicación (art. 69.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: UTE: no hace falta escritura pública para licitar, solo cuando resulta adjudicataria. Un licitador no puede presentarse solo y en UTE a la vez.
+@pr-14-014
+r: gestión de un servicio, contrapartida por el derecho a explotarlo y riesgo operacional asumido (art. 15).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@pr-14-016
+r: el concesionario asume riesgo operacional, de demanda, de suministro o ambos.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
+@pr-14-017
+r: es la ejecución de una obra de ingeniería civil, es decir, un contrato de obras (art. 13).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-15-001
+r: Correcta. La relación de obras de los cinco últimos años con certificados de buena ejecución es el primer medio del art. 88.1.a.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-15-002
+r: Correcta. Es el medio del art. 89.1.a: relación de suministros similares de como máximo los tres últimos años.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-15-003
+r: Correcta. La indicación de las medidas de gestión medioambiental está en el art. 90.1.f.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-15-004
+r: Correcta. Los títulos académicos y profesionales del empresario, de los directivos y del responsable de la ejecución son el medio del art. 90.1.e.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-15-005
+r: Correcta. El patrimonio neto al cierre del último ejercicio con cuentas vencidas es el medio del art. 87.1.c.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@pr-16-001
+r: Correcta. La relación de obras de los cinco últimos años con certificados de buena ejecución es el medio del art. 88.1.a.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-16-002
+r: Correcta. La descripción de instalaciones técnicas, medidas de calidad y medios de estudio e investigación es el medio del art. 89.1.c.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-16-003
+r: Correcta. La indicación del personal técnico o de las unidades técnicas que participarán en el contrato es el medio del art. 90.1.b.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-16-004
+r: Correcta. El volumen anual de negocios del mejor ejercicio de los tres últimos disponibles es el medio del art. 87.1.a.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@pr-16-005
+r: Correcta. La indicación del personal técnico o unidades técnicas, integradas o no en la empresa, es el medio del art. 90.1.b.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-17-001
+r: el PBL es el límite máximo de gasto que puede comprometer el órgano de contratación, IVA incluido (art. 100.1). Aquí, 121.000 €.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@pr-17-004
+r: la oferta son 96.800 € con IVA, y el precio incluye el IVA (art. 102.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@pr-18-003
+r: el PBL es el límite máximo de gasto, IVA incluido: 605.000 € (art. 100.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@pr-18-005
+r: 484.000 € incluye el IVA (400.000 más el 21 %), como exige el art. 102.1.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@pr-21-001
+r: solo los demás empresarios extranjeros, no UE ni EEE, aportan el informe de la Misión Diplomática u Oficina Consular (art. 84.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Capacidad de obrar: españoles con escritura y estatutos inscritos; empresarios de la UE o del EEE con su inscripción en el registro de su Estado.
+@pr-21-005
+r: el seguro de responsabilidad civil por riesgos profesionales es medio de solvencia económica (art. 87.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@pr-21-006
+r: indicar la parte a subcontratar es un medio de servicios (art. 90.1.i), no de obras.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-21-007
+r: la descripción de instalaciones técnicas, calidad y medios de investigación es un medio de suministro (art. 89.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en suministros: suministros de los tres últimos años, muestras y fotografías, y control de calidad. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-21-008
+r: No se ajusta: los títulos del responsable solo valen como solvencia si no se evalúan como criterio de adjudicación (art. 90.1.e).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-21-017
+r: Es la incorrecta: las prórrogas se tienen en cuenta en el valor estimado (art. 101), no en el PBL.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@pr-21-020
+r: los gastos generales de estructura deben tenerse en cuenta en ambos (arts. 100.2 y 101.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@pr-21-021
+r: el PBL es el límite máximo de gasto, así que el precio de adjudicación es igual o inferior.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@pr-21-022
+r: Es la incorrecta: lo que cabe es celebrar contratos con precios provisionales cuando la ejecución deba empezar antes de poder fijar el precio (art. 102.7), no un pago aplazado.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@pr-21-023
+r: la fórmula de revisión es invariable durante la vigencia del contrato (art. 103.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@pr-21-024
+r: no se exige el 20 % en concesión de servicios, pero sí que haya pasado un año desde la formalización (art. 103.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@pr-22-003
+r: relación de obras ejecutadas en los cinco últimos años (art. 88.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en obras: obras de los cinco últimos años con certificados. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-22-005
+r: sin otros conceptos, el PBL sin IVA es 4.000.000 € y con IVA 4.840.000 € (art. 100.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@pr-22-006
+r: la formalización en escritura pública solo es necesaria cuando se adjudique el contrato a la unión (art. 69.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: UTE: no hace falta escritura pública para licitar, solo cuando resulta adjudicataria. Un licitador no puede presentarse solo y en UTE a la vez.
+@pr-22-008
+r: Es la incorrecta: la duración debe ser coincidente al menos con la del contrato hasta su extinción, no se extingue sin más al terminar la ejecución (art. 69.4).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: UTE: no hace falta escritura pública para licitar, solo cuando resulta adjudicataria. Un licitador no puede presentarse solo y en UTE a la vez.
+@pr-22-024
+r: gestión de un servicio, explotación por tarifas y riesgo operacional: concesión de servicios (art. 15).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@pr-22-025
+r: la concesión de servicios la celebran poderes adjudicadores (art. 15.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@pr-22-026
+r: el patrimonio neto al cierre del último ejercicio vencido es un medio del art. 87.1.c.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@pr-22-028
+r: en concesión de servicios no se exige el 20 % de ejecución, pero sí que haya pasado un año (art. 103.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@pr-22-031
+r: la contrapartida es el derecho a explotar los servicios, que puede ir acompañado del de percibir un precio (art. 15.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@pr-22-034
+r: se publica la formalización de encargos superiores a 50.000 €, IVA excluido (art. 63.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@pr-22-035
+r: el pago aplazado se admite en el arrendamiento financiero o con opción de compra (art. 102.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@pr-23-005
+r: Es la incorrecta: la resolución abre el procedimiento, pero el plazo de proposiciones lo abre el anuncio de licitación.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@pr-23-006
+r: el expediente puede ultimarse con la adjudicación y la formalización aunque la ejecución empiece en el ejercicio siguiente (art. 117.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@pr-24-002
+r: el derecho de explotación implica la transferencia del riesgo operacional al concesionario (art. 15.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios.
+@pr-24-014
+r: La disposición adicional 12.ª dice que los plazos por días se entienden naturales, salvo que la ley indique expresamente que solo cuentan los hábiles. Ejemplo de excepción: los 15 días hábiles que hay que esperar entre la adjudicación y la formalización (art. 153.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Plazos en la LCSP: días naturales salvo que la ley diga expresamente hábiles (al revés que la Ley 39). El contrato de gestión de servicio público ya no existe: ahora es concesión de servicios.
+@pr-24-016
+r: se exige la escritura pública una vez adjudicado el contrato a la unión (art. 69.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: UTE: no hace falta escritura pública para licitar, solo cuando resulta adjudicataria. Un licitador no puede presentarse solo y en UTE a la vez.
+@pr-24-020
+r: Es la incorrecta: la obra recae sobre un bien inmueble, no sobre un bien mueble.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-24-024
+r: supervisa la ejecución y adopta las decisiones e instrucciones para asegurar la correcta realización de la prestación (art. 62.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: En obras, el responsable del contrato es el director facultativo. En el resto, el responsable supervisa la ejecución y dicta instrucciones.
+@pr-24-027
+r: la vigencia es indefinida mientras se mantengan las condiciones (art. 82.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@pr-25-002
+r: el expediente puede ultimarse con la adjudicación y la formalización aunque la ejecución empiece el ejercicio siguiente (art. 117.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tramitación anticipada: se puede ultimar el expediente, incluso adjudicar y formalizar, aunque la ejecución caiga en el ejercicio siguiente. La resolución aprueba el expediente y abre la adjudicación.
+@pr-25-003
+r: la justificación del procedimiento solo se publica si no es el abierto ni el restringido, y aquí es abierto (art. 63.3.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Perfil de contratante: la información se mantiene al menos cinco años (no tres) y la de menores se publica al menos trimestralmente.
+@pr-25-005
+r: muestras, descripciones y fotografías son un medio del contrato de suministro, no del de servicios.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia técnica en servicios: servicios de los tres últimos años y plantilla de los tres últimos años. Regla: obras 5 años, suministros y servicios 3 años.
+@pr-26-012
+r: Es la incorrecta: son secretas hasta la apertura de las proposiciones, no hasta la adjudicación (art. 139.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@pr-26-013
+r: no puede presentar proposición individual y en UTE: se inadmiten todas las suscritas por él (art. 139.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@pr-26-018
+r: cada licitador presenta una sola proposición, sin perjuicio de las variantes admitidas (arts. 139.3 y 142).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@pr-26-019
+r: la mejor relación calidad-precio se evalúa con criterios económicos y cualitativos (art. 145.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@pr-26-021
+r: el plazo de entrega es un criterio cualitativo y aquí se evalúa mediante fórmula (2 puntos por día de reducción).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@pr-26-022
+r: las características estéticas son un criterio cualitativo valorado por juicio de valor (art. 145.2.1.º).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@pr-26-024
+r: si no es posible ponderar por razones objetivas justificadas, se enumeran por orden decreciente de importancia (art. 146.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@pr-27-005
+r: en los contratos de obras las ejerce el director facultativo (art. 62.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: En obras, el responsable del contrato es el director facultativo. En el resto, el responsable supervisa la ejecución y dicta instrucciones.
+@pr-27-010
+r: el riesgo operacional es el de demanda o el de suministro, o ambos (art. 14.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
+@pr-27-019
+r: el presupuesto base de licitación es el límite máximo de gasto, IVA incluido (art. 100.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@pr-27-021
+r: la capacidad de obrar de las personas jurídicas españolas se acredita con la escritura o documento de constitución inscrito en el registro que corresponda (art. 84.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Capacidad de obrar: españoles con escritura y estatutos inscritos; empresarios de la UE o del EEE con su inscripción en el registro de su Estado.
+@pr-27-027
+r: si suscribe individualmente una proposición y otra en UTE, no se admite ninguna (art. 139.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@pr-28-001
+r: la construcción de la estación es un contrato de obras que celebra una Administración Pública, y es administrativo (arts. 13 y 25.1.a).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-28-003
+r: el presupuesto base de licitación incluye el IVA: 3.000.000 euros más el 21 % son 3.630.000 euros (art. 100.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@pr-28-011
+r: Es la incorrecta: las proposiciones son secretas solo hasta su apertura, no durante todo el proceso de valoración (art. 139.2).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Una proposición por licitador (salvo variantes y subasta electrónica). Si se presenta solo y en UTE, se inadmiten todas.
+@pr-28-018
+r: el seguro de responsabilidad civil es un medio de solvencia económica y financiera (art. 87.1.b), no técnica.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@pr-28-019
+r: si no es posible ponderar los criterios, se enumeran por orden decreciente de importancia (art. 145.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@pr-28-020
+r: los criterios evaluables mediante fórmulas pueden ser económicos o cualitativos (art. 145.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mejor relación calidad-precio: criterios económicos y cualitativos. Regla del profe: en servicios del anexo IV e intelectuales, la calidad pesa al menos el 51 %, y el precio puede llegar al 49 %.
+@pr-28-024
+r: el primer 20 % ejecutado y lo ejecutado en el primer año desde la formalización no son revisables (art. 103.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Revisión de precios: no procede salvo que el contrato haya durado dos años y se haya ejecutado el 20 % y, en inversión, cinco años de recuperación. La fórmula va en el PCAP y es invariable.
+@pr-29-003
+r: Es la incorrecta: la propuesta de la mesa no vincula al órgano de contratación, que puede apartarse motivadamente.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-29-004
+r: el licitador con la mejor oferta dispone de diez días hábiles desde el día siguiente a recibir el requerimiento (art. 150.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-29-005
+r: el órgano de contratación adjudica dentro de los cinco días hábiles siguientes a recibir la documentación (art. 150.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-29-007
+r: Correcta (no es consecuencia): la penalidad se hace efectiva contra la garantía provisional, si se constituyó, y no hay incautación de la definitiva, que aún no existe.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-29-008
+r: el contrato vale 70.000 euros y no admite recurso especial, así que se formaliza dentro de los quince días hábiles desde la notificación. Contando desde el 2 de octubre y sin el 12, el último es el 23.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-29-009
+r: se exige el 3 % del presupuesto base de licitación, IVA excluido, contra la garantía definitiva si se constituyó (art. 153.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-29-010
+r: el suministro de 180.000 euros admite recurso especial, y no puede formalizarse antes de quince días hábiles. El decimoquinto es el 28 de octubre, así que se formaliza a partir del 29 (art. 153.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-29-011
+r: Es la incorrecta: solo se puede ejecutar antes de formalizar en emergencia, y también en los menores y basados (art. 153.6). La urgencia no lo permite.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-36-010
+r: tras recibir la documentación y la garantía definitiva, el órgano adjudica en cinco días hábiles (art. 150.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-38-008
+r: el licitador con la mejor oferta tiene diez días hábiles desde el día siguiente a recibir el requerimiento (art. 150.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-38-009
+r: si no cumple el requerimiento, se le exige el 3 % del presupuesto base de licitación, IVA excluido (art. 150.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-38-010
+r: el órgano de contratación adjudica en cinco días hábiles desde recibir la documentación (art. 150.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-38-012
+r: el contrato es susceptible de recurso especial, y no puede formalizarse antes de que transcurran quince días hábiles desde la notificación (art. 153.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-38-013
+r: No es consecuencia: el contrato aún no se ha formalizado, así que no hay resolución de contrato ni incautación de la garantía, solo la penalidad.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-41-004
+r: la formalización nunca se suprime, así que no es especialidad de ninguno.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-43-002
+r: No es preceptivo: la suspensión no figura entre los casos del art. 191.3.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@pr-43-003
+r: el dictamen es preceptivo si la modificación no prevista supera el 20 % del precio inicial y el contrato llega a 6.000.000 de euros: el 20 % de 6.000.000 son 1.200.000 (art. 191.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@pr-43-004
+r: el dictamen es preceptivo en reclamaciones por responsabilidad contractual de la Administración de 50.000 euros o más (art. 191.3.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@pr-43-005
+r: los acuerdos del órgano de contratación en ejercicio de las prerrogativas ponen fin a la vía administrativa y son inmediatamente ejecutivos (art. 191.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@pr-43-006
+r: cada penalidad llega al 10 % del precio (60.000 euros) y el total no puede pasar del 50 % (300.000 euros) (art. 192.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@pr-43-007
+r: ante un incumplimiento parcial, la Administración puede optar por resolver o por imponer las penalidades que prevea el pliego (art. 192.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@pr-43-014
+r: la Administración responde de los daños por vicios del proyecto en obras, y puede repetir contra el redactor (art. 196.2, remitiendo al art. 315).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Daños a terceros: responde el contratista, salvo que el daño sea consecuencia inmediata y directa de una orden de la Administración o de vicios del proyecto en obras.
+@pr-43-015
+r: los terceros pueden requerir al órgano de contratación dentro del año siguiente al hecho, y eso interrumpe la prescripción (art. 196.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Daños a terceros: responde el contratista, salvo que el daño sea consecuencia inmediata y directa de una orden de la Administración o de vicios del proyecto en obras.
+@pr-44-002
+r: las modificaciones previstas llegan al 20 % del precio inicial, es decir, de 180.000 euros: 36.000 euros (art. 204.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación prevista: si el pliego lo advierte expresamente, hasta el 20 % del precio inicial. Más allá, solo por las causas del art. 205.
+@pr-46-006
+r: se inicia de oficio o a instancia del contratista, y se resuelve en el plazo máximo de ocho meses (art. 212).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@pr-46-008
+r: No es requisito tal y como se plantea: la cesión se formaliza en escritura pública, no en documento administrativo (art. 214.2.d).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Cesión: autorización previa y expresa del órgano de contratación (nunca tácita), que el cedente haya ejecutado el 20 %, y el cesionario se subroga en todo.
+@pr-47-002
+r: la duración del acuerdo marco no puede exceder de cuatro años, salvo casos excepcionales justificados (art. 219.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@pr-47-006
+r: el contrato basado se rige por el art. 29, y los servicios de prestación sucesiva duran como máximo cinco años con prórrogas (arts. 219.3 y 29.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@pr-47-011
+r: suministros, obras y servicios que se contraten de forma general y con características esencialmente homogéneas (art. 229.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@pr-47-012
+r: el Ministro de Hacienda declara de contratación centralizada (art. 229.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@pr-47-013
+r: la contratación a través del sistema estatal es obligatoria para el sector público estatal (art. 229.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@pr-47-014
+r: el órgano de contratación es la Junta de Contratación Centralizada (art. 229.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@pr-48-012
+r: no figura la reparación extraordinaria; existen la reparación simple y la gran reparación (art. 232.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras: la reparación puede ser simple o gran reparación (no existe la reparación extraordinaria); la mejora y la modernización son reforma.
+@pr-48-013
+r: mejora y modernización de un bien existente entran en el concepto general de reforma (art. 232.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras: la reparación puede ser simple o gran reparación (no existe la reparación extraordinaria); la mejora y la modernización son reforma.
+@pr-48-014
+r: reparar un menoscabo accidental sin afectar a la estructura es reparación simple (art. 232.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras: la reparación puede ser simple o gran reparación (no existe la reparación extraordinaria); la mejora y la modernización son reforma.
+@pr-48-015
+r: restauración es reparar conservando la estética, respetando el valor histórico y manteniendo la funcionalidad (art. 232.6).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras: la reparación puede ser simple o gran reparación (no existe la reparación extraordinaria); la mejora y la modernización son reforma.
+@pr-48-016
+r: rehabilitación es reparar conservando la estética y el valor histórico y dando una nueva funcionalidad compatible (art. 232.7).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras: la reparación puede ser simple o gran reparación (no existe la reparación extraordinaria); la mejora y la modernización son reforma.
+@pr-49-001
+r: la ejecución del contrato de obras comienza con el acta de comprobación del replanteo (art. 237).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: La ejecución de las obras empieza con el acta de comprobación del replanteo. Orden: proyecto, supervisión, aprobación, replanteo y luego ejecución.
+@pr-49-002
+r: en el plazo del contrato, máximo un mes desde la formalización salvo casos excepcionales justificados (art. 237).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: La ejecución de las obras empieza con el acta de comprobación del replanteo. Orden: proyecto, supervisión, aprobación, replanteo y luego ejecución.
+@pr-49-006
+r: los precios los fija la Administración, previa audiencia del contratista por mínimo tres días hábiles (art. 242.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-49-007
+r: puede optar por la resolución del contrato conforme al art. 211 (art. 242.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-49-008
+r: si la modificación suprime o reduce unidades de obra, el contratista no tiene derecho a indemnización (art. 242.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-49-009
+r: se comunica a la Intervención con cinco días de antelación mínima para que pueda acudir si lo considera oportuno (art. 242.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-49-010
+r: el art. 242.4 regula el expediente sin distinguir entre modificaciones previstas y no previstas.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-49-011
+r: No forma parte: el 242.4 no prevé informe de la mesa de contratación.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-49-012
+r: son 100 metros más sobre 2.000, y el gasto adicional, 40.000 sobre 1.000.000, es el 4 %, que no supera el 10 % (art. 242.4.i).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-49-013
+r: precios nuevos sin incrementar el precio global y afectando a unidades de hasta el 3 % del presupuesto primitivo (art. 242.4.ii).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-51-007
+r: desistimiento iniciada la ejecución, 6 % de lo dejado de suministrar: 200.000 menos 80.000 son 120.000, y el 6 % son 7.200 euros (art. 307.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suspensión de suministro: la indemnización por resolución es el 3 % del precio de adjudicación sin IVA.
+@pr-51-013
+r: la suspensión con el servicio iniciado debe superar ocho meses, y del 1 de marzo al 1 de octubre son siete, por lo que aún no cabe pedir la resolución (art. 313.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: el desistimiento del contratista por más de cuatro meses de suspensión, y por más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale menos.
+@pr-51-014
+r: contrato complementario resuelto por resolverse el principal, 3 % del precio de adjudicación: 150.000 x 3 % = 4.500 euros (art. 313.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: el desistimiento del contratista por más de cuatro meses de suspensión, y por más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale menos.
+@pr-52-001
+r: los Ministros y los Secretarios de Estado son los órganos de contratación de la AGE (art. 323.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@pr-52-002
+r: la competencia corresponde al Ministro, salvo que se atribuya a la Junta de Contratación (art. 323.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@pr-52-003
+r: los presidentes o directores de los organismos autónomos, salvo norma específica (art. 323.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@pr-52-004
+r: un sistema dinámico de valor estimado igual o superior a 12 millones necesita autorización (art. 324.1.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@pr-52-005
+r: la autorización se obtiene antes de aprobar el expediente y no supone aprobar el gasto, que corresponde luego al órgano de contratación (art. 324.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@pr-52-007
+r: es potestativa en el negociado sin publicidad (salvo imperiosa urgencia) y en el abierto simplificado del art. 159.6 (art. 326.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@pr-52-008
+r: No le corresponde: la mesa propone calificar una oferta como anormalmente baja, pero el rechazo lo acuerda el órgano de contratación (art. 326.2.c).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@pr-52-009
+r: Es la incorrecta: los interinos solo pueden formar parte si no hay funcionarios de carrera suficientemente cualificados, no por tener más cualificación (art. 326.5).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@pr-52-012
+r: servicios con precio de adjudicación de 180.000, por encima de los 150.000 (art. 335.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tribunal de Cuentas 600-450-150: obras y concesiones por encima de 600.000, suministros 450.000 y servicios 150.000.
+@pr-53-004
+r: el presidente o director del organismo autónomo es su órgano de contratación (art. 323.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@pr-53-016
+r: servicios dejados de prestar = 72.000 menos 24.000 = 48.000, y el 6 % son 2.880 euros (art. 313.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: el desistimiento del contratista por más de cuatro meses de suspensión, y por más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale menos.
+@pr-53-023
+r: acta de comprobación del replanteo, a más tardar un mes desde la formalización: 20 de marzo de 2026 (art. 237).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: La ejecución de las obras empieza con el acta de comprobación del replanteo. Orden: proyecto, supervisión, aprobación, replanteo y luego ejecución.
+@pr-53-027
+r: 32.000 sobre 400.000 es el 8 %, por debajo del 10 % del precio inicial (art. 242.4.i).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-61-006
+r: las clasificaciones de las comunidades autónomas tienen eficacia general frente a todos los órganos de contratación.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@pr-61-009
+r: diez días hábiles desde el envío del requerimiento (art. 150.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-61-010
+r: la adjudicación se hace dentro de los cinco días hábiles siguientes a recibir la documentación (art. 150.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Adjudicación: diez días hábiles para aportar la documentación y cinco días hábiles para adjudicar. Los plazos de adjudicar y formalizar son hábiles; publicar o informar, naturales.
+@pr-61-012
+r: al no ser susceptible de recurso especial, se formaliza a más tardar en los quince días hábiles siguientes a la notificación (art. 153.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-61-013
+r: se exige una penalidad del 3 % del presupuesto base de licitación sin IVA (art. 153.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-62-001
+r: el total de las penalidades por cumplimiento defectuoso no puede exceder del 50 % del precio del contrato, IVA excluido (art. 192.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@pr-62-003
+r: responde la Administración, sin perjuicio de repetir contra el redactor del proyecto (arts. 196.2 y 315).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Daños a terceros: responde el contratista, salvo que el daño sea consecuencia inmediata y directa de una orden de la Administración o de vicios del proyecto en obras.
+@pr-62-007
+r: cada penalidad por cumplimiento defectuoso no puede superar el 10 % del precio del contrato, IVA excluido (art. 192.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@pr-62-008
+r: las modificaciones previstas en el pliego pueden llegar al 20 % del precio inicial del contrato (art. 204).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Modificación prevista: si el pliego lo advierte expresamente, hasta el 20 % del precio inicial. Más allá, solo por las causas del art. 205.
+@pr-62-016
+r: la cesión se formaliza entre adjudicatario y cesionario en escritura pública (art. 214.2.d).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Cesión: autorización previa y expresa del órgano de contratación (nunca tácita), que el cedente haya ejecutado el 20 %, y el cesionario se subroga en todo.
+@pr-62-017
+r: no puede exceder de cuatro años, salvo casos excepcionales debidamente justificados (art. 219.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@pr-62-018
+r: lo declara el Ministro de Hacienda (art. 229.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@pr-62-019
+r: el órgano de contratación es la Junta de Contratación Centralizada (art. 229.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@pr-62-020
+r: los expedientes de resolución se instruyen y resuelven en el plazo máximo de ocho meses (art. 212.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@pr-62-023
+r: si el menoscabo se produce por el tiempo y el uso natural, las obras son de conservación o mantenimiento (art. 232.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras: la reparación puede ser simple o gran reparación (no existe la reparación extraordinaria); la mejora y la modernización son reforma.
+@pr-62-024
+r: si la reparación afecta fundamentalmente a la estructura resistente es gran reparación, y si no, reparación simple (art. 232.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras: la reparación puede ser simple o gran reparación (no existe la reparación extraordinaria); la mejora y la modernización son reforma.
+@pr-62-028
+r: no podrá ser superior a un mes desde la formalización, salvo casos excepcionales justificados (art. 237).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: La ejecución de las obras empieza con el acta de comprobación del replanteo. Orden: proyecto, supervisión, aprobación, replanteo y luego ejecución.
+@pr-62-029
+r: la ejecución del contrato de obras comienza con el acta de comprobación del replanteo (art. 237).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: La ejecución de las obras empieza con el acta de comprobación del replanteo. Orden: proyecto, supervisión, aprobación, replanteo y luego ejecución.
+@pr-62-031
+r: debe comunicarse a la Intervención con una antelación mínima de cinco días (art. 242.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-62-032
+r: el exceso de mediciones no es modificación si en global no supera el 10 % del precio del contrato inicial (art. 242.4.i).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-62-033
+r: los fija la Administración, previa audiencia del contratista por plazo mínimo de tres días hábiles (art. 242.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precios nuevos en obras modificadas: los fija la Administración tras audiencia del contratista de al menos tres días hábiles.
+@pr-62-045
+r: el 3 % del precio de adjudicación, IVA excluido (art. 307.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suspensión de suministro: la indemnización por resolución es el 3 % del precio de adjudicación sin IVA.
+@pr-62-053
+r: el 3 % del precio de adjudicación, IVA excluido (art. 313.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Servicios: el desistimiento del contratista por más de cuatro meses de suspensión, y por más de ocho meses acordada por el órgano de contratación, salvo que el pliego señale menos.
+@pr-62-055
+r: los directores de las entidades gestoras de la Seguridad Social son órganos de contratación (art. 323.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@pr-62-056
+r: en los procedimientos del art. 159.6 la constitución de la mesa es potestativa (art. 326.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@pr-62-057
+r: la autorización del Consejo de Ministros debe obtenerse antes de aprobar el expediente (art. 324.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@pr-62-058
+r: en los tres meses siguientes a la formalización del contrato (art. 335.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tribunal de Cuentas 600-450-150: obras y concesiones por encima de 600.000, suministros 450.000 y servicios 150.000.
+@pr-62-059
+r: contrato administrativo especial cuyo precio de adjudicación exceda de 150.000 euros (art. 335.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tribunal de Cuentas 600-450-150: obras y concesiones por encima de 600.000, suministros 450.000 y servicios 150.000.
+@pr-63-001
+r: si no está prevista en el pliego, es preceptivo con modificaciones superiores al 20 % del precio inicial, que son 2.000.000 euros, y precio igual o superior a 6 millones (art. 191.3.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Procedimientos de prerrogativas (modificar, resolver, penalizar): siempre audiencia al contratista. Dictamen del Consejo de Estado solo si la modificación no estaba prevista, supera el 20 % y el contrato llega a 6.000.000.
+@pr-63-005
+r: cada penalidad es de hasta el 10 % del precio, 8.000 euros, y dos son 16.000 euros (art. 192.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@pr-63-006
+r: seis penalidades de 36.000 euros son 216.000, pero el total no puede superar el 50 % del precio, 180.000 euros (art. 192.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Penalidad por cumplimiento defectuoso: cada una hasta el 10 % del precio sin IVA y el total hasta el 50 %. Regla: 10 por vez, 50 en total.
+@pr-63-009
+r: la duración del contrato basado es independiente de la del acuerdo marco y se rige por el art. 29, que fija 5 años en servicios con prórrogas (arts. 219.3 y 29.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Acuerdo marco: fija las condiciones de contratos que se adjudicarán durante un período, y dura como máximo cuatro años, salvo casos excepcionales justificados.
+@pr-65-010
+r: el 3 % del presupuesto base de licitación, IVA excluido, que se hace efectivo en primer lugar contra la garantía definitiva (art. 153.4).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa.
+@pr-66-055
+r: el plazo máximo para instruir y resolver es de ocho meses (art. 212.8).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Resolución: la acuerda el órgano de contratación, de oficio o a instancia del contratista. Si el contratista muere, la Administración puede seguir con los herederos.
+@pr-66-058
+r: el 6 % del precio de adjudicación de los suministros dejados de realizar, en concepto de beneficio industrial, IVA excluido (art. 307.3).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Suspensión de suministro: la indemnización por resolución es el 3 % del precio de adjudicación sin IVA.
+@pr-66-061
+r: Correcta (es la incorrecta): la mesa propone la adjudicación, pero adjudica el órgano de contratación (art. 326.2.d).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Mesa de contratación: presidente, vocales y secretario. En el negociado sin publicidad es potestativa, salvo imperiosa urgencia.
+@pr-67-003
+r: el plazo mínimo es de diez días hábiles desde el día siguiente (4 de noviembre) y, sin contar sábados ni domingos, el décimo es el martes 17 (arts. 82.2 y 30).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Clasificación: vigencia indefinida mientras se mantengan las condiciones. Para conservarla: solvencia económica cada año y técnica cada tres.
+@pr-67-004
+r: las actuaciones complementarias las acuerda el órgano competente para resolver, y aquí resuelve el Subsecretario (art. 87.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@pr-67-005
+r: Correcta (es la incorrecta): el plazo de siete días para alegar es posterior a las actuaciones, no anterior.
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Solvencia económica: volumen anual de negocios (mejor ejercicio de los tres últimos), seguro de responsabilidad civil y patrimonio neto. Son cuentas y seguros.
+@pr-67-011
+r: el deterioro por el tiempo y el uso natural se enmienda con obras de conservación y mantenimiento (art. 232.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Obras: la reparación puede ser simple o gran reparación (no existe la reparación extraordinaria); la mejora y la modernización son reforma.
+@pr-67-018
+r: el órgano de contratación del sistema estatal es la Junta de Contratación Centralizada (art. 229.5).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Contratación centralizada: la declara el Ministro de Hacienda sobre bienes homogéneos y su órgano es la Junta de Contratación Centralizada.
+@pr-67-019
+r: el presupuesto base incluye el IVA, así que 130.000 por 1,21 son 157.300 euros (art. 100).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: El presupuesto base de licitación es el techo de gasto del órgano, con IVA incluido, y se desglosa en costes directos, indirectos y otros eventuales.
+@pr-67-021
+r: en el arrendamiento con opción de compra se necesita la autorización si las anualidades superan cuatro años (art. 324.1.b).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años.
+@pr-67-023
+r: acudió por un asunto particular, no por su condición de empleada, así que puede elegir presencial o electrónico.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
+@pr-68-009
+r: en los contratos con precios provisionales no cabe la revisión de precios (art. 102.7).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@pr-68-026
+r: en el precio se entiende incluido el IVA, que en todo caso se indica como partida independiente (art. 102.1).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Precio: unitario, a tanto alzado o, excepcionalmente, provisional. El IVA está incluido en el precio y se indica como partida independiente.
+@pr-69-001
+r: la reforma parcial del pabellón, con sustitución de ventanas, es un contrato de obras.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra.
+@pr-69-002
+r: los Ministros y Secretarios de Estado son órganos de contratación de la AGE (art. 323.1).
+r: Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.
+t: Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación.
+@pr-69-007
+r: en los contratos de obras, las facultades del responsable las ejerce el Director Facultativo (art. 62.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: En obras, el responsable del contrato es el director facultativo. En el resto, el responsable supervisa la ejecución y dicta instrucciones.
+@pr-69-009
+r: la Administración responde solo si el daño es consecuencia inmediata y directa de una orden suya (art. 196.2).
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Daños a terceros: responde el contratista, salvo que el daño sea consecuencia inmediata y directa de una orden de la Administración o de vicios del proyecto en obras.
+@pr-69-012
+r: el representante solo está obligado si lo está el representado, y una persona física no lo está.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
+@pr-69-019
+r: los empleados públicos están obligados a relacionarse electrónicamente en los trámites que hagan por razón de su condición de empleado, y aquí la plaza se ofrece solo a empleados.
+r: Identifica de qué figura hablan y descarta las opciones que cambien una cifra, un sujeto o un requisito.
+t: Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión.
