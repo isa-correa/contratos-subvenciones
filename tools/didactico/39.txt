@@ -1,0 +1,107 @@
+# Lote 39: prerrogativas, penalidades, modificación y resolución, arts. 190 a 213 (reescrito a mano)
+@au-17-001
+r: Penalidad por cumplimiento defectuoso: cada una no puede superar el 10 % del precio del contrato, IVA excluido. Y el total de todas, el 50 %.
+r: Cifra justa: «no podrá ser superior» significa que el 10 % exacto SÍ vale; lo que no vale es pasarse.
+t: Penalidad: un 10 % cada una y un 50 % entre todas. Siempre sin IVA.
+@au-17-004
+r: El órgano de contratación puede modificar los contratos administrativos por razones de interés público. Es una prerrogativa, solo de contratos administrativos.
+r: Los contratos privados no se resuelven ni modifican por prerrogativa: se rigen por el derecho privado. Y los plazos de abono no son prerrogativa.
+t: Prerrogativas: interpretar, modificar, resolver, inspeccionar y declarar responsabilidad. Solo en contratos administrativos.
+@au-17-005
+r: Se pide la INCORRECTA. Interpretar, resolver dudas y declarar la responsabilidad del contratista son prerrogativas del art. 190.
+r: Inspeccionar es una facultad de la Administración, pero la opción la presenta como prerrogativa del artículo 190 con una redacción que no es la de la ley.
+t: Prerrogativas: IRMS (interpretar, resolver, modificar y sancionar responsabilidades). El «inspeccionar» va aparte.
+@au-17-006
+r: Antes de acordar una prerrogativa, hay que dar audiencia al contratista: es el trámite que nunca falta.
+r: El dictamen del Consejo de Estado no es siempre preceptivo (solo en ciertos casos con oposición), y los acuerdos sí ponen fin a la vía administrativa.
+t: Audiencia al contratista: siempre.
+@au-17-007
+r: Penalidades por cumplimiento defectuoso: cada una hasta el 10 % del precio, sin IVA, y el total hasta el 50 %.
+r: Las opciones con 20 % o con 60 % cambian una de las dos cifras.
+t: 10 por penalidad, 50 en total.
+@au-17-010
+r: Se pide el caso en que NO es preceptivo el dictamen. Para modificar, solo es preceptivo si la modificación no está prevista en el pliego y supera el 20 % y el contrato es de 6.000.000 o más. Con oposición del contratista, no basta.
+r: En interpretación, nulidad y resolución sí es preceptivo cuando hay oposición.
+t: Dictamen con oposición: interpretar, anular y resolver. Modificar, solo si es grande (más del 20 % en contratos de 6.000.000 o más).
+@au-17-011
+r: Si el retraso no es culpa del contratista y este ofrece cumplir con más plazo, la Administración le concede un plazo al menos igual al tiempo perdido, salvo que el contratista pida uno menor.
+r: «Igual al tiempo perdido» es lo justo: se le devuelve lo que perdió. La mitad es la trampa.
+t: Tiempo perdido, tiempo devuelto (como mínimo).
+@au-17-020
+r: En la resolución por ejecución defectuosa (o por cualquier causa de culpa del contratista), el dictamen del Consejo de Estado es preceptivo si el contratista se opone.
+r: No es «en todo caso» ni depende de la cuantía.
+t: Sin oposición no hay dictamen. Con oposición, sí.
+@au-17-021
+r: Dictamen en modificaciones no previstas: la cuantía supera el 20 % del precio inicial, sin IVA, y el contrato es de 6.000.000 o más.
+r: Cifra justa: ambos umbrales son de «más de» y «igual o superior». El 6.000.000 justo SÍ entra en el requisito.
+t: 20 % y 6 millones: dos cifras fáciles de recordar.
+@au-17-022
+r: Ante un incumplimiento parcial, la Administración puede elegir entre resolver o imponer penalidades, y estas solo si el PCAP las previó.
+r: No es obligatorio resolver ni obligatorio penalizar. «Podrá optar».
+t: Penalidad solo si está escrita en el pliego.
+@au-17-024
+r: Las penalidades son inmediatamente ejecutivas y se cobran, en primer lugar, deduciéndolas de los pagos que se deban al contratista.
+r: Si no alcanzan, se va a la garantía. La garantía va después, no primero.
+t: Primero se descuenta de lo que se le debe; después, la garantía.
+@au-18-009
+r: La resolución la acuerda el órgano de contratación, de oficio o a instancia del contratista. El contratista no resuelve por sí.
+t: Resuelve el órgano. El contratista solo lo pide.
+@au-18-010
+r: Si muere o queda incapacitado el contratista individual, la Administración puede acordar la continuación con herederos o sucesores. «Podrá», no «deberá».
+t: Continuar es una opción de la Administración.
+@au-18-011
+r: La resolución por mutuo acuerdo solo vale si no concurre otra causa de resolución imputable al contratista y si razones de interés público no hacen necesario el contrato. La opción buena es la primera.
+t: Mutuo acuerdo: nada de culpas del contratista.
+@au-18-012
+r: Los expedientes de resolución se instruyen y resuelven en un máximo de ocho meses.
+r: Cifra justa: «máximo de ocho meses» incluye el octavo mes completo.
+t: Resolución: ocho meses. Hay que saberlo de memoria.
+@au-18-013
+r: Si resuelves por culpa del contratista, la Administración le incauta la garantía y además puede reclamarle los daños y perjuicios que excedan.
+t: Culpa del contratista: garantía incautada y, además, indemnización.
+@au-18-017
+r: Puedes modificar el contrato si el pliego lo prevé y la modificación no supera el 20 % del precio inicial.
+r: Cifra justa: «no supere el 20 %» significa que el 20 % exacto SÍ vale.
+t: Previsto en el pliego, hasta el 20 %.
+@au-18-018
+r: Fuera de los casos tasados, un contrato administrativo solo se modifica por razones de interés público.
+t: Modificar siempre por interés público, nunca por capricho del contratista.
+@au-18-019
+r: Si el PCAP lo advirtió expresamente, el contrato puede modificarse hasta un máximo del 20 % del precio inicial.
+t: 20 %.
+@au-18-020
+r: Las modificaciones no previstas son obligatorias para el contratista si no exceden, aislada o conjuntamente, del 20 % del precio inicial.
+r: Cifra justa: «no exceda» incluye el 20 % exacto; solo pasarse lo libera.
+t: Hasta 20 %, el contratista tiene que aceptar.
+@au-18-022
+r: Se pide la INCORRECTA. La modificación no solo cabe cuando está prevista en el pliego: también puede acordarse en los supuestos del art. 205.
+r: Las demás son ciertas: se formaliza, se publica y nunca altera la naturaleza global del contrato.
+t: Dos vías para modificar: prevista en el pliego (203) o no prevista en los supuestos del 205.
+@of-06-003
+r: Resolución por culpa del contratista: incautación de la garantía y, además, indemnización por los daños.
+t: Garantía incautada e indemnización.
+@of-06-006
+r: Ocho meses es el plazo máximo para instruir y resolver el expediente de resolución.
+t: Ocho meses.
+@of-06-008
+r: Con previsión en el PCAP, la modificación llega hasta el 20 % del precio inicial.
+t: 20 %.
+@of-06-009
+r: Las penalidades las impone el órgano de contratación, no el responsable ni la mesa.
+t: Impone penalidad el que contrata.
+@of-06-011
+r: Se puede modificar si el pliego lo prevé y no se supera el 20 % del precio inicial.
+t: Pliego y 20 %.
+@of-06-012
+r: Penalidad defectuosa: no más del 10 % del precio, sin IVA.
+t: Diez por ciento, sin IVA.
+@of-06-015
+r: Modificación no prevista y obligatoria si no excede del 20 % del precio inicial sin IVA.
+t: Hasta el 20 %, obligatoria.
+@of-06-018
+r: Las no previstas son obligatorias cuando no exceden el 20 % del precio inicial, sin IVA.
+r: Lee bien la negación: «no exceda» es lo que obliga al contratista.
+t: No exceda 20 %: obliga.
+@vo-06-001
+r: Se pide la que NO es prerrogativa. Un derecho general de inspección no está entre ellas: interpretar, modificar y declarar responsabilidad sí.
+t: Prerrogativas: interpretar, modificar, resolver y declarar responsabilidad.
