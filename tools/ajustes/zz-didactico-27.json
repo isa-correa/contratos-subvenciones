@@ -105,7 +105,8 @@
  },
  "au-03-007": {
   "razona": [
-   "El art. 19.1 dice que están sujetos a regulación armonizada los contratos cuyo valor estimado, calculado conforme al art. 101, sea igual o superior a los umbrales."
+   "El art. 19.1 dice que están sujetos a regulación armonizada los contratos cuyo valor estimado, calculado conforme al art. 101, sea igual o superior a los umbrales.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Para saber si es SARA se mira el valor estimado, no el presupuesto con IVA."
@@ -1394,7 +1395,8 @@
  },
  "vo-02-032": {
   "razona": [
-   "Valor estimado igual o superior a 500.000 euros (art. 77.1.a)."
+   "Valor estimado igual o superior a 500.000 euros (art. 77.1.a).",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "Clasificación: solo obras, desde 500.000 de valor estimado. En servicios no se exige y en suministros la ley no la contempla."
@@ -1402,7 +1404,8 @@
  },
  "vo-02-033": {
   "razona": [
-   "En los contratos de servicios no es exigible la clasificación (art. 77.1.b)."
+   "En los contratos de servicios no es exigible la clasificación (art. 77.1.b).",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "Clasificación: solo obras, desde 500.000 de valor estimado. En servicios no se exige y en suministros la ley no la contempla."
@@ -1410,7 +1413,8 @@
  },
  "vo-02-035": {
   "razona": [
-   "La clasificación se establece en función de la solvencia de las empresas (art. 77)."
+   "La clasificación se establece en función de la solvencia de las empresas (art. 77).",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "Clasificación: solo obras, desde 500.000 de valor estimado. En servicios no se exige y en suministros la ley no la contempla."
@@ -1938,7 +1942,8 @@
  },
  "vo-09-021": {
   "razona": [
-   "Obras con valor estimado igual o superior a 500.000 euros (art. 77.1.a)."
+   "Obras con valor estimado igual o superior a 500.000 euros (art. 77.1.a).",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "Clasificación: solo obras, desde 500.000 de valor estimado. En servicios no se exige y en suministros la ley no la contempla."
@@ -2468,7 +2473,8 @@
  "pr-12-013": {
   "razona": [
    "El contrato puede ser administrativo o privado (art. 19.1).",
-   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen."
+   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Para saber si es SARA se mira el valor estimado, no el presupuesto con IVA."
@@ -2674,7 +2680,8 @@
  },
  "pr-13-034": {
   "razona": [
-   "Es la incorrecta: en servicios la clasificación no es exigible, cualquiera que sea el valor (art. 77.1.b)."
+   "Es la incorrecta: en servicios la clasificación no es exigible, cualquiera que sea el valor (art. 77.1.b).",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "Clasificación: solo obras, desde 500.000 de valor estimado. En servicios no se exige y en suministros la ley no la contempla."
@@ -2698,7 +2705,8 @@
  },
  "pr-14-011": {
   "razona": [
-   "en servicios no cabe exigir la clasificación, aunque el licitador puede acreditar así su solvencia (art. 77.1.b)."
+   "en servicios no cabe exigir la clasificación, aunque el licitador puede acreditar así su solvencia (art. 77.1.b).",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "Clasificación: solo obras, desde 500.000 de valor estimado. En servicios no se exige y en suministros la ley no la contempla."
@@ -2788,7 +2796,8 @@
  },
  "pr-22-011": {
   "razona": [
-   "no se puede exigir, pero los licitadores pueden acreditar con ella su solvencia (art. 77.1.b)."
+   "no se puede exigir, pero los licitadores pueden acreditar con ella su solvencia (art. 77.1.b).",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "Clasificación: solo obras, desde 500.000 de valor estimado. En servicios no se exige y en suministros la ley no la contempla."
@@ -2796,7 +2805,8 @@
  },
  "pr-22-020": {
   "razona": [
-   "sin condición de poder adjudicador no hay regulación armonizada ni recurso especial."
+   "sin condición de poder adjudicador no hay regulación armonizada ni recurso especial.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Para saber si es SARA se mira el valor estimado, no el presupuesto con IVA."
@@ -3104,7 +3114,8 @@
  },
  "pr-28-013": {
   "razona": [
-   "no se exige clasificación a las empresas no españolas de la UE o del EEE, y Noruega es del EEE, solo hay que acreditar la solvencia."
+   "no se exige clasificación a las empresas no españolas de la UE o del EEE, y Noruega es del EEE, solo hay que acreditar la solvencia.",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "Clasificación: solo obras, desde 500.000 de valor estimado. En servicios no se exige y en suministros la ley no la contempla."
@@ -3858,7 +3869,8 @@
  },
  "pr-53-017": {
   "razona": [
-   "la clasificación es obligatoria desde 500.000 euros de valor estimado, y aquí son 450.000 (art. 77.1.a)."
+   "la clasificación es obligatoria desde 500.000 euros de valor estimado, y aquí son 450.000 (art. 77.1.a).",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "Clasificación: solo obras, desde 500.000 de valor estimado. En servicios no se exige y en suministros la ley no la contempla."

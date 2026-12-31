@@ -688,7 +688,8 @@
  },
  "au-24-003": {
   "razona": [
-   "Hace falta autorización si el valor estimado es igual o superior a doce millones de euros (art. 324.1.a)."
+   "Hace falta autorización si el valor estimado es igual o superior a doce millones de euros (art. 324.1.a).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -696,7 +697,8 @@
  },
  "au-24-004": {
   "razona": [
-   "Se necesita autorización si las anualidades superan cuatro años (art. 324.1.b)."
+   "Se necesita autorización si las anualidades superan cuatro años (art. 324.1.b).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -737,7 +739,8 @@
  },
  "au-24-010": {
   "razona": [
-   "Con arrendamiento financiero o con opción de compra, se necesita autorización si las anualidades superan cuatro años (art. 324.1.b)."
+   "Con arrendamiento financiero o con opción de compra, se necesita autorización si las anualidades superan cuatro años (art. 324.1.b).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -762,7 +765,8 @@
  "au-24-013": {
   "razona": [
    "Es al revés: la aprobación del expediente y del gasto corresponde al órgano con carácter posterior a la autorización (art. 324.2).",
-   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen."
+   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -770,7 +774,8 @@
  },
  "au-24-014": {
   "razona": [
-   "El Consejo de Ministros puede reclamar discrecionalmente el conocimiento de cualquier otro contrato (art. 324.3)."
+   "El Consejo de Ministros puede reclamar discrecionalmente el conocimiento de cualquier otro contrato (art. 324.3).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -778,7 +783,8 @@
  },
  "au-24-015": {
   "razona": [
-   "Informe preceptivo y vinculante del Ministerio de Hacienda desde doce millones de valor estimado (art. 324.6)."
+   "Informe preceptivo y vinculante del Ministerio de Hacienda desde doce millones de valor estimado (art. 324.6).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -916,7 +922,8 @@
  },
  "of-07-001": {
   "razona": [
-   "Con valor estimado igual o superior a doce millones de euros, hace falta autorización previa del Consejo de Ministros (art. 324.1.a)."
+   "Con valor estimado igual o superior a doce millones de euros, hace falta autorización previa del Consejo de Ministros (art. 324.1.a).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -1653,7 +1660,8 @@
  },
  "vo-14-026": {
   "razona": [
-   "Valor estimado igual o superior a doce millones de euros (art. 324.1.a)."
+   "Valor estimado igual o superior a doce millones de euros (art. 324.1.a).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -1669,7 +1677,8 @@
  },
  "vo-14-029": {
   "razona": [
-   "Obras y concesiones por encima de 600.000 euros (art. 335.1)."
+   "Obras y concesiones por encima de 600.000 euros (art. 335.1).",
+   "Cifra justa: el Tribunal de Cuentas pide que el precio «exceda de» 600.000, 450.000 o 150.000, así que la cifra exacta NO entra."
   ],
   "truco": [
    "Tribunal de Cuentas 600-450-150: obras y concesiones por encima de 600.000, suministros 450.000 y servicios 150.000."
@@ -1701,7 +1710,8 @@
  },
  "pr-06-004": {
   "razona": [
-   "Concesión de servicios (riesgo operacional del adjudicatario), privado (la Mutua no es Administración) y sujeto a regulación armonizada (5.600.000 supera 5.404.000) (arts. 15, 26.1.b y 20)."
+   "Concesión de servicios (riesgo operacional del adjudicatario), privado (la Mutua no es Administración) y sujeto a regulación armonizada (5.600.000 supera 5.404.000) (arts. 15, 26.1.b y 20).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios."
@@ -1709,7 +1719,8 @@
  },
  "pr-06-006": {
   "razona": [
-   "Obras, administrativo (Universidad pública) y no sujeto a regulación armonizada, porque 280.000 no alcanza 5.404.000 (arts. 13, 25.1.a y 20)."
+   "Obras, administrativo (Universidad pública) y no sujeto a regulación armonizada, porque 280.000 no alcanza 5.404.000 (arts. 13, 25.1.a y 20).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra."
@@ -1717,7 +1728,8 @@
  },
  "pr-06-010": {
   "razona": [
-   "Obras, administrativo (agencia estatal) y sujeto a regulación armonizada, porque 5.500.000 supera 5.404.000 (arts. 13, 25.1.a y 20)."
+   "Obras, administrativo (agencia estatal) y sujeto a regulación armonizada, porque 5.500.000 supera 5.404.000 (arts. 13, 25.1.a y 20).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra."
@@ -1725,7 +1737,8 @@
  },
  "pr-07-002": {
   "razona": [
-   "Obras, privado (fundación pública) y sujeto a regulación armonizada, porque 5.800.000 supera 5.404.000 (arts. 13, 26.1.b y 20)."
+   "Obras, privado (fundación pública) y sujeto a regulación armonizada, porque 5.800.000 supera 5.404.000 (arts. 13, 26.1.b y 20).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Tipos de contrato: obra, concesión de obras, concesión de servicios, suministro y servicios. Redactar solo el proyecto es servicios, no obra."
@@ -1733,7 +1746,8 @@
  },
  "pr-07-006": {
   "razona": [
-   "Concesión de obras (construye y explota con riesgo operacional), administrativo y no sujeto, porque 5.000.000 no alcanza 5.404.000 (arts. 14, 25.1.a y 20)."
+   "Concesión de obras (construye y explota con riesgo operacional), administrativo y no sujeto, porque 5.000.000 no alcanza 5.404.000 (arts. 14, 25.1.a y 20).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Concesión de obras: construir y explotar, y el concesionario asume el riesgo operacional. Sin riesgo operacional no es concesión."
@@ -1741,7 +1755,8 @@
  },
  "pr-07-007": {
   "razona": [
-   "Concesión de servicios, administrativo (Ayuntamiento) y sujeto a regulación armonizada, porque 5.600.000 supera 5.404.000 (arts. 15, 25.1.a y 20)."
+   "Concesión de servicios, administrativo (Ayuntamiento) y sujeto a regulación armonizada, porque 5.600.000 supera 5.404.000 (arts. 15, 25.1.a y 20).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Concesión de servicios: encomendar la gestión de un servicio público a cambio del derecho de explotación, con riesgo operacional para el concesionario. Si no hay riesgo, es un contrato de servicios."
@@ -1816,7 +1831,8 @@
  "pr-13-029": {
   "razona": [
    "Es la incorrecta: no hace falta escritura pública hasta la adjudicación (art. 69.1).",
-   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen."
+   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.",
+   "Cifra justa: la clasificación en obras es «igual o superior» a 500.000, así que 500.000 justos SÍ entra y ya es obligatoria."
   ],
   "truco": [
    "UTE: no hace falta escritura pública para licitar, solo cuando resulta adjudicataria. Un licitador no puede presentarse solo y en UTE a la vez."
@@ -2499,7 +2515,8 @@
  },
  "pr-41-004": {
   "razona": [
-   "la formalización nunca se suprime, así que no es especialidad de ninguno."
+   "la formalización nunca se suprime, así que no es especialidad de ninguno.",
+   "Cifra justa: aquí manda «inferior» en suministros y servicios, así que 140.000 justos NO entra en el simplificado (ya es SARA). En obras es «igual o inferior» a 2.000.000, y ahí el 2.000.000 justo SÍ entra. En el supersimplificado, 60.000 (y 80.000 en obras) justos NO entran."
   ],
   "truco": [
    "Formalización: en documento administrativo que se ajuste exactamente a la licitación, no antes de quince días hábiles desde la notificación (si cabe recurso). La escritura pública, si la pide el contratista y a su costa."
@@ -2812,7 +2829,8 @@
  },
  "pr-52-004": {
   "razona": [
-   "un sistema dinámico de valor estimado igual o superior a 12 millones necesita autorización (art. 324.1.c)."
+   "un sistema dinámico de valor estimado igual o superior a 12 millones necesita autorización (art. 324.1.c).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -2820,7 +2838,8 @@
  },
  "pr-52-005": {
   "razona": [
-   "la autorización se obtiene antes de aprobar el expediente y no supone aprobar el gasto, que corresponde luego al órgano de contratación (art. 324.2)."
+   "la autorización se obtiene antes de aprobar el expediente y no supone aprobar el gasto, que corresponde luego al órgano de contratación (art. 324.2).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."
@@ -2853,7 +2872,8 @@
  },
  "pr-52-012": {
   "razona": [
-   "servicios con precio de adjudicación de 180.000, por encima de los 150.000 (art. 335.1)."
+   "servicios con precio de adjudicación de 180.000, por encima de los 150.000 (art. 335.1).",
+   "Cifra justa: el Tribunal de Cuentas pide que el precio «exceda de» 600.000, 450.000 o 150.000, así que la cifra exacta NO entra."
   ],
   "truco": [
    "Tribunal de Cuentas 600-450-150: obras y concesiones por encima de 600.000, suministros 450.000 y servicios 150.000."
@@ -3096,7 +3116,8 @@
  },
  "pr-62-057": {
   "razona": [
-   "la autorización del Consejo de Ministros debe obtenerse antes de aprobar el expediente (art. 324.2)."
+   "la autorización del Consejo de Ministros debe obtenerse antes de aprobar el expediente (art. 324.2).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Órganos de contratación de la AGE: Ministros y Secretarios de Estado, salvo los casos que se atribuyen a la Junta de Contratación."
@@ -3104,7 +3125,8 @@
  },
  "pr-62-058": {
   "razona": [
-   "en los tres meses siguientes a la formalización del contrato (art. 335.1)."
+   "en los tres meses siguientes a la formalización del contrato (art. 335.1).",
+   "Cifra justa: el Tribunal de Cuentas pide que el precio «exceda de» 600.000, 450.000 o 150.000, así que la cifra exacta NO entra."
   ],
   "truco": [
    "Tribunal de Cuentas 600-450-150: obras y concesiones por encima de 600.000, suministros 450.000 y servicios 150.000."
@@ -3112,7 +3134,8 @@
  },
  "pr-62-059": {
   "razona": [
-   "contrato administrativo especial cuyo precio de adjudicación exceda de 150.000 euros (art. 335.1)."
+   "contrato administrativo especial cuyo precio de adjudicación exceda de 150.000 euros (art. 335.1).",
+   "Cifra justa: el Tribunal de Cuentas pide que el precio «exceda de» 600.000, 450.000 o 150.000, así que la cifra exacta NO entra."
   ],
   "truco": [
    "Tribunal de Cuentas 600-450-150: obras y concesiones por encima de 600.000, suministros 450.000 y servicios 150.000."
@@ -3234,7 +3257,8 @@
  },
  "pr-67-021": {
   "razona": [
-   "en el arrendamiento con opción de compra se necesita la autorización si las anualidades superan cuatro años (art. 324.1.b)."
+   "en el arrendamiento con opción de compra se necesita la autorización si las anualidades superan cuatro años (art. 324.1.b).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Autorización del Consejo de Ministros: valor estimado de 12 millones o más, o anualidades de más de cuatro años."

@@ -1,7 +1,8 @@
 {
  "au-03-002": {
   "razona": [
-   "Una universidad pública, aunque sea estatal, aplica el umbral general de suministros: 216.000 euros (art. 21.1.b)."
+   "Una universidad pública, aunque sea estatal, aplica el umbral general de suministros: 216.000 euros (art. 21.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -17,7 +18,8 @@
  },
  "au-03-008": {
   "razona": [
-   "Las Comunidades Autónomas no son AGE, así que aplican el umbral general de suministros: 216.000 euros (art. 21.1.b)."
+   "Las Comunidades Autónomas no son AGE, así que aplican el umbral general de suministros: 216.000 euros (art. 21.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -25,7 +27,8 @@
  },
  "au-03-014": {
   "razona": [
-   "Las Entidades Gestoras y Servicios Comunes de la Seguridad Social tienen el umbral reducido de 140.000 euros (art. 21.1.a), igual que la AGE y sus organismos autónomos."
+   "Las Entidades Gestoras y Servicios Comunes de la Seguridad Social tienen el umbral reducido de 140.000 euros (art. 21.1.a), igual que la AGE y sus organismos autónomos.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -113,7 +116,8 @@
  },
  "vo-01-023": {
   "razona": [
-   "Para la AGE el umbral de suministros es 140.000 euros (art. 21.1.a)."
+   "Para la AGE el umbral de suministros es 140.000 euros (art. 21.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -177,7 +181,8 @@
  },
  "vo-04-008": {
   "razona": [
-   "Menos de 40.000 euros y duración máxima de un año sin prórroga (arts. 118.1 y 29.8)."
+   "Menos de 40.000 euros y duración máxima de un año sin prórroga (arts. 118.1 y 29.8).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -185,7 +190,8 @@
  },
  "vo-04-009": {
   "razona": [
-   "Hace falta informe del órgano de contratación que motive la necesidad y que no se altera el objeto para eludir umbrales (art. 118.2)."
+   "Hace falta informe del órgano de contratación que motive la necesidad y que no se altera el objeto para eludir umbrales (art. 118.2).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -266,7 +272,8 @@
  },
  "vo-08-012": {
   "razona": [
-   "Las Entidades Gestoras de la Seguridad Social tienen umbral de 140.000 euros (art. 21.1.a)."
+   "Las Entidades Gestoras de la Seguridad Social tienen umbral de 140.000 euros (art. 21.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -331,7 +338,8 @@
  },
  "vo-11-004": {
   "razona": [
-   "Valor estimado inferior a 40.000 euros en obras y a 15.000 en suministros y servicios (art. 118.1)."
+   "Valor estimado inferior a 40.000 euros en obras y a 15.000 en suministros y servicios (art. 118.1).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -468,7 +476,8 @@
  },
  "pr-03-001": {
   "razona": [
-   "Un Ministerio es AGE y su umbral en suministros es 140.000 euros: 150.000 lo supera (art. 21.1.a)."
+   "Un Ministerio es AGE y su umbral en suministros es 140.000 euros: 150.000 lo supera (art. 21.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -476,7 +485,8 @@
  },
  "pr-03-003": {
   "razona": [
-   "Una Universidad tiene umbral de 216.000 euros: 200.000 no lo alcanza (art. 21.1.b)."
+   "Una Universidad tiene umbral de 216.000 euros: 200.000 no lo alcanza (art. 21.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -484,7 +494,8 @@
  },
  "pr-03-004": {
   "razona": [
-   "Los Servicios Comunes de la Seguridad Social tienen umbral de 140.000 euros: 150.000 lo supera (art. 21.1.a)."
+   "Los Servicios Comunes de la Seguridad Social tienen umbral de 140.000 euros: 150.000 lo supera (art. 21.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -492,7 +503,8 @@
  },
  "pr-03-006": {
   "razona": [
-   "Una Comunidad Autónoma tiene umbral de 216.000 euros: 175.000 no lo alcanza (art. 21.1.b)."
+   "Una Comunidad Autónoma tiene umbral de 216.000 euros: 175.000 no lo alcanza (art. 21.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -500,7 +512,8 @@
  },
  "pr-03-007": {
   "razona": [
-   "Una Mutua tiene umbral de 216.000 euros: 250.000 lo supera (art. 21.1.b)."
+   "Una Mutua tiene umbral de 216.000 euros: 250.000 lo supera (art. 21.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -508,7 +521,8 @@
  },
  "pr-03-010": {
   "razona": [
-   "RENFE-Operadora es una EPE sin carácter de poder adjudicador, así que sus contratos no son de regulación armonizada de la LCSP (arts. 19 y 3.3)."
+   "RENFE-Operadora es una EPE sin carácter de poder adjudicador, así que sus contratos no son de regulación armonizada de la LCSP (arts. 19 y 3.3).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -628,7 +642,8 @@
  },
  "pr-06-002": {
   "razona": [
-   "Servicios (la redacción de un proyecto lo es), administrativo (Ayuntamiento) y sujeto a regulación armonizada (230.000 supera 216.000) (arts. 17, 25.1.a y 22.1.b)."
+   "Servicios (la redacción de un proyecto lo es), administrativo (Ayuntamiento) y sujeto a regulación armonizada (230.000 supera 216.000) (arts. 17, 25.1.a y 22.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios."
@@ -636,7 +651,8 @@
  },
  "pr-06-007": {
   "razona": [
-   "Servicios (programa a medida), administrativo (Organismo Autónomo) y no sujeto a regulación armonizada, porque 135.000 no alcanza 140.000 (arts. 17, 25.1.a y 22.1.a)."
+   "Servicios (programa a medida), administrativo (Organismo Autónomo) y no sujeto a regulación armonizada, porque 135.000 no alcanza 140.000 (arts. 17, 25.1.a y 22.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios."
@@ -652,7 +668,8 @@
  },
  "pr-07-004": {
   "razona": [
-   "Servicios (aplicación a medida), administrativo (Entidad Gestora) y sujeto a regulación armonizada, porque 165.000 supera 140.000 (arts. 17, 25.1.a y 22.1.a)."
+   "Servicios (aplicación a medida), administrativo (Entidad Gestora) y sujeto a regulación armonizada, porque 165.000 supera 140.000 (arts. 17, 25.1.a y 22.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios."
@@ -660,7 +677,8 @@
  },
  "pr-07-009": {
   "razona": [
-   "Servicios, administrativo (Junta de Andalucía) y no sujeto a regulación armonizada, porque 180.000 no alcanza 216.000 (arts. 17, 25.1.a y 22.1.b)."
+   "Servicios, administrativo (Junta de Andalucía) y no sujeto a regulación armonizada, porque 180.000 no alcanza 216.000 (arts. 17, 25.1.a y 22.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Servicios: prestación de hacer con resultado distinto de obra o suministro, incluso si el contratista pone medios materiales. Nunca puede implicar autoridad inherente a los poderes públicos. El software a medida es servicios."
@@ -668,7 +686,8 @@
  },
  "pr-09-001": {
   "razona": [
-   "Correcta. Un ayuntamiento es Administración Pública y el suministro que celebra es administrativo (art. 25.1.a)."
+   "Correcta. Un ayuntamiento es Administración Pública y el suministro que celebra es administrativo (art. 25.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -676,7 +695,8 @@
  },
  "pr-09-002": {
   "razona": [
-   "Correcta. Los contratos de un poder adjudicador que no es Administración Pública son privados (art. 26.1.b)."
+   "Correcta. Los contratos de un poder adjudicador que no es Administración Pública son privados (art. 26.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad."
@@ -684,7 +704,8 @@
  },
  "pr-09-003": {
   "razona": [
-   "Correcta. Un ayuntamiento es Administración Pública y su contrato de suministro es administrativo (art. 25.1.a)."
+   "Correcta. Un ayuntamiento es Administración Pública y su contrato de suministro es administrativo (art. 25.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -692,7 +713,8 @@
  },
  "pr-09-004": {
   "razona": [
-   "Correcta. Las universidades públicas son Administración Pública (art. 3.2.a) y la concesión de obras que celebran es administrativa (art. 25.1.a)."
+   "Correcta. Las universidades públicas son Administración Pública (art. 3.2.a) y la concesión de obras que celebran es administrativa (art. 25.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad."
@@ -700,7 +722,8 @@
  },
  "pr-09-005": {
   "razona": [
-   "Correcta. Si la sociedad es poder adjudicador sin ser Administración Pública, sus contratos son privados (art. 26.1.b)."
+   "Correcta. Si la sociedad es poder adjudicador sin ser Administración Pública, sus contratos son privados (art. 26.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad."
@@ -708,7 +731,8 @@
  },
  "pr-10-001": {
   "razona": [
-   "Correcta. Si es poder adjudicador sin ser Administración Pública, su contrato es privado (art. 26.1.b)."
+   "Correcta. Si es poder adjudicador sin ser Administración Pública, su contrato es privado (art. 26.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad."
@@ -716,7 +740,8 @@
  },
  "pr-10-002": {
   "razona": [
-   "Correcta. El INSS es una entidad gestora de la Seguridad Social, Administración Pública (art. 3.2.a), y su concesión de obras es administrativa."
+   "Correcta. El INSS es una entidad gestora de la Seguridad Social, Administración Pública (art. 3.2.a), y su concesión de obras es administrativa.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad."
@@ -724,7 +749,8 @@
  },
  "pr-10-003": {
   "razona": [
-   "Correcta. Un ayuntamiento es Administración Pública y su contrato de servicios es administrativo (art. 25.1.a)."
+   "Correcta. Un ayuntamiento es Administración Pública y su contrato de servicios es administrativo (art. 25.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -732,7 +758,8 @@
  },
  "pr-10-004": {
   "razona": [
-   "Correcta. Las autoridades administrativas independientes son Administración Pública (art. 3.1.c y 3.2.a) y su contrato de servicios es administrativo."
+   "Correcta. Las autoridades administrativas independientes son Administración Pública (art. 3.1.c y 3.2.a) y su contrato de servicios es administrativo.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad."
@@ -740,7 +767,8 @@
  },
  "pr-10-005": {
   "razona": [
-   "Correcta. Los organismos autónomos son Administración Pública (art. 3.2.a) y su contrato de servicios es administrativo."
+   "Correcta. Los organismos autónomos son Administración Pública (art. 3.2.a) y su contrato de servicios es administrativo.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad."
@@ -764,7 +792,8 @@
  },
  "pr-12-014": {
   "razona": [
-   "Es el que NO. Los servicios sociales del Anexo IV tienen umbral de 750.000 euros y 250.000 no lo alcanza (art. 22.1.c)."
+   "Es el que NO. Los servicios sociales del Anexo IV tienen umbral de 750.000 euros y 250.000 no lo alcanza (art. 22.1.c).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -772,7 +801,8 @@
  },
  "pr-12-015": {
   "razona": [
-   "Una Mutua tiene umbral de 216.000 en servicios y 218.000 lo supera (art. 22.1.b)."
+   "Una Mutua tiene umbral de 216.000 en servicios y 218.000 lo supera (art. 22.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -820,7 +850,8 @@
  },
  "pr-13-011": {
   "razona": [
-   "Correcta: la entidad gestora es Administración Pública y la mutua es poder adjudicador, ambas dentro del art. 44.1. La sociedad mercantil estatal no lo es salvo que cumpla el art. 3.3.d."
+   "Correcta: la entidad gestora es Administración Pública y la mutua es poder adjudicador, ambas dentro del art. 44.1. La sociedad mercantil estatal no lo es salvo que cumpla el art. 3.3.d.",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -828,7 +859,8 @@
  },
  "pr-13-012": {
   "razona": [
-   "Correcta: un contrato de servicios de 120.000 € supera los 100.000 € del art. 44.1.a."
+   "Correcta: un contrato de servicios de 120.000 € supera los 100.000 € del art. 44.1.a.",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -837,7 +869,8 @@
  "pr-13-013": {
   "razona": [
    "Correcta: la propuesta de adjudicación es un acto de trámite que no decide por sí mismo. Sus defectos se alegan al recurrir la adjudicación (art. 44.3).",
-   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen."
+   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -845,7 +878,8 @@
  },
  "pr-13-014": {
   "razona": [
-   "Correcta: la fundación pública es poder adjudicador (art. 3.3.b), el suministro supera 100.000 € y los pliegos son recurribles (art. 44.2.a)."
+   "Correcta: la fundación pública es poder adjudicador (art. 3.3.b), el suministro supera 100.000 € y los pliegos son recurribles (art. 44.2.a).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -853,7 +887,8 @@
  },
  "pr-13-015": {
   "razona": [
-   "Correcta: no cabe recurso especial en emergencia (art. 44.4), así que se aplica la Ley 39/2015 (art. 44.6). La resolución de un ministro agota la vía y admite reposición potestativa."
+   "Correcta: no cabe recurso especial en emergencia (art. 44.4), así que se aplica la Ley 39/2015 (art. 44.6). La resolución de un ministro agota la vía y admite reposición potestativa.",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -862,7 +897,8 @@
  "pr-13-016": {
   "razona": [
    "Es la incorrecta: el art. 44.4 excluye el recurso en la emergencia, no en la urgencia.",
-   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen."
+   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -934,7 +970,8 @@
  },
  "pr-14-010": {
   "razona": [
-   "Correcta: no llega a 140.000 € (no armonizado), pero supera los 100.000 € del art. 44.1.a (recurrible)."
+   "Correcta: no llega a 140.000 € (no armonizado), pero supera los 100.000 € del art. 44.1.a (recurrible).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -950,7 +987,8 @@
  },
  "pr-14-019": {
   "razona": [
-   "Correcta: no cabe recurso especial por el valor del contrato y se aplican los recursos ordinarios de la Ley 39/2015 (art. 44.6)."
+   "Correcta: no cabe recurso especial por el valor del contrato y se aplican los recursos ordinarios de la Ley 39/2015 (art. 44.6).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -958,7 +996,8 @@
  },
  "pr-14-020": {
   "razona": [
-   "Correcta: obras, concesión de obras y concesión de servicios están sujetas a regulación armonizada desde 5.404.000 € (art. 20.1)."
+   "Correcta: obras, concesión de obras y concesión de servicios están sujetas a regulación armonizada desde 5.404.000 € (art. 20.1).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -998,7 +1037,8 @@
  },
  "pr-19-002": {
   "razona": [
-   "Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 190.000 € = 5.700 €. No se calcula sobre el valor estimado ni la oferta."
+   "Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 190.000 € = 5.700 €. No se calcula sobre el valor estimado ni la oferta.",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1030,7 +1070,8 @@
  },
  "pr-20-001": {
   "razona": [
-   "Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 400.000 € = 12.000 €."
+   "Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 400.000 € = 12.000 €.",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1062,7 +1103,8 @@
  },
  "pr-20-005": {
   "razona": [
-   "Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 150.000 € = 4.500 €."
+   "Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 150.000 € = 4.500 €.",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1136,7 +1178,8 @@
  },
  "pr-21-025": {
   "razona": [
-   "Correcta: solo excepcionalmente, por motivos de interés público debidamente justificados (art. 106.1)."
+   "Correcta: solo excepcionalmente, por motivos de interés público debidamente justificados (art. 106.1).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1144,7 +1187,8 @@
  },
  "pr-21-026": {
   "razona": [
-   "Correcta: responde del mantenimiento de las ofertas hasta la perfección del contrato (art. 106.1)."
+   "Correcta: responde del mantenimiento de las ofertas hasta la perfección del contrato (art. 106.1).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1152,7 +1196,8 @@
  },
  "pr-21-027": {
   "razona": [
-   "Correcta: el límite es el 3 % del PBL sin IVA (art. 106.2): 3 % de 50.000 € = 1.500 €, como máximo."
+   "Correcta: el límite es el 3 % del PBL sin IVA (art. 106.2): 3 % de 50.000 € = 1.500 €, como máximo.",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1160,7 +1205,8 @@
  },
  "pr-21-028": {
   "razona": [
-   "Correcta: solo cuenta el importe de los lotes a los que ofertas (art. 106.2): 100.000 + 10.000 = 110.000 €, y 3 % = 3.300 €."
+   "Correcta: solo cuenta el importe de los lotes a los que ofertas (art. 106.2): 100.000 + 10.000 = 110.000 €, y 3 % = 3.300 €.",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1168,7 +1214,8 @@
  },
  "pr-21-029": {
   "razona": [
-   "Correcta: provisional 3 % de 100.000 € = 3.000 €; definitiva 5 % de 80.000 € = 4.000 €. Puede aplicar la provisional y completar con 1.000 € (art. 106.4)."
+   "Correcta: provisional 3 % de 100.000 € = 3.000 €; definitiva 5 % de 80.000 € = 4.000 €. Puede aplicar la provisional y completar con 1.000 € (art. 106.4).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1185,7 +1232,8 @@
  },
  "pr-21-032": {
   "razona": [
-   "Correcta: se extingue automáticamente y se devuelve inmediatamente después de la perfección del contrato (art. 106.4)."
+   "Correcta: se extingue automáticamente y se devuelve inmediatamente después de la perfección del contrato (art. 106.4).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1209,7 +1257,8 @@
  },
  "pr-22-002": {
   "razona": [
-   "Correcta: el umbral de las obras es 5.404.000 € (art. 20.1) y 4.000.000 € no lo alcanza."
+   "Correcta: el umbral de las obras es 5.404.000 € (art. 20.1) y 4.000.000 € no lo alcanza.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -1217,7 +1266,8 @@
  },
  "pr-22-004": {
   "razona": [
-   "Correcta: INAEM es AP y el contrato supera 3.000.000 €, así que cabe recurso especial en quince días hábiles."
+   "Correcta: INAEM es AP y el contrato supera 3.000.000 €, así que cabe recurso especial en quince días hábiles.",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1241,7 +1291,8 @@
  },
  "pr-22-010": {
   "razona": [
-   "Correcta: valor estimado de 200.000 € (100.000 + 100.000 de prórroga), inferior a los 216.000 € de las entidades distintas de la AGE y sus organismos (art. 22.1.b)."
+   "Correcta: valor estimado de 200.000 € (100.000 + 100.000 de prórroga), inferior a los 216.000 € de las entidades distintas de la AGE y sus organismos (art. 22.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -1249,7 +1300,8 @@
  },
  "pr-22-012": {
   "razona": [
-   "Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 100.000 € = 3.000 €."
+   "Correcta: 3 % del PBL sin IVA (art. 106.2): 3 % de 100.000 € = 3.000 €.",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1257,7 +1309,8 @@
  },
  "pr-22-013": {
   "razona": [
-   "Correcta: el contrato de seguro de caución es una forma de garantía (art. 108.1)."
+   "Correcta: el contrato de seguro de caución es una forma de garantía (art. 108.1).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1265,7 +1318,8 @@
  },
  "pr-22-014": {
   "razona": [
-   "Correcta: la provisional responde del mantenimiento de las ofertas hasta la perfección del contrato (art. 106.1)."
+   "Correcta: la provisional responde del mantenimiento de las ofertas hasta la perfección del contrato (art. 106.1).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1273,7 +1327,8 @@
  },
  "pr-22-015": {
   "razona": [
-   "Correcta: es recurrible y, al ser un ente del sector público estatal, lo resuelve el TACRC (art. 45.1)."
+   "Correcta: es recurrible y, al ser un ente del sector público estatal, lo resuelve el TACRC (art. 45.1).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1345,7 +1400,8 @@
  },
  "pr-22-029": {
   "razona": [
-   "Correcta: la memoria justificativa no figura entre los actos del art. 44.2."
+   "Correcta: la memoria justificativa no figura entre los actos del art. 44.2.",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1385,7 +1441,8 @@
  },
  "pr-23-007": {
   "razona": [
-   "Correcta: la redacción de un proyecto es un servicio y 18.000 € supera el límite de 15.000 €."
+   "Correcta: la redacción de un proyecto es un servicio y 18.000 € supera el límite de 15.000 €.",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -1393,7 +1450,8 @@
  },
  "pr-23-008": {
   "razona": [
-   "Correcta: es una obra y 18.000 € es inferior a 40.000 € (art. 118.1)."
+   "Correcta: es una obra y 18.000 € es inferior a 40.000 € (art. 118.1).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -1401,7 +1459,8 @@
  },
  "pr-23-009": {
   "razona": [
-   "Correcta: el informe de la oficina de supervisión solo hace falta si la obra afecta a estabilidad, seguridad o estanqueidad (art. 118.4)."
+   "Correcta: el informe de la oficina de supervisión solo hace falta si la obra afecta a estabilidad, seguridad o estanqueidad (art. 118.4).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -1425,7 +1484,8 @@
  },
  "pr-24-001": {
   "razona": [
-   "Correcta: para las entidades distintas de la AGE el umbral es igual o superior a 216.000 € (art. 22.1.b)."
+   "Correcta: para las entidades distintas de la AGE el umbral es igual o superior a 216.000 € (art. 22.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -1531,7 +1591,8 @@
  },
  "pr-24-021": {
   "razona": [
-   "Correcta: el umbral de las concesiones de servicios es 5.404.000 € (art. 20.1)."
+   "Correcta: el umbral de las concesiones de servicios es 5.404.000 € (art. 20.1).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -1539,7 +1600,8 @@
  },
  "pr-24-022": {
   "razona": [
-   "Correcta: suministros y servicios son recurribles si el valor estimado supera 100.000 € (art. 44.1.a)."
+   "Correcta: suministros y servicios son recurribles si el valor estimado supera 100.000 € (art. 44.1.a).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1547,7 +1609,8 @@
  },
  "pr-25-001": {
   "razona": [
-   "Correcta: servicios de una Administración Pública son contrato administrativo (art. 25.1.a)."
+   "Correcta: servicios de una Administración Pública son contrato administrativo (art. 25.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Contratos privados de la Administración: espectáculos y creación artística, y suscripción a revistas, publicaciones periódicas y bases de datos. Lo que compras para leer o para ver es privado."
@@ -1571,7 +1634,8 @@
  },
  "pr-25-007": {
   "razona": [
-   "Correcta: el anuncio de licitación es recurrible en especial (el contrato supera 100.000 € de valor estimado), y contra él no caben recursos ordinarios (art. 44.5)."
+   "Correcta: el anuncio de licitación es recurrible en especial (el contrato supera 100.000 € de valor estimado), y contra él no caben recursos ordinarios (art. 44.5).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1587,7 +1651,8 @@
  },
  "pr-25-009": {
   "razona": [
-   "Correcta: si el acto recurrido es la adjudicación, queda suspendida la tramitación (art. 53)."
+   "Correcta: si el acto recurrido es la adjudicación, queda suspendida la tramitación (art. 53).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1643,7 +1708,8 @@
  },
  "pr-25-018": {
   "razona": [
-   "Correcta: en obras es menor el contrato de valor estimado inferior a 40.000 €, es decir, hasta 39.999,99 €."
+   "Correcta: en obras es menor el contrato de valor estimado inferior a 40.000 €, es decir, hasta 39.999,99 €.",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -1683,7 +1749,8 @@
  },
  "pr-26-003": {
   "razona": [
-   "Correcta: es un servicio menor (inferior a 15.000 €) y se adjudica directamente (art. 131.3)."
+   "Correcta: es un servicio menor (inferior a 15.000 €) y se adjudica directamente (art. 131.3).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Lo ordinario es abierto o restringido con calidad-precio. Los menores se adjudican directamente. Negociado y diálogo son la excepción."
@@ -1747,7 +1814,8 @@
  },
  "pr-27-003": {
   "razona": [
-   "Correcta: los pliegos son actos recurribles (art. 44.2.a)."
+   "Correcta: los pliegos son actos recurribles (art. 44.2.a).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1755,7 +1823,8 @@
  },
  "pr-27-006": {
   "razona": [
-   "Correcta: las entidades gestoras de la Seguridad Social tienen el umbral reducido de 140.000 euros en suministros (art. 21.1.a)."
+   "Correcta: las entidades gestoras de la Seguridad Social tienen el umbral reducido de 140.000 euros en suministros (art. 21.1.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -1763,7 +1832,8 @@
  },
  "pr-27-007": {
   "razona": [
-   "Correcta: los suministros y servicios con valor estimado superior a 100.000 euros admiten recurso especial (art. 44.1.a)."
+   "Correcta: los suministros y servicios con valor estimado superior a 100.000 euros admiten recurso especial (art. 44.1.a).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1787,7 +1857,8 @@
  },
  "pr-27-013": {
   "razona": [
-   "Correcta: la interposición del recurso especial es potestativa y gratuita, nunca preceptiva (art. 44.7)."
+   "Correcta: la interposición del recurso especial es potestativa y gratuita, nunca preceptiva (art. 44.7).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1836,7 +1907,8 @@
  },
  "pr-27-024": {
   "razona": [
-   "Correcta: las concesiones de obras o servicios con valor estimado superior a tres millones de euros admiten recurso especial (art. 44.1.c)."
+   "Correcta: las concesiones de obras o servicios con valor estimado superior a tres millones de euros admiten recurso especial (art. 44.1.c).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1860,7 +1932,8 @@
  },
  "pr-27-028": {
   "razona": [
-   "Correcta: son menores los suministros de valor estimado inferior a 15.000 euros (art. 118.1)."
+   "Correcta: son menores los suministros de valor estimado inferior a 15.000 euros (art. 118.1).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -1868,7 +1941,8 @@
  },
  "pr-28-002": {
   "razona": [
-   "Correcta: no es armonizado porque su valor estimado (3.300.000 euros) es inferior a 5.404.000 (art. 20.1)."
+   "Correcta: no es armonizado porque su valor estimado (3.300.000 euros) es inferior a 5.404.000 (art. 20.1).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -1900,7 +1974,8 @@
  },
  "pr-28-007": {
   "razona": [
-   "Correcta: el máximo es el 3 % del presupuesto base de licitación sin IVA: 90.000 euros (art. 106.2)."
+   "Correcta: el máximo es el 3 % del presupuesto base de licitación sin IVA: 90.000 euros (art. 106.2).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1908,7 +1983,8 @@
  },
  "pr-28-008": {
   "razona": [
-   "Correcta: el adjudicatario puede aplicar la garantía provisional a la definitiva o constituir una nueva (art. 106.4)."
+   "Correcta: el adjudicatario puede aplicar la garantía provisional a la definitiva o constituir una nueva (art. 106.4).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -1924,7 +2000,8 @@
  },
  "pr-28-014": {
   "razona": [
-   "Correcta: es una obra de más de tres millones y la admisión o exclusión de licitadores es recurrible (art. 44)."
+   "Correcta: es una obra de más de tres millones y la admisión o exclusión de licitadores es recurrible (art. 44).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -1956,7 +2033,8 @@
  },
  "pr-30-001": {
   "razona": [
-   "Correcta: servicios de la AGE con 150.000 euros superan los 140.000, son armonizados y el plazo es de 35 días (art. 156.2)."
+   "Correcta: servicios de la AGE con 150.000 euros superan los 140.000, son armonizados y el plazo es de 35 días (art. 156.2).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -1964,7 +2042,8 @@
  },
  "pr-30-002": {
   "razona": [
-   "Correcta: no es armonizado (menos de 5.404.000 euros) y las obras de las Administraciones Públicas tienen un mínimo de veintiséis días (art. 156.6)."
+   "Correcta: no es armonizado (menos de 5.404.000 euros) y las obras de las Administraciones Públicas tienen un mínimo de veintiséis días (art. 156.6).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -1972,7 +2051,8 @@
  },
  "pr-30-005": {
   "razona": [
-   "Correcta: no es armonizado y lo licita una entidad local, por lo que el mínimo es de quince días (art. 156.6)."
+   "Correcta: no es armonizado y lo licita una entidad local, por lo que el mínimo es de quince días (art. 156.6).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -1980,7 +2060,8 @@
  },
  "pr-30-007": {
   "razona": [
-   "Correcta: es armonizado (180.000 euros supera 140.000), así que son 35 días menos cinco por presentación electrónica: treinta (art. 156.3.c)."
+   "Correcta: es armonizado (180.000 euros supera 140.000), así que son 35 días menos cinco por presentación electrónica: treinta (art. 156.3.c).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -2004,7 +2085,8 @@
  },
  "pr-31-002": {
   "razona": [
-   "Correcta: obra armonizada con anuncio previo de información: el plazo baja a quince días (art. 156.3.a)."
+   "Correcta: obra armonizada con anuncio previo de información: el plazo baja a quince días (art. 156.3.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -2012,7 +2094,8 @@
  },
  "pr-31-003": {
   "razona": [
-   "Correcta: no es armonizado, y se toma el mínimo de quince días de los contratos no armonizados."
+   "Correcta: no es armonizado, y se toma el mínimo de quince días de los contratos no armonizados.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -2020,7 +2103,8 @@
  },
  "pr-31-005": {
   "razona": [
-   "Correcta: servicio de la AGE con 180.000 euros, armonizado: treinta y cinco días (art. 156.2)."
+   "Correcta: servicio de la AGE con 180.000 euros, armonizado: treinta y cinco días (art. 156.2).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -2028,7 +2112,8 @@
  },
  "pr-31-006": {
   "razona": [
-   "Correcta: no es armonizado y es una obra de una Administración Pública, así que el mínimo es de veintiséis días (art. 156.6)."
+   "Correcta: no es armonizado y es una obra de una Administración Pública, así que el mínimo es de veintiséis días (art. 156.6).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -2036,7 +2121,8 @@
  },
  "pr-31-007": {
   "razona": [
-   "Correcta: con urgencia, el servicio armonizado tiene un mínimo de quince días (art. 156.3.b)."
+   "Correcta: con urgencia, el servicio armonizado tiene un mínimo de quince días (art. 156.3.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -2052,7 +2138,8 @@
  },
  "pr-33-001": {
   "razona": [
-   "Correcta: no es armonizado y la urgencia reduce a la mitad los quince días: ocho (art. 119.2.b)."
+   "Correcta: no es armonizado y la urgencia reduce a la mitad los quince días: ocho (art. 119.2.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -2060,7 +2147,8 @@
  },
  "pr-33-004": {
   "razona": [
-   "Correcta: no es armonizado (180.000 euros no llega a 216.000) y la urgencia reduce a ocho los quince días naturales (art. 119.2.b)."
+   "Correcta: no es armonizado (180.000 euros no llega a 216.000) y la urgencia reduce a ocho los quince días naturales (art. 119.2.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -2068,7 +2156,8 @@
  },
  "pr-33-008": {
   "razona": [
-   "Correcta: obra no armonizada de una Administración Pública: mínimo de veintiséis días (art. 156.6)."
+   "Correcta: obra no armonizada de una Administración Pública: mínimo de veintiséis días (art. 156.6).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -2076,7 +2165,8 @@
  },
  "pr-33-009": {
   "razona": [
-   "Correcta: servicio armonizado (200.000 euros) con anuncio previo: el plazo se reduce a quince días (art. 156.3.a)."
+   "Correcta: servicio armonizado (200.000 euros) con anuncio previo: el plazo se reduce a quince días (art. 156.3.a).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -2084,7 +2174,8 @@
  },
  "pr-33-010": {
   "razona": [
-   "Correcta: no es armonizada (5.400.000 euros es inferior a 5.404.000) y la urgencia reduce a la mitad los veintiséis días: trece (art. 119.2.b)."
+   "Correcta: no es armonizada (5.400.000 euros es inferior a 5.404.000) y la urgencia reduce a la mitad los veintiséis días: trece (art. 119.2.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -2092,7 +2183,8 @@
  },
  "pr-34-002": {
   "razona": [
-   "Correcta: los servicios deben tener un valor estimado inferior a 140.000 euros, con juicio de valor hasta el 25 % (art. 159.1)."
+   "Correcta: los servicios deben tener un valor estimado inferior a 140.000 euros, con juicio de valor hasta el 25 % (art. 159.1).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -2100,7 +2192,8 @@
  },
  "pr-34-006": {
   "razona": [
-   "Correcta: servicio no intelectual: valor inferior a 140.000 euros y juicio de valor hasta el 25 % (art. 159.1)."
+   "Correcta: servicio no intelectual: valor inferior a 140.000 euros y juicio de valor hasta el 25 % (art. 159.1).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -2108,7 +2201,8 @@
  },
  "pr-35-002": {
   "razona": [
-   "Correcta: solo en el abierto ordinario cabe, excepcionalmente, exigir garantía provisional (art. 106.1)."
+   "Correcta: solo en el abierto ordinario cabe, excepcionalmente, exigir garantía provisional (art. 106.1).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -2116,7 +2210,8 @@
  },
  "pr-36-002": {
   "razona": [
-   "Correcta: suministro armonizado (280.000 euros): 35 días menos 5 por medios electrónicos son treinta (art. 156.3.c)."
+   "Correcta: suministro armonizado (280.000 euros): 35 días menos 5 por medios electrónicos son treinta (art. 156.3.c).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -2124,7 +2219,8 @@
  },
  "pr-36-003": {
   "razona": [
-   "Correcta: no es armonizado (3.500.000 euros) y la urgencia reduce a la mitad los veintiséis días de las obras: trece (art. 119.2.b)."
+   "Correcta: no es armonizado (3.500.000 euros) y la urgencia reduce a la mitad los veintiséis días de las obras: trece (art. 119.2.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -2132,7 +2228,8 @@
  },
  "pr-38-001": {
   "razona": [
-   "Correcta: el valor estimado es 5.000.000 más el 20 % de modificaciones, 6.000.000 de euros, que supera 5.404.000. Al ser armonizado y de un organismo autónomo estatal, se publica en perfil, BOE y DOUE."
+   "Correcta: el valor estimado es 5.000.000 más el 20 % de modificaciones, 6.000.000 de euros, que supera 5.404.000. Al ser armonizado y de un organismo autónomo estatal, se publica en perfil, BOE y DOUE.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos."
@@ -2140,7 +2237,8 @@
  },
  "pr-38-020": {
   "razona": [
-   "Correcta: el valor estimado es inferior a 15.000 euros, pero el contrato tiene prórroga y los menores no pueden prorrogarse (art. 29.8)."
+   "Correcta: el valor estimado es inferior a 15.000 euros, pero el contrato tiene prórroga y los menores no pueden prorrogarse (art. 29.8).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca."
@@ -2148,7 +2246,8 @@
  },
  "pr-39-002": {
   "razona": [
-   "Correcta: 16.457 euros con IVA son unos 13.600 euros sin IVA, y el valor estimado se calcula sin IVA. Es inferior a 15.000, así que cabe el contrato menor."
+   "Correcta: 16.457 euros con IVA son unos 13.600 euros sin IVA, y el valor estimado se calcula sin IVA. Es inferior a 15.000, así que cabe el contrato menor.",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos."
@@ -2156,7 +2255,8 @@
  },
  "pr-39-003": {
   "razona": [
-   "Correcta: servicio de menos de 60.000 euros con criterios todos de fórmulas (precio y plazo de respuesta): supersimplificado (art. 159.6)."
+   "Correcta: servicio de menos de 60.000 euros con criterios todos de fórmulas (precio y plazo de respuesta): supersimplificado (art. 159.6).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca."
@@ -2164,7 +2264,8 @@
  },
  "pr-39-005": {
   "razona": [
-   "Correcta: con un 35 % de juicio de valor no cabe ninguna modalidad simplificada, y queda el abierto ordinario (art. 159.1.b)."
+   "Correcta: con un 35 % de juicio de valor no cabe ninguna modalidad simplificada, y queda el abierto ordinario (art. 159.1.b).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2172,7 +2273,8 @@
  },
  "pr-40-001": {
   "razona": [
-   "Correcta: obras de menos de 40.000 euros y duración de dos meses: contrato menor (art. 118.1)."
+   "Correcta: obras de menos de 40.000 euros y duración de dos meses: contrato menor (art. 118.1).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2180,7 +2282,8 @@
  },
  "pr-40-003": {
   "razona": [
-   "Correcta: servicio de menos de 60.000 euros y sin juicio de valor: supersimplificado (art. 159.6)."
+   "Correcta: servicio de menos de 60.000 euros y sin juicio de valor: supersimplificado (art. 159.6).",
+   "Cifra justa: aquí manda «inferior» en suministros y servicios, así que 140.000 justos NO entra en el simplificado (ya es SARA). En obras es «igual o inferior» a 2.000.000, y ahí el 2.000.000 justo SÍ entra. En el supersimplificado, 60.000 (y 80.000 en obras) justos NO entran."
   ],
   "truco": [
    "Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca."
@@ -2188,7 +2291,8 @@
  },
  "pr-40-005": {
   "razona": [
-   "Correcta: con 140.000 euros de valor estimado el contrato es armonizado para la AGE, así que solo procede el abierto ordinario."
+   "Correcta: con 140.000 euros de valor estimado el contrato es armonizado para la AGE, así que solo procede el abierto ordinario.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "El presupuesto base de licitación lleva IVA y no prórrogas; el valor estimado no lleva IVA y suma opciones, prórrogas, primas y modificaciones previstas. El valor estimado es el techo total sin impuestos."
@@ -2204,7 +2308,8 @@
  },
  "pr-42-001": {
   "razona": [
-   "Correcta: servicio de 14.875 euros, inferior a 15.000: contrato menor (art. 118.1)."
+   "Correcta: servicio de 14.875 euros, inferior a 15.000: contrato menor (art. 118.1).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2212,7 +2317,8 @@
  },
  "pr-42-004": {
   "razona": [
-   "Correcta: obras de hasta 2.000.000 de euros con precio único: simplificado (art. 159.1)."
+   "Correcta: obras de hasta 2.000.000 de euros con precio único: simplificado (art. 159.1).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2220,7 +2326,8 @@
  },
  "pr-42-006": {
   "razona": [
-   "Correcta: con un 10 % de juicio de valor y menos de 140.000 euros, cabe el simplificado (art. 159.1)."
+   "Correcta: con un 10 % de juicio de valor y menos de 140.000 euros, cabe el simplificado (art. 159.1).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2520,7 +2627,8 @@
  },
  "pr-53-003": {
   "razona": [
-   "Correcta: la exclusión es recurrible por recurso especial, en quince días hábiles (arts. 44.2.b y 50.1)."
+   "Correcta: la exclusión es recurrible por recurso especial, en quince días hábiles (arts. 44.2.b y 50.1).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -2544,7 +2652,8 @@
  },
  "pr-53-018": {
   "razona": [
-   "Correcta: contrato menor de servicios, valor estimado inferior a 15.000 euros, es decir, máximo 14.999,99 (art. 118)."
+   "Correcta: contrato menor de servicios, valor estimado inferior a 15.000 euros, es decir, máximo 14.999,99 (art. 118).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2592,7 +2701,8 @@
  },
  "pr-61-002": {
   "razona": [
-   "Correcta: no cabe recurso especial, así que se impugna por recurso de alzada en el plazo de un mes (art. 121 de la Ley 39/2015)."
+   "Correcta: no cabe recurso especial, así que se impugna por recurso de alzada en el plazo de un mes (art. 121 de la Ley 39/2015).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -2616,7 +2726,8 @@
  },
  "pr-61-018": {
   "razona": [
-   "Correcta: el valor estimado (116.900) supera 100.000 y la exclusión es acto de trámite recurrible; el plazo es de quince días hábiles (arts. 44 y 50)."
+   "Correcta: el valor estimado (116.900) supera 100.000 y la exclusión es acto de trámite recurrible; el plazo es de quince días hábiles (arts. 44 y 50).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -2624,7 +2735,8 @@
  },
  "pr-61-021": {
   "razona": [
-   "Correcta: en el procedimiento abierto simplificado no procede la garantía provisional (art. 159.4.b)."
+   "Correcta: en el procedimiento abierto simplificado no procede la garantía provisional (art. 159.4.b).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -2640,7 +2752,8 @@
  },
  "pr-61-025": {
   "razona": [
-   "Correcta: 17.980 con IVA son 14.859,50 sin IVA, menos de 15.000, y cumple los requisitos del art. 159.6 (menos de 60.000 y solo fórmulas); también cabe como contrato menor."
+   "Correcta: 17.980 con IVA son 14.859,50 sin IVA, menos de 15.000, y cumple los requisitos del art. 159.6 (menos de 60.000 y solo fórmulas); también cabe como contrato menor.",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2656,7 +2769,8 @@
  },
  "pr-61-028": {
   "razona": [
-   "Correcta: contrato menor de servicios es el de valor estimado inferior a 15.000 euros, es decir, 14.999,99 (art. 118.1)."
+   "Correcta: contrato menor de servicios es el de valor estimado inferior a 15.000 euros, es decir, 14.999,99 (art. 118.1).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2672,7 +2786,8 @@
  },
  "pr-61-030": {
   "razona": [
-   "Correcta: los servicios sociales y otros específicos del Anexo IV son armonizados si su valor estimado es igual o superior a 750.000 euros (art. 22.1.c)."
+   "Correcta: los servicios sociales y otros específicos del Anexo IV son armonizados si su valor estimado es igual o superior a 750.000 euros (art. 22.1.c).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -2778,7 +2893,8 @@
  },
  "pr-62-054": {
   "razona": [
-   "Correcta: un organismo autónomo es Administración Pública y por tanto poder adjudicador (art. 3.3.a), y con un valor estimado igual o superior a 12 millones necesita autorización del Consejo de Ministros (art. 324.1.a)."
+   "Correcta: un organismo autónomo es Administración Pública y por tanto poder adjudicador (art. 3.3.a), y con un valor estimado igual o superior a 12 millones necesita autorización del Consejo de Ministros (art. 324.1.a).",
+   "Cifra justa: la autorización del Consejo de Ministros es «igual o superior» a 12 millones, así que 12.000.000 justos SÍ entra."
   ],
   "truco": [
    "Truco del huevo: yema = Administración Pública, huevo entero = poder adjudicador, plato = sector público. Y PANAP = Poder Adjudicador No Administración Pública (fundaciones públicas, mutuas colaboradoras con la Seguridad Social). Pregúntate en qué capa del huevo está la entidad."
@@ -2914,7 +3030,8 @@
  },
  "pr-65-001": {
   "razona": [
-   "Correcta: es un contrato de obras y solo está sujeto a regulación armonizada si el valor estimado es igual o superior a 5.404.000 euros, y aquí son 225.000."
+   "Correcta: es un contrato de obras y solo está sujeto a regulación armonizada si el valor estimado es igual o superior a 5.404.000 euros, y aquí son 225.000.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."
@@ -2962,7 +3079,8 @@
  },
  "pr-65-013": {
   "razona": [
-   "Correcta: 17.600 euros es inferior a 40.000 y es posible el menor, añadiendo el presupuesto de las obras (art. 118.4)."
+   "Correcta: 17.600 euros es inferior a 40.000 y es posible el menor, añadiendo el presupuesto de las obras (art. 118.4).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2970,7 +3088,8 @@
  },
  "pr-65-014": {
   "razona": [
-   "Correcta: el informe del órgano de contratación que motive la necesidad y que no se altera el objeto para evitar los umbrales (art. 118.2)."
+   "Correcta: el informe del órgano de contratación que motive la necesidad y que no se altera el objeto para evitar los umbrales (art. 118.2).",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Menor = inferior a 40.000 en obras y a 15.000 en suministros y servicios, siempre sobre valor estimado sin IVA, con un año de duración y sin prórroga. Las concesiones nunca son menores."
@@ -2978,7 +3097,8 @@
  },
  "pr-65-019": {
   "razona": [
-   "Correcta: no cabe el menor por la duración, y el procedimiento ágil es el abierto simplificado, en su versión abreviada del art. 159.6 por el importe de 14.000 euros."
+   "Correcta: no cabe el menor por la duración, y el procedimiento ágil es el abierto simplificado, en su versión abreviada del art. 159.6 por el importe de 14.000 euros.",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Escalera de duraciones 5-10-25-40: suministro y servicios 5, concesión sanitaria 10, concesión de servicios 25, concesión con obra 40. Siempre con prórrogas incluidas. Menores: un año y sin prórroga. Prórroga tácita: nunca."
@@ -3002,7 +3122,8 @@
  },
  "pr-66-053": {
   "razona": [
-   "Correcta: la Consejería de la Junta de Andalucía no es AGE, así que el umbral de suministros es 216.000 euros (art. 21.1.b)."
+   "Correcta: la Consejería de la Junta de Andalucía no es AGE, así que el umbral de suministros es 216.000 euros (art. 21.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -3027,7 +3148,8 @@
  },
  "pr-66-065": {
   "razona": [
-   "Correcta: una comunidad autónoma no es AGE, así que su umbral de servicios es de 216.000 euros (art. 22.1.b)."
+   "Correcta: una comunidad autónoma no es AGE, así que su umbral de servicios es de 216.000 euros (art. 22.1.b).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada: pregunta quién contrata (AGE u otro) y qué contrato es, y con eso eliges la cifra: 140.000, 216.000, 750.000 o 5.404.000. Es «igual o superior»."
@@ -3035,7 +3157,8 @@
  },
  "pr-66-067": {
   "razona": [
-   "Correcta: un servicio de más de 100.000 euros es recurrible, y la tramitación de urgencia no lo impide (art. 44.1.a)."
+   "Correcta: un servicio de más de 100.000 euros es recurrible, y la tramitación de urgencia no lo impide (art. 44.1.a).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -3051,7 +3174,8 @@
  },
  "pr-67-006": {
   "razona": [
-   "Correcta: sin plazo propio, el máximo es de tres meses desde la entrada en el registro electrónico de la AGE (16 de septiembre), y vence el miércoles 16 de diciembre."
+   "Correcta: sin plazo propio, el máximo es de tres meses desde la entrada en el registro electrónico de la AGE (16 de septiembre), y vence el miércoles 16 de diciembre.",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Regulación armonizada en servicios y suministros: 140.000 si contrata la AGE (con sus organismos y la Seguridad Social), 216.000 para el resto, 750.000 para servicios sociales del anexo IV y 5.404.000 para obras y concesiones. Es «igual o superior»: la cifra exacta ya cuenta."
@@ -3068,7 +3192,8 @@
  "pr-67-015": {
   "razona": [
    "Correcta: no cabe recurso especial en obras por menos de 3 millones, así que procede un recurso ordinario, que no suspende por sí solo la ejecución (art. 44.6).",
-   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen."
+   "Te piden la opción falsa o la que NO cumple: marca la que rompe la regla, y comprueba que las otras tres sí la cumplen.",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -3092,7 +3217,8 @@
  },
  "pr-67-020": {
   "razona": [
-   "Correcta: es un servicio de más de 100.000 euros, así que el anuncio de licitación es recurrible en vía especial (art. 44.1.a y 44.2.a)."
+   "Correcta: es un servicio de más de 100.000 euros, así que el anuncio de licitación es recurrible en vía especial (art. 44.1.a y 44.2.a).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -3100,7 +3226,8 @@
  },
  "pr-68-014": {
   "razona": [
-   "Correcta: no puede ser superior al 3 % del presupuesto base de licitación, excluido el IVA (art. 106.2)."
+   "Correcta: no puede ser superior al 3 % del presupuesto base de licitación, excluido el IVA (art. 106.2).",
+   "Cifra justa: la provisional «no podrá ser superior» al 3 %, así que el 3 % exacto SÍ vale. La definitiva es exactamente el 5 %."
   ],
   "truco": [
    "Garantías 3-5-5: provisional máximo 3 % del PBL (excepcional), definitiva 5 % del precio final ofertado, complementaria hasta otro 5 %. Todo sin IVA."
@@ -3116,7 +3243,8 @@
  },
  "pr-68-025": {
   "razona": [
-   "Correcta: los pliegos de los contratos de servicios de valor estimado superior a cien mil euros son recurribles (arts. 44.1.a y 44.2.a)."
+   "Correcta: los pliegos de los contratos de servicios de valor estimado superior a cien mil euros son recurribles (arts. 44.1.a y 44.2.a).",
+   "Cifra justa: el recurso especial pide «superior a» 100.000 (suministros y servicios) o 3.000.000 (obras y concesiones), así que la cifra exacta NO entra. 100.000 justos no se puede recurrir."
   ],
   "truco": [
    "Recurso especial: tres llaves. ¿Poder adjudicador? ¿Llega la cifra (más de 100.000 en suministros y servicios, más de 3.000.000 en obras y concesiones)? ¿El acto es recurrible (anuncio, pliegos, admisión, exclusión, adjudicación, rescate; no informes previos ni emergencia)? Potestativo y gratuito."
@@ -3140,7 +3268,8 @@
  },
  "pr-69-003": {
   "razona": [
-   "Correcta: es un contrato de obras de 300.000 euros, inferior al umbral armonizado de 5.404.000 euros (art. 20)."
+   "Correcta: es un contrato de obras de 300.000 euros, inferior al umbral armonizado de 5.404.000 euros (art. 20).",
+   "Cifra justa: la regulación armonizada es «igual o superior», así que la cifra exacta SÍ entra. 140.000 justos ya es SARA, y lo mismo 216.000, 750.000 y 5.404.000. Truco: SARA empieza en la cifra."
   ],
   "truco": [
    "Obras y concesiones (de obras y de servicios): regulación armonizada desde 5.404.000. Es la cifra alta porque son los contratos grandes."

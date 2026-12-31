@@ -119,7 +119,8 @@
  "au-11-002": {
   "razona": [
    "Los contratos menores no necesitan PCAP: solo informe de necesidad, gasto y factura.",
-   "Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece."
+   "Ubica el hito en el que te preguntan: inicio del expediente, adjudicación, formalización o ejecución, y a qué régimen pertenece.",
+   "Cifra justa: contrato menor es «inferior» a 40.000 (obras) y a 15.000 (suministros y servicios), así que la cifra exacta NO entra. 15.000 justos ya no es menor."
   ],
   "truco": [
    "Expediente (art. 116): se inicia motivando la necesidad del contrato, no con el gasto ni con el pliego. En él se justifica la necesidad, el procedimiento, la clasificación, la solvencia, la no división en lotes y la insuficiencia de medios en servicios. La mesa de contratación no se justifica."
