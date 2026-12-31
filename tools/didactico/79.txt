@@ -1,0 +1,106 @@
+# Lote 79: órganos, capacidad, prohibiciones, solvencia, clasificación, PBL y procedimiento de responsabilidad (reescrito a mano)
+@au-06-020
+r: La representación de las entidades del sector público en materia contractual corresponde a los órganos de contratación, unipersonales o colegiados, con la facultad de celebrar contratos en su nombre.
+t: Representa quien contrata.
+@pr-13-022
+r: Se pide la INCORRECTA. No se exige que el titular unipersonal sea funcionario de carrera del subgrupo A1.
+t: Sin requisito de grupo.
+@pr-13-026
+r: Se pide lo que NO es requisito. No hace falta haber ejecutado antes prestaciones similares.
+r: Sí se exigen capacidad de obrar, ausencia de prohibiciones y solvencia o clasificación.
+t: Capacidad, sin prohibición, solvencia.
+@pr-13-030
+r: No puede adjudicarse el contrato de supervisión a quien resultó adjudicataria del contrato de instalación que se supervisa.
+t: No vigilar lo tuyo.
+@pr-13-033
+r: Se pide la INCORRECTA. La clasificación sustituye a la solvencia solo cuando es exigible por ley, no cuando el órgano lo considera adecuado.
+t: Clasificación: solo si la ley la exige.
+@pr-13-035
+r: La clasificación acordada por una Comunidad Autónoma tiene eficacia general frente a todos los órganos de contratación.
+t: Autonómica vale en toda España.
+@pr-14-018
+r: Los empresarios de la UE o del EEE no necesitan clasificación: basta acreditar solvencia. Un alemán puede.
+t: UE: solvencia, sin clasificación.
+@pr-21-002
+r: La ausencia de prohibiciones se prueba con testimonio judicial o certificación administrativa, según los casos.
+t: Judicial o administrativa.
+@pr-21-010
+r: Si tras la sucesión el nuevo ente no reúne la solvencia, se resuelve el contrato y se considera resolución por culpa del adjudicatario.
+t: Sin solvencia, culpa del contratista.
+@pr-27-019
+r: El límite máximo de gasto que el órgano puede comprometer, con IVA, es el presupuesto base de licitación.
+t: PBL: con IVA.
+@pr-28-003
+r: El presupuesto base incluye el IVA: 3.000.000 por 1,21 son 3.630.000.
+t: PBL = sin IVA por 1,21.
+@pr-28-017
+r: La clasificación tiene vigencia indefinida y eficacia general frente a todos los órganos de contratación.
+t: Indefinida y general.
+@pr-67-003
+r: El plazo mínimo de audiencia es de diez días hábiles desde el día siguiente a la notificación del 3 de noviembre: el décimo hábil es el martes 17.
+t: Diez hábiles, sin sábados ni domingos.
+@pr-67-004
+r: La competencia para acordar actuaciones complementarias no era del subdirector general, sino del Subsecretario.
+t: Competencia: más arriba.
+@pr-67-019
+r: El presupuesto base incluye el IVA: 130.000 por 1,21 son 157.300.
+t: PBL con IVA.
+@pr-67-022
+r: La reclamación de responsabilidad patrimonial prescribe al año de producirse el daño o de determinarse el alcance de las secuelas. Aquí no ha pasado un año desde las secuelas.
+t: Un año desde las secuelas.
+@pr-67-024
+r: El informe del servicio en un procedimiento de responsabilidad patrimonial es preceptivo y no vinculante, en un máximo de diez días.
+t: Preceptivo, no vinculante, diez días.
+@pr-67-025
+r: Resuelve el titular del Ministerio de Juventud e Infancia y el plazo máximo es de seis meses desde el 16 de marzo: 16 de septiembre.
+t: Seis meses, fecha a fecha.
+@pr-67-029
+r: Los estatutos del organismo autónomo se aprueban por real decreto del Consejo de Ministros.
+t: Estatutos del OOAA: real decreto.
+@pr-68-009
+r: En contratos con precios provisionales no cabe la revisión de precios.
+t: Provisional: sin revisión.
+@pr-68-026
+r: El precio incluye el IVA, que se indica en todo caso como partida independiente.
+t: IVA incluido y aparte.
+@pr-68-027
+r: Se pueden reservar lotes para Centros Especiales de Empleo o empresas de inserción.
+r: No se puede fraccionar para eludir publicidad ni dejar el objeto indeterminado.
+t: Reservar lotes, sí. Fraccionar para eludir, no.
+@pr-69-007
+r: En un contrato de obras, el responsable del contrato es el director facultativo.
+t: Obras: director facultativo.
+@pr-69-011
+r: Toda solicitud en el procedimiento administrativo incluye el medio electrónico o lugar físico en que desea notificaciones.
+t: Dónde notificar.
+@pr-69-015
+r: El plazo máximo en responsabilidad patrimonial es de seis meses desde la solicitud: del 16 de julio de 2024 al 16 de enero de 2025.
+t: Seis meses, fecha a fecha.
+@pr-69-016
+r: Si no se resuelve en plazo, el silencio es desestimatorio: se entiende contraria a la indemnización.
+t: Silencio: no.
+@vo-02-029
+r: Haber solicitado la declaración de concurso voluntario es prohibición de contratar.
+r: No lo es cualquier delito ni el volumen de negocio.
+t: Concurso solicitado: prohibición.
+@vo-02-030
+r: Estar incurso en un proceso judicial no es prohibición de contratar: solo lo es la condena firme.
+t: Proceso abierto no prohíbe.
+@vo-03-001
+r: La capacidad de obrar de una persona jurídica se acredita con la escritura o documento de constitución, estatutos o acta fundacional, inscritos en el registro público.
+t: Escritura inscrita.
+@vo-03-009
+r: Si no puede producirse la subrogación por falta de solvencia, se resuelve el contrato por culpa del adjudicatario.
+t: Resuelve, con culpa suya.
+@vo-09-011
+r: Los órganos de contratación pueden delegar o desconcentrar sus competencias.
+t: Delegar o desconcentrar.
+@vo-09-012
+r: El responsable del contrato puede ser persona física o jurídica, vinculada o ajena a la entidad contratante.
+t: Interno o externo.
+@vo-09-014
+r: La información sobre contratos menores se publica en el perfil al menos trimestralmente.
+t: Trimestral.
+@vo-09-015
+r: Pueden contratar con el sector público personas naturales o jurídicas, españolas o extranjeras.
+t: Españolas o extranjeras.
