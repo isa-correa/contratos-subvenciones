@@ -1,0 +1,135 @@
+# Lote 60: registros, clasificación, solvencia técnica y económica, arts. 63, 77, 87 a 96 (reescrito a mano)
+@au-07-014
+r: La inscripción en el ROLECSP acredita frente a todos los órganos, salvo prueba en contrario, la personalidad, la capacidad, la representación, las prohibiciones, la clasificación y la habilitación profesional, entre otros aspectos.
+r: Por eso no vale ninguna opción con «exclusivamente».
+t: ROLECSP: casi todo. Desconfía de «exclusivamente».
+@au-07-015
+r: El registro autonómico acredita las condiciones de aptitud frente a los órganos de contratación de las entidades locales de su territorio.
+r: Solo el estatal vale frente a todos.
+t: Registro estatal, para todos. Autonómico, para los suyos.
+@pr-13-024
+r: Se pide la INCORRECTA. El perfil se difunde exclusivamente por Internet, no «preferentemente».
+r: Sí es cierto que el acceso es libre, que permanece cinco años y que la forma de acceso consta en los pliegos.
+t: Perfil: exclusivamente Internet.
+@pr-13-025
+r: La formalización de encargos a medios propios se publica en el perfil cuando su importe supera 50.000, IVA excluido.
+r: Cifra justa: «superior a 50.000»: 50.000 justos NO se publica.
+t: Más de 50.000 sin IVA.
+@pr-13-034
+r: Se pide la INCORRECTA. En servicios no es indispensable la clasificación: es voluntaria para acreditar solvencia, aunque el valor sea de 750.000.
+r: Solo en obras de 500.000 o más es indispensable.
+t: Clasificación obligatoria: solo obras.
+@pr-14-011
+r: En un contrato de limpieza (servicios) no se puede exigir clasificación, pero el licitador puede acreditar la solvencia con ella.
+t: Servicios: clasificación voluntaria.
+@pr-15-001
+r: La solvencia técnica en obras se acredita con la relación de obras de los cinco últimos años, con certificados de buena ejecución.
+t: Obras: cinco años.
+@pr-15-002
+r: En suministros, la relación de suministros llega como máximo a los tres últimos años.
+t: Suministros: tres años.
+@pr-15-003
+r: En servicios, la indicación de medidas de gestión medioambiental es un medio de solvencia técnica.
+r: La relación de servicios es de tres años, no cinco, y el volumen de negocios es solvencia económica.
+t: Servicios: ambiente, personal, subcontratación, tres años de servicios.
+@pr-15-004
+r: En servicios, los títulos académicos y profesionales del empresario, directivos y responsable son un medio de solvencia técnica.
+r: El seguro es solvencia económica y la plantilla es de tres años, no cinco.
+t: Títulos: servicios y obras.
+@pr-15-005
+r: En obras, la solvencia económica puede acreditarse con el patrimonio neto al cierre del último ejercicio con cuentas aprobadas.
+t: Económica: dinero, patrimonio y seguros.
+@pr-16-001
+r: Obras de un edificio: relación de obras de los cinco últimos años.
+t: Obras, cinco años.
+@pr-16-002
+r: Para suministros, la descripción de instalaciones técnicas y medidas de calidad es un medio de solvencia técnica.
+r: La relación de suministros es de tres años.
+t: Suministros: producto, instalaciones y tres años.
+@pr-16-003
+r: En servicios, la indicación del personal técnico o unidades que participarán es un medio de solvencia técnica.
+t: Servicios: personal técnico.
+@pr-16-004
+r: En obras, la solvencia económica puede acreditarse con el volumen anual de negocios del mejor ejercicio de los tres últimos disponibles.
+r: El patrimonio neto es otro medio, y la relación de obras es solvencia técnica.
+t: Volumen de negocios: mejor ejercicio de tres.
+@pr-16-005
+r: En servicios de limpieza, el personal técnico que participa es medio de solvencia técnica.
+r: La plantilla es de tres años, no cinco.
+t: Servicios: personal.
+@pr-21-005
+r: Entre los medios de solvencia económica figura el seguro de responsabilidad civil por riesgos profesionales.
+r: Volumen de negocios es del mejor ejercicio de los tres últimos, y no de cinco. La plantilla es técnica.
+t: Seguro: económica.
+@pr-21-006
+r: Se pide lo que NO está entre los medios de obras. La indicación de la parte que se subcontrata es de servicios.
+t: Subcontratar: servicios.
+@pr-21-007
+r: En suministros, la descripción de instalaciones técnicas, medidas de calidad y medios de investigación es medio de solvencia técnica.
+t: Suministros: instalaciones y calidad.
+@pr-21-008
+r: En servicios, los títulos del responsable de la ejecución pueden usarse como solvencia si no se valoran como criterio de adjudicación.
+t: Títulos: solvencia si no puntúan.
+@pr-21-009
+r: La inscripción en el ROLECSP acredita las condiciones de aptitud del empresario, salvo prueba en contrario.
+r: No es requisito de admisión y no exige clasificación.
+t: ROLECSP acredita; no obliga.
+@pr-22-003
+r: Relación de obras ejecutadas en los cinco últimos años.
+t: Obras, cinco.
+@pr-22-011
+r: En servicios no se puede exigir clasificación, pero los licitadores pueden acreditar solvencia con ella.
+t: Servicios: clasificación voluntaria.
+@pr-22-026
+r: Solvencia económica: el patrimonio neto es un medio. Volumen de negocio: mejor ejercicio de los tres últimos, no cinco ni diez.
+t: Tres años de volumen.
+@pr-22-034
+r: Los encargos a medios propios se publican en el perfil si superan 50.000, IVA excluido.
+t: Más de 50.000, sin IVA.
+@pr-25-003
+r: Se pide lo que no hay que publicar. La justificación del procedimiento de adjudicación no figura entre lo que se publica en el perfil.
+r: Sí se publican la memoria justificativa, el informe de insuficiencia de medios y el anuncio.
+t: Se publica lo oficial; no justificaciones internas.
+@pr-25-005
+r: Se pide lo que NO es solvencia en servicios. Las muestras, descripciones y fotografías son de suministros.
+t: Muestras: suministros.
+@pr-28-013
+r: La clasificación no se exige a empresarios no españoles de Estados de la UE o del EEE. Basta que acrediten su solvencia por los medios del pliego.
+t: UE: exentos de clasificación, no de solvencia.
+@pr-28-018
+r: Se pide lo que NO se puede usar como solvencia técnica en obras. El seguro de responsabilidad civil es solvencia económica.
+t: Seguro: económica.
+@pr-53-017
+r: No hay que exigir clasificación porque el valor estimado es inferior a 500.000.
+r: Cifra justa: «igual o superior a 500.000»: con 500.000 justos sí.
+t: Clasificación: valor estimado, 500.000.
+@pr-67-005
+r: Se pide la INCORRECTA. En las actuaciones complementarias, el trámite de alegaciones es posterior a su realización, no previo.
+r: Las demás son ciertas: motivación, suspensión del plazo para resolver y no más de quince días.
+t: Actuaciones complementarias: motivadas, 15 días, suspenden el plazo.
+@vo-03-002
+r: La solvencia económica se acredita con el volumen anual de negocios del mejor ejercicio de los tres últimos disponibles.
+t: Tres últimos.
+@vo-03-003
+r: Se pide la FALSA. En obras, la relación de obras abarca cinco años, no tres.
+t: Obras, cinco.
+@vo-03-004
+r: Para suministros, la descripción de instalaciones técnicas y medidas de calidad es medio de solvencia técnica.
+r: Los suministros son de tres años, no cinco.
+t: Suministros: instalaciones, tres años.
+@vo-03-005
+r: Indicar la parte que se subcontrata es medio de solvencia técnica en servicios.
+r: Los servicios son de tres años y la plantilla también.
+t: Subcontratar: servicios.
+@vo-03-006
+r: Se pide lo que NO sirve en suministros. La declaración de plantilla es de servicios y obras.
+t: Plantilla: servicios y obras.
+@vo-03-007
+r: La inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público acredita frente a todos los órganos del sector público. La inscripción en un registro autonómico solo vale en su territorio.
+t: Registro estatal, para todos.
+@vo-03-008
+r: Se pide la INCORRECTA. La clasificación como contratista solo existe en obras.
+t: Clasificación: solo obras.
+@vo-09-013
+r: La información del perfil permanece accesible durante un periodo no inferior a cinco años.
+t: Cinco años como mínimo.

@@ -1,0 +1,331 @@
+{
+ "au-07-014": {
+  "razona": [
+   "La inscripción en el ROLECSP acredita frente a todos los órganos, salvo prueba en contrario, la personalidad, la capacidad, la representación, las prohibiciones, la clasificación y la habilitación profesional, entre otros aspectos.",
+   "Por eso no vale ninguna opción con «exclusivamente»."
+  ],
+  "truco": [
+   "ROLECSP: casi todo. Desconfía de «exclusivamente»."
+  ]
+ },
+ "au-07-015": {
+  "razona": [
+   "El registro autonómico acredita las condiciones de aptitud frente a los órganos de contratación de las entidades locales de su territorio.",
+   "Solo el estatal vale frente a todos."
+  ],
+  "truco": [
+   "Registro estatal, para todos. Autonómico, para los suyos."
+  ]
+ },
+ "pr-13-024": {
+  "razona": [
+   "Se pide la INCORRECTA. El perfil se difunde exclusivamente por Internet, no «preferentemente».",
+   "Sí es cierto que el acceso es libre, que permanece cinco años y que la forma de acceso consta en los pliegos."
+  ],
+  "truco": [
+   "Perfil: exclusivamente Internet."
+  ]
+ },
+ "pr-13-025": {
+  "razona": [
+   "La formalización de encargos a medios propios se publica en el perfil cuando su importe supera 50.000, IVA excluido.",
+   "Cifra justa: «superior a 50.000»: 50.000 justos NO se publica."
+  ],
+  "truco": [
+   "Más de 50.000 sin IVA."
+  ]
+ },
+ "pr-13-034": {
+  "razona": [
+   "Se pide la INCORRECTA. En servicios no es indispensable la clasificación: es voluntaria para acreditar solvencia, aunque el valor sea de 750.000.",
+   "Solo en obras de 500.000 o más es indispensable."
+  ],
+  "truco": [
+   "Clasificación obligatoria: solo obras."
+  ]
+ },
+ "pr-14-011": {
+  "razona": [
+   "En un contrato de limpieza (servicios) no se puede exigir clasificación, pero el licitador puede acreditar la solvencia con ella."
+  ],
+  "truco": [
+   "Servicios: clasificación voluntaria."
+  ]
+ },
+ "pr-15-001": {
+  "razona": [
+   "La solvencia técnica en obras se acredita con la relación de obras de los cinco últimos años, con certificados de buena ejecución."
+  ],
+  "truco": [
+   "Obras: cinco años."
+  ]
+ },
+ "pr-15-002": {
+  "razona": [
+   "En suministros, la relación de suministros llega como máximo a los tres últimos años."
+  ],
+  "truco": [
+   "Suministros: tres años."
+  ]
+ },
+ "pr-15-003": {
+  "razona": [
+   "En servicios, la indicación de medidas de gestión medioambiental es un medio de solvencia técnica.",
+   "La relación de servicios es de tres años, no cinco, y el volumen de negocios es solvencia económica."
+  ],
+  "truco": [
+   "Servicios: ambiente, personal, subcontratación, tres años de servicios."
+  ]
+ },
+ "pr-15-004": {
+  "razona": [
+   "En servicios, los títulos académicos y profesionales del empresario, directivos y responsable son un medio de solvencia técnica.",
+   "El seguro es solvencia económica y la plantilla es de tres años, no cinco."
+  ],
+  "truco": [
+   "Títulos: servicios y obras."
+  ]
+ },
+ "pr-15-005": {
+  "razona": [
+   "En obras, la solvencia económica puede acreditarse con el patrimonio neto al cierre del último ejercicio con cuentas aprobadas."
+  ],
+  "truco": [
+   "Económica: dinero, patrimonio y seguros."
+  ]
+ },
+ "pr-16-001": {
+  "razona": [
+   "Obras de un edificio: relación de obras de los cinco últimos años."
+  ],
+  "truco": [
+   "Obras, cinco años."
+  ]
+ },
+ "pr-16-002": {
+  "razona": [
+   "Para suministros, la descripción de instalaciones técnicas y medidas de calidad es un medio de solvencia técnica.",
+   "La relación de suministros es de tres años."
+  ],
+  "truco": [
+   "Suministros: producto, instalaciones y tres años."
+  ]
+ },
+ "pr-16-003": {
+  "razona": [
+   "En servicios, la indicación del personal técnico o unidades que participarán es un medio de solvencia técnica."
+  ],
+  "truco": [
+   "Servicios: personal técnico."
+  ]
+ },
+ "pr-16-004": {
+  "razona": [
+   "En obras, la solvencia económica puede acreditarse con el volumen anual de negocios del mejor ejercicio de los tres últimos disponibles.",
+   "El patrimonio neto es otro medio, y la relación de obras es solvencia técnica."
+  ],
+  "truco": [
+   "Volumen de negocios: mejor ejercicio de tres."
+  ]
+ },
+ "pr-16-005": {
+  "razona": [
+   "En servicios de limpieza, el personal técnico que participa es medio de solvencia técnica.",
+   "La plantilla es de tres años, no cinco."
+  ],
+  "truco": [
+   "Servicios: personal."
+  ]
+ },
+ "pr-21-005": {
+  "razona": [
+   "Entre los medios de solvencia económica figura el seguro de responsabilidad civil por riesgos profesionales.",
+   "Volumen de negocios es del mejor ejercicio de los tres últimos, y no de cinco. La plantilla es técnica."
+  ],
+  "truco": [
+   "Seguro: económica."
+  ]
+ },
+ "pr-21-006": {
+  "razona": [
+   "Se pide lo que NO está entre los medios de obras. La indicación de la parte que se subcontrata es de servicios."
+  ],
+  "truco": [
+   "Subcontratar: servicios."
+  ]
+ },
+ "pr-21-007": {
+  "razona": [
+   "En suministros, la descripción de instalaciones técnicas, medidas de calidad y medios de investigación es medio de solvencia técnica."
+  ],
+  "truco": [
+   "Suministros: instalaciones y calidad."
+  ]
+ },
+ "pr-21-008": {
+  "razona": [
+   "En servicios, los títulos del responsable de la ejecución pueden usarse como solvencia si no se valoran como criterio de adjudicación."
+  ],
+  "truco": [
+   "Títulos: solvencia si no puntúan."
+  ]
+ },
+ "pr-21-009": {
+  "razona": [
+   "La inscripción en el ROLECSP acredita las condiciones de aptitud del empresario, salvo prueba en contrario.",
+   "No es requisito de admisión y no exige clasificación."
+  ],
+  "truco": [
+   "ROLECSP acredita; no obliga."
+  ]
+ },
+ "pr-22-003": {
+  "razona": [
+   "Relación de obras ejecutadas en los cinco últimos años."
+  ],
+  "truco": [
+   "Obras, cinco."
+  ]
+ },
+ "pr-22-011": {
+  "razona": [
+   "En servicios no se puede exigir clasificación, pero los licitadores pueden acreditar solvencia con ella."
+  ],
+  "truco": [
+   "Servicios: clasificación voluntaria."
+  ]
+ },
+ "pr-22-026": {
+  "razona": [
+   "Solvencia económica: el patrimonio neto es un medio. Volumen de negocio: mejor ejercicio de los tres últimos, no cinco ni diez."
+  ],
+  "truco": [
+   "Tres años de volumen."
+  ]
+ },
+ "pr-22-034": {
+  "razona": [
+   "Los encargos a medios propios se publican en el perfil si superan 50.000, IVA excluido."
+  ],
+  "truco": [
+   "Más de 50.000, sin IVA."
+  ]
+ },
+ "pr-25-003": {
+  "razona": [
+   "Se pide lo que no hay que publicar. La justificación del procedimiento de adjudicación no figura entre lo que se publica en el perfil.",
+   "Sí se publican la memoria justificativa, el informe de insuficiencia de medios y el anuncio."
+  ],
+  "truco": [
+   "Se publica lo oficial; no justificaciones internas."
+  ]
+ },
+ "pr-25-005": {
+  "razona": [
+   "Se pide lo que NO es solvencia en servicios. Las muestras, descripciones y fotografías son de suministros."
+  ],
+  "truco": [
+   "Muestras: suministros."
+  ]
+ },
+ "pr-28-013": {
+  "razona": [
+   "La clasificación no se exige a empresarios no españoles de Estados de la UE o del EEE. Basta que acrediten su solvencia por los medios del pliego."
+  ],
+  "truco": [
+   "UE: exentos de clasificación, no de solvencia."
+  ]
+ },
+ "pr-28-018": {
+  "razona": [
+   "Se pide lo que NO se puede usar como solvencia técnica en obras. El seguro de responsabilidad civil es solvencia económica."
+  ],
+  "truco": [
+   "Seguro: económica."
+  ]
+ },
+ "pr-53-017": {
+  "razona": [
+   "No hay que exigir clasificación porque el valor estimado es inferior a 500.000.",
+   "Cifra justa: «igual o superior a 500.000»: con 500.000 justos sí."
+  ],
+  "truco": [
+   "Clasificación: valor estimado, 500.000."
+  ]
+ },
+ "pr-67-005": {
+  "razona": [
+   "Se pide la INCORRECTA. En las actuaciones complementarias, el trámite de alegaciones es posterior a su realización, no previo.",
+   "Las demás son ciertas: motivación, suspensión del plazo para resolver y no más de quince días."
+  ],
+  "truco": [
+   "Actuaciones complementarias: motivadas, 15 días, suspenden el plazo."
+  ]
+ },
+ "vo-03-002": {
+  "razona": [
+   "La solvencia económica se acredita con el volumen anual de negocios del mejor ejercicio de los tres últimos disponibles."
+  ],
+  "truco": [
+   "Tres últimos."
+  ]
+ },
+ "vo-03-003": {
+  "razona": [
+   "Se pide la FALSA. En obras, la relación de obras abarca cinco años, no tres."
+  ],
+  "truco": [
+   "Obras, cinco."
+  ]
+ },
+ "vo-03-004": {
+  "razona": [
+   "Para suministros, la descripción de instalaciones técnicas y medidas de calidad es medio de solvencia técnica.",
+   "Los suministros son de tres años, no cinco."
+  ],
+  "truco": [
+   "Suministros: instalaciones, tres años."
+  ]
+ },
+ "vo-03-005": {
+  "razona": [
+   "Indicar la parte que se subcontrata es medio de solvencia técnica en servicios.",
+   "Los servicios son de tres años y la plantilla también."
+  ],
+  "truco": [
+   "Subcontratar: servicios."
+  ]
+ },
+ "vo-03-006": {
+  "razona": [
+   "Se pide lo que NO sirve en suministros. La declaración de plantilla es de servicios y obras."
+  ],
+  "truco": [
+   "Plantilla: servicios y obras."
+  ]
+ },
+ "vo-03-007": {
+  "razona": [
+   "La inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público acredita frente a todos los órganos del sector público. La inscripción en un registro autonómico solo vale en su territorio."
+  ],
+  "truco": [
+   "Registro estatal, para todos."
+  ]
+ },
+ "vo-03-008": {
+  "razona": [
+   "Se pide la INCORRECTA. La clasificación como contratista solo existe en obras."
+  ],
+  "truco": [
+   "Clasificación: solo obras."
+  ]
+ },
+ "vo-09-013": {
+  "razona": [
+   "La información del perfil permanece accesible durante un periodo no inferior a cinco años."
+  ],
+  "truco": [
+   "Cinco años como mínimo."
+  ]
+ }
+}
