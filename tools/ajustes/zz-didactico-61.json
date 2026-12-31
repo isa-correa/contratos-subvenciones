@@ -1,0 +1,289 @@
+{
+ "au-17-012": {
+  "razona": [
+   "Como regla, indemnizar los daños a terceros por la ejecución del contrato es obligación del contratista: es quien ejecuta."
+  ],
+  "truco": [
+   "Ejecuta, responde."
+  ]
+ },
+ "au-17-013": {
+  "razona": [
+   "Si el daño viene de una orden de la Administración o de vicios del proyecto, responde la Administración.",
+   "Es un daño que el contratista no pudo evitar."
+  ],
+  "truco": [
+   "Orden o proyecto de la Administración: responde ella."
+  ]
+ },
+ "of-06-010": {
+  "razona": [
+   "Si se suspende un contrato de obras, el derecho a reclamar prescribe en un año desde que el contratista recibe la orden de reanudar."
+  ],
+  "truco": [
+   "Un año desde la orden."
+  ]
+ },
+ "pr-43-002": {
+  "razona": [
+   "Con oposición del contratista, el dictamen es preceptivo en interpretación, resolución y nulidad. En la suspensión no lo es."
+  ],
+  "truco": [
+   "Dictamen con oposición: interpretar, anular y resolver. Suspender, no."
+  ]
+ },
+ "pr-43-003": {
+  "razona": [
+   "Una modificación no prevista de un contrato de 6.000.000 exige dictamen si supera el 20 % del precio inicial, es decir, 1.200.000.",
+   "Cifra justa: «superior al 20 %»: con 1.200.000 justos no hace falta."
+  ],
+  "truco": [
+   "20 % del precio inicial y contrato de 6 millones o más."
+  ]
+ },
+ "pr-43-005": {
+  "razona": [
+   "El acuerdo de interpretación pone fin a la vía administrativa y es inmediatamente ejecutivo (art. 191.4)."
+  ],
+  "truco": [
+   "Prerrogativas: ejecutivas y con fin de vía."
+  ]
+ },
+ "pr-43-014": {
+  "razona": [
+   "Si el daño viene exclusivamente de un vicio del proyecto facilitado por la Administración, responde la Administración, sin perjuicio de repetir contra el redactor."
+  ],
+  "truco": [
+   "Responde ella; después repite contra quien redactó."
+  ]
+ },
+ "pr-43-015": {
+  "razona": [
+   "El tercero tiene un año para reclamar a la Administración, y el requerimiento interrumpe el plazo."
+  ],
+  "truco": [
+   "Un año, y el requerimiento lo interrumpe."
+  ]
+ },
+ "pr-45-001": {
+  "razona": [
+   "Suspender exige levantar un acta antes de comenzar la suspensión. El acta consigna las circunstancias y la situación de hecho.",
+   "Sí cabe extenderla de oficio o a petición del contratista."
+  ],
+  "truco": [
+   "Sin acta no hay suspensión."
+  ]
+ },
+ "pr-45-002": {
+  "razona": [
+   "El derecho a reclamar prescribe en un año desde que se recibe la orden de reanudar: 7 de octubre de 2026 más un año es 7 de octubre de 2027."
+  ],
+  "truco": [
+   "Un año desde la orden de reanudar."
+  ]
+ },
+ "pr-45-003": {
+  "razona": [
+   "Se pide lo que NO se indemniza. El beneficio industrial dejado de obtener no está entre los conceptos del art. 208.2.a.",
+   "Sí: garantía, salarios del personal adscrito y pólizas de seguro."
+  ],
+  "truco": [
+   "Se indemnizan gastos, no beneficios."
+  ]
+ },
+ "pr-46-001": {
+  "razona": [
+   "Se pide lo que NO es causa general de resolución. La mera solicitud de concurso voluntario no lo es: sí lo es la declaración de concurso."
+  ],
+  "truco": [
+   "Solicitar concurso no resuelve; declararlo, sí."
+  ]
+ },
+ "pr-46-002": {
+  "razona": [
+   "Es causa de resolución el impago de los salarios por el contratista a los trabajadores en la ejecución.",
+   "Cinco meses de demora de pago no bastan (más de seis), y no vale cualquier incumplimiento sino la obligación principal."
+  ],
+  "truco": [
+   "Sueldos sin pagar: resolución."
+  ]
+ },
+ "pr-46-004": {
+  "razona": [
+   "Si concurren varias causas de resolución, se atiende a la que apareció primero en el tiempo."
+  ],
+  "truco": [
+   "Antes en el tiempo, más prioridad."
+  ]
+ },
+ "pr-46-005": {
+  "razona": [
+   "No cabe la resolución por mutuo acuerdo cuando concurre otra causa imputable al contratista, como el retraso en la entrega."
+  ],
+  "truco": [
+   "Mutuo acuerdo: sin culpa del contratista."
+  ]
+ },
+ "pr-48-012": {
+  "razona": [
+   "Los grupos de obras del art. 232 son primer establecimiento, reforma, restauración, rehabilitación o gran reparación; reparación simple; conservación y mantenimiento; demolición. «Reparación extraordinaria» no existe."
+  ],
+  "truco": [
+   "Gran reparación sí; reparación extraordinaria, no."
+  ]
+ },
+ "pr-48-013": {
+  "razona": [
+   "Mejorar y modernizar un edificio ya existente es obra de reforma."
+  ],
+  "truco": [
+   "Mejorar lo existente: reforma."
+  ]
+ },
+ "pr-48-014": {
+  "razona": [
+   "Reparar un daño sin afectar a la estructura es reparación simple."
+  ],
+  "truco": [
+   "Enmendar el menoscabo sin estructura: reparación simple."
+  ]
+ },
+ "pr-48-015": {
+  "razona": [
+   "Reparar conservando estética y valor histórico y manteniendo la funcionalidad es restauración."
+  ],
+  "truco": [
+   "Mismo uso, restauración."
+  ]
+ },
+ "pr-48-016": {
+  "razona": [
+   "Reparar conservando la estética y valor histórico, pero con un uso nuevo, compatible, es rehabilitación."
+  ],
+  "truco": [
+   "Cambio de uso: rehabilitación."
+  ]
+ },
+ "pr-50-010": {
+  "razona": [
+   "Si la demora injustificada en comprobar el replanteo lleva a resolver, el contratista cobra el 2 % del precio, IVA excluido.",
+   "Cifra justa: el 2 % es la cifra más baja de la escala 2-3-6."
+  ],
+  "truco": [
+   "2-3-6: demora de replanteo, 2 %."
+  ]
+ },
+ "pr-50-011": {
+  "razona": [
+   "Si se desiste antes de iniciar las obras, la indemnización es el 3 % del precio de adjudicación, IVA excluido."
+  ],
+  "truco": [
+   "2-3-6: antes de empezar, 3 %."
+  ]
+ },
+ "pr-50-012": {
+  "razona": [
+   "Si se desiste con obra empezada, el contratista cobra el 6 % del precio de las obras dejadas de realizar, como beneficio industrial."
+  ],
+  "truco": [
+   "2-3-6: con obra empezada, 6 % de lo que queda."
+  ]
+ },
+ "pr-50-013": {
+  "razona": [
+   "Desistimiento antes de iniciar las obras: 3 % del precio de adjudicación. 3 % de 1.200.000 son 36.000.",
+   "No uses el PBL de 1.500.000."
+  ],
+  "truco": [
+   "3 % del precio de adjudicación."
+  ]
+ },
+ "pr-50-014": {
+  "razona": [
+   "Ejecutado el 90 %, quedan 200.000 por hacer. El 6 % de 200.000 son 12.000."
+  ],
+  "truco": [
+   "6 % de lo que queda por ejecutar."
+  ]
+ },
+ "pr-62-003": {
+  "razona": [
+   "Si los vicios del proyecto causan daños a terceros, responde la Administración, sin perjuicio de repetir contra el redactor."
+  ],
+  "truco": [
+   "Responde ella; repite contra el redactor."
+  ]
+ },
+ "pr-62-009": {
+  "razona": [
+   "El derecho a reclamar por una suspensión prescribe en un año desde que el contratista recibe la orden de reanudar."
+  ],
+  "truco": [
+   "Un año desde la orden, no desde la reanudación."
+  ]
+ },
+ "pr-62-014": {
+  "razona": [
+   "Se pide lo que NO es causa. No vale «cualquier obligación»: solo las esenciales o la principal del contrato."
+  ],
+  "truco": [
+   "Incumplir lo esencial, sí; lo menor, no."
+  ]
+ },
+ "pr-62-015": {
+  "razona": [
+   "Si concurren varias causas, se atiende a la que apareció antes en el tiempo."
+  ],
+  "truco": [
+   "Primera causa, primera en prioridad."
+  ]
+ },
+ "pr-62-023": {
+  "razona": [
+   "Las obras que enmiendan el menoscabo por el tiempo y el uso natural son de conservación y mantenimiento."
+  ],
+  "truco": [
+   "Tiempo y uso: conservación."
+  ]
+ },
+ "pr-62-024": {
+  "razona": [
+   "Las reparaciones que afectan a la estructura resistente son de gran reparación."
+  ],
+  "truco": [
+   "Estructura: gran reparación."
+  ]
+ },
+ "pr-62-038": {
+  "razona": [
+   "Desistimiento con obra iniciada: 6 % del precio de las obras dejadas de realizar, como beneficio industrial."
+  ],
+  "truco": [
+   "6 % de lo que queda."
+  ]
+ },
+ "pr-62-039": {
+  "razona": [
+   "Demora injustificada del replanteo que lleva a resolver: 2 % del precio, IVA excluido."
+  ],
+  "truco": [
+   "2-3-6: el 2 %."
+  ]
+ },
+ "pr-63-001": {
+  "razona": [
+   "En modificaciones no previstas exige dictamen del Consejo de Estado cuando la cuantía supera el 20 % del precio inicial, que aquí son 2.000.000, IVA excluido."
+  ],
+  "truco": [
+   "Más del 20 % en contratos de 6 millones o más."
+  ]
+ },
+ "pr-67-011": {
+  "razona": [
+   "Sustituir las ventanas de un edificio es una obra de conservación y mantenimiento: reponer lo gastado por el uso."
+  ],
+  "truco": [
+   "Cambiar lo que se desgasta: conservación."
+  ]
+ }
+}
