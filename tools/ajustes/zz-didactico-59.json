@@ -134,10 +134,10 @@
  },
  "pr-29-011": {
   "razona": [
-   "Se pide la INCORRECTA. No es cierto que no pueda iniciarse la ejecución antes de formalizar salvo urgencia o emergencia: la regla es que no se inicia sin formalizar, con excepciones más amplias."
+   "Se pide la INCORRECTA. Antes de formalizar solo se puede ejecutar en emergencia, y también en los menores y basados. La urgencia NO lo permite."
   ],
   "truco": [
-   "Formalizar antes de ejecutar."
+   "Sin formalizar no se ejecuta: solo emergencia (más menores y basados)."
   ]
  },
  "pr-36-010": {
@@ -191,18 +191,19 @@
  },
  "pr-41-004": {
   "razona": [
-   "En el procedimiento simplificado abreviado (supersimplificado) no hace falta formalizar el contrato. No es una especialidad de todo simplificado."
+   "La formalización no se suprime en ningún procedimiento abierto simplificado, ni siquiera en el abreviado. Por eso no es una especialidad aplicable."
   ],
   "truco": [
-   "Sin formalizar, solo en el supersimplificado."
+   "Formalizar siempre se formaliza."
   ]
  },
  "pr-45-007": {
   "razona": [
-   "Para una recepción de 50.000 sin IVA, se pide a la IGAE un representante y su asistencia es obligatoria cuando la inversión llega a la cifra legal."
+   "En inversiones de 50.000 euros o más, IVA excluido, es preceptivo pedir a la IGAE un representante, y su asistencia es obligatoria.",
+   "Cifra justa: «50.000 o más»: 50.000 justos SÍ obliga."
   ],
   "truco": [
-   "Intervención en recepciones de cuantía."
+   "50.000 sin IVA, inclusive: Intervención en la recepción."
   ]
  },
  "pr-45-008": {

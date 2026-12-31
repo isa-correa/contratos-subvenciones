@@ -53,8 +53,8 @@ r: Suministro de 180.000 recurrible: no se puede formalizar antes de 15 días h�
 r: Contando desde el 7 y saltando el festivo del 12, el decimoquinto día hábil es el 28: se formaliza a partir del 29.
 t: Espera de 15 hábiles completos.
 @pr-29-011
-r: Se pide la INCORRECTA. No es cierto que no pueda iniciarse la ejecución antes de formalizar salvo urgencia o emergencia: la regla es que no se inicia sin formalizar, con excepciones más amplias.
-t: Formalizar antes de ejecutar.
+r: Se pide la INCORRECTA. Antes de formalizar solo se puede ejecutar en emergencia, y también en los menores y basados. La urgencia NO lo permite.
+t: Sin formalizar no se ejecuta: solo emergencia (más menores y basados).
 @pr-36-010
 r: Con la documentación recibida, la adjudicación es en cinco días hábiles.
 t: Cinco hábiles.
@@ -75,11 +75,12 @@ r: Se pide lo que NO es consecuencia. La falta de formalización por culpa del a
 r: Sí: adjudicar al siguiente, 3 % del PBL y prohibición de contratar.
 t: No formalizar: penalidad, siguiente y prohibición.
 @pr-41-004
-r: En el procedimiento simplificado abreviado (supersimplificado) no hace falta formalizar el contrato. No es una especialidad de todo simplificado.
-t: Sin formalizar, solo en el supersimplificado.
+r: La formalización no se suprime en ningún procedimiento abierto simplificado, ni siquiera en el abreviado. Por eso no es una especialidad aplicable.
+t: Formalizar siempre se formaliza.
 @pr-45-007
-r: Para una recepción de 50.000 sin IVA, se pide a la IGAE un representante y su asistencia es obligatoria cuando la inversión llega a la cifra legal.
-t: Intervención en recepciones de cuantía.
+r: En inversiones de 50.000 euros o más, IVA excluido, es preceptivo pedir a la IGAE un representante, y su asistencia es obligatoria.
+r: Cifra justa: «50.000 o más»: 50.000 justos SÍ obliga.
+t: 50.000 sin IVA, inclusive: Intervención en la recepción.
 @pr-45-008
 r: Se solicita a la IGAE el representante con treinta días hábiles de antelación en España y cuarenta y cinco días hábiles en el extranjero.
 t: 30 hábiles en España, 45 fuera.
