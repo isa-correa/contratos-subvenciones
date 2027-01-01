@@ -17,6 +17,10 @@ El profesor marca en `LCSP_apuntes_fuente.html` lo que más se pregunta (recuadr
 
 No es una procedencia: la pregunta sigue siendo Oficial, de Votaciones o la que sea, y además lleva la marca. En Examen, la casilla «Solo estrella y clave de examen» deja solo esas preguntas; sin marcarla, salen mezcladas con el resto. La marca se ve en la cabecera de la pregunta y en Soluciones, donde la justificación dice además qué comentó el profesor. Para añadir o quitar una marca, se edita `MARCAS` en `tools/marcas.py` y se vuelve a ejecutar `construir.py`.
 
+## Esquemas de subvenciones
+
+Las 33 hojas de Subvenciones (7 bloques, arts. 1 a 69 de la Ley 38/2003) se convierten con `python3 -I tools/esquemas_subvenciones.py <carpeta Subvenciones_Esquemas>`. El script crea `img/esquemas/s*.webp` y `data/esquemas_subv.js`, que se carga después de `data/esquemas.js` y le añade los apuntes (pestaña Apuntes, bloques S1 a S7) y el enlace de cada pregunta con sus hojas. El enlace se hace por el artículo del precepto; las preguntas sin artículo se asignan por tema (`TEMAS` en el script). No hace falta volver a generar los esquemas de contratos.
+
 ## Estadísticas
 
 Cada tema y bloque muestra preguntas dominadas, falladas y pendientes. En Examen solo salen las pendientes: una pregunta acertada ya no vuelve a salir y una fallada solo sale en «Repasar solo las falladas» (si la aciertas ahí, pasa a dominada). Las que dejas en blanco siguen pendientes. Cuando quedan menos pendientes que el número elegido, el examen se hace con las que quedan. «Reiniciar estadísticas» lo pone todo a cero y vuelven a salir todas. Todo se guarda en el navegador con claves `contratos-*`, para no mezclarse con otros tests publicados en el mismo dominio.
