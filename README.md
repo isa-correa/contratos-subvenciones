@@ -17,6 +17,8 @@ El profesor marca en `LCSP_apuntes_fuente.html` lo que más se pregunta (recuadr
 
 No es una procedencia: la pregunta sigue siendo Oficial, de Votaciones o la que sea, y además lleva la marca. En Examen, la casilla «Solo estrella y clave de examen» deja solo esas preguntas; sin marcarla, salen mezcladas con el resto. La marca se ve en la cabecera de la pregunta y en Soluciones, donde la justificación dice además qué comentó el profesor. Para añadir o quitar una marca, se edita `MARCAS` en `tools/marcas.py` y se vuelve a ejecutar `construir.py`.
 
+En Subvenciones no hay transcripción de clase, así que las marcas son una estimación por frecuencia (`MARCAS_SUBV` en `tools/marcas.py`): se cuentan las preguntas de origen oficiales y votaciones que citan cada artículo. Estrella: 7 o más. Clave: de 2 a 6. Poco preguntado: 0 o 1. Se ven como «Estrella estimada», «Clave estimada» y «Poco preguntado (estimado)», y la nota lo dice.
+
 ## Esquemas de subvenciones
 
 Las 33 hojas de Subvenciones (7 bloques, arts. 1 a 69 de la Ley 38/2003) se convierten con `python3 -I tools/esquemas_subvenciones.py <carpeta Subvenciones_Esquemas>`. El script crea `img/esquemas/s*.webp` y `data/esquemas_subv.js`, que se carga después de `data/esquemas.js` y le añade los apuntes (pestaña Apuntes, bloques S1 a S7) y el enlace de cada pregunta con sus hojas. El enlace se hace por el artículo del precepto; las preguntas sin artículo se asignan por tema (`TEMAS` en el script). No hace falta volver a generar los esquemas de contratos.

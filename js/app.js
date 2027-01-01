@@ -14,14 +14,16 @@
   var NOMBRE_ORIGEN = {}; ORIGENES.forEach(function (o) { NOMBRE_ORIGEN[o[0]] = o[1]; });
   /* Lo que el profesor marca en sus apuntes como muy preguntado o poco preguntado (sale de tools/marcas.py). */
   var MARCAS = { estrella: "Estrella del profesor", clave: "Clave de examen", poco: "Poco preguntado" };
+  /* En Subvenciones no hay transcripción de clase: la marca es una estimación por frecuencia en preguntas reales. */
+  var MARCAS_EST = { estrella: "Estrella estimada", clave: "Clave estimada", poco: "Poco preguntado (estimado)" };
   function esClave(p) { return !!(p.marca && p.marca.nivel !== "poco"); }
   function htmlMarca(p) {
     if (!p.marca) return "";
     var n = p.marca.nivel, icono = n === "estrella" ? ICONOS.estrella : n === "clave" ? ICONOS.estrellaHueca : "";
-    return '<span class="sello ' + n + '">' + icono + MARCAS[n] + "</span>";
+    return '<span class="sello ' + n + '">' + icono + (p.marca.est ? MARCAS_EST : MARCAS)[n] + "</span>";
   }
   function htmlNotaMarca(p) {
-    return p.marca ? '<p class="ojo nota-profe"><b>' + (p.marca.nivel === "poco" ? "Poco preguntado" : "El profesor") + ":</b> " + esc(p.marca.nota) + "</p>" : "";
+    return p.marca ? '<p class="ojo nota-profe"><b>' + (p.marca.est ? "Estimación por frecuencia" : p.marca.nivel === "poco" ? "Poco preguntado" : "El profesor") + ":</b> " + esc(p.marca.nota) + "</p>" : "";
   }
   var LONGITUDES = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
   var RITMO = 67; /* 1 min 7 s por pregunta */
@@ -441,7 +443,7 @@
     h += "</fieldset></div>";
     var antes = ajustes.soloClave; ajustes.soloClave = true;
     var nClave = poolExamen().length; ajustes.soloClave = antes;
-    h += '<div class="panel"><fieldset><legend>Lo que más cae</legend><p class="nota">Solo preguntas de lo que el profesor marca en los apuntes como estrella o pregunta de examen. Se combina con los temas y la procedencia que elijas. De momento solo hay marcas en contratos.</p>';
+    h += '<div class="panel"><fieldset><legend>Lo que más cae</legend><p class="nota">Solo preguntas de lo que el profesor marca en los apuntes como estrella o pregunta de examen. En Subvenciones no hay apuntes del profesor: la marca es una estimación según cuántas preguntas reales (oficiales y votaciones) tratan cada artículo. Se combina con los temas y la procedencia que elijas.</p>';
     h += '<label class="check' + (ajustes.soloClave ? " marcado" : "") + '"><input type="checkbox" data-a="soloClave" value="1"' + (ajustes.soloClave ? " checked" : "") + "><span>Solo estrella y clave de examen</span><b>" + nClave + "</b></label>";
     h += "</fieldset></div>";
     h += '<div class="panel"><fieldset><legend>Número de preguntas</legend><div class="rejilla">';

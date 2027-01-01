@@ -124,6 +124,8 @@ def _toca(cita, spec):
 
 def marca(p):
     """Devuelve {'nivel': ..., 'nota': ...} o None."""
+    if p.get("bloque", "").startswith("subv-"):
+        return marca_subv(p)
     if not p.get("bloque", "").startswith("lcsp-"):
         return None
     cs = citas(p.get("precepto") or "")
@@ -133,3 +135,87 @@ def marca(p):
             if not mejor or NIVELES[nivel] > NIVELES[mejor[0]]:
                 mejor = (nivel, nota)
     return {"nivel": mejor[0], "nota": mejor[1]} if mejor else None
+
+# ---------- Subvenciones: estimación por frecuencia ----------
+# No hay transcripción de las clases de subvenciones, así que las marcas no son del profesor: se estiman
+# contando cuántas preguntas reales (origen "oficiales" y "votaciones") citan cada artículo.
+# Estrella: 7 o más. Clave: de 2 a 6. Poco preguntado: 0 o 1.
+# Las preguntas sin artículo van por tema (plan estratégico, fomento y concepto, garantías).
+# Cada pregunta recibe el nivel más alto de los artículos que cita. Para rehacer la tabla, contar de nuevo
+# (ver README) y cambiar los niveles y las cifras de abajo.
+MARCAS_SUBV = [
+    ('clave', '2', 'El art. 2 sale con cierta frecuencia: 6 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '3', 'El art. 3 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('estrella', '4', 'El art. 4 es de lo que más cae: 7 preguntas reales en exámenes oficiales y votaciones.'),
+    ('clave', '5', 'El art. 5 sale con cierta frecuencia: 2 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '6', 'El art. 6 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '8', 'El art. 8 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '9', 'El art. 9 sale con cierta frecuencia: 5 preguntas reales en exámenes oficiales y votaciones.'),
+    ('estrella', '10', 'El art. 10 es de lo que más cae: 15 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '11', 'El art. 11 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '12', 'El art. 12 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '13', 'El art. 13 sale con cierta frecuencia: 2 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '14', 'El art. 14 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '15', 'El art. 15 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '16', 'El art. 16 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '17', 'El art. 17 sale con cierta frecuencia: 3 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '18', 'El art. 18 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '19', 'El art. 19 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '20', 'El art. 20 sale con cierta frecuencia: 6 preguntas reales en exámenes oficiales y votaciones.'),
+    ('estrella', '22', 'El art. 22 es de lo que más cae: 12 preguntas reales en exámenes oficiales y votaciones.'),
+    ('clave', '23', 'El art. 23 sale con cierta frecuencia: 2 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '24', 'El art. 24 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '25', 'El art. 25 sale con cierta frecuencia: 3 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '27', 'El art. 27 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '28', 'El art. 28 sale con cierta frecuencia: 3 preguntas reales en exámenes oficiales y votaciones.'),
+    ('clave', '29', 'El art. 29 sale con cierta frecuencia: 4 preguntas reales en exámenes oficiales y votaciones.'),
+    ('clave', '30', 'El art. 30 sale con cierta frecuencia: 4 preguntas reales en exámenes oficiales y votaciones.'),
+    ('estrella', '31', 'El art. 31 es de lo que más cae: 8 preguntas reales en exámenes oficiales y votaciones.'),
+    ('estrella', '34', 'El art. 34 es de lo que más cae: 10 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '36', 'El art. 36 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '37', 'El art. 37 sale con cierta frecuencia: 3 preguntas reales en exámenes oficiales y votaciones.'),
+    ('clave', '38', 'El art. 38 sale con cierta frecuencia: 2 preguntas reales en exámenes oficiales y votaciones.'),
+    ('clave', '39', 'El art. 39 sale con cierta frecuencia: 4 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '40', 'El art. 40 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '41', 'El art. 41 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '42', 'El art. 42 sale con cierta frecuencia: 5 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '44', 'El art. 44 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '49', 'El art. 49 apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '54', 'El art. 54 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '56', 'El art. 56 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '57', 'El art. 57 sale con cierta frecuencia: 4 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '58', 'El art. 58 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', '59', 'El art. 59 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', '65', 'El art. 65 sale con cierta frecuencia: 3 preguntas reales en exámenes oficiales y votaciones.'),
+    ('poco', '66', 'El art. 66 apenas aparece: 1 pregunta real en exámenes oficiales y votaciones.'),
+    ('poco', 'plan', 'El plan estratégico de subvenciones (Reglamento) apenas aparece: ninguna pregunta real en exámenes oficiales y votaciones.'),
+    ('clave', 'fomento', 'El fomento y el concepto de subvención sale con cierta frecuencia: 5 preguntas reales en exámenes oficiales y votaciones.'),
+    ('clave', 'garantias', 'Las garantías (Reglamento) sale con cierta frecuencia: 2 preguntas reales en exámenes oficiales y votaciones.'),
+]
+
+_TEMAS_SUBV = [
+    ("plan", r"plan(es)? estrat[eé]gic|art\. 8\.1 LGS|arts?\. 1[0-4] .*del Reglamento"),
+    ("fomento", r"fomento|concepto de subvenci[oó]n|Exposici[oó]n de motivos|DA 5|adicional quinta"),
+    ("garantias", r"garant[ií]a|Reglamento.*42"),
+]
+
+
+def _arts_lgs(precepto):
+    if re.search(r"LCSP|39/2015|Reglamento", precepto):
+        return set()
+    return {a for a, _ in citas(precepto) if a.isdigit() and 1 <= int(a) <= 69}
+
+
+def marca_subv(p):
+    pre = p.get("precepto") or ""
+    claves = _arts_lgs(pre)
+    if not claves:
+        ref = pre + " " + p.get("enunciado", "")
+        for k, rx in _TEMAS_SUBV:
+            if re.search(rx, ref, re.I):
+                claves = {k}; break
+    mejor = None
+    for nivel, clave, nota in MARCAS_SUBV:
+        if clave in claves and (not mejor or NIVELES[nivel] > NIVELES[mejor[0]]):
+            mejor = (nivel, nota)
+    return {"nivel": mejor[0], "nota": mejor[1], "est": True} if mejor else None
